@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T16:52:14.132Z",
+  "actualizado": "2026-11-28T22:48:09.060Z",
   "ciudades": [
     {
       "id": "parana",
@@ -1767,25 +1767,25 @@
                   "pts": 9,
                   "pct": "80,0",
                   "ultimo": {
-                    "fecha": "2026-11-25T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "VILLA MITRE (BB)",
-                    "visitante": "GIMNASIA (LP)",
-                    "marcador_local": 84,
-                    "marcador_visitante": 77,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
-                  },
-                  "proximo": {
                     "fecha": "2026-11-28T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "CENTENARIO (VT)",
                     "visitante": "VILLA MITRE (BB)",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1926/112888",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
+                  },
+                  "proximo": {
+                    "fecha": "2026-11-30T21:30:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "PROVINCIAL (R)",
+                    "visitante": "VILLA MITRE (BB)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1926/112888",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1761/114897",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
                   },
                   "cambio_fuente": null,
@@ -1841,25 +1841,25 @@
                   "pts": 12,
                   "pct": "71,4",
                   "ultimo": {
-                    "fecha": "2026-11-26T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "QUILMES (MDP)",
-                    "visitante": "DEP. VIEDMA",
-                    "marcador_local": 88,
-                    "marcador_visitante": 87,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2377/112559",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2173/114689"
-                  },
-                  "proximo": {
                     "fecha": "2026-11-28T21:30:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "UNIÓN (MDP)",
                     "visitante": "DEP. VIEDMA",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2378/115029",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2173/114689"
+                  },
+                  "proximo": {
+                    "fecha": "2026-11-30T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "ROCAMORA",
+                    "visitante": "DEP. VIEDMA",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2378/115029",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2173/114689"
                   },
                   "cambio_fuente": null,
@@ -1952,26 +1952,26 @@
                   "pts": 16,
                   "pct": "60,0",
                   "ultimo": {
-                    "fecha": "2026-11-25T21:30:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "CENTENARIO (VT)",
-                    "visitante": "LA UNIÓN (C)",
-                    "marcador_local": 73,
-                    "marcador_visitante": 65,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1926/112888",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1420/113925"
-                  },
-                  "proximo": {
                     "fecha": "2026-11-28T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "CENTENARIO (VT)",
                     "visitante": "VILLA MITRE (BB)",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1926/112888",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-09T21:30:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "PICO FC",
+                    "visitante": "CENTENARIO (VT)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1926/112888",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1503/114919",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1926/112888"
                   },
                   "cambio_fuente": null,
                   "cambio": 1,
@@ -2285,26 +2285,26 @@
                   "pts": 12,
                   "pct": "33,3",
                   "ultimo": {
-                    "fecha": "2026-11-24T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "CICLISTA (J)",
-                    "visitante": "UNIÓN (MDP)",
-                    "marcador_local": 80,
-                    "marcador_visitante": 70,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1937/115445",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2378/115029"
-                  },
-                  "proximo": {
                     "fecha": "2026-11-28T21:30:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "UNIÓN (MDP)",
                     "visitante": "DEP. VIEDMA",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2378/115029",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2173/114689"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-09T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "LA UNIÓN (C)",
+                    "visitante": "UNIÓN (MDP)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2378/115029",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2173/114689"
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1420/113925",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2378/115029"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,
