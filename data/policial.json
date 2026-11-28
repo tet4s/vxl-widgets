@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-28T07:38:48.301Z",
-  "timestamp_epoch": 1795851528,
-  "total_noticias": 33,
+  "last_updated": "2026-11-28T16:52:13.970Z",
+  "timestamp_epoch": 1795884733,
+  "total_noticias": 29,
   "window_days": 5,
   "categorias": [
     {
@@ -12,7 +12,7 @@
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 7
+      "total": 6
     },
     {
       "id": "detenciones",
@@ -22,12 +22,12 @@
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 8
+      "total": 6
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 10
+      "total": 9
     }
   ],
   "noticias": [
@@ -35,7 +35,7 @@
       "titulo": "Desbarataron una banda narco internacional e incautaron más de 80 kilos de cocaína",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/cayo-una-banda-narco-internacional-e-incautaron-80-kilos-de-cocaina.htm",
-      "fecha": "2026-11-28T07:38:48.073Z",
+      "fecha": "2026-11-28T16:51:46.274Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -348,50 +348,6 @@
       "lugar": "",
       "categorias": [
         "hechos"
-      ]
-    },
-    {
-      "titulo": "Concordia: Hallaron a joven golpeada que denunció a su pareja por violencia de género",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/11/23/480291-concordia-hallaron-a-joven-golpeada-que-denuncio-a-su-pareja-por-violencia-de-genero",
-      "fecha": "2026-11-23T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "Concordia",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Secuestraron un arma de fuego y plantas de marihuana en cuatro allanamientos en La Paz",
-      "descripcion": "Dos sujetos quedaron bajo investigación por tenencia ilegal de arma de fuego y cultivo de plantas para la producción de estupefacientes. Los procedimientos se realizaron en el barrio Feria.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/11/23/secuestraron-un-arma-de-fuego-y-plantas-de-marihuana-en-cuatro-allanamientos-en-la-paz",
-      "fecha": "2026-11-23T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "La Paz",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Yuyo\" García: \"Creemos que hay suficientes pruebas para condenarlo a Pavón por violación y femicidio",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/11/23/yuyo-garcia-creemos-que-hay-suficientes-pruebas-para-condenarlo-pavon-por-violacion-y-femicidio",
-      "fecha": "2026-11-23T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Segundo juicio contra Urribarri: se conoció el listado de los casi 80 testigos",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/11/23/segundo-juicio-contra-urribarri-se-conocio-el-listado-de-los-casi-80-testigos",
-      "fecha": "2026-11-23T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
       ]
     }
   ]
