@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-29T13:17:08.181Z",
-  "timestamp_epoch": 1795958228,
-  "total_noticias": 13,
+  "last_updated": "2026-11-29T21:43:23.047Z",
+  "timestamp_epoch": 1795988603,
+  "total_noticias": 12,
   "window_days": 7,
   "categorias": [
     {
@@ -17,7 +17,7 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 6
+      "total": 5
     },
     {
       "id": "elecciones",
@@ -29,7 +29,7 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 2
+      "total": 1
     },
     {
       "id": "santa_fe",
@@ -218,19 +218,6 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/11/25/929331-yerba-mate-en-san-pedro-productores-buscan-que-el-aporte-al-convenio-de-corresponsabilidad-gremial-sea-optativo",
       "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Agenda en tensión. La puja entre Pro y los gobernadores aliados complica los acuerdos de Menem para aprobar el presupuesto 2027",
-      "resumen": "Llaryora y Pullaro disputan con el macrismo una banca en el Consejo de la Magistratura y el régimen de biocombustibles; el presidente de Diputados busca evitar que el enfrentamiento vuelva a poner en riesgo la agenda oficialista",
-      "titulo_info": "Menem negocia presupuesto 2027 entre tensiones de Pro y gobernadores por Magistratura y biocombustibles",
-      "titulo_info_src": "llm",
-      "fecha": "2026-11-22T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/la-puja-entre-pro-y-los-gobernadores-aliados-complica-los-acuerdos-de-menem-para-aprobar-el-nid22112026/",
-      "fuente": "La Nación Política"
     }
   ]
 }
