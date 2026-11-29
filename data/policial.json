@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-11-28T22:48:08.874Z",
-  "timestamp_epoch": 1795906088,
-  "total_noticias": 29,
+  "last_updated": "2026-11-29T03:44:05.754Z",
+  "timestamp_epoch": 1795923845,
+  "total_noticias": 41,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 5
+      "total": 7
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 6
+      "total": 7
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 3
+      "total": 5
     },
     {
       "id": "causas",
@@ -27,10 +27,76 @@
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 9
+      "total": 16
     }
   ],
   "noticias": [
+    {
+      "titulo": "Identificaron a las víctimas del doble crimen en La Paz: tienen 24 y 32 años",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/doble-crimen-en-la-paz-identificaron-a-las-dos-victimas.htm",
+      "fecha": "2026-11-29T03:44:05.539Z",
+      "fuente": "Elonce",
+      "lugar": "La Paz",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Investigan la venta ilegal de armas: dos detenidos y más de 6.000 municiones secuestradas",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/venta-ilegal-de-armas-dos-detenidos-y-6-000-municiones-incautadas.htm",
+      "fecha": "2026-11-29T03:44:05.539Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Un motociclista chocó contra un perro y un joven resultó herido en otro accidente",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/udos-heridos-en-siniestros-viales-en-el-departamento-diamante.htm",
+      "fecha": "2026-11-29T03:44:05.539Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Secuestraron droga en Bajada Grande y detuvieron a un joven que cumplía domiciliaria por homicidio",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/secuestraron-droga-en-bajada-grande.htm",
+      "fecha": "2026-11-29T03:44:05.539Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Hallaron a dos hombres muertos a balazos dentro de un automóvil en localidad entrerriana",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/hallaron-a-dos-hombres-muertos-a-balazos-dentro-de-un-automovil.htm",
+      "fecha": "2026-11-29T03:44:05.539Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Incendio en Colonia Lucienville consumió más de cinco hectáreas y afectó cultivos de trigo",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/incendio-colonia-lucienville-hectareas-trigo-basavilbaso.htm",
+      "fecha": "2026-11-29T03:44:05.539Z",
+      "fuente": "Elonce",
+      "lugar": "Colón",
+      "categorias": [
+        "hechos"
+      ]
+    },
     {
       "titulo": "Desbarataron una banda narco internacional e incautaron más de 80 kilos de cocaína",
       "descripcion": "",
@@ -40,6 +106,61 @@
       "lugar": "",
       "categorias": [
         "allanamientos"
+      ]
+    },
+    {
+      "titulo": "La Policía investiga un supuesto doble homicidio en La Paz",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/11/28/481077-la-policia-investiga-un-supuesto-doble-homicidio-en-la-paz",
+      "fecha": "2026-11-28T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "La Paz",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Choque y escape de gas en barrio Candioti durante la madrugada",
+      "descripcion": "Un vehículo impactó contra el frente de una torre de 11 pisos en Gobernador Candioti al 1700. Bomberos Zapadores y operarios de la empresa prestataria trabajaron más de una hora para controlar la pérdida.",
+      "url": "https://www.ellitoral.com/sucesos/choque-escape-gas-barriocandioti-madrugada_0_7nS8WyXVra.html",
+      "fecha": "2026-11-28T14:27:45.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Vandalismo, incendio y un mensaje atemorizante en una escuela de Calchaquí",
+      "descripcion": "El fuego afectó salones y fue sofocado por bomberos voluntario. Los daños materiales fueron importantes y las causas del siniestro están siendo investigadas. Un intruso dejó escrito una amenaza en un pizarrón.",
+      "url": "https://www.ellitoral.com/sucesos/incendio-escuela-calchaqui-vecinos-aseguran-fuego-provocado-ladrones-mensaje-atemorizante_0_38UhlZbHcm.html",
+      "fecha": "2026-11-28T13:34:48.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Violento robo en una funeraria de La Plata: maniataron a una empleada y golpearon a un jubilado",
+      "descripcion": "El episodio ocurrió en un comercio de la localidad de Abasto, donde los atacantes escaparon con dinero en efectivo y teléfonos celulares. Las víctimas fueron trasladadas a un centro de salud y los responsables siguen prófugos.",
+      "url": "https://www.ellitoral.com/sucesos/abasto-laplata-funeraria-asalto-robo-empleada-maniataron-golpes-jubilado_0_OhLgscRdYz.html",
+      "fecha": "2026-11-28T11:29:55.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un joven fue imputado por atacar con un arma blanca a un policía en el cuello",
+      "descripcion": "El violento episodio ocurrió en inmediaciones a la comisaría de ese distrito del departamentoIriondo. El efectivo se encuentra internado en un nosocomio de la ciudad de Rosario. Interviene el Ministerio Público de la Acusación de Cañada de Gómez.",
+      "url": "https://www.ellitoral.com/sucesos/canadadegomez-tentativadehomicidiocalificado-joven-ataque-armablanca-cuello-policia_0_ChII3yUXQD.html",
+      "fecha": "2026-11-28T10:31:18.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
       ]
     },
     {
@@ -128,6 +249,17 @@
       "lugar": "Santa Fe",
       "categorias": [
         "allanamientos"
+      ]
+    },
+    {
+      "titulo": "En Gualeguay un jurado popular encontró culpable a un hombre del delito de abuso sexual simple",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/11/27/en-gualeguay-un-jurado-popular-encontro-culpable-un-hombre-del-delito-de-abuso-sexual-simple",
+      "fecha": "2026-11-27T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Gualeguay",
+      "categorias": [
+        "hechos"
       ]
     },
     {
@@ -252,22 +384,22 @@
       ]
     },
     {
-      "titulo": "José Amado Las nuevas áreas y los fiscales designados por el procurador Casal para el Distrito Entre Ríos del MPF",
+      "titulo": "Intenso operativo en Concepción del Uruguay tras la fuga de un condenado",
       "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/11/26/las-nuevas-areas-y-los-fiscales-designados-por-el-procurador-casal-para-el-distrito-entre-rios-del-mpf",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/11/26/480675-intenso-operativo-en-concepcion-del-uruguay-tras-la-fuga-de-un-condenado",
       "fecha": "2026-11-26T15:00:00.000Z",
-      "fuente": "Análisis Digital",
+      "fuente": "APF Digital",
       "lugar": "",
       "categorias": [
         "causas"
       ]
     },
     {
-      "titulo": "Intenso operativo en Concepción del Uruguay tras la fuga de un condenado",
+      "titulo": "José Amado Las nuevas áreas y los fiscales designados por el procurador Casal para el Distrito Entre Ríos del MPF",
       "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/11/26/480675-intenso-operativo-en-concepcion-del-uruguay-tras-la-fuga-de-un-condenado",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/11/26/las-nuevas-areas-y-los-fiscales-designados-por-el-procurador-casal-para-el-distrito-entre-rios-del-mpf",
       "fecha": "2026-11-26T15:00:00.000Z",
-      "fuente": "APF Digital",
+      "fuente": "Análisis Digital",
       "lugar": "",
       "categorias": [
         "causas"
