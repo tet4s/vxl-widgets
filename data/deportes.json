@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T21:43:52.291Z",
+  "actualizado": "2026-11-30T03:23:48.739Z",
   "ciudades": [
     {
       "id": "parana",
@@ -1789,7 +1789,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1937/115445"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -1826,7 +1826,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2173/114689"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -1863,7 +1863,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2254/114918"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -1900,7 +1900,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
                   },
                   "cambio_fuente": null,
-                  "cambio": -3,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -1937,18 +1937,18 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1926/112888"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
                   "pos": 6,
-                  "equipo": "GIMNASIA (LP)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/2420/113230",
+                  "equipo": "PICO FC",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1503/114919",
                   "pj": 10,
                   "g": 6,
                   "p": 4,
-                  "gf": 785,
-                  "gc": 800,
+                  "gf": 738,
+                  "gc": 699,
                   "pts": 16,
                   "pct": "60,0",
                   "ultimo": {
@@ -1956,45 +1956,8 @@
                     "contexto": "Conferencia Sur",
                     "local": "GIMNASIA (LP)",
                     "visitante": "PICO FC",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2420/113230",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1503/114919"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-18T00:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "UNIÓN (MDP)",
-                    "visitante": "GIMNASIA (LP)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2378/115029",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": -1,
-                  "destacado": false
-                },
-                {
-                  "pos": 7,
-                  "equipo": "PICO FC",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1503/114919",
-                  "pj": 9,
-                  "g": 5,
-                  "p": 4,
-                  "gf": 663,
-                  "gc": 637,
-                  "pts": 14,
-                  "pct": "55,5",
-                  "ultimo": {
-                    "fecha": "2026-11-29T20:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "GIMNASIA (LP)",
-                    "visitante": "PICO FC",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 62,
+                    "marcador_visitante": 75,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2420/113230",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1503/114919"
@@ -2011,11 +1974,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1926/112888"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
                   "destacado": false
                 },
                 {
-                  "pos": 8,
+                  "pos": 7,
                   "equipo": "RIVER",
                   "logo": "https://www.laliganacional.com.ar/escudos/85/114766",
                   "pj": 9,
@@ -2048,7 +2011,44 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/85/114766"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 8,
+                  "equipo": "GIMNASIA (LP)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/2420/113230",
+                  "pj": 11,
+                  "g": 6,
+                  "p": 5,
+                  "gf": 847,
+                  "gc": 875,
+                  "pts": 17,
+                  "pct": "54,5",
+                  "ultimo": {
+                    "fecha": "2026-11-29T20:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "GIMNASIA (LP)",
+                    "visitante": "PICO FC",
+                    "marcador_local": 62,
+                    "marcador_visitante": 75,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2420/113230",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1503/114919"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-18T00:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "UNIÓN (MDP)",
+                    "visitante": "GIMNASIA (LP)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2378/115029",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -2,
                   "destacado": false
                 },
                 {
@@ -2488,6 +2488,43 @@
               "tabla": [
                 {
                   "pos": 1,
+                  "equipo": "SALTA BASKET",
+                  "logo": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                  "pj": 7,
+                  "g": 7,
+                  "p": 0,
+                  "gf": 601,
+                  "gc": 486,
+                  "pts": 14,
+                  "pct": "100,0",
+                  "ultimo": {
+                    "fecha": "2026-11-29T20:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SALTA BASKET",
+                    "visitante": "SP. SUARDI",
+                    "marcador_local": 98,
+                    "marcador_visitante": 69,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-04T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SALTA BASKET",
+                    "visitante": "BARRIO PARQUE",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 2,
                   "equipo": "SAN ISIDRO",
                   "logo": "https://www.laliganacional.com.ar/escudos/2043/114446",
                   "pj": 7,
@@ -2520,44 +2557,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 2,
-                  "equipo": "SALTA BASKET",
-                  "logo": "https://www.laliganacional.com.ar/escudos/2641/112545",
-                  "pj": 6,
-                  "g": 6,
-                  "p": 0,
-                  "gf": 503,
-                  "gc": 417,
-                  "pts": 12,
-                  "pct": "100,0",
-                  "ultimo": {
-                    "fecha": "2026-11-29T20:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "SALTA BASKET",
-                    "visitante": "SP. SUARDI",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-04T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "SALTA BASKET",
-                    "visitante": "BARRIO PARQUE",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
@@ -2601,34 +2601,34 @@
                   "pos": 4,
                   "equipo": "AMANCAY (LR)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2168/112811",
-                  "pj": 8,
+                  "pj": 9,
                   "g": 6,
-                  "p": 2,
-                  "gf": 691,
-                  "gc": 634,
-                  "pts": 14,
-                  "pct": "75,0",
+                  "p": 3,
+                  "gf": 770,
+                  "gc": 725,
+                  "pts": 15,
+                  "pct": "66,6",
                   "ultimo": {
-                    "fecha": "2026-11-27T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "INDEPENDIENTE (SDE)",
-                    "visitante": "AMANCAY (LR)",
-                    "marcador_local": 69,
-                    "marcador_visitante": 93,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1883/114369",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2168/112811"
-                  },
-                  "proximo": {
                     "fecha": "2026-11-29T21:00:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "BARRIO JARDIN (T)",
                     "visitante": "AMANCAY (LR)",
+                    "marcador_local": 91,
+                    "marcador_visitante": 79,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2168/112811"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-04T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "AMANCAY (LR)",
+                    "visitante": "COMUNICACIONES",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2168/112811"
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2168/112811",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1435/112548"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,
@@ -2747,43 +2747,6 @@
                 },
                 {
                   "pos": 8,
-                  "equipo": "SP. SUARDI",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1654/112679",
-                  "pj": 9,
-                  "g": 5,
-                  "p": 4,
-                  "gf": 723,
-                  "gc": 674,
-                  "pts": 14,
-                  "pct": "55,5",
-                  "ultimo": {
-                    "fecha": "2026-11-29T20:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "SALTA BASKET",
-                    "visitante": "SP. SUARDI",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-01T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "JUJUY BASQUET",
-                    "visitante": "SP. SUARDI",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2729/112674",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 9,
                   "equipo": "SANTA PAULA (G)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1691/114985",
                   "pj": 9,
@@ -2816,11 +2779,85 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1836/112840"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 9,
+                  "equipo": "SP. SUARDI",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1654/112679",
+                  "pj": 10,
+                  "g": 5,
+                  "p": 5,
+                  "gf": 792,
+                  "gc": 772,
+                  "pts": 15,
+                  "pct": "50,0",
+                  "ultimo": {
+                    "fecha": "2026-11-29T20:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SALTA BASKET",
+                    "visitante": "SP. SUARDI",
+                    "marcador_local": 98,
+                    "marcador_visitante": 69,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-01T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "JUJUY BASQUET",
+                    "visitante": "SP. SUARDI",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2729/112674",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
                   "pos": 10,
+                  "equipo": "BARRIO JARDIN (T)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/2501/114142",
+                  "pj": 9,
+                  "g": 4,
+                  "p": 5,
+                  "gf": 710,
+                  "gc": 725,
+                  "pts": 13,
+                  "pct": "44,4",
+                  "ultimo": {
+                    "fecha": "2026-11-29T21:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "BARRIO JARDIN (T)",
+                    "visitante": "AMANCAY (LR)",
+                    "marcador_local": 91,
+                    "marcador_visitante": 79,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2168/112811"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-01T22:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "BARRIO JARDIN (T)",
+                    "visitante": "BARRIO PARQUE",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 2,
+                  "destacado": false
+                },
+                {
+                  "pos": 11,
                   "equipo": "JUJUY BASQUET",
                   "logo": "https://www.laliganacional.com.ar/escudos/2729/112674",
                   "pj": 7,
@@ -2853,11 +2890,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
-                  "pos": 11,
+                  "pos": 12,
                   "equipo": "MITRE (POSADAS)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1725/115054",
                   "pj": 7,
@@ -2888,43 +2925,6 @@
                     "estado": "programado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1435/112548",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1725/115054"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 1,
-                  "destacado": false
-                },
-                {
-                  "pos": 12,
-                  "equipo": "BARRIO JARDIN (T)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                  "pj": 8,
-                  "g": 3,
-                  "p": 5,
-                  "gf": 619,
-                  "gc": 646,
-                  "pts": 11,
-                  "pct": "37,5",
-                  "ultimo": {
-                    "fecha": "2026-11-26T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "SALTA BASKET",
-                    "visitante": "BARRIO JARDIN (T)",
-                    "marcador_local": 87,
-                    "marcador_visitante": 67,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
-                  },
-                  "proximo": {
-                    "fecha": "2026-11-29T21:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "BARRIO JARDIN (T)",
-                    "visitante": "AMANCAY (LR)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2168/112811"
                   },
                   "cambio_fuente": null,
                   "cambio": -1,

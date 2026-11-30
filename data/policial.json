@@ -1,36 +1,168 @@
 {
-  "last_updated": "2026-11-29T21:43:52.136Z",
-  "timestamp_epoch": 1795988632,
-  "total_noticias": 36,
+  "last_updated": "2026-11-30T03:23:48.500Z",
+  "timestamp_epoch": 1796009028,
+  "total_noticias": 47,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 6
+      "total": 7
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 7
+      "total": 9
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 5
+      "total": 7
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 5
+      "total": 6
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 13
+      "total": 18
     }
   ],
   "noticias": [
+    {
+      "titulo": "Hurtó una bebida alcohólica de un quiosco en Diamante y quedó filmado por las cámaras",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/hurto-una-bebida-alcoholica-de-un-quiosco-en-diamante-y-quedo-filmado-por-las-camaras.htm",
+      "fecha": "2026-11-30T03:23:48.266Z",
+      "fuente": "Elonce",
+      "lugar": "Diamante",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Lo sorprendieron cuando vendía droga: un detenido y secuestro de 20 envoltorios de cocaína",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/lo-sorprendieron-cuando-vendia-droga-un-detenido-y-secuestro-de-20-envoltorios-de-cocaina.htm",
+      "fecha": "2026-11-30T03:23:48.266Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Concordia: Una joven sufrió una fractura expuesta tras un choque entre una camioneta y una moto",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/una-joven-sufrio-graves-lesiones-tras-un-choque-entre-una-camioneta-y-una-moto-en-concordia.htm",
+      "fecha": "2026-11-30T03:23:48.266Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Le preguntó a la inteligencia artificial cómo robar una Hilux y cayó tras intentar otro hurto",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/le-pregunto-a-la-inteligencia-artificial-como-robar-una-hilux-y-cayo-tras-intentar-otro-hurto.htm",
+      "fecha": "2026-11-30T03:23:48.266Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Una prótesis sería clave para esclarecer el femicidio de una mujer de 92 años en Cipolletti",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/una-protesis-seria-clave-en-el-femicidio-de-una-mujer-de-92-anos.htm",
+      "fecha": "2026-11-30T03:23:48.266Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Narcomenudeo en Federal: secuestraron cocaína y marihuana y detuvieron a dos personas",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/federal-secuestraron-cocaina-y-marihuana-y-detuvieron-a-un-hombre-y-una-mujer.htm",
+      "fecha": "2026-11-30T03:23:48.266Z",
+      "fuente": "Elonce",
+      "lugar": "Federal",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "“Cuento del tío”: detalles de la condena a vendedor ambulante que robó US$60.000 a jubilada entrerriana",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/cuento-del-tio-condenaron-a-un-hombre-por-estafar-a-una-jubilada.htm",
+      "fecha": "2026-11-30T03:23:48.266Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Barrio Transporte: atacaron a tiros a un joven de 27 años y permanece grave en el hospital",
+      "descripcion": "Fabricio Panigutti recibió dos impactos de arma de fuego cuando estaba parado frente a su vivienda de calle 1° de Mayo al 7800. Uno de los proyectiles lo alcanzó en el tórax y el otro en el antebrazo izquierdo. Fue trasladado al hospital Iturraspe, donde permanecía internado con…",
+      "url": "https://www.ellitoral.com/sucesos/barrio-transporte-balearon-joven-27-anos-grave-hospital_0_y5cPyoHctp.html",
+      "fecha": "2026-11-29T19:15:32.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "3 menores investigados por el incendio de la escuela de Calchaquí",
+      "descripcion": "El intendente expresó su tristeza por los daños en la Escuela N.º 6117 y confirmó que evaluarán los destrozos junto a equipos provinciales y municipales.",
+      "url": "https://www.ellitoral.com/sucesos/video-viral-calchaqui-vera-santafe-norte-menores-involucrados-investigados_0_Klw8tGKznH.html",
+      "fecha": "2026-11-29T17:39:24.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Doble homicidio en La Paz: otro detenido tras un ataque a tiros que dejó un herido",
+      "descripcion": "Un hombre fue detenido este domingo en La Paz, en el marco de una causa por abuso de armas de fuego en la que resultó herido un hombre que tendría 31 años. Según informó la Policía, el detenido también está señalado como uno de los posibles partícipes del doble homicidio ocurrid…",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/11/29/doble-homicidio-en-la-paz-otro-detenido-tras-un-ataque-tiros-que-dejo-un-herido",
+      "fecha": "2026-11-29T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "La Paz",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "ANÁLISIS Críticas al abreviado por el crimen de Leonela Ledesma: “No sé con qué vara mide la Justicia”, dijo la pareja",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/11/29/criticas-al-abreviado-por-el-crimen-de-leonela-ledesma-no-se-con-que-vara-mide-la-justicia-dijo-la-pareja",
+      "fecha": "2026-11-29T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un abusador sexual en la puerta de una iglesia de Santa Fe",
+      "descripcion": "Un hombre de 40 años, condenado por delitos contra la integridad sexual, fue arrestado por efectivos de la PDI en inmediaciones de calle Larrea al 6000. Los agentes lo encontraron en el ingreso de una iglesia, luego de realizar tareas para establecer su paradero. La detención se…",
+      "url": "https://www.ellitoral.com/sucesos/detuvieron-abusador-sexual-puerta-iglesia-santa-fe_0_7tiLXQc5TB.html",
+      "fecha": "2026-11-29T14:29:40.000Z",
+      "fuente": "El Litoral",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "detenciones"
+      ]
+    },
     {
       "titulo": "Identificaron a las víctimas del doble crimen en La Paz: tienen 24 y 32 años",
       "descripcion": "",
@@ -128,17 +260,6 @@
       "lugar": "",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Vandalismo, incendio y un mensaje atemorizante en una escuela de Calchaquí",
-      "descripcion": "El fuego afectó salones y fue sofocado por bomberos voluntario. Los daños materiales fueron importantes y las causas del siniestro están siendo investigadas. Un intruso dejó escrito una amenaza en un pizarrón.",
-      "url": "https://www.ellitoral.com/sucesos/incendio-escuela-calchaqui-vecinos-aseguran-fuego-provocado-ladrones-mensaje-atemorizante_0_38UhlZbHcm.html",
-      "fecha": "2026-11-28T13:34:48.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
       ]
     },
     {
