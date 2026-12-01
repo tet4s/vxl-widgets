@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-30T15:14:23.482Z",
-  "timestamp_epoch": 1796051663,
+  "timestamp": "2026-12-01T06:44:03.592Z",
+  "timestamp_epoch": 1796107443,
   "categoria": "Pizarra Agroexportadora y Litoral",
   "fuente": "Bolsa de Comercio de Rosario",
   "items": [
@@ -22,19 +22,19 @@
     },
     {
       "label": "TRIGO",
-      "valor": "u$s 215 /Tn",
+      "valor": "u$s 180 /Tn",
       "moneda": "USD",
-      "valorNumerico": 215,
-      "variacion": "= 0,00%",
-      "estado": "neutral"
+      "valorNumerico": 180,
+      "variacion": "▼ -16,28%",
+      "estado": "down"
     },
     {
       "label": "GIRASOL",
-      "valor": "u$s 450 /Tn",
+      "valor": "u$s 440 /Tn",
       "moneda": "USD",
-      "valorNumerico": 450,
-      "variacion": "= 0,00%",
-      "estado": "neutral"
+      "valorNumerico": 440,
+      "variacion": "▼ -2,22%",
+      "estado": "down"
     }
   ]
 }
