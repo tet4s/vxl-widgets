@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-01T06:49:26.008Z",
-  "timestamp_epoch": 1796107766,
-  "total_noticias": 12,
+  "last_updated": "2026-12-02T04:22:47.098Z",
+  "timestamp_epoch": 1796185367,
+  "total_noticias": 45,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 4
+      "total": 9
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 2
+      "total": 13
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 5
+      "total": 18
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 1
+      "total": 12
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 1
+      "total": 12
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 0
+      "total": 2
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 2
+      "total": 18
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 2
+      "total": 3
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 2
+      "total": 5
     },
     {
       "id": "chaco",
@@ -64,8 +64,444 @@
   ],
   "noticias": [
     {
+      "titulo": "Hospital Alassia: asumió una nueva directora para fortalecer la gestión",
+      "resumen": "El Gobierno de Santa Fe anunció incrementos en las asignaciones por tareas operativas y de calle, una nueva remuneración para investigadores de la Policía de Investigaciones y un marco regulatorio común para los servicios adicionales y extraordinarios.",
+      "titulo_info": "El Gobierno de Santa Fe designó a una nueva directora y oficializó aumentos salariales y un marco regulatorio para la policía",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:20:13.254Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras",
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288067/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Villa Suramericana: la Provincia publicó el padrón definitivo para el sorteo de las 104 viviendas",
+      "resumen": "El listado reúne a 10.222 postulantes habilitados, que participarán del sorteo que se realizará el miércoles 2 de diciembre a través de la Lotería de Santa Fe.",
+      "titulo_info": "El gobierno provincial publicó el padrón definitivo de 10.222 postulantes para el sorteo de 104 viviendas en la Villa Suramericana",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:20:13.254Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288040/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Yatay Tí Calle celebró sus 146 años con nuevas viviendas y obras inauguradas por el Gobernador",
+      "resumen": "El gobernador Juan Pablo Valdés encabezó este sábado el acto de aniversario de la localidad de Yatay Tí Calle, donde además habilitó 10 viviendas y anunció la construcción de otras 10. También inauguró una pileta semiolímpica en el Club Social y Deportivo y se habilitó el enripiado sobre la RP 152 y 84 en pos de apuntalar el desarrollo en la zona.",
+      "titulo_info": "El gobernador Juan Pablo Valdés inauguró 10 viviendas, una pileta y obras viales en el marco de los 146 años de Yatay Tí Calle",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:52.787Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "obras",
+        "gobierno"
+      ],
+      "url": "https://www.corrientes.gob.ar/29226/yatay-ti-calle-celebro-sus-146-anos-con-nuevas-viviendas-y-obras-inauguradas-por-el-gobernador",
+      "fuente": "Gobierno de Corrientes"
+    },
+    {
+      "titulo": "Casi un metro de agua y complicaciones en calle Gobernador Barreyro por las intensas lluvias",
+      "resumen": "La cantidad de lluvia caída hizo que en pocos minutos se eleve el cauce del arroyo que cruza la zona, lo que sumado al agua que baja de la zona alta, inundó el lugar.",
+      "titulo_info": "Se registraron complicaciones e inundaciones en la calle Gobernador Barreyro debido a las intensas lluvias y al desborde de un arroyo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.676Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/01/930603-casi-un-metro-de-agua-y-complicaciones-en-calle-gobernador-barreyro-por-las-intensas-lluvias",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Macri, en formato electoral, se mostró con Karina Milei y Patricia Bullrich",
+      "resumen": "La primera etapa de la campaña es onda intelectual. Milei presentó un libro y ahora Macri su documental en La Rural. La hermana del presidente se sentó junto al exmandatario. Luego reconoció que hay charlas con vistas a las elecciones.",
+      "titulo_info": "Mauricio Macri se mostró junto a Karina Milei y Patricia Bullrich en La Rural y reconoció que existen charlas con vistas a las próximas elecciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:46.339Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/02/macri-en-formato-electoral-se-mostro-con-karina-milei-y-patricia-bullrich/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Santa Fe oficializó el calendario electoral 2027: cuándo serán las PASO y las generales",
+      "resumen": "",
+      "titulo_info": "El gobierno provincial oficializó el calendario electoral 2027 en Santa Fe con las fechas de las PASO y las generales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.908Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/politica/santa-fe-oficializo-el-calendario-electoral-2027-cuando-seran-las-paso-y-las-generales.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Ley de soberanía: organizaciones civiles alertaron al Congreso por los riesgos ocultos del proyecto",
+      "resumen": "Unas 25 organizaciones, entre ellas el CELS y Amnistía Internacional, denunciaron ante Diputados que el proyecto de Ley de Soberanía amplía las facultades del Ejecutivo para sancionar a entidades críticas y que reciben financiamiento extranjero.",
+      "titulo_info": "Organizaciones civiles alertaron en el Congreso sobre los riesgos del proyecto de Ley de Soberanía presentado ante Diputados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:46.339Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/01/ley-de-soberania-organizaciones-civiles-alertaron-al-congreso-por-los-riesgos-ocultos-del-proyecto/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Hospital Escuela de Salud Mental: trabajadores cuestionaron el cambio de gestión y reclamaron mayor presupuesto",
+      "resumen": "",
+      "titulo_info": "Trabajadores del Hospital Escuela de Salud Mental cuestionaron el cambio de gestión y reclamaron mayor presupuesto",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.908Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras",
+        "gobierno"
+      ],
+      "url": "/politica/hospital-escuela-de-salud-mental-trabajadores-cuestionaron-el-cambio-de-gestion-y-reclamaron-mayor-presupuesto.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Profesionales del Hospital de Puerto Rico se capacitaron en Soporte Vital Avanzado en Trauma",
+      "resumen": "El programa ATLS constituye un estándar de educación médica continua con reconocimiento internacional, desarrollado por el Comité de Trauma del Colegio Americano de Cirujanos.",
+      "titulo_info": "Profesionales del Hospital de Puerto Rico se capacitaron en Soporte Vital Avanzado en Trauma mediante el programa ATLS",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.676Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/01/930540-profesionales-del-hospital-de-puerto-rico-se-capacitaron-en-soporte-vital-avanzado-en-trauma",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Diputados: el oficialismo confía en que tiene los números para un dictamen exprés de la reforma electoral que suspende las PASO",
+      "resumen": "",
+      "titulo_info": "El oficialismo en Diputados confía en conseguir un dictamen exprés para el proyecto de reforma electoral que suspende las PASO",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.890Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Recategorización de Enfermería: convocaron a la Paritaria Sectorial de Salud",
+      "resumen": "",
+      "titulo_info": "Convocaron a la Paritaria Sectorial de Salud para tratar la recategorización de enfermería",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.908Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/recategorizacion-de-enfermeria-convocaron-a-la-paritaria-sectorial-de-salud.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Entre Ríos avanza en las gestiones para un nuevo financiamiento del BID destinado a saneamiento y agua potable",
+      "resumen": "",
+      "titulo_info": "El gobierno de Entre Ríos avanza en las gestiones para obtener un nuevo financiamiento del BID destinado a obras de saneamiento y agua potable",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.908Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/politica/entre-rios-avanza-en-gestiones-para-nuevo-financiamiento-del-bid.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Mauricio Macri presentó su documental, se mostró con Karina Milei y Patricia Bullrich y dejó un guiño electoral: “No podemos volver atrás”",
+      "resumen": "",
+      "titulo_info": "El expresidente Mauricio Macri presentó su documental acompañado por Karina Milei y Patricia Bullrich en un evento con guiños electorales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.890Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Germán López Segura confirmó su precandidatura a intendente: “Quiero cambiar Paraná”",
+      "resumen": "",
+      "titulo_info": "Germán López Segura confirmó su precandidatura a intendente de la ciudad de Paraná con el objetivo de impulsar cambios en la gestión local",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.908Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/german-lopez-segura-confirmo-su-precandidatura-a-intendente-quiero-cambiar-parana.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Paritaria estatal: acordaron mejoras para enfermería y analizaron la renovación de contratos para 2027",
+      "resumen": "",
+      "titulo_info": "En la paritaria estatal acordaron mejoras salariales para el sector de enfermería y analizaron la renovación de contratos laborales hasta 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.908Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/paritaria-estatal-en-entre-rios-el-gobierno-informo-los-acuerdos-y-las-nuevas-propuestas-para-los-trabajadores.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Tras ser increpado por una madre, habló el decano de Famaf: “Mi deber es defender el presupuesto para que los próximos puedan tener el mismo título que su hijo”",
+      "resumen": "",
+      "titulo_info": "El decano de Famaf defendió el presupuesto universitario tras ser increpado por una madre en el ámbito de la institución académica",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.890Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Asumieron las nuevas autoridades del Hospital Escuela de Salud Mental de Paraná",
+      "resumen": "",
+      "titulo_info": "Asumieron las nuevas autoridades del Hospital Escuela de Salud Mental de Paraná en un acto oficial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.468Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/01/481479-asumieron-las-nuevas-autoridades-del-hospital-escuela-de-salud-mental-de-parana",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Una nueva encuesta revela que el 60% de los votantes prefiere la Boleta Única también para cargos provinciales",
+      "resumen": "",
+      "titulo_info": "Una nueva encuesta revela que el 60 por ciento de los votantes prefiere la Boleta Única para cargos provinciales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.890Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El Hospital San Martín renovó el segundo piso de internación con una inversión de casi 200 millones de pesos",
+      "resumen": "",
+      "titulo_info": "El Hospital San Martín inauguró la renovación del segundo piso de internación tras una inversión de casi 200 millones de pesos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.468Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/01/481464-el-hospital-san-martin-renovo-el-segundo-piso-de-internacion-con-una-inversion-de-casi-200-millones-de-pesos",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Diego Kravetz renuncia a la SIDE y se lanza como candidato a intendente de Lanús en las elecciones 2027",
+      "resumen": "",
+      "titulo_info": "Diego Kravetz renunció a la SIDE y se lanzó como candidato a intendente de Lanús para las elecciones de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.890Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "En noviembre volvió a caer la coparticipación para Entre Ríos",
+      "resumen": "",
+      "titulo_info": "En noviembre se registró una nueva caída en la coparticipación federal de impuestos para la provincia de Entre Ríos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.468Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/01/481437-en-noviembre-volvio-a-caer-la-coparticipacion-para-entre-rios",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Presentan un proyecto de ley para implementar espacios de cuidado para infancias en escuelas de adultos",
+      "resumen": "",
+      "titulo_info": "Presentaron un proyecto de ley para implementar espacios de cuidado para las infancias en las escuelas de adultos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.468Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/01/481407-presentan-un-proyecto-de-ley-para-implementar-espacios-de-cuidado-para-infancias-en-escuelas-de-adultos",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Elecciones en España: Pedro Sánchez renunció como líder del Partido Socialista y no asumirá su banca tras la derrota",
+      "resumen": "",
+      "titulo_info": "Pedro Sánchez renunció como líder del Partido Socialista español y no asumirá su banca tras la derrota electoral",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.468Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "/noticias/2026/11/30/481263-elecciones-en-espana-pedro-sanchez-renuncio-como-lider-del-partido-socialista-y-no-asumira-su-banca-tras-la-derrota",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Elecciones España 2026: El debate, las últimas encuestas y las noticias del 29-N",
+      "resumen": "",
+      "titulo_info": "El 29 de noviembre se desarrollan las elecciones en España con debates y encuestas sobre el cierre de campaña",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.468Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/11/28/481104-elecciones-espana-2026-el-debate-las-ultimas-encuestas-y-las-noticias-del-29-n",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "El PJ presentó un proyecto de ley para declarar la emergencia hídrica, social y habitacional en Entre Ríos",
+      "resumen": "",
+      "titulo_info": "El bloque del PJ presentó un proyecto de ley para declarar la emergencia hídrica, social y habitacional en Entre Ríos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.345Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/01/el-pj-presento-un-proyecto-de-ley-para-declarar-la-emergencia-hidrica-social-y-habitacional-en-entre-rios",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "ANÁLISIS Ética Pública y Ficha Limpia: “Si hay dictamen, este miércoles ingresaría en la sesión”, adelantó Lena",
+      "resumen": "",
+      "titulo_info": "El proyecto de Ética Pública y Ficha Limpia cuenta con negociaciones para obtener dictamen e ingresar a la próxima sesión legislativa",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.345Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/01/etica-publica-y-ficha-limpia-si-hay-dictamen-este-miercoles-ingresaria-en-la-sesion-adelanto-lena",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "ANÁLISIS Bajo un clima de reclamos, asumieron nuevas autoridades en el Hospital Escuela de Salud Mental de Paraná",
+      "resumen": "",
+      "titulo_info": "Asumieron nuevas autoridades en el Hospital Escuela de Salud Mental de Paraná en medio de un clima de reclamos gremiales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.345Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/provinciales/2026/12/01/bajo-un-clima-de-reclamos-asumieron-nuevas-autoridades-en-el-hospital-escuela-de-salud-mental-de-parana",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "La Provincia gestiona un financiamiento del BID para ser destinado a obras de agua potable y saneamiento",
+      "resumen": "",
+      "titulo_info": "El gobierno provincial gestiona un financiamiento ante el BID destinado a la ejecución de obras de agua potable y saneamiento",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.345Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/provinciales/2026/12/01/la-provincia-gestiona-un-financiamiento-del-bid-para-ser-destinado-obras-de-agua-potable-y-saneamiento",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Misión cumplida\". Diego Kravetz renunció a la SIDE y anunció que quiere ser candidato en Lanús",
+      "resumen": "El ahora ex “Señor 8″ había dejado el Ministerio de Seguridad porteño para desembarcar en el organismo de inteligencia; también había sido funcionario en el municipio del conurbano entre 2015 y 2023",
+      "titulo_info": "Diego Kravetz renunció a su cargo en la SIDE y anunció que quiere ser candidato a intendente en el municipio bonaerense de Lanús",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-01T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/diego-kravetz-renuncio-a-la-side-para-irse-al-municipio-de-lanus-nid01122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Son muy lindos los jacarandá\". Jorge Macri respondió al posteo con tono electoral de Karina Milei",
+      "resumen": "El jefe de Gobierno porteño dijo que le pareció “creativa” la publicación de la secretaria general de la Presidencia, en medio de los tironeos entre LLA y el Pro por los comicios del año que viene",
+      "titulo_info": "El jefe de Gobierno porteño Jorge Macri respondió a la publicación con tono electoral que realizó la secretaria general de la Presidencia Karina Milei",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-01T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/jorge-macri-respondio-al-guino-preelectoral-de-karina-milei-son-muy-lindos-los-jacaranda-nid01122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "La respuesta de la Cancillería. El ministro de Defensa de Chile aseguró que el vuelo a Malvinas no pasó por aguas argentinas",
+      "resumen": "Fernando Barros señaló que el único viaje registrado hacia el archipiélago se hizo el 9 de noviembre y que la aeronave tomó una ruta alternativa por el Cabo de Hornos; la aclaración de la Cancillería",
+      "titulo_info": "El ministro de Defensa de Chile Fernando Barros aseguró que un vuelo militar hacia Malvinas no atravesó espacio aéreo ni aguas argentinas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-01T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-ministro-de-defensa-de-chile-aseguro-que-el-vuelo-a-malvinas-no-paso-por-aguas-argentinas-nid01122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Elecciones 2027. Según una encuesta, el 60% prefiere votar con Boleta Única en las elecciones del año próximo",
+      "resumen": "El trabajo de Poliarquía se conoce cuando hay debates sobre su instrumentación en varias de las 15 provincias que aún no la utilizan; la diferencia entre votantes de Bullrich y Milei con los de Massa",
+      "titulo_info": "Una encuesta elaborada por la consultora Poliarquía reveló que el 60 por ciento de los consultados prefiere votar con Boleta Única en los comicios",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-01T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/segun-una-encuesta-el-60-prefiere-votar-con-boleta-unica-en-las-elecciones-del-ano-proximo-nid01122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "HACIENDA: AVANZAN LAS GESTIONES PARA LA PAVIMENTACIÓN DEL ACCESO A FACHINAL POR LA RUTA PROVINCIAL 205 Y CUATRO EMPRESAS PRESENTARON OFERTAS EN LA LICITACIÓN",
+      "resumen": "El pasado viernes 27 de noviembre, junto al ministro coordinador de Gabinete, Carlos Kako Sartori; el intendente de Fachinal, Miguel Benítez; y el presidente de la Dirección Provincial de Vialidad...",
+      "titulo_info": "Cuatro empresas presentaron ofertas en la licitación para la pavimentación del acceso a la localidad de Fachinal por la Ruta Provincial 205",
+      "titulo_info_src": "llm",
+      "fecha": "2026-11-27T15:00:00.000Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/hacienda-avanzan-las-gestiones-para-la-pavimentacion-del-acceso-a-fachinal-por-la-ruta-provincial-205-y-cuatro-empresas-presentaron-ofertas-en-la-licitacion/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
       "titulo": "Sesión 19: Es Ley la Declaración de Emergencia Climática e Hídrica en la provincia",
-      "resumen": "La Cámara de Diputados de la provincia de Corrientes, en su sesión 19 presida por Eduardo Tassano, sancionó con fuerza de ley la Declaración de Estado de Emergencia Climática e Hídrica en todo el territorio de la provincia por el término de 180 días, prorrogable por igual período, de mantenerse los eventos críticos climáticos e hídricos derivados de la “Corriente del Niño” que de manera actual …",
+      "resumen": "",
       "titulo_info": "Diputados de Corrientes sancionaron ley de Emergencia Climática e Hídrica por 180 días",
       "titulo_info_src": "llm",
       "fecha": "2026-11-26T22:15:55.479Z",
@@ -73,7 +509,7 @@
       "categorias": [
         "leyes"
       ],
-      "url": "https://hcdcorrientes.gov.ar/sesion-19-es-ley-la-declaracion-de-emergencia-climatica-e-hidrica-en-la-provincia/",
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/01-768x512.jpeg",
       "fuente": "Diputados Corrientes"
     },
     {
@@ -91,7 +527,7 @@
     },
     {
       "titulo": "Sesión 18: Media Sanción para el Plan de Prevención de la Ludopatía Online",
-      "resumen": "La Cámara de Diputados de Corrientes, presidida por Eduardo Tassano, en su sesión 18 otorgó media sanción al proyecto de ley que crea el Plan Provincial de Prevención de la Ludopatía online en el ámbito educativo, destinado a estudiantes de los niveles obligatorios del sistema educativo, de gestión pública y privada, en el ámbito de la Provincia.",
+      "resumen": "",
       "titulo_info": "Diputados de Corrientes dio media sanción al Plan Provincial de Prevención de la Ludopatía Online en el ámbito educativo",
       "titulo_info_src": "llm",
       "fecha": "2026-11-26T22:15:55.479Z",
@@ -99,7 +535,7 @@
       "categorias": [
         "leyes"
       ],
-      "url": "https://hcdcorrientes.gov.ar/sesion-18-media-sancion-para-el-plan-de-prevencion-de-la-ludopatia-online/",
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-28-at-13.18.17-768x512.jpeg",
       "fuente": "Diputados Corrientes"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T06:50:06.768Z",
+  "actualizado": "2026-12-02T04:23:36.781Z",
   "ciudades": [
     {
       "id": "parana",
@@ -1900,7 +1900,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1926/112888"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -1937,48 +1937,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1926/112888"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
                   "pos": 6,
-                  "equipo": "VILLA MITRE (BB)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/2371/112530",
-                  "pj": 7,
-                  "g": 4,
-                  "p": 3,
-                  "gf": 537,
-                  "gc": 521,
-                  "pts": 11,
-                  "pct": "57,1",
-                  "ultimo": {
-                    "fecha": "2026-11-30T21:30:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "PROVINCIAL (R)",
-                    "visitante": "VILLA MITRE (BB)",
-                    "marcador_local": 82,
-                    "marcador_visitante": 57,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1761/114897",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-01T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "DEP. NORTE",
-                    "visitante": "VILLA MITRE (BB)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1640/114179",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": -2,
-                  "destacado": false
-                },
-                {
-                  "pos": 7,
                   "equipo": "RIVER",
                   "logo": "https://www.laliganacional.com.ar/escudos/85/114766",
                   "pj": 9,
@@ -2011,11 +1974,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/85/114766"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
                   "destacado": false
                 },
                 {
-                  "pos": 8,
+                  "pos": 7,
                   "equipo": "GIMNASIA (LP)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2420/113230",
                   "pj": 11,
@@ -2048,11 +2011,85 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 8,
+                  "equipo": "DEP. NORTE",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1640/114179",
+                  "pj": 12,
+                  "g": 6,
+                  "p": 6,
+                  "gf": 849,
+                  "gc": 860,
+                  "pts": 18,
+                  "pct": "50,0",
+                  "ultimo": {
+                    "fecha": "2026-12-01T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "DEP. NORTE",
+                    "visitante": "VILLA MITRE (BB)",
+                    "marcador_local": 71,
+                    "marcador_visitante": 60,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1640/114179",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-11T21:30:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "DEP. NORTE",
+                    "visitante": "QUILMES (MDP)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1640/114179",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2377/112559"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 2,
                   "destacado": false
                 },
                 {
                   "pos": 9,
+                  "equipo": "VILLA MITRE (BB)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/2371/112530",
+                  "pj": 8,
+                  "g": 4,
+                  "p": 4,
+                  "gf": 597,
+                  "gc": 592,
+                  "pts": 12,
+                  "pct": "50,0",
+                  "ultimo": {
+                    "fecha": "2026-12-01T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "DEP. NORTE",
+                    "visitante": "VILLA MITRE (BB)",
+                    "marcador_local": 71,
+                    "marcador_visitante": 60,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1640/114179",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-12T21:30:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "VILLA MITRE (BB)",
+                    "visitante": "CICLISTA (J)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1937/115445"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -3,
+                  "destacado": false
+                },
+                {
+                  "pos": 10,
                   "equipo": "CENTRAL ENTRERRIANO",
                   "logo": "https://www.laliganacional.com.ar/escudos/1458/113317",
                   "pj": 11,
@@ -2085,44 +2122,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 10,
-                  "equipo": "DEP. NORTE",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1640/114179",
-                  "pj": 11,
-                  "g": 5,
-                  "p": 6,
-                  "gf": 778,
-                  "gc": 800,
-                  "pts": 16,
-                  "pct": "45,4",
-                  "ultimo": {
-                    "fecha": "2026-11-24T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "RIVER",
-                    "visitante": "DEP. NORTE",
-                    "marcador_local": 91,
-                    "marcador_visitante": 83,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/85/114766",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1640/114179"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-01T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "DEP. NORTE",
-                    "visitante": "VILLA MITRE (BB)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1640/114179",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
@@ -2196,7 +2196,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1761/114897"
                   },
                   "cambio_fuente": null,
-                  "cambio": 2,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2233,7 +2233,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2270,7 +2270,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": true
                 },
                 {
@@ -2564,33 +2564,33 @@
                   "pos": 3,
                   "equipo": "BARRIO PARQUE",
                   "logo": "https://www.laliganacional.com.ar/escudos/1670/113655",
-                  "pj": 6,
+                  "pj": 7,
                   "g": 5,
-                  "p": 1,
-                  "gf": 494,
-                  "gc": 429,
-                  "pts": 11,
-                  "pct": "83,3",
+                  "p": 2,
+                  "gf": 586,
+                  "gc": 526,
+                  "pts": 12,
+                  "pct": "71,4",
                   "ultimo": {
-                    "fecha": "2026-11-23T21:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "BARRIO PARQUE",
-                    "visitante": "RIACHUELO (LR)",
-                    "marcador_local": 94,
-                    "marcador_visitante": 65,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1670/113655",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-01T22:00:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "BARRIO JARDIN (T)",
                     "visitante": "BARRIO PARQUE",
+                    "marcador_local": 97,
+                    "marcador_visitante": 92,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-03T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "JUJUY BASQUET",
+                    "visitante": "BARRIO PARQUE",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2729/112674",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
                   },
                   "cambio_fuente": null,
@@ -2631,7 +2631,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": true
                 },
                 {
@@ -2668,7 +2668,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1435/112548"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2786,34 +2786,34 @@
                   "pos": 9,
                   "equipo": "SP. SUARDI",
                   "logo": "https://www.laliganacional.com.ar/escudos/1654/112679",
-                  "pj": 10,
-                  "g": 5,
+                  "pj": 11,
+                  "g": 6,
                   "p": 5,
-                  "gf": 792,
-                  "gc": 772,
-                  "pts": 15,
-                  "pct": "50,0",
+                  "gf": 867,
+                  "gc": 840,
+                  "pts": 17,
+                  "pct": "54,5",
                   "ultimo": {
-                    "fecha": "2026-11-29T20:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "SALTA BASKET",
-                    "visitante": "SP. SUARDI",
-                    "marcador_local": 98,
-                    "marcador_visitante": 69,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-01T21:30:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "JUJUY BASQUET",
                     "visitante": "SP. SUARDI",
+                    "marcador_local": 68,
+                    "marcador_visitante": 75,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2729/112674",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-04T21:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SP. SUARDI",
+                    "visitante": "VILLA SAN MARTÍN",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2729/112674",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1654/112679",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1836/112840"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,
@@ -2823,34 +2823,34 @@
                   "pos": 10,
                   "equipo": "BARRIO JARDIN (T)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                  "pj": 9,
-                  "g": 4,
+                  "pj": 10,
+                  "g": 5,
                   "p": 5,
-                  "gf": 710,
-                  "gc": 725,
-                  "pts": 13,
-                  "pct": "44,4",
+                  "gf": 807,
+                  "gc": 817,
+                  "pts": 15,
+                  "pct": "50,0",
                   "ultimo": {
-                    "fecha": "2026-11-29T21:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "BARRIO JARDIN (T)",
-                    "visitante": "AMANCAY (LR)",
-                    "marcador_local": 91,
-                    "marcador_visitante": 79,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2168/112811"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-01T22:00:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "BARRIO JARDIN (T)",
                     "visitante": "BARRIO PARQUE",
+                    "marcador_local": 97,
+                    "marcador_visitante": 92,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-06T22:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "BARRIO JARDIN (T)",
+                    "visitante": "RIACHUELO (LR)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,
@@ -2858,43 +2858,6 @@
                 },
                 {
                   "pos": 11,
-                  "equipo": "JUJUY BASQUET",
-                  "logo": "https://www.laliganacional.com.ar/escudos/2729/112674",
-                  "pj": 7,
-                  "g": 3,
-                  "p": 4,
-                  "gf": 576,
-                  "gc": 592,
-                  "pts": 10,
-                  "pct": "42,8",
-                  "ultimo": {
-                    "fecha": "2026-11-24T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "JUJUY BASQUET",
-                    "visitante": "BARRIO JARDIN (T)",
-                    "marcador_local": 97,
-                    "marcador_visitante": 79,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2729/112674",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-01T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "JUJUY BASQUET",
-                    "visitante": "SP. SUARDI",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2729/112674",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 12,
                   "equipo": "MITRE (POSADAS)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1725/115054",
                   "pj": 7,
@@ -2927,7 +2890,44 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1725/115054"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 12,
+                  "equipo": "JUJUY BASQUET",
+                  "logo": "https://www.laliganacional.com.ar/escudos/2729/112674",
+                  "pj": 8,
+                  "g": 3,
+                  "p": 5,
+                  "gf": 644,
+                  "gc": 667,
+                  "pts": 11,
+                  "pct": "37,5",
+                  "ultimo": {
+                    "fecha": "2026-12-01T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "JUJUY BASQUET",
+                    "visitante": "SP. SUARDI",
+                    "marcador_local": 68,
+                    "marcador_visitante": 75,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2729/112674",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-03T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "JUJUY BASQUET",
+                    "visitante": "BARRIO PARQUE",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2729/112674",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
@@ -2964,7 +2964,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1435/112548"
                   },
                   "cambio_fuente": null,
-                  "cambio": 2,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -3001,7 +3001,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1836/112840"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -3038,7 +3038,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1435/112548"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
