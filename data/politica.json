@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-02T04:22:47.098Z",
-  "timestamp_epoch": 1796185367,
-  "total_noticias": 45,
+  "last_updated": "2026-12-03T04:54:26.518Z",
+  "timestamp_epoch": 1796273666,
+  "total_noticias": 70,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 9
+      "total": 23
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 13
+      "total": 15
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 18
+      "total": 23
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 12
+      "total": 22
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 12
+      "total": 25
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 2
+      "total": 8
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 18
+      "total": 28
     },
     {
       "id": "corrientes",
@@ -49,12 +49,12 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 5
+      "total": 3
     },
     {
       "id": "chaco",
       "nombre": "CHACO",
-      "total": 2
+      "total": 0
     },
     {
       "id": "formosa",
@@ -63,6 +63,441 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Opinión. Ludopatía y federalismo: lo que enseñó la ley antitabaco",
+      "resumen": "La autora sostiene que, como con los cigarrillos, la prohibición de publicidad del juego en línea debería regir en todo el país, incluso donde las provincias no adhieran",
+      "titulo_info": "La autora propone que la prohibición de publicidad del juego en línea rija en todo el país como la ley antitabaco",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/ludopatia-y-federalismo-lo-que-enseno-la-ley-antitabaco-nid03122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Santa Fe firmó un convenio de colaboración con la provincia de Buenos Aires",
+      "resumen": "El gobernador encabezó en Rosario la entrega de 65 nuevas unidades, en el marco de un millonario plan de inversión para atender a las necesidades de distintas sucursales del territorio santafesino en el marco del fenómeno de El Niño.",
+      "titulo_info": "El gobernador de Santa Fe firmó un convenio de colaboración con Buenos Aires y entregó 65 nuevas unidades en Rosario",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:52:49.092Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288090/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Salud pública: Pullaro entregó ambulancias y habilitó obras en Constitución y General López",
+      "resumen": "Durante su recorrida por Alcorta, el mandatario otorgó tres móviles 0 km para el departamento Constitución y habilitó la remodelación de la guardia del hospital local.",
+      "titulo_info": "El gobernador Pullaro entregó tres ambulancias en el departamento Constitución y habilitó obras en el hospital local",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:52:49.092Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288041/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Tributaria 2027: Santa Fe profundiza la baja de impuestos, amplía los beneficios al sector productivo y suma alivio fiscal para las familias",
+      "resumen": "El Gobierno de Santa Fe presentó el proyecto de Ley Tributaria 2027, que mantiene la baja de impuestos, especialmente en Ingresos Brutos y sellos.",
+      "titulo_info": "El Gobierno de Santa Fe presentó el proyecto de ley Tributaria 2027 que reduce impuestos y suma alivio fiscal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:52:49.092Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288012/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Reforma electoral: el Gobierno logró dictamen para suspender las PASO y se votará en diciembre",
+      "resumen": "",
+      "titulo_info": "El Gobierno logró dictamen para el proyecto de reforma electoral que suspende las PASO y se votará en diciembre",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:24.424Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "/politica/reforma-electoral-el-gobierno-logro-dictamen-para-suspender-las-paso-y-se-votara-en-diciembre.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Milei les hizo un guiño electoral a los gobernadores y otra vez apuntó contra el kirchnerismo: “Esa Argentina ya se murió”",
+      "resumen": "",
+      "titulo_info": "El presidente Milei envió un guiño electoral a los gobernadores y cuestionó duramente al kirchnerismo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:22.309Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "A diferencia de Santa Fe, el gobernador de Córdoba descartó convocar a elecciones “tan temprano”",
+      "resumen": "",
+      "titulo_info": "El gobernador de Córdoba se diferenció de Santa Fe y descartó convocar a elecciones provinciales de forma anticipada",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:22.309Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Ficha limpia\": es ley el Régimen Legal de Ética y Transparencia de la Función Pública en Entre Ríos",
+      "resumen": "",
+      "titulo_info": "Entre Ríos aprobó el Régimen Legal de Ética y Transparencia de la Función Pública conocido como Ficha limpia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:24.424Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/ficha-limpia-es-ley-el-regimen-legal-de-etica-y-transparencia-de-la-funcion-publica-en-entre-rios.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "El Senado emitió dictamen de mayoría al Presupuesto Provincial 2027 y tratará el proyecto",
+      "resumen": "",
+      "titulo_info": "El Senado emitió dictamen de mayoría al proyecto del Presupuesto Provincial 2027 y se prepara para tratarlo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:24.424Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "/politica/el-senado-emitio-dictamen-de-mayoria-al-presupuesto-provincial-2027-y-tratara-el-proyecto.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "En forma exprés, el oficialismo dictaminó la Reforma Electoral y buscará convertirla en ley en dos semanas",
+      "resumen": "",
+      "titulo_info": "El oficialismo emitió dictamen exprés a la Reforma Electoral y buscará convertirla en ley en dos semanas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:22.309Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Lilia Lemoine pidió que Manuel Adorni vuelva al Gobierno y hasta propuso que sea candidato a diputado",
+      "resumen": "",
+      "titulo_info": "La diputada Lilia Lemoine pidió el regreso de Manuel Adorni al Gobierno y propuso que sea candidato",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:22.309Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "La jugada del vocero de Milei en La Pampa apura a un peronismo dividido, que ya tiene un candidato lanzado",
+      "resumen": "",
+      "titulo_info": "La jugada política del vocero presidencial en La Pampa presiona a un peronismo dividido que ya lanzó un candidato",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:22.309Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El exsecretario del Hospital de Salud Mental acusó al Ministerio de no comunicarle su desvinculación",
+      "resumen": "",
+      "titulo_info": "El exsecretario del Hospital de Salud Mental denunció públicamente que el Ministerio de Salud provincial nunca le comunicó formalmente su desvinculación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.218Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/02/481628-el-exsecretario-del-hospital-de-salud-mental-acuso-al-ministerio-de-no-comunicarle-su-desvinculacion",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "resumen": "",
+      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "La fusión del Nuevo Banco de Entre Ríos obtuvo dictamen en Senado",
+      "resumen": "",
+      "titulo_info": "El proyecto de fusión del Nuevo Banco de Entre Ríos obtuvo dictamen en el Senado provincial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.218Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/02/481670-la-fusion-del-nuevo-banco-de-entre-rios-obtuvo-dictamen-en-senado",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Lena en el debate por Ficha Limpia: “Saldamos una deuda histórica pendiente desde la Reforma Constitucional de 2008”",
+      "resumen": "",
+      "titulo_info": "La diputada Lena respaldó el proyecto de Ficha Limpia en el debate parlamentario",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.218Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/02/481649-lena-en-el-debate-por-ficha-limpia-saldamos-una-deuda-historica-pendiente-desde-la-reforma-constitucional-de-2008",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "El justicialismo se opuso a los cambios de la ley de obras públicas que impulsa Frigerio porque “convierten la excepción en regla”",
+      "resumen": "",
+      "titulo_info": "El bloque justicialista rechazó el proyecto de ley de obras públicas impulsado por el gobernador Frigerio",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.218Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes",
+        "obras"
+      ],
+      "url": "/noticias/2026/12/02/481625-el-justicialismo-se-opuso-a-los-cambios-de-la-ley-de-obras-publicas-que-impulsa-frigerio-porque-convierten-la-excepcion-en-regla",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia: el voto fue unánime",
+      "resumen": "",
+      "titulo_info": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia tras una votación unánime",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/02/se-convirtio-en-ley-el-proyecto-de-etica-publica-y-ficha-limpia-el-voto-fue-unanime",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Partidos políticos expusieron en el Senado sus posturas sobre la reforma electoral",
+      "resumen": "",
+      "titulo_info": "Diversos partidos políticos expusieron sus posturas sobre la reforma electoral en el Senado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/02/partidos-politicos-expusieron-en-el-senado-sus-posturas-sobre-la-reforma-electoral",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "El Presupuesto 2027 y la integración del Banco Entre Ríos lograron despacho en el Senado entrerriano",
+      "resumen": "",
+      "titulo_info": "El Senado entrerriano dio despacho al Presupuesto 2027 y a la integración del Banco Entre Ríos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/provinciales/2026/12/02/el-presupuesto-2027-y-la-integracion-del-banco-entre-rios-lograron-despacho-en-el-senado-entrerriano",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "PJ: los intendentes de Hernández y Aranguren respaldaron la candidatura de Bahillo",
+      "resumen": "",
+      "titulo_info": "Los intendentes de Hernández y Aranguren respaldaron la candidatura de Bahillo dentro del PJ",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/02/pj-los-intendentes-de-hernandez-y-aranguren-respaldaron-la-candidatura-de-bahillo",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "ANÁLISIS El crédito del BID para saneamiento sumará a Concordia y Paraná: el anteproyecto debe estar listo en marzo",
+      "resumen": "",
+      "titulo_info": "El crédito del BID para saneamiento en Concordia y Paraná tiene su anteproyecto previsto para marzo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/provinciales/2026/12/02/el-credito-del-bid-para-saneamiento-sumara-concordia-y-parana-el-anteproyecto-debe-estar-listo-en-marzo",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Santa Fe y Buenos Aires firmaron un amplio convenio de cooperación y asistencia mutua",
+      "resumen": "El acuerdo rubricado en la capital santafesina busca coordinar políticas públicas en áreas como producción, conectividad y seguridad entre ambas gestiones.",
+      "titulo_info": "Santa Fe y Buenos Aires firmaron un convenio de cooperación y asistencia mutua en áreas clave",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T20:22:58.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/santafe-buenosaires-axelkicillof-convenio-felipemichlig-fabianbastia-seguridad-federalismo-cooperacion_0_01rDHE8J4u.html",
+      "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "Martín Menem presidirá por cuarta vez la Cámara de Diputados de la Nación",
+      "resumen": "Si bien cosechó un alto número de apoyos, hubo planteos por el escaso o nulo funcionamiento de algunas comisiones lideradas por el oficialismo y por el ajuste sobre los empleados. Críticas al Congreso “blindado” por fuerzas de seguridad.",
+      "titulo_info": "Martín Menem fue elegido para presidir por cuarta vez la Cámara de Diputados de la Nación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T18:00:12.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.ellitoral.com/politica/diputados-nacion-mene-malvinas-petri-moreau_0_7KMdBCcijv.html",
+      "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "El cronograma completo de las elecciones 2027 en Santa Fe: fechas clave, campaña y comicios",
+      "resumen": "Establece el 18 de abril para las primarias y el 13 de junio para las generales. También fija plazos para alianzas, listas y campañas. El calendario completo, en un menú interactivo.",
+      "titulo_info": "Santa Fe estableció el 18 de abril para las primarias y el 13 de junio para las generales de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T15:26:15.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.ellitoral.com/politica/tribunalelectoral-calendarioelectoral-paso-santafe-comiciosgenerales-campanaelectoral-escrutiniodefinitivo-padronesprovisorios_0_vgTHGORHRj.html",
+      "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "Incluye la suspensión de las PASO. Obtuvo dictamen la reforma electoral y se tratará en Diputados",
+      "resumen": "El proyecto podría tratarse en el recinto en las próximas semanas; la iniciativa había tenido media sanción la semana pasada en el Senado",
+      "titulo_info": "La reforma electoral que incluye la suspensión de las PASO obtuvo dictamen en el Senado y se tratará en Diputados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/la-reforma-electoral-obtuvo-dictamen-en-comision-y-se-tratara-en-diputados-nid02122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Presupuesto. Con una reunión secreta en el Senado, el Gobierno empezó a negociar más fondos para las universidades",
+      "resumen": "Patricia Bullrich recibió a dos representantes de las casas de altos estudios; el oficialismo se acerca a la demanda de los rectores, pero no la completa; fallo inminente",
+      "titulo_info": "El Gobierno inició negociaciones con universidades para definir fondos del Presupuesto en el Senado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/presupuesto-el-gobierno-negocia-mas-fondos-para-las-universidades-pero-mantiene-la-amenaza-del-veto-nid02122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "“Cacatúas, callensé”. El enojo de Myriam Bregman durante la discusión de la reforma electoral",
+      "resumen": "La diputada del Frente de Izquierda-Unidad cuestionó el tratamiento del proyecto aprobado en el Senado; en plena comisión, protagonizó un fuerte intercambio con legisladores libertarios",
+      "titulo_info": "La diputada Myriam Bregman cuestionó el proyecto de reforma electoral aprobado en el Senado durante su tratamiento en comisión",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-enojo-de-myriam-bregman-durante-la-discusion-de-la-reforma-electoral-nid02122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Expediente paralelo. Citaron a indagatoria a Chocolate Rigau en un caso de empleados “ñoquis” en el municipio de La Plata",
+      "resumen": "El puntero peronista está en prisión domiciliaria por la causa de la Legislatura bonaerense; un fiscal lo llamó a declarar por un esquema ilegal que habría funcionado durante la gestión de Julio Garro",
+      "titulo_info": "La fiscalía citó a indagatoria a Chocolate Rigau por un caso de empleados ñ_oquis en el municipio de La Plata",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/citaron-a-indagatoria-a-chocolate-rigau-en-una-investigacion-sobre-empleados-noquis-en-el-municipio-nid02122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Rechazo opositor. Advierten que la reforma electoral que impulsa Orrego en San Juan pone en riesgo la libertad de expresión",
+      "resumen": "El proyecto del oficialismo local, que elimina la ley de lemas, incluye artículos que penan la difusión de información falsa y la manipulación de imágenes durante la campaña; rechazo de la oposición y del gremio de prensa de la provincia",
+      "titulo_info": "La oposición rechazó el proyecto de reforma electoral impulsado por el gobernador Orrego en San Juan",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/advierten-que-la-reforma-electoral-que-impulsa-marcelo-orrego-en-san-juan-pone-en-riesgo-la-libertad-nid02122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Medición. Una encuesta midió la imagen del gabinete de Milei: Pettovello y Caputo encabezan el ranking y Mahiques está último",
+      "resumen": "En noviembre mejoró la evaluación del Gobierno; Cristina Kirchner y Axel Kicillof lideran la opinión pública",
+      "titulo_info": "Una encuesta midió la imagen del gabinete de Milei y ubicó a Pettovello y Caputo al frente del ranking",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/una-encuesta-midio-la-imagen-del-gabinete-de-milei-pettovello-y-caputo-encabezan-el-ranking-y-nid02122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Decreto de Milei. El Gobierno reordenó la Unidad Médica Presidencial: recategorizó a algunos integrantes y delimitó funciones",
+      "resumen": "Cristian Martelleti, responsable del área, tiene rango de subsecretario de Estado; los gastos que demanda esta dependencia son afrontados por la secretaría de Karina Milei",
+      "titulo_info": "El Gobierno reordenó la Unidad Médica Presidencial mediante un decreto que delimitó funciones y recategorizó personal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-reordeno-la-unidad-medica-presidencial-categorizo-a-algunos-integrantes-y-delimito-las-nid02122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Enriquecimiento. La fiscalía anticorrupción se presentó en el caso Adorni: pidió ver el expediente y analiza impulsar la causa",
+      "resumen": "La Procuraduría de Investigaciones Administrativas (PIA) solicitó acceder a las actuaciones y el juez Lijo lo aceptó; podría pedir medidas después de que Pollicita, fiscal del expediente, sostuvo que no hay elementos para acusar de enriquecimiento ilícito al exjefe de Gabinete",
+      "titulo_info": "La fiscalía anticorrupción solicitó acceder al expediente en la causa contra Adorni para analizar los siguientes pasos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/la-fiscalia-anticorrupcion-se-presento-en-la-causa-adorni-pidio-ver-el-expediente-y-analiza-impulsar-nid02122026/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "Hospital Alassia: asumió una nueva directora para fortalecer la gestión",
       "resumen": "El Gobierno de Santa Fe anunció incrementos en las asignaciones por tareas operativas y de calle, una nueva remuneración para investigadores de la Policía de Investigaciones y un marco regulatorio común para los servicios adicionales y extraordinarios.",
@@ -105,19 +540,6 @@
       "fuente": "Gobierno de Corrientes"
     },
     {
-      "titulo": "Casi un metro de agua y complicaciones en calle Gobernador Barreyro por las intensas lluvias",
-      "resumen": "La cantidad de lluvia caída hizo que en pocos minutos se eleve el cauce del arroyo que cruza la zona, lo que sumado al agua que baja de la zona alta, inundó el lugar.",
-      "titulo_info": "Se registraron complicaciones e inundaciones en la calle Gobernador Barreyro debido a las intensas lluvias y al desborde de un arroyo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.676Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/01/930603-casi-un-metro-de-agua-y-complicaciones-en-calle-gobernador-barreyro-por-las-intensas-lluvias",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "Macri, en formato electoral, se mostró con Karina Milei y Patricia Bullrich",
       "resumen": "La primera etapa de la campaña es onda intelectual. Milei presentó un libro y ahora Macri su documental en La Rural. La hermana del presidente se sentó junto al exmandatario. Luego reconoció que hay charlas con vistas a las elecciones.",
       "titulo_info": "Mauricio Macri se mostró junto a Karina Milei y Patricia Bullrich en La Rural y reconoció que existen charlas con vistas a las próximas elecciones",
@@ -142,6 +564,19 @@
       ],
       "url": "/politica/santa-fe-oficializo-el-calendario-electoral-2027-cuando-seran-las-paso-y-las-generales.htm",
       "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Casi un metro de agua y complicaciones en calle Gobernador Barreyro por las intensas lluvias",
+      "resumen": "La cantidad de lluvia caída hizo que en pocos minutos se eleve el cauce del arroyo que cruza la zona, lo que sumado al agua que baja de la zona alta, inundó el lugar.",
+      "titulo_info": "Se registraron complicaciones e inundaciones en la calle Gobernador Barreyro debido a las intensas lluvias y al desborde de un arroyo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.676Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/01/930603-casi-un-metro-de-agua-y-complicaciones-en-calle-gobernador-barreyro-por-las-intensas-lluvias",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Ley de soberanía: organizaciones civiles alertaron al Congreso por los riesgos ocultos del proyecto",
@@ -211,6 +646,19 @@
       "fuente": "Elonce Política"
     },
     {
+      "titulo": "Mauricio Macri presentó su documental, se mostró con Karina Milei y Patricia Bullrich y dejó un guiño electoral: “No podemos volver atrás”",
+      "resumen": "",
+      "titulo_info": "El expresidente Mauricio Macri presentó su documental acompañado por Karina Milei y Patricia Bullrich en un evento con guiños electorales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.890Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
       "titulo": "Entre Ríos avanza en las gestiones para un nuevo financiamiento del BID destinado a saneamiento y agua potable",
       "resumen": "",
       "titulo_info": "El gobierno de Entre Ríos avanza en las gestiones para obtener un nuevo financiamiento del BID destinado a obras de saneamiento y agua potable",
@@ -224,14 +672,14 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Mauricio Macri presentó su documental, se mostró con Karina Milei y Patricia Bullrich y dejó un guiño electoral: “No podemos volver atrás”",
+      "titulo": "Tras ser increpado por una madre, habló el decano de Famaf: “Mi deber es defender el presupuesto para que los próximos puedan tener el mismo título que su hijo”",
       "resumen": "",
-      "titulo_info": "El expresidente Mauricio Macri presentó su documental acompañado por Karina Milei y Patricia Bullrich en un evento con guiños electorales",
+      "titulo_info": "El decano de Famaf defendió el presupuesto universitario tras ser increpado por una madre en el ámbito de la institución académica",
       "titulo_info_src": "llm",
       "fecha": "2026-12-02T04:18:45.890Z",
       "jurisdiccion": "nacional",
       "categorias": [
-        "elecciones"
+        "gobierno"
       ],
       "url": "",
       "fuente": "Clarín Política"
@@ -250,6 +698,19 @@
       "fuente": "Elonce Política"
     },
     {
+      "titulo": "Una nueva encuesta revela que el 60% de los votantes prefiere la Boleta Única también para cargos provinciales",
+      "resumen": "",
+      "titulo_info": "Una nueva encuesta revela que el 60 por ciento de los votantes prefiere la Boleta Única para cargos provinciales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:45.890Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
       "titulo": "Paritaria estatal: acordaron mejoras para enfermería y analizaron la renovación de contratos para 2027",
       "resumen": "",
       "titulo_info": "En la paritaria estatal acordaron mejoras salariales para el sector de enfermería y analizaron la renovación de contratos laborales hasta 2027",
@@ -263,17 +724,32 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Tras ser increpado por una madre, habló el decano de Famaf: “Mi deber es defender el presupuesto para que los próximos puedan tener el mismo título que su hijo”",
+      "titulo": "Diego Kravetz renuncia a la SIDE y se lanza como candidato a intendente de Lanús en las elecciones 2027",
       "resumen": "",
-      "titulo_info": "El decano de Famaf defendió el presupuesto universitario tras ser increpado por una madre en el ámbito de la institución académica",
+      "titulo_info": "Diego Kravetz renunció a la SIDE y se lanzó como candidato a intendente de Lanús para las elecciones de 2027",
       "titulo_info_src": "llm",
       "fecha": "2026-12-02T04:18:45.890Z",
       "jurisdiccion": "nacional",
       "categorias": [
-        "gobierno"
+        "gobierno",
+        "elecciones"
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Elecciones en España: Pedro Sánchez renunció como líder del Partido Socialista y no asumirá su banca tras la derrota",
+      "resumen": "",
+      "titulo_info": "Pedro Sánchez renunció como líder del Partido Socialista español y no asumirá su banca tras la derrota electoral",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-02T04:18:44.468Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "/noticias/2026/11/30/481263-elecciones-en-espana-pedro-sanchez-renuncio-como-lider-del-partido-socialista-y-no-asumira-su-banca-tras-la-derrota",
+      "fuente": "APF Digital"
     },
     {
       "titulo": "Asumieron las nuevas autoridades del Hospital Escuela de Salud Mental de Paraná",
@@ -289,19 +765,6 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Una nueva encuesta revela que el 60% de los votantes prefiere la Boleta Única también para cargos provinciales",
-      "resumen": "",
-      "titulo_info": "Una nueva encuesta revela que el 60 por ciento de los votantes prefiere la Boleta Única para cargos provinciales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.890Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
       "titulo": "El Hospital San Martín renovó el segundo piso de internación con una inversión de casi 200 millones de pesos",
       "resumen": "",
       "titulo_info": "El Hospital San Martín inauguró la renovación del segundo piso de internación tras una inversión de casi 200 millones de pesos",
@@ -313,20 +776,6 @@
       ],
       "url": "/noticias/2026/12/01/481464-el-hospital-san-martin-renovo-el-segundo-piso-de-internacion-con-una-inversion-de-casi-200-millones-de-pesos",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Diego Kravetz renuncia a la SIDE y se lanza como candidato a intendente de Lanús en las elecciones 2027",
-      "resumen": "",
-      "titulo_info": "Diego Kravetz renunció a la SIDE y se lanzó como candidato a intendente de Lanús para las elecciones de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.890Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
     },
     {
       "titulo": "En noviembre volvió a caer la coparticipación para Entre Ríos",
@@ -352,20 +801,6 @@
         "leyes"
       ],
       "url": "/noticias/2026/12/01/481407-presentan-un-proyecto-de-ley-para-implementar-espacios-de-cuidado-para-infancias-en-escuelas-de-adultos",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Elecciones en España: Pedro Sánchez renunció como líder del Partido Socialista y no asumirá su banca tras la derrota",
-      "resumen": "",
-      "titulo_info": "Pedro Sánchez renunció como líder del Partido Socialista español y no asumirá su banca tras la derrota electoral",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:44.468Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/noticias/2026/11/30/481263-elecciones-en-espana-pedro-sanchez-renuncio-como-lider-del-partido-socialista-y-no-asumira-su-banca-tras-la-derrota",
       "fuente": "APF Digital"
     },
     {
@@ -445,19 +880,6 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/diego-kravetz-renuncio-a-la-side-para-irse-al-municipio-de-lanus-nid01122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Son muy lindos los jacarandá\". Jorge Macri respondió al posteo con tono electoral de Karina Milei",
-      "resumen": "El jefe de Gobierno porteño dijo que le pareció “creativa” la publicación de la secretaria general de la Presidencia, en medio de los tironeos entre LLA y el Pro por los comicios del año que viene",
-      "titulo_info": "El jefe de Gobierno porteño Jorge Macri respondió a la publicación con tono electoral que realizó la secretaria general de la Presidencia Karina Milei",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-01T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/jorge-macri-respondio-al-guino-preelectoral-de-karina-milei-son-muy-lindos-los-jacaranda-nid01122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -563,97 +985,6 @@
       ],
       "url": "https://www.legislaturaformosa.gob.ar/notas/279/da-histrico-se-sancion-la-ley-que-declara-la-necesidad-de-reforma-de-la-constitucin-provincial",
       "fuente": "Legislatura Formosa"
-    },
-    {
-      "titulo": "LA CLOTILDE: ZDERO DECIDIÓ NO PRESENTAR CANDIDATOS Y PRIORIZAR LA INSTITUCIONALIDAD TRAS EL FALLECIMIENTO DEL INTENDENTE",
-      "resumen": "",
-      "titulo_info": "La Clotilde: Zdero no presentará candidatos y prioriza la institucionalidad tras fallecimiento del intendente",
-      "titulo_info_src": "llm",
-      "fecha": "2026-11-25T19:53:17.847Z",
-      "jurisdiccion": "chaco",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.chaco.gob.ar/noticia-la-clotilde-zdero-decidio-no-presentar-candidatos-y-priorizar-la-institucionalidad-tras-el-fallecimiento-del-intendente-2026-11-24-17-12",
-      "fuente": "Gobierno del Chaco"
-    },
-    {
-      "titulo": "La fiscalía dictaminó que la suspensión de la ley de Financiamiento Universitario es inconstitucional",
-      "resumen": "Para el fiscal Rodrigo Cuesta, la suspensión de la norma vulnera la división de poderes y desconoce las fuentes de financiamiento aprobadas por el Congreso.",
-      "titulo_info": "Fiscalía dictaminó que la suspensión de la ley de Financiamiento Universitario es inconstitucional por vulnerar división de poderes",
-      "titulo_info_src": "llm",
-      "fecha": "2026-11-25T19:53:17.573Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/11/25/la-fiscalia-dictamino-que-el-decreto-del-gobierno-que-suspendio-la-ley-es-inconstitucional/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "El Senado avanzó en el análisis del Presupuesto 2027: expusieron tres ministros",
-      "resumen": "",
-      "titulo_info": "Senado avanzó en el análisis del Presupuesto 2027 con exposición de tres ministros",
-      "titulo_info_src": "llm",
-      "fecha": "2026-11-25T19:53:16.950Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/el-senado-avanzo-en-el-analisis-del-presupuesto-2027-expusieron-tres-ministros.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Murió en el hospital un motociclista que despistó 10 días atrás en El Soberbio",
-      "resumen": "Victor Pedro (28) estuvo internado desde el 15 de noviembre, tras despistar sobre la ruta provincial 13 a la altura de El Soberbio. Murió por un traumatismo de cráneo grave.",
-      "titulo_info": "Motociclista de 28 años murió en El Soberbio tras despiste ocurrido hace 10 días",
-      "titulo_info_src": "llm",
-      "fecha": "2026-11-25T19:53:16.719Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/11/25/929298-murio-en-el-hospital-un-motociclista-que-despisto-10-dias-atras-en-el-soberbio",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "PRIMER ACUEDUCTO: SAMEEP FINALIZÓ LAS REPARACIONES Y COMIENZA A NORMALIZARSE EL SERVICIO DE AGUA POTABLE",
-      "resumen": "",
-      "titulo_info": "Sameep finalizó reparaciones del primer acueducto y normaliza el servicio de agua potable",
-      "titulo_info_src": "llm",
-      "fecha": "2026-11-25T19:53:17.847Z",
-      "jurisdiccion": "chaco",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.chaco.gob.ar/noticia-primer-acueducto-sameep-finalizo-las-reparaciones-y-comienza-a-normalizarse-el-servicio-de-agua-potable-2026-11-24-13-20",
-      "fuente": "Gobierno del Chaco"
-    },
-    {
-      "titulo": "Reforma electoral: Dal Molín respaldó la suspensión de las PASO porque representan “el doble del gasto”",
-      "resumen": "",
-      "titulo_info": "Reforma electoral: Dal Molín respaldó suspensión de PASO por representar el doble del gasto",
-      "titulo_info_src": "llm",
-      "fecha": "2026-11-25T19:53:16.950Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/politica/reforma-electoral-en-entre-rios-cuando-suspenderian-las-paso.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Yerba mate en San Pedro, productores buscan que el aporte al Convenio de Corresponsabilidad Gremial sea optativo",
-      "resumen": "El Concejo Deliberante declaró de interés municipal el reclamo del sector yerbatero para modificar el régimen vigente. Mientras los productores cuestionan el impacto económico del aporte obligatorio, desde el sindicato de tareferos proponen que los $37.000 millones recaudados en Misiones permanezcan en la provincia y se destinen a los trabajadores rurales.",
-      "titulo_info": "Productores de yerba mate en San Pedro piden que el aporte al Convenio de Corresponsabilidad Gremial sea optativo, con reclamo declarado de interés municipal",
-      "titulo_info_src": "llm",
-      "fecha": "2026-11-25T19:53:16.719Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/11/25/929331-yerba-mate-en-san-pedro-productores-buscan-que-el-aporte-al-convenio-de-corresponsabilidad-gremial-sea-optativo",
-      "fuente": "Territorio Digital"
     }
   ]
 }

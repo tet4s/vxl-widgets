@@ -1,89 +1,16 @@
 {
-  "timestamp": "2026-12-02T04:25:31.029Z",
-  "timestamp_epoch": 1796185531,
+  "timestamp": "2026-12-03T04:57:23.915Z",
+  "timestamp_epoch": 1796273843,
   "source": "vxl-transito-ar",
-  "cantidad": 9,
+  "cantidad": 10,
   "items": [
-    {
-      "id": "bing-apf-cortes:Con nuevos frentes continúa la obra de reconfigura…",
-      "titulo": "Con nuevos frentes continúa la obra de reconfiguración de calle 25 de Mayo de Paraná",
-      "categoria": "cortes",
-      "tipo": "corte_total",
-      "fecha": "2026-12-02T00:00:00-03:00",
-      "fecha_raw": "2026-12-02T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "",
-      "calles": [
-        "25 de Mayo",
-        "Belgrano"
-      ],
-      "resumen": "25 de Mayo · Belgrano",
-      "descripcion": "25 de Mayo · Belgrano",
-      "enlace": "https://www.apfdigital.com.ar/noticias/2026/11/18/479613-con-nuevos-frentes-continua-la-obra-de-reconfiguracion-de-calle-25-de-mayo-de-parana",
-      "lat": -31.737032534185293,
-      "lon": -60.520768253695216,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "Calle a",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-05T02:59:00.000Z",
-        "tipo": "explicita",
-        "detalle": "hasta el 05/12 02:59"
-      },
-      "vigente_hasta": "2026-12-05T02:59:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.737032534185293,
-              -60.520768253695216
-            ]
-          ],
-          "calle": "25 de Mayo",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "miércoles 2 de diciembre de 2026 21.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Con nuevos frentes continúa la obra de reconfiguración de calle 25 de Mayo de Paraná Avanza la intervención sobre esta arteria del área central.",
-          "entre": "",
-          "texto": "25 de Mayo"
-        },
-        {
-          "puntos": [
-            [
-              -31.740078448059144,
-              -60.52966505058802
-            ]
-          ],
-          "calle": "Belgrano",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Los trabajos que comenzarán este martes en el tramo comprendido entre las calles Belgrano e Illia, en sentido este-oeste, implicarán una interrupción del tránsito en esa cuadra. miércoles 18 de noviembre de 2026 | 8:44hs.",
-          "entre": "",
-          "texto": "Belgrano"
-        }
-      ],
-      "puntos": [
-        [
-          -31.737032534185293,
-          -60.520768253695216
-        ]
-      ]
-    },
     {
       "id": "bing-apf-cortes:Paraná: Tras dos años, se rehabilitó el tránsito e…",
       "titulo": "Paraná: Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-02T00:00:00-03:00",
-      "fecha_raw": "2026-12-02T00:00:00-03:00",
+      "fecha": "2026-12-03T00:00:00-03:00",
+      "fecha_raw": "2026-12-03T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -103,11 +30,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-01T03:00:00.000Z",
+        "hasta": "2027-01-02T03:00:00.000Z",
         "tipo": "estimada",
         "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-01T03:00:00.000Z",
+      "vigente_hasta": "2027-01-02T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -215,8 +142,8 @@
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-02T00:00:00-03:00",
-      "fecha_raw": "2026-12-02T00:00:00-03:00",
+      "fecha": "2026-12-03T00:00:00-03:00",
+      "fecha_raw": "2026-12-03T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -236,11 +163,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-01T03:00:00.000Z",
+        "hasta": "2027-01-02T03:00:00.000Z",
         "tipo": "estimada",
         "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-01T03:00:00.000Z",
+      "vigente_hasta": "2027-01-02T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -255,7 +182,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "miércoles 2 de diciembre de 2026 21.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "jueves 3 de diciembre de 2026 15ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -271,7 +198,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "miércoles 2 de diciembre de 2026 21.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "jueves 3 de diciembre de 2026 15ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -288,8 +215,8 @@
       "titulo": "El Municipio de Paraná realiza trabajos de mantenimiento y reparación en las redes de agua y cloaca",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-02T00:00:00-03:00",
-      "fecha_raw": "2026-12-02T00:00:00-03:00",
+      "fecha": "2026-12-03T00:00:00-03:00",
+      "fecha_raw": "2026-12-03T00:00:00-03:00",
       "horario": null,
       "motivo": "Mantenimiento de red de agua",
       "franja": "",
@@ -309,11 +236,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-01T03:00:00.000Z",
+        "hasta": "2027-01-02T03:00:00.000Z",
         "tipo": "estimada",
         "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-01T03:00:00.000Z",
+      "vigente_hasta": "2027-01-02T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -365,6 +292,79 @@
         [
           -31.7278727,
           -60.5264172
+        ]
+      ]
+    },
+    {
+      "id": "bing-apf-cortes:Con nuevos frentes continúa la obra de reconfigura…",
+      "titulo": "Con nuevos frentes continúa la obra de reconfiguración de calle 25 de Mayo de Paraná",
+      "categoria": "cortes",
+      "tipo": "corte_total",
+      "fecha": "2026-12-02T00:00:00-03:00",
+      "fecha_raw": "2026-12-02T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "25 de Mayo",
+        "Belgrano"
+      ],
+      "resumen": "25 de Mayo · Belgrano",
+      "descripcion": "25 de Mayo · Belgrano",
+      "enlace": "https://www.apfdigital.com.ar/noticias/2026/11/18/479613-con-nuevos-frentes-continua-la-obra-de-reconfiguracion-de-calle-25-de-mayo-de-parana",
+      "lat": -31.737032534185293,
+      "lon": -60.520768253695216,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "Calle a",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-05T02:59:00.000Z",
+        "tipo": "explicita",
+        "detalle": "hasta el 05/12 02:59"
+      },
+      "vigente_hasta": "2026-12-05T02:59:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.737032534185293,
+              -60.520768253695216
+            ]
+          ],
+          "calle": "25 de Mayo",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "miércoles 2 de diciembre de 2026 21.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Con nuevos frentes continúa la obra de reconfiguración de calle 25 de Mayo de Paraná Avanza la intervención sobre esta arteria del área central.",
+          "entre": "",
+          "texto": "25 de Mayo"
+        },
+        {
+          "puntos": [
+            [
+              -31.740078448059144,
+              -60.52966505058802
+            ]
+          ],
+          "calle": "Belgrano",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Los trabajos que comenzarán este martes en el tramo comprendido entre las calles Belgrano e Illia, en sentido este-oeste, implicarán una interrupción del tránsito en esa cuadra. miércoles 18 de noviembre de 2026 | 8:44hs.",
+          "entre": "",
+          "texto": "Belgrano"
+        }
+      ],
+      "puntos": [
+        [
+          -31.737032534185293,
+          -60.520768253695216
         ]
       ]
     },
@@ -495,7 +495,7 @@
       "tipo": "obra",
       "fecha": "2026-11-24T13:26:15.000Z",
       "fecha_raw": "2026-11-24T13:26:15.000Z",
-      "horario": null,
+      "horario": "hasta 36",
       "motivo": "Obra en la vía pública",
       "franja": "",
       "calles": [
@@ -641,7 +641,7 @@
       "tipo": "obra",
       "fecha": "2026-11-13T16:06:13.000Z",
       "fecha_raw": "2026-11-13T16:06:13.000Z",
-      "horario": null,
+      "horario": "hasta 36",
       "motivo": "Obra en la vía pública",
       "franja": "",
       "calles": [
@@ -687,6 +687,62 @@
         [
           -31.77132465006583,
           -60.50489981348717
+        ]
+      ]
+    },
+    {
+      "id": "ellitoral:Santa Fe:",
+      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+      "categoria": "cortes",
+      "tipo": "corte_total",
+      "fecha": "",
+      "fecha_raw": "",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "Candioti"
+      ],
+      "resumen": "Candioti",
+      "descripcion": "Candioti",
+      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-rutas-provinciadesantafe-autopistas-ciudaddesantafe-accesos_0_k5onf3IY6c.html",
+      "lat": -31.691358119231122,
+      "lon": -60.75930640751232,
+      "sin_ubicacion": false,
+      "localidad": "Santa Fe",
+      "provincia": "Santa Fe",
+      "via": "autopista desde RP91 hacia Santa · Ruta 10-s · Avenida circunvalación · Autopista Santa Fe",
+      "km_desde": "31",
+      "km_hasta": "34.",
+      "vigencia": {
+        "hasta": "2026-12-04T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "boletín del día"
+      },
+      "vigente_hasta": "2026-12-04T02:59:00.000Z",
+      "fuente_tipo": "estado",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.691358119231122,
+              -60.75930640751232
+            ]
+          ],
+          "calle": "Candioti",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Desvío de tránsito",
+          "franja": "",
+          "ctx": "Continúan los desvíos por las obras del nuevo puente y sus accesos. - Quienes ingresen a Santo Tomé deben girar a la izquierda por calle Candioti, en la intersección de avenida 7 de Marzo. - Mariano Candioti tiene sentido único de circulación de norte a sur, entre avenida 7 de Marzo y Juan de Garay. - El tránsito hacia Santa Fe por avenida 7 de Marzo debe canalizarse por Maciá, Colón y Mitre. - En",
+          "entre": "",
+          "texto": "Candioti"
+        }
+      ],
+      "puntos": [
+        [
+          -31.691358119231122,
+          -60.75930640751232
         ]
       ]
     }
