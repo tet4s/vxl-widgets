@@ -1,48 +1,40 @@
 {
-  "timestamp": "2026-12-03T04:51:15.628Z",
-  "timestamp_epoch": 1796273475,
+  "timestamp": "2026-12-04T05:52:18.168Z",
+  "timestamp_epoch": 1796363538,
   "categoria": "Pizarra Agroexportadora y Litoral",
   "fuente": "Bolsa de Comercio de Rosario",
   "items": [
     {
       "label": "SOJA",
-      "valor": "$580.000 /Tn",
+      "valor": "$575.000 /Tn",
       "moneda": "ARS",
-      "valorNumerico": 580000,
-      "variacion": "= 0,00%",
-      "estado": "neutral"
+      "valorNumerico": 575000,
+      "variacion": "▼ -0,86%",
+      "estado": "down"
     },
     {
       "label": "MAÍZ",
-      "valor": "u$s 170 /Tn",
+      "valor": "u$s 175 /Tn",
       "moneda": "USD",
-      "valorNumerico": 170,
-      "variacion": "= 0,00%",
-      "estado": "neutral"
+      "valorNumerico": 175,
+      "variacion": "▲ +2,94%",
+      "estado": "up"
     },
     {
       "label": "TRIGO",
-      "valor": "u$s 215 /Tn",
+      "valor": "u$s 197 /Tn",
       "moneda": "USD",
-      "valorNumerico": 215,
-      "variacion": "= 0,00%",
-      "estado": "neutral"
-    },
-    {
-      "label": "SORGO",
-      "valor": "u$s 182 /Tn",
-      "moneda": "USD",
-      "valorNumerico": 182,
-      "variacion": "= n/d",
-      "estado": "neutral"
+      "valorNumerico": 197,
+      "variacion": "▼ -8,37%",
+      "estado": "down"
     },
     {
       "label": "GIRASOL",
-      "valor": "u$s 460 /Tn",
+      "valor": "u$s 430 /Tn",
       "moneda": "USD",
-      "valorNumerico": 460,
-      "variacion": "▲ +2,22%",
-      "estado": "up"
+      "valorNumerico": 430,
+      "variacion": "▼ -6,52%",
+      "estado": "down"
     }
   ]
 }
