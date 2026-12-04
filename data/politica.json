@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-04T14:43:33.853Z",
-  "timestamp_epoch": 1796395413,
-  "total_noticias": 105,
+  "last_updated": "2026-12-04T22:28:54.613Z",
+  "timestamp_epoch": 1796423334,
+  "total_noticias": 111,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 36
+      "total": 39
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 21
+      "total": 22
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 39
+      "total": 41
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 25
+      "total": 26
     }
   ],
   "jurisdicciones": [
@@ -39,7 +39,7 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 46
+      "total": 51
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 4
+      "total": 5
     },
     {
       "id": "chaco",
@@ -63,6 +63,98 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Posadas derogó su adhesión a la Ley de Lemas y tendrá un régimen electoral propio",
+      "resumen": "El intendente Leonardo Stelatto promulgó la ordenanza que deja sin efecto la adhesión al sistema electoral provincial y establece nuevas reglas para los comicios municipales. La normativa comenzará a regir con su publicación en el Boletín Oficial y se aplicará a las elecciones convocadas con posterioridad.",
+      "titulo_info": "El intendente Leonardo Stelatto promulgó la ordenanza que deroga la adhesión de Posadas a la Ley de Lemas para establecer un régimen electoral propio",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T22:26:48.210Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/04/931319-posadas-derogo-su-adhesion-a-la-ley-de-lemas-y-tendra-un-regimen-electoral-propio",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Entre Ríos presentó el proyecto del primer Convenio Colectivo de Trabajo para la Administración Pública",
+      "resumen": "",
+      "titulo_info": "El gobierno de Entre Ríos presentó el proyecto del primer Convenio Colectivo de Trabajo para la Administración Pública",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T22:26:47.371Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/entre-rios-presento-el-proyecto-del-primer-convenio-colectivo-de-trabajo-para-la-administracion-publica.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "El vocero presidencial se mete en la pelea por el petróleo de La Pampa tras otra licitación fallida",
+      "resumen": "",
+      "titulo_info": "El vocero presidencial intervino en la disputa por la explotación de petróleo en La Pampa luego de una licitación fallida",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T22:26:48.479Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Hospital Madariaga atenderá solo por guardia de emergencias el fin de semana largo",
+      "resumen": "El lunes 7 y el martes 8 de diciembre no habrá consultorios externos ni turnos programados.",
+      "titulo_info": "Las autoridades del Hospital Madariaga informaron que el centro de salud atenderá únicamente por guardia de emergencias durante el próximo fin de semana largo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T22:26:48.210Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/04/931259-hospital-madariaga-atendera-solo-por-guardia-de-emergencias-el-fin-de-semana-largo",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "La Cámara de Diputados de Entre Ríos convoca a concurso público para cubrir 10 cargos en planta permanente",
+      "resumen": "",
+      "titulo_info": "La Cámara de Diputados de Entre Ríos abrió la convocatoria a concurso público para cubrir diez cargos vacantes en su planta permanente",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T22:26:47.371Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/04/481928-la-camara-de-diputados-de-entre-rios-convoca-a-concurso-publico-para-cubrir-10-cargos-en-planta-permanente",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Paritaria docente: la Justicia del Trabajo convocó a una segunda audiencia de conciliación obligatoria",
+      "resumen": "",
+      "titulo_info": "La Justicia del Trabajo convocó a una segunda audiencia de conciliación obligatoria en el marco de la paritaria docente",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T22:26:47.063Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/provinciales/2026/12/04/paritaria-docente-la-justicia-del-trabajo-convoco-una-segunda-audiencia-de-conciliacion-obligatoria",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Senado: el oficialismo obtuvo dictamen de mayoría para la suspensión de las PASO",
+      "resumen": "",
+      "titulo_info": "El oficialismo en el Senado obtuvo dictamen de mayoría para el proyecto de ley de suspensión de las PASO",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T22:26:47.063Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/04/senado-el-oficialismo-obtuvo-dictamen-de-mayoria-para-la-suspension-de-las-paso",
+      "fuente": "Análisis Digital"
+    },
     {
       "titulo": "Presupuesto. Los aliados exigieron a Bullrich y Santilli el aval de los rectores para revisar los fondos universitarios",
       "resumen": "El jefe de Gabinete se comprometió a dar una respuesta a los senadores antes del próximo jueves, cuando el oficialismo buscará dictaminar; los bloques dialoguistas reclaman garantías de que el Ejecutivo cumpla lo acordado",
@@ -773,19 +865,6 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "resumen": "",
-      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
-      "fuente": "Análisis Digital"
-    },
-    {
       "titulo": "Lena en el debate por Ficha Limpia: “Saldamos una deuda histórica pendiente desde la Reforma Constitucional de 2008”",
       "resumen": "",
       "titulo_info": "La diputada Lena respaldó el proyecto de Ficha Limpia en el debate parlamentario",
@@ -811,6 +890,19 @@
       ],
       "url": "/noticias/2026/12/02/481625-el-justicialismo-se-opuso-a-los-cambios-de-la-ley-de-obras-publicas-que-impulsa-frigerio-porque-convierten-la-excepcion-en-regla",
       "fuente": "APF Digital"
+    },
+    {
+      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "resumen": "",
+      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
+      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia: el voto fue unánime",
@@ -1430,19 +1522,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/segun-una-encuesta-el-60-prefiere-votar-con-boleta-unica-en-las-elecciones-del-ano-proximo-nid01122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "HACIENDA: AVANZAN LAS GESTIONES PARA LA PAVIMENTACIÓN DEL ACCESO A FACHINAL POR LA RUTA PROVINCIAL 205 Y CUATRO EMPRESAS PRESENTARON OFERTAS EN LA LICITACIÓN",
-      "resumen": "El pasado viernes 27 de noviembre, junto al ministro coordinador de Gabinete, Carlos Kako Sartori; el intendente de Fachinal, Miguel Benítez; y el presidente de la Dirección Provincial de Vialidad...",
-      "titulo_info": "Cuatro empresas presentaron ofertas en la licitación para la pavimentación del acceso a la localidad de Fachinal por la Ruta Provincial 205",
-      "titulo_info_src": "llm",
-      "fecha": "2026-11-27T15:00:00.000Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://misiones.gob.ar/hacienda-avanzan-las-gestiones-para-la-pavimentacion-del-acceso-a-fachinal-por-la-ruta-provincial-205-y-cuatro-empresas-presentaron-ofertas-en-la-licitacion/",
-      "fuente": "Gobierno de Misiones"
     }
   ]
 }

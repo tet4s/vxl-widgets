@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-04T14:47:07.355Z",
+  "actualizado": "2026-12-04T22:31:43.375Z",
   "items": {
-    "santa fe|pedro diaz colodrero~rp y rp|repavimentacion": {
+    "santa fe|pedro diaz colodrero~rp y rp|": {
       "item": {
         "id": "ellitoral:Santa Fe:2026-12-04",
         "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-04T10:58:00-03:00",
-        "fecha_raw": "2026-12-04T10:58:00-03:00",
+        "fecha": "2026-12-04T16:37:00-03:00",
+        "fecha_raw": "2026-12-04T16:37:00-03:00",
         "horario": null,
-        "motivo": "Repavimentación",
+        "motivo": "",
         "franja": "",
         "calles": [
           "RP y RP",
@@ -24,8 +24,8 @@
         "sin_ubicacion": false,
         "localidad": "Santa Fe",
         "provincia": "Santa Fe",
-        "via": "RP 10 · Autopista Santa Fe - Rosario · Ruta Provincial 1 · calle Candioti",
-        "km_desde": "19",
+        "via": "Autopista Rosario - Santa · Autopista Santa Fe - Rosario · RP 10 · Ruta Provincial 1 · cal",
+        "km_desde": "00",
         "km_hasta": null,
         "vigencia": {
           "hasta": "2026-12-05T02:59:00.000Z",
@@ -61,7 +61,7 @@
             "calle": "Pedro Díaz Colodrero",
             "desde": null,
             "hasta": null,
-            "motivo": "Repavimentación",
+            "motivo": "",
             "franja": "",
             "ctx": "Entre las calles Pasaje Ramon Lassaga y Pedro Díaz Colodrero.",
             "entre": "",
@@ -76,8 +76,8 @@
         ]
       },
       "fuente_tipo": "estado",
-      "primera_vez": "2026-12-04T14:47:07.355Z",
-      "ultima_vez_vista": "2026-12-04T14:47:07.355Z",
+      "primera_vez": "2026-12-04T22:31:43.376Z",
+      "ultima_vez_vista": "2026-12-04T22:31:43.376Z",
       "recuperada": false
     },
     "parana|diego mackinnon entre garrigo y las garzas~garrigo entre newbery y larralde|obra en la via publica": {
@@ -267,7 +267,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "viernes 4 de diciembre de 2026 23.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "viernes 4 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -283,7 +283,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "viernes 4 de diciembre de 2026 23.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "viernes 4 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -453,6 +453,68 @@
       "ultima_vez_vista": "2026-11-09T21:18:10.563Z",
       "recuperada": false
     },
+    "parana|la paz|obra en la via publica": {
+      "item": {
+        "id": "bing-apf-corrientes:Paraná: Modifican los recorridos del transporte ur…",
+        "titulo": "Paraná: Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-04T00:00:00-03:00",
+        "fecha_raw": "2026-12-04T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "La Paz"
+        ],
+        "resumen": "La Paz",
+        "descripcion": "La Paz",
+        "enlace": "https://www.apfdigital.com.ar/noticias/2026/10/19/475379-parana-modifican-los-recorridos-del-transporte-urbano-y-metropolitano-por-trabajos-en-calles-la-paz-y-corrientes",
+        "lat": -31.729742474037238,
+        "lon": -60.524545354427055,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-03T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
+        },
+        "vigente_hasta": "2027-01-03T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.729742474037238,
+                -60.524545354427055
+              ]
+            ],
+            "calle": "La Paz",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes La medida rige desde este lunes 19 de octubre, de manera temporal, e incluye modificaciones en ocho líneas del servicio público.",
+            "entre": "",
+            "texto": "La Paz"
+          }
+        ],
+        "puntos": [
+          [
+            -31.729742474037238,
+            -60.524545354427055
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-11-20T01:44:05.549Z",
+      "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
+      "recuperada": false
+    },
     "parana|corrientes~urquiza|obra en la via publica": {
       "item": {
         "id": "elonce-obras:Modifican temporalmente el acceso al Palacio Munic…",
@@ -530,7 +592,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-11-24T15:51:42.116Z",
       "ultima_vez_vista": "2026-11-24T15:51:42.116Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|la picada|obra en la via publica": {
       "item": {
@@ -592,7 +654,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-11-20T11:26:27.887Z",
       "ultima_vez_vista": "2026-11-20T11:26:27.887Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|25 de mayo~belgrano|obra en la via publica": {
       "item": {
@@ -735,68 +797,6 @@
           [
             -31.7770183,
             -60.5195376
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-11-20T01:44:05.549Z",
-      "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
-      "recuperada": true
-    },
-    "parana|la paz|obra en la via publica": {
-      "item": {
-        "id": "bing-apf-corrientes:Paraná: Modifican los recorridos del transporte ur…",
-        "titulo": "Paraná: Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-11-27T00:00:00-03:00",
-        "fecha_raw": "2026-11-27T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "La Paz"
-        ],
-        "resumen": "La Paz",
-        "descripcion": "La Paz",
-        "enlace": "https://www.apfdigital.com.ar/noticias/2026/10/19/475379-parana-modifican-los-recorridos-del-transporte-urbano-y-metropolitano-por-trabajos-en-calles-la-paz-y-corrientes",
-        "lat": -31.729742474037238,
-        "lon": -60.524545354427055,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-27T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2026-12-27T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.729742474037238,
-                -60.524545354427055
-              ]
-            ],
-            "calle": "La Paz",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes La medida rige desde este lunes 19 de octubre, de manera temporal, e incluye modificaciones en ocho líneas del servicio público.",
-            "entre": "",
-            "texto": "La Paz"
-          }
-        ],
-        "puntos": [
-          [
-            -31.729742474037238,
-            -60.524545354427055
           ]
         ]
       },

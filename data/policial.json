@@ -1,63 +1,74 @@
 {
-  "last_updated": "2026-12-04T14:44:49.673Z",
-  "timestamp_epoch": 1796395489,
+  "last_updated": "2026-12-04T22:29:44.450Z",
+  "timestamp_epoch": 1796423384,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 7
+      "total": 8
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 8
+      "total": 9
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 9
+      "total": 8
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 13
+      "total": 10
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 23
+      "total": 25
     }
   ],
   "noticias": [
     {
-      "titulo": "Un joven quedó grave tras un choque de motos en Paraná",
-      "descripcion": "El acompañante de una Honda Tornado sufrió un traumatismo de cráneo y permanece sedado en el Hospital San Martín. Los dos conductores recibieron el alta médica.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/un-joven-esta-en-terapia-tras-fuerte-choque-entre-dos-motos-en-parana",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Paraná",
+      "titulo": "Choque en Urdinarrain: dos jóvenes heridas y conductor alcoholizado",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/dos-jovenes-resultaron-heridas-tras-un-choque-en-urdinarrain-uno-de-los-conductores-dio-positivo-de-alcoholemia.htm",
+      "fecha": "2026-12-04T22:28:55.234Z",
+      "fuente": "Elonce",
+      "lugar": "Urdinarrain",
       "categorias": [
         "accidentes"
       ]
     },
     {
-      "titulo": "Traslado a Gualeguaychú de Pavón tras su condena a perpetua",
+      "titulo": "Diamante: denuncian dos abusos en festejos de fin de clases",
       "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/04/tras-la-condena-prision-perpetua-pavon-fue-trasladado-la-carcel-de-gualeguaychu",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Gualeguaychú",
+      "url": "https://www.elonce.com/policiales/denuncian-abuso-y-agresiones-contra-una-joven-durante-los-festejos-de-fin-de-clases-en-diamante.htm",
+      "fecha": "2026-12-04T22:28:55.234Z",
+      "fuente": "Elonce",
+      "lugar": "Diamante",
       "categorias": [
-        "causas"
+        "hechos"
       ]
     },
     {
-      "titulo": "Buscan a un prófugo que robó un auto, chocó y secuestró a una mujer",
+      "titulo": "Volcó un camión que llevaba ajo en la autovía Artigas",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/volco-un-camion-que-transportaba-ajo-en-la-autovia-artigas.htm",
+      "fecha": "2026-12-04T22:28:55.234Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Buscan a un hombre que robó un auto, chocó y secuestró a una mujer",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/hurto-un-auto-choco-y-escapo-intenso-operativo-de-busqueda.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
+      "fecha": "2026-12-04T22:28:55.234Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -65,10 +76,10 @@
       ]
     },
     {
-      "titulo": "Un preso pidió el traslado porque aseguran que pagarán tres millones para matarlo",
+      "titulo": "Un acusado de homicidio pidió traslado por amenazas de muerte",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/acusado-de-un-crimen-pidio-cambiar-de-carcel-porque-teme-por-su-vida.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
+      "fecha": "2026-12-04T22:28:55.234Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,10 +87,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un escribano de Paraná por truchar papeles de una camioneta",
+      "titulo": "Paraná: detuvieron a un escribano por falsificar documentos",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-escribano-por-presunta-falsificacion-de-documentos.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
+      "fecha": "2026-12-04T22:28:55.234Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -87,10 +98,10 @@
       ]
     },
     {
-      "titulo": "Vecinos aseguran que fue intencional el incendio de una casa en Paraná",
+      "titulo": "Paraná: vecinos aseguran que el incendio de una casa fue intencional",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/incendio-de-una-vivienda-precaria-sospechan-que-fue-intencional.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
+      "fecha": "2026-12-04T22:28:55.234Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -98,21 +109,10 @@
       ]
     },
     {
-      "titulo": "Se prendió fuego un auto en la autovía Artigas y el conductor salió ileso",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-auto-se-incendio-en-la-autovia-y-su-conductor-salio-ileso.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Dos detenidos en Paraná por robos y recuperan partes de bronce y una rueda",
+      "titulo": "Paraná: dos detenidos por robos y recuperan elementos sustraídos",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-detenidos-por-robos-durante-la-madrugada-en-parana.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
+      "fecha": "2026-12-04T22:28:55.234Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -120,10 +120,21 @@
       ]
     },
     {
-      "titulo": "Rescataron a un camionero tras volcar y quedar atrapado en la Ruta 6",
+      "titulo": "Llevaron a Néstor Pavón a la cárcel de Gualeguaychú por el crimen de Micaela García",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/femicidio-de-micaela-garcia-trasladaron-a-pavon-a-la-carcel.htm",
+      "fecha": "2026-12-04T22:28:55.234Z",
+      "fuente": "Elonce",
+      "lugar": "Gualeguaychú",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Rescataron a un camionero que estuvo atrapado una hora y media tras volcar en la Ruta 6",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/rescataron-a-un-camionero-que-estuvo-una-hora-y-media-atrapado-tras-volcar-en-la-ruta-6.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
+      "fecha": "2026-12-04T22:28:55.234Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -134,11 +145,88 @@
       "titulo": "Secuestraron una camioneta Amarok en Concordia por una causa de estafa",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/concordia-secuestraron-una-camioneta-amarok-por-una-causa-de-estafa.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
+      "fecha": "2026-12-04T22:28:55.234Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
         "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Una mujer intentó entrar droga a la cárcel de Las Flores para su hijo y la descubrieron",
+      "descripcion": "Ocurrió este viernes en la penitenciaría de Las Flores. Ella fue a visitar al recluso con la droga oculta, pero los guardias la descubrieron durante la requisa.",
+      "url": "https://www.ellitoral.com/sucesos/mujer-trato-entrar-carcel-porros-cocaina-hijo-preso-marihuana_0_KfgL57oD4L.html",
+      "fecha": "2026-12-04T20:24:44.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "El jefe de los fiscales santafesinos declaró a favor de su colega Ferraro",
+      "descripcion": "El actual fiscal Regional de Santa Fe, Jorge Nessier, declaró como testigo de concepto de su colega, pero también aportó precisiones sobre el funcionamiento del MPA durante su etapa fundacional. “Está entre las pocas y mejores personas con las que me tocó trabajar”, afirmó sobre…",
+      "url": "https://www.ellitoral.com/sucesos/jefe-fiscales-santafe-jorge-nessier-respaldo-ferraro-explico-funcionaba-homicidios-2014-tof-juicio-oldani_0_EaTAmbwJdB.html",
+      "fecha": "2026-12-04T17:11:11.000Z",
+      "fuente": "El Litoral",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Evacuaron fábricas vecinas por un incendio en una química de Malvinas Argentinas",
+      "descripcion": "El fuego se desató este viernes en la zona industrial cercana a Garín. Varias dotaciones de bomberos combaten las llamas y la columna de humo se ve a kilómetros.",
+      "url": "https://www.ellitoral.com/sucesos/incendio-malvinas-argentinas-fabrica-quimica-garin-tortuguitas-bomberos-evacuacion_0_zmEejT1kHs.html",
+      "fecha": "2026-12-04T16:42:11.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un joven está grave en Paraná tras chocar en moto y los conductores recibieron el alta",
+      "descripcion": "El acompañante de una Honda Tornado sufrió un traumatismo de cráneo y permanece sedado en el Hospital San Martín. Los dos conductores recibieron el alta médica.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/un-joven-esta-en-terapia-tras-fuerte-choque-entre-dos-motos-en-parana",
+      "fecha": "2026-12-04T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Paraná",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "José Candioti dijo que al crimen organizado hay que golpearlo en su núcleo económico",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/04/jose-candioti-al-crimen-organizado-se-lo-combate-golpeando-su-nucleo-economico-y-actuando-en-equipo",
+      "fecha": "2026-12-04T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Pidieron la prisión perpetua por un crimen en Cerrito debido a la violencia del hecho",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/04/dato-elevamos-la-causa-con-pedido-de-prision-perpetua-por-la-violencia-inusitada-del-crimen-en-cerrito",
+      "fecha": "2026-12-04T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Cerrito",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un ciclista murió tras ser atropellado por una camioneta en Gualeguay",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/04/481856-un-ciclista-murio-atropellado-por-una-camioneta-en-gualeguay",
+      "fecha": "2026-12-04T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "Gualeguay",
+      "categorias": [
+        "accidentes"
       ]
     },
     {
@@ -186,17 +274,6 @@
       ]
     },
     {
-      "titulo": "Un ciclista murió tras ser atropellado por una camioneta en Gualeguay",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/fatal-siniestro-vial-un-ciclista-murio-tras-ser-embestido-por-una-camioneta-en-avenida-de-gualeguay.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
-      "fuente": "Elonce",
-      "lugar": "Gualeguay",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "Tres detenidos se fugaron de la Seccional 7ma de Santa Fe",
       "descripcion": "Alvino Barrera, José Luis Ortega y Alexis Pedro Acosta fueron señalados como los protagonistas de la evasión registrada el jueves por la mañana. Los tres estaban detenidos por distintas causas: robo, lesiones leves calificadas por el vínculo y hurto. Todavía no se conocen detall…",
       "url": "https://www.ellitoral.com/sucesos/detenidos-escaparon-seccional-7-santa-fe_0_2WHyKtPnOl.html",
@@ -208,7 +285,7 @@
       ]
     },
     {
-      "titulo": "Noviembre sumó numerosos robos de motos en Santa Fe bajo distintas modalidades",
+      "titulo": "Robaron motos en Santa Fe con la modalidad piraña y a punta de pistola",
       "descripcion": "Noviembre fue un mes atravesado por una sucesión de sustracciones de motocicletas en la ciudad y localidades cercanas. Hubo vehículos robados mientras permanecían estacionados y otros que fueron arrebatados a sus propietarios mediante amenazas y agresiones. Durante el mismo perí…",
       "url": "https://www.ellitoral.com/sucesos/video-viral-mapa-robo-motos-santafe-ataques-piranas-agresiones-armas-inseguridad-pdi-policia-recupero-ciudad-montevera_0_BXp1o1l40u.html",
       "fecha": "2026-12-04T13:41:43.000Z",
@@ -219,18 +296,7 @@
       ]
     },
     {
-      "titulo": "Investigan contaminación en Comodoro Rivadavia tras un incendio químico",
-      "descripcion": "Los líquidos alcanzaron la costa a través del arroyo La Mata y motivaron la intervención de la Justicia Federal. Las autoridades tomaron muestras de agua y arena para identificar las sustancias y determinar sus posibles consecuencias ambientales.",
-      "url": "https://www.ellitoral.com/sucesos/comodororivadavia-pecom-arroyolamata-derrame-chubut-prefectura-incendio_0_EpQ1tslEiZ.html",
-      "fecha": "2026-12-04T11:18:54.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Caso Loan: un comisario sostiene que el matrimonio atropelló al niño",
+      "titulo": "Un comisario ratificó que el matrimonio Pérez-Caillava atropelló a Loan",
       "descripcion": "El investigador fundamentó su hipótesis en pericias odorológicas, registros telefónicos y declaraciones de Laudelina. También se refirió a los movimientos del matrimonio y a la demora en dar aviso a la Policía.",
       "url": "https://www.ellitoral.com/sucesos/loandanilopena-carlosperez-mariavictoriacaillava-casoloan-laudelina-9dejulio-comisariomaciel-corrientes-atropello_0_MHEbzRb45A.html",
       "fecha": "2026-12-04T10:08:33.000Z",
@@ -285,17 +351,6 @@
       ]
     },
     {
-      "titulo": "Imputan a Federico Beligoy, jefe de arbitraje de la AFA, por lavado",
-      "descripcion": "El fiscal federal Ramiro González pidió 19 medidas de prueba para determinar el origen de los fondos con los que el exárbitro habría comprado inmuebles y vehículos.",
-      "url": "https://www.ellitoral.com/sucesos/federico-beligoy-afa-presunto-lavado-activos-ramiro-gonzalez-daniel-rafecas-mansion-pilar_0_e8L6PvZqYY.html",
-      "fecha": "2026-12-03T18:40:53.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
       "titulo": "Asaltaron una joyería en Temperley, usaron un escudo y siguen prófugos",
       "descripcion": "Una banda armada irrumpió en un comercio de Temperley, robó dinero y joyas y protagonizó un tiroteo con la Policía. Los delincuentes lograron escapar y permanecen prófugos.",
       "url": "https://www.ellitoral.com/sucesos/elsultan-lomasdezamora-temperley-asaltocomando-escudohumano-balacera-joyeria-camarasdeseguridad-asaltantes-tiroteo_0_nxcJzxH0l5.html",
@@ -303,11 +358,11 @@
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "hechos"
+        "detenciones"
       ]
     },
     {
-      "titulo": "Una mujer herida en un conflicto vecinal y ataque a la Policía en Victoria",
+      "titulo": "Una mujer resultó herida durante un conflicto vecinal y ataques a la policía en Victoria",
       "descripcion": "El episodio ocurrió este miércoles por la tarde en el barrio Cuarto Cuartel de Victoria. La disputa se originó tras una denuncia por robo radicada hace dos meses.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/03/victoria-una-mujer-resulto-herida-en-medio-de-un-conflicto-vecinal-y-ataques-la-policia",
       "fecha": "2026-12-03T15:00:00.000Z",
@@ -318,7 +373,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un hombre en Urdinarrain por amenazar con un cuchillo a sus hijos",
+      "titulo": "Detuvieron en Urdinarrain a un hombre que amenazó con un cuchillo a sus hijos",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/03/481682-un-hombre-fue-detenido-en-urdinarrain-por-amenazar-con-un-cuchillo-a-sus-hijos-de-12-y-16-anos",
       "fecha": "2026-12-03T15:00:00.000Z",
@@ -461,7 +516,7 @@
       ]
     },
     {
-      "titulo": "Un joven aceptó 18 años de cárcel por matar a tiros a la pareja de su ex",
+      "titulo": "Condenaron a 18 años de cárcel al joven que mató a tiros al novio de su ex en un camino rural",
       "descripcion": "Patricio Benítez, de 28 años, reconoció haber asesinado a tiros a Leandro Mauricio Barrios, de 24, y aceptó cumplir una pena de 18 años de prisión. El crimen fue perpetrado el 5 de diciembre de 2024 en un camino rural de tierra que une Puerto Algarrobo y El Solar con la zona de …",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/02/un-joven-que-mato-la-pareja-de-su-ex-acepto-ser-condenado-18-anos-de-carcel",
       "fecha": "2026-12-02T15:00:00.000Z",
@@ -472,7 +527,7 @@
       ]
     },
     {
-      "titulo": "Investigan una denuncia por abuso sexual a una joven en Paraná y allanaron una casa",
+      "titulo": "Una joven denunció un abuso en una fiesta en la Villa 351 de Paraná y allanaron una casa",
       "descripcion": "El hecho ocurrió en la Villa 351 de Paraná. En la vivienda levantaron rastros genéticos para ser analizados.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/02/una-joven-denuncio-haber-sido-abusada-sexualmente-en-una-fiesta-fue-hospitalizada-y-allanaron-una-vivienda",
       "fecha": "2026-12-02T15:00:00.000Z",
@@ -480,17 +535,6 @@
       "lugar": "Paraná",
       "categorias": [
         "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Investigan la muerte de una niña de 10 años en la zona rural de Nogoyá",
-      "descripcion": "La niña fue trasladada por su madre al hospital donde trataron de reanimarla, pero tras una hora de RCP los médicos no lograron revertir el cuadro. Tomó intervención la fiscalía en turno.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/02/investigan-el-fallecimiento-de-una-nina-de-10-anos-en-la-zona-rural-de-nogoya",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Nogoyá",
-      "categorias": [
-        "causas"
       ]
     },
     {
@@ -645,50 +689,6 @@
       "lugar": "",
       "categorias": [
         "detenciones"
-      ]
-    },
-    {
-      "titulo": "Volcó un camión con cereal en la Ruta 34 entre Sunchales y Tacural",
-      "descripcion": "El acoplado cargado de cereal volcó sobre la calzada provincial y obligó a un operativo de tránsito para normalizar la circulación en una zona muy transitada.",
-      "url": "https://www.ellitoral.com/sucesos/rutanacional34-sunchales-tacural-siniestrovial-rn34-castellanos-camion-video_0_ZLALH0BrQA.html",
-      "fecha": "2026-12-01T22:59:24.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Condenaron a tres años de prisión condicional a un hombre por balear a una perra",
-      "descripcion": "Tiene 33 años y fue sentenciado a la pena de 3 años de prisión, pero de ejecución condicional. Fue hallado culpable de ejercer crueldad con animales, entre otros delitos.",
-      "url": "https://www.ellitoral.com/sucesos/condenaron-hombre-disparo-carabina-perrita-laspalmeras_0_vodNsBsCvo.html",
-      "fecha": "2026-12-01T21:54:21.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un acusado por el crimen y hallazgo de un cuerpo calcinado en Humberto Primo",
-      "descripcion": "Está acusado de matar a Alberto Osvaldo Florentín, cuyo cadáver calcinado fue hallado dentro de su casa incendiada. Cerca de allí, adentro de una zanja, los peritos secuestraron un hacha.",
-      "url": "https://www.ellitoral.com/sucesos/detuvieron-hombre-brutal-crimen-ocurrido-humberto-primo_0_DkCIGB6oCZ.html",
-      "fecha": "2026-12-01T19:43:47.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Nueve testigos declararon en el juicio contra la fiscal Ferraro por el caso Oldani",
-      "descripcion": "El debate se reanudó este martes para recibir el testimonio del personal policial que intervino en el procedimiento realizado a partir del homicidio de Hugo Oldani, ocurrido en febrero de 2020. Este miércoles será el turno de Marcelo Sain y de tres fiscales del MPA.",
-      "url": "https://www.ellitoral.com/sucesos/causa-oldani-testigos-declararon-segunda-jornada-juicio-fiscal-ferraro-tof-santafe_0_HGRKRY2ZoE.html",
-      "fecha": "2026-12-01T17:53:53.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "causas"
       ]
     }
   ]
