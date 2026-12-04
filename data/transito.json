@@ -1,9 +1,82 @@
 {
-  "timestamp": "2026-12-04T05:58:16.545Z",
-  "timestamp_epoch": 1796363896,
+  "timestamp": "2026-12-04T14:47:07.356Z",
+  "timestamp_epoch": 1796395627,
   "source": "vxl-transito-ar",
-  "cantidad": 9,
+  "cantidad": 10,
   "items": [
+    {
+      "id": "ellitoral:Santa Fe:2026-12-04",
+      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+      "categoria": "cortes",
+      "tipo": "corte_total",
+      "fecha": "2026-12-04T10:58:00-03:00",
+      "fecha_raw": "2026-12-04T10:58:00-03:00",
+      "horario": null,
+      "motivo": "Repavimentación",
+      "franja": "",
+      "calles": [
+        "RP y RP",
+        "Pedro Díaz Colodrero"
+      ],
+      "resumen": "RP y RP · Pedro Díaz Colodrero",
+      "descripcion": "RP y RP · Pedro Díaz Colodrero",
+      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-autopistas-rutas-ciudaddesantafe-accesos-provinciadesantafe_0_KJvI51LCCr.html",
+      "lat": -31.6553645,
+      "lon": -60.7790011,
+      "sin_ubicacion": false,
+      "localidad": "Santa Fe",
+      "provincia": "Santa Fe",
+      "via": "RP 10 · Autopista Santa Fe - Rosario · Ruta Provincial 1 · calle Candioti",
+      "km_desde": "19",
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-05T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "boletín del día"
+      },
+      "vigente_hasta": "2026-12-05T02:59:00.000Z",
+      "fuente_tipo": "estado",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.6553645,
+              -60.7790011
+            ]
+          ],
+          "calle": "RP",
+          "desde": "RP",
+          "hasta": null,
+          "motivo": "Repavimentación",
+          "franja": "",
+          "ctx": "Repavimentación - RP 10: entre RP 70 y Pilar, departamento Las Colonias. - RP 21: entre RN 9 y el acceso a Cargill, departamento Rosario. - RP 13: entre Capivara y Virginia, departamento San Cristóbal. - RP 25 (Camino de la Cremería): entre RP 10 y RN A012, departamento San Lorenzo. - RP 23 y RP 39: desde el límite con Córdoba hasta Arrufó, departamento San Cristóbal. - RP 1: entre Alejandra y el ",
+          "entre": "RP",
+          "texto": "RP y RP"
+        },
+        {
+          "puntos": [
+            [
+              -31.624612302297518,
+              -60.70441682322275
+            ]
+          ],
+          "calle": "Pedro Díaz Colodrero",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Repavimentación",
+          "franja": "",
+          "ctx": "Entre las calles Pasaje Ramon Lassaga y Pedro Díaz Colodrero.",
+          "entre": "",
+          "texto": "Pedro Díaz Colodrero"
+        }
+      ],
+      "puntos": [
+        [
+          -31.6553645,
+          -60.7790011
+        ]
+      ]
+    },
     {
       "id": "bing-apf-cortes:Paraná: Tras dos años, se rehabilitó el tránsito e…",
       "titulo": "Paraná: Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde",
@@ -184,7 +257,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "viernes 4 de diciembre de 2026 14.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "viernes 4 de diciembre de 2026 23.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -200,7 +273,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "viernes 4 de diciembre de 2026 14.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "viernes 4 de diciembre de 2026 23.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }

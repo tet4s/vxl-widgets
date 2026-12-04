@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04T05:52:29.074Z",
-  "timestamp_epoch": 1796363549,
-  "total_noticias": 21,
+  "last_updated": "2026-12-04T14:41:25.387Z",
+  "timestamp_epoch": 1796395285,
+  "total_noticias": 18,
   "window_days": 7,
   "categorias": [
     {
@@ -12,7 +12,7 @@
           "titulo": "Tarjetas y préstamos personales: los bancos refinancian con quitas y tasas por abajo de la inflación y la mora volvió a caer en…",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-04T05:52:20.104Z",
+          "fecha": "2026-12-04T14:41:22.852Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -21,7 +21,7 @@
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-03T10:57:44.000Z",
-          "fechaFormateada": "Hace 18 hs",
+          "fechaFormateada": "Hace 1 día",
           "fuente": "El Entre Ríos"
         },
         {
@@ -47,38 +47,6 @@
           "fecha": "2026-12-02T04:18:39.348Z",
           "fechaFormateada": "Hace 2 días",
           "fuente": "Clarín"
-        },
-        {
-          "titulo": "La inflación de noviembre volvería a perforar el 2% mensual por la moderación en los precios de los alimentos",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-02T04:18:39.346Z",
-          "fechaFormateada": "Hace 2 días",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "La Justicia hizo lugar al planteo de los gremios y habrá nueva reunión paritaria esta semana",
-          "descripcion": "",
-          "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-01T06:44:05.206Z",
-          "fechaFormateada": "Hace 2 días",
-          "fuente": "El Entre Ríos"
-        },
-        {
-          "titulo": "Jubilados y pensionados: el Gobierno confirmó el pago del bono de hasta $70.000 para diciembre",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-01T06:44:04.378Z",
-          "fechaFormateada": "Hace 2 días",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "Paritaria con estatales: no hubo nueva oferta, pero abordaron “una agenda amplia”",
-          "descripcion": "",
-          "url": "https://www.elentrerios.com/",
-          "fecha": "2026-11-30T20:14:50.000Z",
-          "fechaFormateada": "Hace 3 días",
-          "fuente": "El Entre Ríos"
         }
       ]
     },
@@ -90,15 +58,31 @@
           "titulo": "Nuevo marco regulatorio para los Biocombustibles: el aumento de los cortes suma respaldo, pero sigue la disputa por el mercado …",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-04T05:52:20.103Z",
+          "fecha": "2026-12-04T14:41:22.851Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
+        },
+        {
+          "titulo": "El temor a que la IA rompa el cifrado de internet golpeó a bitcoin y las tecnológicas lanzaron una advertencia",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-04T14:41:22.850Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Colón cerró un nuevo ciclo de capacitaciones para el sector turístico y gastronómico con una jornada de formación en atención a…",
+          "descripcion": "",
+          "url": "https://www.elentrerios.com/",
+          "fecha": "2026-12-04T14:41:22.515Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "El Entre Ríos"
         },
         {
           "titulo": "Gasoducto del Noreste: ellos dejaron una obra paralizada y endeudada, nosotros nos hicimos cargo",
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-04T05:52:19.936Z",
+          "fecha": "2026-12-04T14:41:22.513Z",
           "fechaFormateada": "Ahora",
           "fuente": "El Entre Ríos"
         },
@@ -117,22 +101,6 @@
           "fecha": "2026-12-03T04:51:16.542Z",
           "fechaFormateada": "Hace 1 día",
           "fuente": "Clarín"
-        },
-        {
-          "titulo": "Provincia gestiona financiamiento del BID para fortalecer los servicios de agua potable y saneamiento",
-          "descripcion": "",
-          "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-02T04:18:40.120Z",
-          "fechaFormateada": "Hace 2 días",
-          "fuente": "El Entre Ríos"
-        },
-        {
-          "titulo": "De la nieve a la lluvia de dólares, la ruta de 20 años para el gas licuado de Argentina",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-02T04:18:39.347Z",
-          "fechaFormateada": "Hace 2 días",
-          "fuente": "Clarín"
         }
       ]
     },
@@ -140,6 +108,14 @@
       "id": "consumo_masivo",
       "nombre": "CONSUMO MASIVO",
       "noticias": [
+        {
+          "titulo": "Radiografía del nuevo consumo: compras más espaciadas, temor a sumar deudas y el “dinero en cuenta” por sobre las tarjetas",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-04T14:41:22.850Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
         {
           "titulo": "Yerba mate: las exportaciones sufrieron una fuerte caída pero el consumo en el mercado interno tuvo un salto sorprendente",
           "descripcion": "",
@@ -153,7 +129,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-11-28T07:36:17.917Z",
-          "fechaFormateada": "Hace 5 días",
+          "fechaFormateada": "Hace 6 días",
           "fuente": "Clarín"
         },
         {
@@ -161,16 +137,8 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-11-28T07:36:17.917Z",
-          "fechaFormateada": "Hace 5 días",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "Las ventas en supermercados entrerrianos se derrumbaron 7,4% en septiembre más del doble que a nivel nacional",
-          "descripcion": "",
-          "url": "https://www.elentrerios.com/",
-          "fecha": "2026-11-27T08:53:29.000Z",
           "fechaFormateada": "Hace 6 días",
-          "fuente": "El Entre Ríos"
+          "fuente": "Clarín"
         }
       ]
     },
@@ -179,18 +147,34 @@
       "nombre": "GOBIERNO",
       "noticias": [
         {
-          "titulo": "Javier Milei presiona para que el Congreso apruebe el Super RIGI en las extraordinarias: “Cada mes que perdemos, una oportunida…",
+          "titulo": "Tras un arranque tenso en el mercado, bajó el riesgo país y el dólar subió a $1.645",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-04T05:52:20.106Z",
+          "fecha": "2026-12-04T14:41:22.852Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Tras un arranque tenso en el mercado, bajó el riesgo país y el dólar subió a $1.645",
+          "titulo": "Con las tasas bajo presión, el Banco Central usa una herramienta extraordinaria para darle liquidez a los bancos",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-04T05:52:20.104Z",
+          "fecha": "2026-12-04T14:41:22.850Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Tickets de compra: el Gobierno creó un organismo para medir cuánto pesan los impuestos en los precios",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-04T14:41:22.850Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Radiografía del nuevo consumo: compras más espaciadas, temor a sumar deudas y el “dinero en cuenta” por sobre las tarjetas",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-04T14:41:22.850Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -198,7 +182,7 @@
           "titulo": "Gasoducto del Noreste: ellos dejaron una obra paralizada y endeudada, nosotros nos hicimos cargo",
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-04T05:52:19.936Z",
+          "fecha": "2026-12-04T14:41:22.513Z",
           "fechaFormateada": "Ahora",
           "fuente": "El Entre Ríos"
         }
@@ -207,21 +191,10 @@
   ],
   "noticias": [
     {
-      "titulo": "Javier Milei presiona para que el Congreso apruebe el Super RIGI en las extraordinarias: “Cada mes que perdemos, una oportunida…",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-04T05:52:20.106Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
       "titulo": "Tras un arranque tenso en el mercado, bajó el riesgo país y el dólar subió a $1.645",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-04T05:52:20.104Z",
+      "fecha": "2026-12-04T14:41:22.852Z",
       "fuente": "Clarín",
       "categorias": [
         "gobierno"
@@ -232,7 +205,7 @@
       "titulo": "Tarjetas y préstamos personales: los bancos refinancian con quitas y tasas por abajo de la inflación y la mora volvió a caer en…",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-04T05:52:20.104Z",
+      "fecha": "2026-12-04T14:41:22.852Z",
       "fuente": "Clarín",
       "categorias": [
         "poder_adquisitivo"
@@ -243,8 +216,64 @@
       "titulo": "Nuevo marco regulatorio para los Biocombustibles: el aumento de los cortes suma respaldo, pero sigue la disputa por el mercado …",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-04T05:52:20.103Z",
+      "fecha": "2026-12-04T14:41:22.851Z",
       "fuente": "Clarín",
+      "categorias": [
+        "servicios_hogar"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Con las tasas bajo presión, el Banco Central usa una herramienta extraordinaria para darle liquidez a los bancos",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-04T14:41:22.850Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Tickets de compra: el Gobierno creó un organismo para medir cuánto pesan los impuestos en los precios",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-04T14:41:22.850Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Radiografía del nuevo consumo: compras más espaciadas, temor a sumar deudas y el “dinero en cuenta” por sobre las tarjetas",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-04T14:41:22.850Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "consumo_masivo",
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El temor a que la IA rompa el cifrado de internet golpeó a bitcoin y las tecnológicas lanzaron una advertencia",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-04T14:41:22.850Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "servicios_hogar"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Colón cerró un nuevo ciclo de capacitaciones para el sector turístico y gastronómico con una jornada de formación en atención a…",
+      "descripcion": "",
+      "url": "https://www.elentrerios.com/",
+      "fecha": "2026-12-04T14:41:22.515Z",
+      "fuente": "El Entre Ríos",
       "categorias": [
         "servicios_hogar"
       ],
@@ -254,7 +283,7 @@
       "titulo": "Gasoducto del Noreste: ellos dejaron una obra paralizada y endeudada, nosotros nos hicimos cargo",
       "descripcion": "",
       "url": "https://www.elentrerios.com/",
-      "fecha": "2026-12-04T05:52:19.936Z",
+      "fecha": "2026-12-04T14:41:22.513Z",
       "fuente": "El Entre Ríos",
       "categorias": [
         "servicios_hogar",
@@ -318,17 +347,6 @@
       "titulo_src": "llm"
     },
     {
-      "titulo": "Provincia gestiona financiamiento del BID para fortalecer los servicios de agua potable y saneamiento",
-      "descripcion": "",
-      "url": "https://www.elentrerios.com/",
-      "fecha": "2026-12-02T04:18:40.120Z",
-      "fuente": "El Entre Ríos",
-      "categorias": [
-        "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
       "titulo": "Se agudiza la crisis en la principal fábrica nacional de tractores: advierten que Pauny retiró la propuesta de pago de salarios…",
       "descripcion": "",
       "url": "https://www.clarin.com/",
@@ -340,17 +358,6 @@
       "titulo_src": "llm"
     },
     {
-      "titulo": "De la nieve a la lluvia de dólares, la ruta de 20 años para el gas licuado de Argentina",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-02T04:18:39.347Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
       "titulo": "Yerba mate: las exportaciones sufrieron una fuerte caída pero el consumo en el mercado interno tuvo un salto sorprendente",
       "descripcion": "",
       "url": "https://www.clarin.com/",
@@ -358,50 +365,6 @@
       "fuente": "Clarín",
       "categorias": [
         "consumo_masivo"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "La inflación de noviembre volvería a perforar el 2% mensual por la moderación en los precios de los alimentos",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-02T04:18:39.346Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "poder_adquisitivo"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "La Justicia hizo lugar al planteo de los gremios y habrá nueva reunión paritaria esta semana",
-      "descripcion": "",
-      "url": "https://www.elentrerios.com/",
-      "fecha": "2026-12-01T06:44:05.206Z",
-      "fuente": "El Entre Ríos",
-      "categorias": [
-        "poder_adquisitivo"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "Jubilados y pensionados: el Gobierno confirmó el pago del bono de hasta $70.000 para diciembre",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-01T06:44:04.378Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "poder_adquisitivo"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "Paritaria con estatales: no hubo nueva oferta, pero abordaron “una agenda amplia”",
-      "descripcion": "",
-      "url": "https://www.elentrerios.com/",
-      "fecha": "2026-11-30T20:14:50.000Z",
-      "fuente": "El Entre Ríos",
-      "categorias": [
-        "poder_adquisitivo"
       ],
       "titulo_src": "llm"
     },
@@ -426,17 +389,6 @@
         "consumo_masivo"
       ],
       "titulo_src": "llm"
-    },
-    {
-      "titulo": "Las ventas en supermercados entrerrianos se derrumbaron 7,4% en septiembre más del doble que a nivel nacional",
-      "descripcion": "",
-      "url": "https://www.elentrerios.com/",
-      "fecha": "2026-11-27T08:53:29.000Z",
-      "fuente": "El Entre Ríos",
-      "categorias": [
-        "consumo_masivo"
-      ],
-      "titulo_src": "llm"
     }
   ],
   "alertas": [
@@ -453,13 +405,13 @@
       "fuente": "Clarín"
     },
     {
-      "titulo": "Yerba mate: las exportaciones sufrieron una fuerte caída pero el consumo en el mercado interno tuvo un salto sorprendente",
+      "titulo": "Radiografía del nuevo consumo: compras más espaciadas, temor a sumar deudas y el “dinero en cuenta” por sobre las tarjetas",
       "impacto": "CONSUMO MASIVO",
-      "tiempo": "Hace 2 días",
+      "tiempo": "Ahora",
       "fuente": "Clarín"
     },
     {
-      "titulo": "Javier Milei presiona para que el Congreso apruebe el Super RIGI en las extraordinarias: “Cada mes que perdemos, una oportunida…",
+      "titulo": "Tras un arranque tenso en el mercado, bajó el riesgo país y el dólar subió a $1.645",
       "impacto": "GOBIERNO",
       "tiempo": "Ahora",
       "fuente": "Clarín"

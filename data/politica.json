@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-04T05:55:27.158Z",
-  "timestamp_epoch": 1796363727,
-  "total_noticias": 95,
+  "last_updated": "2026-12-04T14:43:33.853Z",
+  "timestamp_epoch": 1796395413,
+  "total_noticias": 105,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 31
+      "total": 36
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 19
+      "total": 21
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 36
+      "total": 39
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 24
+      "total": 25
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 34
+      "total": 36
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 10
+      "total": 12
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 40
+      "total": 46
     },
     {
       "id": "corrientes",
@@ -63,6 +63,137 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Presupuesto. Los aliados exigieron a Bullrich y Santilli el aval de los rectores para revisar los fondos universitarios",
+      "resumen": "El jefe de Gabinete se comprometió a dar una respuesta a los senadores antes del próximo jueves, cuando el oficialismo buscará dictaminar; los bloques dialoguistas reclaman garantías de que el Ejecutivo cumpla lo acordado",
+      "titulo_info": "Los aliados exigieron al Ejecutivo el aval de los rectores para revisar los fondos universitarios en el Presupuesto y el oficialismo busca dictamen",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/presupuesto-2027-santilli-y-bullrich-se-reunen-con-los-rectores-para-destrabar-la-pulseada-por-los-nid03122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Pullaro inauguró tres nuevos edificios educativos en noviembre: el último esta tarde, en Humberto Primo",
+      "resumen": "El gobernador abrió durante este mes las nuevas sedes del Jardín de Infantes Nº 365 de Pueblo Esther, de la Escuela Esteban Echeverría de Santa Fe y de la Escuela Técnica Nº 565 de Humberto Primo.",
+      "titulo_info": "El gobernador Pullaro inauguró tres nuevos edificios educativos en noviembre tras dejar abierta esta tarde la Escuela Técnica Nº 565 de Humberto Primo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T14:42:42.382Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288062/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "El Gobierno autorizó por DNU un ejercicio militar conjunto con Estados Unidos",
+      "resumen": "",
+      "titulo_info": "El Gobierno nacional autorizó por decreto de necesidad y urgencia un ejercicio militar conjunto con las fuerzas de Estados Unidos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T14:41:27.565Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/autorizaron-un-ejercicio-militar-conjunto-con-estados-unidos.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Analizan cambios en la normativa de manejo de suelos para agilizar obras contra la erosión",
+      "resumen": "",
+      "titulo_info": "Analizan modificaciones en la normativa vigente de manejo de suelos con el objetivo de agilizar las obras destinadas a combatir la erosión",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T14:41:26.718Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/04/481880-analizan-cambios-en-la-normativa-de-manejo-de-suelos-para-agilizar-obras-contra-la-erosion",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Por las negociaciones en torno a las partidas para universidades, se postergó el dictamen del Presupuesto",
+      "resumen": "",
+      "titulo_info": "Se postergó la firma del dictamen del proyecto de Presupuesto debido a las negociaciones abiertas en torno a las partidas destinadas a las universidades",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T14:41:26.718Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/04/481868-por-las-negociaciones-en-torno-a-las-partidas-para-universidades-se-postergo-el-dictamen-del-presupuesto",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Santilli y Bullrich negocian con los bloques dialoguistas los fondos universitarios del Presupuesto 2027",
+      "resumen": "",
+      "titulo_info": "Santilli y Bullrich negocian con los bloques dialoguistas los fondos universitarios del Presupuesto 2027 presentados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T14:41:26.718Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/04/481862-santilli-y-bullrich-negocian-con-los-bloques-dialoguistas-los-fondos-universitarios-del-presupuesto-2027",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "ANÁLISIS Elecciones 2027: “Sin duda el radicalismo va a defender su lugar en la Vicegobernación”, afirmó López",
+      "resumen": "",
+      "titulo_info": "El radicalismo defenderá su lugar en la Vicegobernación de cara a las elecciones de 2027 según afirmó López",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T14:41:26.291Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/04/elecciones-2027-sin-duda-el-radicalismo-va-defender-su-lugar-en-la-vicegobernacion-afirmo-lopez",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Diputados de JxER sostiene que la sanción de Ética Pública consolida el compromiso con la transparencia",
+      "resumen": "",
+      "titulo_info": "Diputados de JxER sostienen que la sanción de la ley de Ética Pública consolida el compromiso con la transparencia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T14:41:26.291Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/03/diputados-de-jxer-sostiene-que-la-sancion-de-etica-publica-consolida-el-compromiso-con-la-transparencia",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Concejales de JxER Paraná respaldaron la sanción de la Ley de Ética y Transparencia Pública",
+      "resumen": "",
+      "titulo_info": "Concejales de JxER Paraná respaldaron la sanción de la Ley de Ética y Transparencia Pública aprobada",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T14:41:26.291Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/locales/2026/12/02/concejales-de-jxer-parana-respaldaron-la-sancion-de-la-ley-de-etica-y-transparencia-publica",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "El Senado reconoció el apoyo de la CAF a la infraestructura de la provincia",
+      "resumen": "\"Saber lo que hacemos con los préstamos vale la pena\" dijo Cristian Asinelli, vicepresidente de la entidad. Michlig destacó que Santa Fe tiene políticas de estado y continuidad institucional. Recorrida por obras en marcha financiadas por la institución.",
+      "titulo_info": "El Senado reconoció el apoyo financiero de la CAF a la infraestructura de la provincia de Santa Fe en obras en marcha",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T09:01:49.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.ellitoral.com/politica/caf-santafe-senado-infraestructura-creditos-pabloolivares-rosario-felipemichlig-ciroseisas_0_0mc2ajv8GE.html",
+      "fuente": "El Litoral Política"
+    },
     {
       "titulo": "Juan Pablo Valdés anunció obras viales para impulsar el crecimiento de Santa Ana",
       "resumen": "En el acto junto a la intendente Silvana Almirón, el Gobernador destacó la reactivación de la autovía de la Ruta 12 y anunció que avanza el proyecto ejecutivo para ensanchar y pavimentar la Ruta Provincial 43.",
@@ -103,6 +234,19 @@
       "fuente": "Legislatura Formosa"
     },
     {
+      "titulo": "Colegio de Corredores rechazó el proyecto que busca modificar la ley que regula la profesión",
+      "resumen": "",
+      "titulo_info": "El Colegio de Corredores rechazó el proyecto de ley que busca modificar la regulación de la profesión",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T05:52:31.586Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/colegio-de-corredores-rechazo-el-proyecto-que-busca-modificar-la-ley-que-regula-la-profesion.htm",
+      "fuente": "Elonce Política"
+    },
+    {
       "titulo": "PARQUE DE LA SALUD: EL HOSPITAL MADARIAGA ARTICULA CON CUCAIMIS E INCUCAI LA PROCURACIÓN DE ÓRGANOS JUNTO A FAMILIAS DONANTES",
       "resumen": "Jorge Martínez perdió a su hijo Juan Cruz, de 17 años, en un accidente en la costanera de Posadas, y junto a su familia tomó la decisión de donar sus...",
       "titulo_info": "El Hospital Madariaga articula con el Cucaimis y el Incucai la procuración de órganos junto a familias donantes",
@@ -129,6 +273,19 @@
       "fuente": "Diputados Corrientes"
     },
     {
+      "titulo": "Nueva ley de alquileres: presentaron un proyecto para proteger los derechos de las familias inquilinas",
+      "resumen": "El documento es impulsado por las organizaciones inquilinas nucleadas en la Federación de Inquilinos Nacional, junto con el diputado nacional Juan Carlos Molina. “No todo puede ser pisoteado con reglas salvajes, inhumanas y crueles”, puntualizó el legislador.",
+      "titulo_info": "Presentan proyecto de ley de alquileres para proteger derechos de familias inquilinas, impulsado por Federación de Inquilinos y diputado Molina",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T05:52:32.165Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/03/nueva-ley-de-alquileres-presentaron-un-proyecto-para-proteger-los-derechos-de-las-familias-inquilinas/",
+      "fuente": "Página/12 El País"
+    },
+    {
       "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
       "resumen": "",
       "titulo_info": "Vicegobernador Eber Solís recibió a estudiantes de Laguna Blanca en última visita del año",
@@ -142,16 +299,16 @@
       "fuente": "Legislatura Formosa"
     },
     {
-      "titulo": "Colegio de Corredores rechazó el proyecto que busca modificar la ley que regula la profesión",
+      "titulo": "Paritaria sectorial: el Gobierno presentó el borrador del instructivo para la recategorización de Enfermería",
       "resumen": "",
-      "titulo_info": "El Colegio de Corredores rechazó el proyecto de ley que busca modificar la regulación de la profesión",
+      "titulo_info": "El Gobierno presentó el borrador del instructivo para la recategorización de Enfermería en la paritaria sectorial",
       "titulo_info_src": "llm",
       "fecha": "2026-12-04T05:52:31.586Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
-        "leyes"
+        "gobierno"
       ],
-      "url": "/politica/colegio-de-corredores-rechazo-el-proyecto-que-busca-modificar-la-ley-que-regula-la-profesion.htm",
+      "url": "/politica/paritaria-sectorial-el-gobierno-presento-el-borrador-del-proyecto-de-instructivo-para-avanzar-en-la-historica-recategorizacion-de-enfermeria.htm",
       "fuente": "Elonce Política"
     },
     {
@@ -194,32 +351,6 @@
       "fuente": "Legislatura Formosa"
     },
     {
-      "titulo": "Paritaria sectorial: el Gobierno presentó el borrador del instructivo para la recategorización de Enfermería",
-      "resumen": "",
-      "titulo_info": "El Gobierno presentó el borrador del instructivo para la recategorización de Enfermería en la paritaria sectorial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T05:52:31.586Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/paritaria-sectorial-el-gobierno-presento-el-borrador-del-proyecto-de-instructivo-para-avanzar-en-la-historica-recategorizacion-de-enfermeria.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Nueva ley de alquileres: presentaron un proyecto para proteger los derechos de las familias inquilinas",
-      "resumen": "El documento es impulsado por las organizaciones inquilinas nucleadas en la Federación de Inquilinos Nacional, junto con el diputado nacional Juan Carlos Molina. “No todo puede ser pisoteado con reglas salvajes, inhumanas y crueles”, puntualizó el legislador.",
-      "titulo_info": "Presentan proyecto de ley de alquileres para proteger derechos de familias inquilinas, impulsado por Federación de Inquilinos y diputado Molina",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T05:52:32.165Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/03/nueva-ley-de-alquileres-presentaron-un-proyecto-para-proteger-los-derechos-de-las-familias-inquilinas/",
-      "fuente": "Página/12 El País"
-    },
-    {
       "titulo": "La paritaria de Salud pasó a cuarto intermedio y los gremios esperan respuestas antes de fin de año",
       "resumen": "",
       "titulo_info": "Paritaria de Salud pasó a cuarto intermedio, gremios esperan respuestas antes de fin de año",
@@ -231,6 +362,20 @@
       ],
       "url": "/politica/la-paritaria-de-salud-paso-a-cuarto-intermedio-y-los-gremios-esperan-respuestas-antes-de-fin-de-ano.htm",
       "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Presupuesto: el oficialismo posterga el dictamen en el Senado para afinar un acuerdo con las universidades y evitar el veto de Milei",
+      "resumen": "",
+      "titulo_info": "Oficialismo posterga dictamen de Presupuesto en el Senado para acordar con universidades y evitar veto de Milei",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T05:52:31.530Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
     },
     {
       "titulo": "Paritaria docente: habrá una nueva audiencia este jueves tras el reclamo judicial de AGMER",
@@ -246,14 +391,13 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Presupuesto: el oficialismo posterga el dictamen en el Senado para afinar un acuerdo con las universidades y evitar el veto de Milei",
+      "titulo": "El gobernador de Tucumán obtuvo un guiño de la Justicia para ir por la reelección",
       "resumen": "",
-      "titulo_info": "Oficialismo posterga dictamen de Presupuesto en el Senado para acordar con universidades y evitar veto de Milei",
+      "titulo_info": "El gobernador de Tucumán obtuvo un fallo favorable de la Justicia para habilitar su candidatura a la reelección",
       "titulo_info_src": "llm",
       "fecha": "2026-12-04T05:52:31.530Z",
       "jurisdiccion": "nacional",
       "categorias": [
-        "leyes",
         "gobierno"
       ],
       "url": "",
@@ -273,6 +417,19 @@
       "fuente": "Elonce Política"
     },
     {
+      "titulo": "Una nueva encuesta midió al Gabinete de Milei y Mahiques quedó como el ministro con peor imagen",
+      "resumen": "",
+      "titulo_info": "Una nueva encuesta midió al Gabinete nacional y ubicó a Mahiques como el ministro con peor imagen según el sondeo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T05:52:31.530Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
       "titulo": "El Senado recibe a un funcionario para continuar el debate sobre la reforma de la Ley de Concesiones de Obras Públicas",
       "resumen": "",
       "titulo_info": "El Senado recibió a un funcionario nacional para continuar el debate sobre el proyecto de reforma de la Ley de Concesiones de Obras Públicas",
@@ -287,14 +444,14 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "El gobernador de Tucumán obtuvo un guiño de la Justicia para ir por la reelección",
+      "titulo": "Karina Milei candidata y el comienzo de la temporada política de verano",
       "resumen": "",
-      "titulo_info": "El gobernador de Tucumán obtuvo un fallo favorable de la Justicia para habilitar su candidatura a la reelección",
+      "titulo_info": "Analizan la posible candidatura de Karina Milei y el inicio de la temporada política de verano en el escenario nacional",
       "titulo_info_src": "llm",
       "fecha": "2026-12-04T05:52:31.530Z",
       "jurisdiccion": "nacional",
       "categorias": [
-        "gobierno"
+        "elecciones"
       ],
       "url": "",
       "fuente": "Clarín Política"
@@ -313,19 +470,6 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Una nueva encuesta midió al Gabinete de Milei y Mahiques quedó como el ministro con peor imagen",
-      "resumen": "",
-      "titulo_info": "Una nueva encuesta midió al Gabinete nacional y ubicó a Mahiques como el ministro con peor imagen según el sondeo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T05:52:31.530Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
       "titulo": "El Frente Entrerriano Federal expuso ante el Senado su rechazo al proyecto de reforma electoral",
       "resumen": "",
       "titulo_info": "El Frente Entrerriano Federal expuso ante el Senado su rechazo al proyecto de reforma electoral presentado en la provincia",
@@ -337,19 +481,6 @@
       ],
       "url": "/noticias/2026/12/03/481730-el-frente-entrerriano-federal-expuso-ante-el-senado-su-rechazo-al-proyecto-de-reforma-electoral",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Karina Milei candidata y el comienzo de la temporada política de verano",
-      "resumen": "",
-      "titulo_info": "Analizan la posible candidatura de Karina Milei y el inicio de la temporada política de verano en el escenario nacional",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T05:52:31.530Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
     },
     {
       "titulo": "El ministro Roncaglia recorrió las obras de restauración en la Jefatura Departamental Diamante",
@@ -417,19 +548,6 @@
       "fuente": "El Litoral Política"
     },
     {
-      "titulo": "Baja histórica\". El presupuesto porteño para 2027 contempla una reducción en las patentes y en el ABL",
-      "resumen": "Las medidas están incluidas en la ley que aprobó este jueves la Legislatura; Jorge Macri las calificó como una “baja histórica”",
-      "titulo_info": "La Legislatura porteña aprobó el presupuesto para 2027 que contempla una reducción en las patentes y en el ABL",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-presupuesto-porteno-para-2027-contempla-una-reduccion-en-las-patentes-y-en-el-abl-nid03122026/",
-      "fuente": "La Nación Política"
-    },
-    {
       "titulo": "Legislatura. Pro y La Libertad Avanza refuerzan su alianza en la Ciudad con la aprobación del Presupuesto 2027",
       "resumen": "Pese a su acompañamiento, los libertarios reclamaron la suspensión de las PASO locales; la gestión de Jorge Macri tomó demandas de los partidarios de Karina Milei; las críticas de Larreta",
       "titulo_info": "El Pro y La Libertad Avanza aprobaron el Presupuesto 2027 en la Legislatura porteña tras reforzar su alianza",
@@ -453,6 +571,19 @@
         "leyes"
       ],
       "url": "https://www.lanacion.com.ar/politica/ludopatia-atravesada-por-internas-politicas-la-provincia-no-logra-avanzar-con-la-ley-que-pide-la-nid03122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Baja histórica\". El presupuesto porteño para 2027 contempla una reducción en las patentes y en el ABL",
+      "resumen": "Las medidas están incluidas en la ley que aprobó este jueves la Legislatura; Jorge Macri las calificó como una “baja histórica”",
+      "titulo_info": "La Legislatura porteña aprobó el presupuesto para 2027 que contempla una reducción en las patentes y en el ABL",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-presupuesto-porteno-para-2027-contempla-una-reduccion-en-las-patentes-y-en-el-abl-nid03122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -642,6 +773,19 @@
       "fuente": "APF Digital"
     },
     {
+      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "resumen": "",
+      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
+      "fuente": "Análisis Digital"
+    },
+    {
       "titulo": "Lena en el debate por Ficha Limpia: “Saldamos una deuda histórica pendiente desde la Reforma Constitucional de 2008”",
       "resumen": "",
       "titulo_info": "La diputada Lena respaldó el proyecto de Ficha Limpia en el debate parlamentario",
@@ -667,19 +811,6 @@
       ],
       "url": "/noticias/2026/12/02/481625-el-justicialismo-se-opuso-a-los-cambios-de-la-ley-de-obras-publicas-que-impulsa-frigerio-porque-convierten-la-excepcion-en-regla",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "resumen": "",
-      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
-      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia: el voto fue unánime",
