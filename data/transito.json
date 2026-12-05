@@ -1,89 +1,16 @@
 {
-  "timestamp": "2026-12-04T22:31:43.377Z",
-  "timestamp_epoch": 1796423503,
+  "timestamp": "2026-12-05T04:18:55.127Z",
+  "timestamp_epoch": 1796444335,
   "source": "vxl-transito-ar",
-  "cantidad": 10,
+  "cantidad": 9,
   "items": [
-    {
-      "id": "ellitoral:Santa Fe:2026-12-04",
-      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
-      "categoria": "cortes",
-      "tipo": "corte_total",
-      "fecha": "2026-12-04T16:37:00-03:00",
-      "fecha_raw": "2026-12-04T16:37:00-03:00",
-      "horario": null,
-      "motivo": "",
-      "franja": "",
-      "calles": [
-        "RP y RP",
-        "Pedro Díaz Colodrero"
-      ],
-      "resumen": "RP y RP · Pedro Díaz Colodrero",
-      "descripcion": "RP y RP · Pedro Díaz Colodrero",
-      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-autopistas-rutas-ciudaddesantafe-accesos-provinciadesantafe_0_KJvI51LCCr.html",
-      "lat": -31.6553645,
-      "lon": -60.7790011,
-      "sin_ubicacion": false,
-      "localidad": "Santa Fe",
-      "provincia": "Santa Fe",
-      "via": "Autopista Rosario - Santa · Autopista Santa Fe - Rosario · RP 10 · Ruta Provincial 1 · cal",
-      "km_desde": "00",
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-05T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "boletín del día"
-      },
-      "vigente_hasta": "2026-12-05T02:59:00.000Z",
-      "fuente_tipo": "estado",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.6553645,
-              -60.7790011
-            ]
-          ],
-          "calle": "RP",
-          "desde": "RP",
-          "hasta": null,
-          "motivo": "Repavimentación",
-          "franja": "",
-          "ctx": "Repavimentación - RP 10: entre RP 70 y Pilar, departamento Las Colonias. - RP 21: entre RN 9 y el acceso a Cargill, departamento Rosario. - RP 13: entre Capivara y Virginia, departamento San Cristóbal. - RP 25 (Camino de la Cremería): entre RP 10 y RN A012, departamento San Lorenzo. - RP 23 y RP 39: desde el límite con Córdoba hasta Arrufó, departamento San Cristóbal. - RP 1: entre Alejandra y el ",
-          "entre": "RP",
-          "texto": "RP y RP"
-        },
-        {
-          "puntos": [
-            [
-              -31.624612302297518,
-              -60.70441682322275
-            ]
-          ],
-          "calle": "Pedro Díaz Colodrero",
-          "desde": null,
-          "hasta": null,
-          "motivo": "",
-          "franja": "",
-          "ctx": "Entre las calles Pasaje Ramon Lassaga y Pedro Díaz Colodrero.",
-          "entre": "",
-          "texto": "Pedro Díaz Colodrero"
-        }
-      ],
-      "puntos": [
-        [
-          -31.6553645,
-          -60.7790011
-        ]
-      ]
-    },
     {
       "id": "bing-apf-cortes:Paraná: Tras dos años, se rehabilitó el tránsito e…",
       "titulo": "Paraná: Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-04T00:00:00-03:00",
-      "fecha_raw": "2026-12-04T00:00:00-03:00",
+      "fecha": "2026-12-05T00:00:00-03:00",
+      "fecha_raw": "2026-12-05T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -103,11 +30,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2026-12-05T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "solo ese día"
+        "hasta": "2027-01-04T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2026-12-05T02:59:00.000Z",
+      "vigente_hasta": "2027-01-04T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -147,8 +74,6 @@
           "motivo": "Obra en la vía pública",
           "franja": "",
           "ctx": "Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde – El intendente de la capital provincia, Adán Bahl, recorrió este viernes y supervisó los trabajos de mejoramiento de calles que se vienen realizando en distintas zonas de la ciudad • En este marco, estuvo en calle Garrigó, arteria que estaba cortada e intransitable en el tramo entre Newbery y Larralde • “Poco a po",
-          "vence": "2026-12-05T02:59:00.000Z",
-          "vigencia": "diaria",
           "entre": "Newbery y Larralde",
           "texto": "Garrigó entre Newbery y Larralde"
         },
@@ -213,12 +138,76 @@
       ]
     },
     {
+      "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
+      "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
+      "categoria": "obras",
+      "tipo": "obra",
+      "fecha": "2026-12-05T00:00:00-03:00",
+      "fecha_raw": "2026-12-05T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
+      ],
+      "resumen": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
+      "descripcion": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
+      "enlace": "https://www.apfdigital.com.ar/noticias/2018/08/13/329736-el-municipio-de-parana-adjudico-dos-importantes-obras-de-agua-y-cloaca-por-14-millones-de-pesos",
+      "lat": -31.7769427,
+      "lon": -60.5200978,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2027-04-04T03:00:00.000Z",
+        "tipo": "explicita",
+        "detalle": "120 días desde el 05/12 03:00"
+      },
+      "vigente_hasta": "2027-04-04T03:00:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.7769427,
+              -60.5200978
+            ],
+            [
+              -31.7770183,
+              -60.5195376
+            ]
+          ],
+          "calle": "Crisólogo Larralde",
+          "desde": "Avenida de las Américas",
+          "hasta": "División de los Andes",
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Crisólogo Larralde, entre Avenida de las Américas y División de los Andes; y Vecinal Parque Mayor, más precisamente en calles Estación Sosa, Las Garzas, La Picada, Aldea Santa María, Juan Garrigó, Aldea María Luisa y Villa Tabossi.",
+          "entre": "Avenida de las Américas y División de los Andes",
+          "texto": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
+        }
+      ],
+      "puntos": [
+        [
+          -31.7769427,
+          -60.5200978
+        ],
+        [
+          -31.7770183,
+          -60.5195376
+        ]
+      ]
+    },
+    {
       "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-04T00:00:00-03:00",
-      "fecha_raw": "2026-12-04T00:00:00-03:00",
+      "fecha": "2026-12-05T00:00:00-03:00",
+      "fecha_raw": "2026-12-05T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -238,11 +227,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-03T03:00:00.000Z",
+        "hasta": "2027-01-04T03:00:00.000Z",
         "tipo": "estimada",
         "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-03T03:00:00.000Z",
+      "vigente_hasta": "2027-01-04T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -257,7 +246,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "viernes 4 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "sábado 5 de diciembre de 2026 18.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -273,7 +262,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "viernes 4 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "sábado 5 de diciembre de 2026 18.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -286,12 +275,68 @@
       ]
     },
     {
+      "id": "bing-apf-obras:Paraná: Corte de tránsito por reparación de cloaca…",
+      "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
+      "categoria": "obras",
+      "tipo": "obra",
+      "fecha": "2026-12-05T00:00:00-03:00",
+      "fecha_raw": "2026-12-05T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Mantenimiento de red cloacal",
+      "franja": "",
+      "calles": [
+        "25 de Mayo"
+      ],
+      "resumen": "25 de Mayo",
+      "descripcion": "25 de Mayo",
+      "enlace": "https://www.apfdigital.com.ar/noticias/2015/08/06/276350-parana-corte-de-transito-por-reparacion-de-cloacas",
+      "lat": -31.737032534185293,
+      "lon": -60.520768253695216,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2027-01-04T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
+      },
+      "vigente_hasta": "2027-01-04T03:00:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.737032534185293,
+              -60.520768253695216
+            ]
+          ],
+          "calle": "25 de Mayo",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Mantenimiento de red cloacal",
+          "franja": "",
+          "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
+          "entre": "",
+          "texto": "25 de Mayo"
+        }
+      ],
+      "puntos": [
+        [
+          -31.737032534185293,
+          -60.520768253695216
+        ]
+      ]
+    },
+    {
       "id": "bing-apf-obras:El Municipio de Paraná realiza trabajos de manteni…",
       "titulo": "El Municipio de Paraná realiza trabajos de mantenimiento y reparación en las redes de agua y cloaca",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-04T00:00:00-03:00",
-      "fecha_raw": "2026-12-04T00:00:00-03:00",
+      "fecha": "2026-12-05T00:00:00-03:00",
+      "fecha_raw": "2026-12-05T00:00:00-03:00",
       "horario": null,
       "motivo": "Mantenimiento de red de agua",
       "franja": "",
@@ -311,11 +356,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-03T03:00:00.000Z",
+        "hasta": "2027-01-04T03:00:00.000Z",
         "tipo": "estimada",
         "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-03T03:00:00.000Z",
+      "vigente_hasta": "2027-01-04T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -375,8 +420,8 @@
       "titulo": "Paraná: Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-04T00:00:00-03:00",
-      "fecha_raw": "2026-12-04T00:00:00-03:00",
+      "fecha": "2026-12-05T00:00:00-03:00",
+      "fecha_raw": "2026-12-05T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -395,11 +440,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-03T03:00:00.000Z",
+        "hasta": "2027-01-04T03:00:00.000Z",
         "tipo": "estimada",
         "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-03T03:00:00.000Z",
+      "vigente_hasta": "2027-01-04T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -423,143 +468,6 @@
         [
           -31.729742474037238,
           -60.524545354427055
-        ]
-      ]
-    },
-    {
-      "id": "bing-apf-cortes:Con nuevos frentes continúa la obra de reconfigura…",
-      "titulo": "Con nuevos frentes continúa la obra de reconfiguración de calle 25 de Mayo de Paraná",
-      "categoria": "cortes",
-      "tipo": "corte_total",
-      "fecha": "2026-12-02T00:00:00-03:00",
-      "fecha_raw": "2026-12-02T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "",
-      "calles": [
-        "25 de Mayo",
-        "Belgrano"
-      ],
-      "resumen": "25 de Mayo · Belgrano",
-      "descripcion": "25 de Mayo · Belgrano",
-      "enlace": "https://www.apfdigital.com.ar/noticias/2026/11/18/479613-con-nuevos-frentes-continua-la-obra-de-reconfiguracion-de-calle-25-de-mayo-de-parana",
-      "lat": -31.737032534185293,
-      "lon": -60.520768253695216,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "Calle a",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-05T02:59:00.000Z",
-        "tipo": "explicita",
-        "detalle": "hasta el 05/12 02:59"
-      },
-      "vigente_hasta": "2026-12-05T02:59:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.737032534185293,
-              -60.520768253695216
-            ]
-          ],
-          "calle": "25 de Mayo",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "miércoles 2 de diciembre de 2026 21.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Con nuevos frentes continúa la obra de reconfiguración de calle 25 de Mayo de Paraná Avanza la intervención sobre esta arteria del área central.",
-          "entre": "",
-          "texto": "25 de Mayo"
-        },
-        {
-          "puntos": [
-            [
-              -31.740078448059144,
-              -60.52966505058802
-            ]
-          ],
-          "calle": "Belgrano",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Los trabajos que comenzarán este martes en el tramo comprendido entre las calles Belgrano e Illia, en sentido este-oeste, implicarán una interrupción del tránsito en esa cuadra. miércoles 18 de noviembre de 2026 | 8:44hs.",
-          "entre": "",
-          "texto": "Belgrano"
-        }
-      ],
-      "puntos": [
-        [
-          -31.737032534185293,
-          -60.520768253695216
-        ]
-      ]
-    },
-    {
-      "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
-      "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
-      "categoria": "obras",
-      "tipo": "obra",
-      "fecha": "2026-11-27T00:00:00-03:00",
-      "fecha_raw": "2026-11-27T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "",
-      "calles": [
-        "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
-      ],
-      "resumen": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
-      "descripcion": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
-      "enlace": "https://www.apfdigital.com.ar/noticias/2018/08/13/329736-el-municipio-de-parana-adjudico-dos-importantes-obras-de-agua-y-cloaca-por-14-millones-de-pesos",
-      "lat": -31.7769427,
-      "lon": -60.5200978,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2027-03-27T03:00:00.000Z",
-        "tipo": "explicita",
-        "detalle": "120 días desde el 27/11 03:00"
-      },
-      "vigente_hasta": "2027-03-27T03:00:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.7769427,
-              -60.5200978
-            ],
-            [
-              -31.7770183,
-              -60.5195376
-            ]
-          ],
-          "calle": "Crisólogo Larralde",
-          "desde": "Avenida de las Américas",
-          "hasta": "División de los Andes",
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Crisólogo Larralde, entre Avenida de las Américas y División de los Andes; y Vecinal Parque Mayor, más precisamente en calles Estación Sosa, Las Garzas, La Picada, Aldea Santa María, Juan Garrigó, Aldea María Luisa y Villa Tabossi.",
-          "entre": "Avenida de las Américas y División de los Andes",
-          "texto": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
-        }
-      ],
-      "puntos": [
-        [
-          -31.7769427,
-          -60.5200978
-        ],
-        [
-          -31.7770183,
-          -60.5195376
         ]
       ]
     },
