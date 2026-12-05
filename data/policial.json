@@ -1,41 +1,74 @@
 {
-  "last_updated": "2026-12-05T04:17:01.978Z",
-  "timestamp_epoch": 1796444221,
+  "last_updated": "2026-12-05T14:16:12.681Z",
+  "timestamp_epoch": 1796480172,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 7
+      "total": 10
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 9
+      "total": 7
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 6
+      "total": 8
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 11
+      "total": 10
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 27
+      "total": 25
     }
   ],
   "noticias": [
     {
-      "titulo": "Identificaron el cuerpo calcinado de la mujer de 69 años desaparecida en San José",
+      "titulo": "Sigue sin cumplirse el fallo para recomponer el daño ambiental de Amarras en Gualeguaychú",
+      "descripcion": "El STJ de Entre Ríos ordenó en 2019 recomponer el daño ambiental causado por el emprendimiento Amarras sobre el río Gualeguaychú. Pero, 7 años después la restauración sigue sin concretarse. Entre recursos judiciales, planes cuestionados y nuevos informes técnicos, el caso expone…",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/05/debilidad-o-hipocresia-del-estado-en-el-caso-amarras-una-sentencia-que-lleva-7-anos-esperando-su-cumplimiento",
+      "fecha": "2026-12-05T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Gualeguaychú",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Una mujer quedó herida tras un vuelco en la madrugada en San Salvador",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/fuerte-vuelco-en-san-salvador-un-automovil-termino-con-las-ruedas-hacia-arriba-y-una-mujer-herida.htm",
+      "fecha": "2026-12-05T14:15:23.491Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Una mujer fue hospitalizada tras volcar con su camioneta en Basavilbaso",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/una-camioneta-volco-en-el-acceso-a-basavilbaso-y-una-mujer-debio-ser-hospitalizada.htm",
+      "fecha": "2026-12-05T14:15:23.491Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Confirman que el cuerpo calcinado en San José era de la mujer buscada",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/confirmaron-que-el-cuerpo-hallado-calcinado-en-san-jose-era-de-la-mujer-de-69-anos-desaparecida.htm",
-      "fecha": "2026-12-05T04:16:10.625Z",
+      "fecha": "2026-12-05T14:15:23.491Z",
       "fuente": "Elonce",
       "lugar": "San José",
       "categorias": [
@@ -46,7 +79,7 @@
       "titulo": "Dos jóvenes heridas en un choque en Urdinarrain y un conductor dio positivo de alcohol",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-jovenes-resultaron-heridas-tras-un-choque-en-urdinarrain-uno-de-los-conductores-dio-positivo-de-alcoholemia.htm",
-      "fecha": "2026-12-05T04:16:10.625Z",
+      "fecha": "2026-12-05T14:15:23.491Z",
       "fuente": "Elonce",
       "lugar": "Urdinarrain",
       "categorias": [
@@ -57,7 +90,7 @@
       "titulo": "Denuncian dos abusos sexuales en los festejos de fin de clases en Diamante",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/denuncian-abuso-y-agresiones-contra-una-joven-durante-los-festejos-de-fin-de-clases-en-diamante.htm",
-      "fecha": "2026-12-05T04:16:10.625Z",
+      "fecha": "2026-12-05T14:15:23.491Z",
       "fuente": "Elonce",
       "lugar": "Diamante",
       "categorias": [
@@ -65,10 +98,21 @@
       ]
     },
     {
-      "titulo": "Un camión con ajo volcó en la autovía Artigas",
+      "titulo": "Detienen a un joven por intentar apuñalar a un hombre cerca del hospital San Martín",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detenido-por-intentar-apunalar-a-un-hombre-mientras-dormia.htm",
+      "fecha": "2026-12-05T14:15:23.491Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Un camión cargado con ajo volcó sobre la autovía Artigas",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/volco-un-camion-que-transportaba-ajo-en-la-autovia-artigas.htm",
-      "fecha": "2026-12-05T04:16:10.625Z",
+      "fecha": "2026-12-05T14:15:23.491Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,10 +120,10 @@
       ]
     },
     {
-      "titulo": "Buscan a un hombre que robó un auto, chocó y secuestró a una mujer para escapar",
+      "titulo": "Buscan a un hombre que robó un auto, chocó y obligó a una mujer a llevarlo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/hurto-un-auto-choco-y-escapo-intenso-operativo-de-busqueda.htm",
-      "fecha": "2026-12-05T04:16:10.625Z",
+      "fecha": "2026-12-05T14:15:23.491Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -87,10 +131,10 @@
       ]
     },
     {
-      "titulo": "Un acusado de crimen pidió el traslado porque denunció que pagarían tres millones para matarlo",
+      "titulo": "Un acusado de homicidio pidió el traslado por amenazas contra su vida",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/acusado-de-un-crimen-pidio-cambiar-de-carcel-porque-teme-por-su-vida.htm",
-      "fecha": "2026-12-05T04:16:10.625Z",
+      "fecha": "2026-12-05T14:15:23.491Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,10 +142,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un escribano de Paraná por truchar papeles para transferir una camioneta",
+      "titulo": "Detuvieron a un escribano en Paraná por truchar papeles de una camioneta",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-escribano-por-presunta-falsificacion-de-documentos.htm",
-      "fecha": "2026-12-05T04:16:10.625Z",
+      "fecha": "2026-12-05T14:15:23.491Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -109,10 +153,10 @@
       ]
     },
     {
-      "titulo": "Se incendió una casa en Paraná y los vecinos dicen que fue intencional",
+      "titulo": "Se prendió fuego una casa en Paraná y los vecinos dicen que fue adrede",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/incendio-de-una-vivienda-precaria-sospechan-que-fue-intencional.htm",
-      "fecha": "2026-12-05T04:16:10.625Z",
+      "fecha": "2026-12-05T14:15:23.491Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -120,10 +164,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron a dos personas en Paraná y recuperaron cosas robadas",
+      "titulo": "Atraparon a dos ladrones en Paraná y recuperaron bronce y una rueda",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-detenidos-por-robos-durante-la-madrugada-en-parana.htm",
-      "fecha": "2026-12-05T04:16:10.625Z",
+      "fecha": "2026-12-05T14:15:23.491Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -131,10 +175,10 @@
       ]
     },
     {
-      "titulo": "Trasladaron a Néstor Pavón a la cárcel de Gualeguaychú",
+      "titulo": "Trasladaron a Néstor Pavón a la cárcel de Gualeguaychú por el caso Micaela",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/femicidio-de-micaela-garcia-trasladaron-a-pavon-a-la-carcel.htm",
-      "fecha": "2026-12-05T04:16:10.625Z",
+      "fecha": "2026-12-05T14:15:23.491Z",
       "fuente": "Elonce",
       "lugar": "Gualeguaychú",
       "categorias": [
@@ -150,6 +194,17 @@
       "lugar": "",
       "categorias": [
         "hechos"
+      ]
+    },
+    {
+      "titulo": "Imputaron a Barrelier por amenazar a la mamá de Agostina Vega",
+      "descripcion": "El implicado fue acusado por el delito de coacciones contra Melisa Heredia, progenitora de la adolescente asesinada. Se trata del video que filmó el 15 de octubre desde el penal de Cruz del Eje.",
+      "url": "https://www.ellitoral.com/sucesos/claudiogabrielbarrelier-agostinavega-femicidio-cruzdeleje-carlosnayi-melisaheredia-coacciones-barrelier_0_ZqQQSdfe9q.html",
+      "fecha": "2026-12-05T00:53:09.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
       ]
     },
     {
@@ -180,7 +235,7 @@
       "url": "https://www.ellitoral.com/sucesos/jefe-fiscales-santafe-jorge-nessier-respaldo-ferraro-explico-funcionaba-homicidios-2014-tof-juicio-oldani_0_EaTAmbwJdB.html",
       "fecha": "2026-12-04T17:11:11.000Z",
       "fuente": "El Litoral",
-      "lugar": "Santa Fe",
+      "lugar": "",
       "categorias": [
         "causas"
       ]
@@ -197,7 +252,7 @@
       ]
     },
     {
-      "titulo": "Identificaron a la mujer hallada muerta en San José",
+      "titulo": "Identificaron a la mujer hallada calcinada en San José y confirman que fue suicidio",
       "descripcion": "La Justicia de Colón informó que ya se practicó la autopsia del cuerpo de una mujer calcinada hallada el jueves en San José. Mediante el cotejo de piezas dentarias, se constató que la persona fallecida era Laura Noemí Pereyra, de 69 años de edad.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/identifican-la-mujer-calcinada-en-san-jose-y-la-fiscalia-ratifica-la-hipotesis-de-la-autodeterminacion",
       "fecha": "2026-12-04T15:00:00.000Z",
@@ -208,7 +263,18 @@
       ]
     },
     {
-      "titulo": "Un motociclista grave tras un choque entre dos motos en Paraná",
+      "titulo": "Cuatro mujeres heridas tras el vuelco de un auto en la ruta 12 en Gualeguay",
+      "descripcion": "Un auto volcó en la ruta 12, a la altura del kilómetro 247. Cuatro personas que viajaban desde Gualeguay hacia Estación Lazo fueron trasladadas al hospital de Gualeguay para su evaluación. Dos de ellas sufrieron fracturas en el brazo derecho, según el parte policial.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/volco-un-auto-en-la-ruta-12-las-cuatro-ocupantes-fueron-trasladadas-al-hospital",
+      "fecha": "2026-12-04T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Gualeguay",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Un joven en terapia intensiva tras chocar en moto con otro rodado en Paraná",
       "descripcion": "El acompañante de una Honda Tornado sufrió un traumatismo de cráneo y permanece sedado en el Hospital San Martín. Los dos conductores recibieron el alta médica.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/un-joven-esta-en-terapia-tras-fuerte-choque-entre-dos-motos-en-parana",
       "fecha": "2026-12-04T15:00:00.000Z",
@@ -219,7 +285,7 @@
       ]
     },
     {
-      "titulo": "Piden perpetua por un crimen en Cerrito",
+      "titulo": "Elevan a juicio una causa por un crimen en Cerrito con pedido de perpetua",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/04/dato-elevamos-la-causa-con-pedido-de-prision-perpetua-por-la-violencia-inusitada-del-crimen-en-cerrito",
       "fecha": "2026-12-04T15:00:00.000Z",
@@ -230,7 +296,7 @@
       ]
     },
     {
-      "titulo": "José Candioti dijo que al crimen organizado hay que golpearlo en su núcleo económico",
+      "titulo": "Candioti aseguró que al crimen organizado hay que golpearlo en su núcleo económico",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/04/jose-candioti-al-crimen-organizado-se-lo-combate-golpeando-su-nucleo-economico-y-actuando-en-equipo",
       "fecha": "2026-12-04T15:00:00.000Z",
@@ -247,6 +313,17 @@
       "fecha": "2026-12-04T15:00:00.000Z",
       "fuente": "APF Digital",
       "lugar": "Gualeguay",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Un motociclista grave tras un choque entre dos motos en Paraná",
+      "descripcion": "El acompañante de una Honda Tornado sufrió un traumatismo de cráneo y permanece sedado en el Hospital San Martín. Los dos conductores recibieron el alta médica.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/un-joven-esta-en-terapia-tras-fuerte-choque-entre-dos-motos-en-parana",
+      "fecha": "2026-12-04T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Paraná",
       "categorias": [
         "accidentes"
       ]
@@ -314,7 +391,7 @@
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "hechos"
+        "causas"
       ]
     },
     {
@@ -337,17 +414,6 @@
       "lugar": "Ramírez",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Prorrogan la preventiva por el crimen de Luciano Emerí y la causa va a juicio",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/crimen-de-luciano-emeri-prorrogaron-la-prision-preventiva-de-los-acusados-y-la-causa-se-encamina-a-juicio.htm",
-      "fecha": "2026-12-04T05:55:27.770Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "causas"
       ]
     },
     {
@@ -384,18 +450,7 @@
       ]
     },
     {
-      "titulo": "Buscan esclarecer la muerte de una mujer hallada calcinada en San José",
-      "descripcion": "Un hombre de 68 años se presentó en la Jefatura Departamental de Colón para denunciar la desaparición de su pareja de 69 años, quien habría dejado una nota de despedida. La Justicia dispuso pericias inmediatas en el domicilio para determinar si existe vinculación con el cadáver …",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/03/mujer-calcinada-en-san-jose-investigan-la-version-de-un-hombre-que-denuncio-la-ausencia-de-su-pareja",
-      "fecha": "2026-12-03T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "San José",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Una mujer herida en un conflicto vecinal y ataque a la policía en Victoria",
+      "titulo": "Una mujer herida en un conflicto vecinal y ataques a la Policía en Victoria",
       "descripcion": "El episodio ocurrió este miércoles por la tarde en el barrio Cuarto Cuartel de Victoria. La disputa se originó tras una denuncia por robo radicada hace dos meses.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/03/victoria-una-mujer-resulto-herida-en-medio-de-un-conflicto-vecinal-y-ataques-la-policia",
       "fecha": "2026-12-03T15:00:00.000Z",
@@ -406,7 +461,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un hombre por amenazar a sus hijos con un cuchillo en Urdinarrain",
+      "titulo": "Detuvieron a un hombre en Urdinarrain por amenazar a sus hijos con un cuchillo",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/03/481682-un-hombre-fue-detenido-en-urdinarrain-por-amenazar-con-un-cuchillo-a-sus-hijos-de-12-y-16-anos",
       "fecha": "2026-12-03T15:00:00.000Z",
@@ -549,7 +604,7 @@
       ]
     },
     {
-      "titulo": "Condenaron a 18 años de cárcel al joven que mató a tiros al novio de su ex",
+      "titulo": "Aceptó una condena de 18 años de cárcel por matar a la pareja de su ex",
       "descripcion": "Patricio Benítez, de 28 años, reconoció haber asesinado a tiros a Leandro Mauricio Barrios, de 24, y aceptó cumplir una pena de 18 años de prisión. El crimen fue perpetrado el 5 de diciembre de 2024 en un camino rural de tierra que une Puerto Algarrobo y El Solar con la zona de …",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/02/un-joven-que-mato-la-pareja-de-su-ex-acepto-ser-condenado-18-anos-de-carcel",
       "fecha": "2026-12-02T15:00:00.000Z",
@@ -560,18 +615,7 @@
       ]
     },
     {
-      "titulo": "Internaron a una joven que denunció un abuso en Paraná y allanaron una casa",
-      "descripcion": "El hecho ocurrió en la Villa 351 de Paraná. En la vivienda levantaron rastros genéticos para ser analizados.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/02/una-joven-denuncio-haber-sido-abusada-sexualmente-en-una-fiesta-fue-hospitalizada-y-allanaron-una-vivienda",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Paraná",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Denunciaron un abuso sexual grupal contra una joven durante una fiesta",
+      "titulo": "Un joven denunció un abuso sexual grupal tras una fiesta",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/02/481510-joven-denuncio-haber-sido-victima-de-un-abuso-sexual-grupal-en-una-fiesta",
       "fecha": "2026-12-02T15:00:00.000Z",
@@ -645,50 +689,6 @@
       "lugar": "Seguí",
       "categorias": [
         "detenciones"
-      ]
-    },
-    {
-      "titulo": "Detuvieron al hermano del acusado y secuestraron armas por el doble crimen en La Paz",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-dos-armas-y-detuvieron-al-hermano-del-acusado-por-el-doble-crimen-en-la-paz.htm",
-      "fecha": "2026-12-02T04:22:47.684Z",
-      "fuente": "Elonce",
-      "lugar": "La Paz",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Robaron un auto con caja automática, no sabían manejar y obligaron a la víctima a ayudarlos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/video-robaron-un-auto-no-sabian-manejar-con-caja-automatica-y-obligaron-a-la-victima-a-ayudarlos.htm",
-      "fecha": "2026-12-02T04:22:47.684Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Investigan una deuda familiar millonaria en el caso del padre que le disparó a su hijo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/la-trama-del-padre-que-le-disparo-a-su-hijo-en-el-pecho-una-deuda-familiar-de-casi-10-000-millones.htm",
-      "fecha": "2026-12-02T04:22:47.684Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Atropellaron a un hombre en Nogoyá y lo llevaron a Paraná",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-hombre-de-71-anos-fue-atropellado-por-un-camion-en-nogoya-y-trasladado-a-parana.htm",
-      "fecha": "2026-12-02T04:22:47.684Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "accidentes"
       ]
     }
   ]

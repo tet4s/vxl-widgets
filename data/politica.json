@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-05T04:16:10.060Z",
-  "timestamp_epoch": 1796444170,
-  "total_noticias": 114,
+  "last_updated": "2026-12-05T14:15:22.930Z",
+  "timestamp_epoch": 1796480122,
+  "total_noticias": 116,
   "window_days": 7,
   "categorias": [
     {
@@ -12,34 +12,34 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 24
+      "total": 22
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 42
+      "total": 44
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 25
+      "total": 26
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 38
+      "total": 37
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 12
+      "total": 13
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 50
+      "total": 52
     },
     {
       "id": "corrientes",
@@ -63,6 +63,71 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Nuevo estudio: hicieron un simulacro de interna en el Peronismo con 26.010 votos y un candidato arrasó con el 48,9%",
+      "resumen": "",
+      "titulo_info": "Un simulacro de interna del peronismo con 26.010 votos arrojó que un candidato se impuso con el 48,9%",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-05T14:13:15.058Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Capacitaron sobre la Boleta Única de Papel a referentes de áreas de discapacidad de toda la provincia",
+      "resumen": "",
+      "titulo_info": "Realizaron una capacitación sobre el uso de la Boleta Única de Papel destinada a referentes de áreas de discapacidad provinciales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-05T14:13:14.047Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/05/482021-capacitaron-sobre-la-boleta-unica-de-papel-a-referentes-de-areas-de-discapacidad-de-toda-la-provincia",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Paritaria docente: La segunda audiencia conciliatoria se programó paraá el próximo miércoles",
+      "resumen": "",
+      "titulo_info": "La segunda audiencia conciliación en el marco de la paritaria docente fue programada oficialmente para el próximo miércoles",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-05T14:13:14.047Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/04/482012-paritaria-docente-la-segunda-audiencia-conciliatoria-se-programo-paraa-el-proximo-miercoles",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "En el Seminario Nacional de Presupuesto Público, el gobernador destacó el equilibrio fiscal de Entre Ríos",
+      "resumen": "",
+      "titulo_info": "El gobernador remarcó el orden fiscal de Entre Ríos en el marco del Seminario Nacional de Presupuesto Público",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-05T14:13:13.730Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/provinciales/2026/12/05/en-el-seminario-nacional-de-presupuesto-publico-el-gobernador-destaco-el-equilibrio-fiscal-de-entre-rios",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Diputados abrirá el miércoles las Extraordinarias de la Legislatura de Santa Fe",
+      "resumen": "La Cámara Baja tratará el Presupuesto y la Ley Tributaria pero además elegirá autoridades para el resto del mandato. El Senado fue convocado para el jueves. Los nueve temas en agenda.",
+      "titulo_info": "La Cámara de Diputados dará inicio este miércoles al período de sesiones extraordinarias en la Legislatura de Santa Fe con el tratamiento del Presupuesto y la Ley Tributaria",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-05T10:08:07.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/camaradediputados-extraordinarias-presupuesto-santafe-maximilianopullaro-leytributaria-asamblealegislativa-senado-pabloolivares_0_x998M927iv.html",
+      "fuente": "El Litoral Política"
+    },
     {
       "titulo": "EL GOBIERNO DE MISIONES AVANZA CON OBRAS VIALES EN SAN IGNACIO CON FONDOS PROVINCIALES",
       "resumen": "La intervención en San Ignacio inició en la calle Paraguay con la colocación de una nueva carpeta asfáltica sobre la calzada empedrada existente. El Gobierno provincial, mediante la Dirección Provincial...",
@@ -182,6 +247,19 @@
       "fuente": "APF Digital"
     },
     {
+      "titulo": "Senado: el oficialismo obtuvo dictamen de mayoría para la suspensión de las PASO",
+      "resumen": "",
+      "titulo_info": "El oficialismo en el Senado obtuvo dictamen de mayoría para el proyecto de ley de suspensión de las PASO",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T22:26:47.063Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/04/senado-el-oficialismo-obtuvo-dictamen-de-mayoria-para-la-suspension-de-las-paso",
+      "fuente": "Análisis Digital"
+    },
+    {
       "titulo": "Paritaria docente: la Justicia del Trabajo convocó a una segunda audiencia de conciliación obligatoria",
       "resumen": "",
       "titulo_info": "La Justicia del Trabajo convocó a una segunda audiencia de conciliación obligatoria en el marco de la paritaria docente",
@@ -195,17 +273,17 @@
       "fuente": "Análisis Digital"
     },
     {
-      "titulo": "Senado: el oficialismo obtuvo dictamen de mayoría para la suspensión de las PASO",
-      "resumen": "",
-      "titulo_info": "El oficialismo en el Senado obtuvo dictamen de mayoría para el proyecto de ley de suspensión de las PASO",
+      "titulo": "Mercosur: Milei asumió la presidencia y planteó la necesidad de modificar las reglas del organismo",
+      "resumen": "El mandatario recibió de Uruguay la conducción temporal del organismo y cuestionó las restricciones comerciales entre los países miembros",
+      "titulo_info": "Javier Milei asumió la presidencia pro tempore del Mercosur por parte de Uruguay y planteó la necesidad de modificar las reglas del organismo regional",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-04T22:26:47.063Z",
-      "jurisdiccion": "entre_rios",
+      "fecha": "2026-12-04T16:45:27.000Z",
+      "jurisdiccion": "nacional",
       "categorias": [
-        "leyes"
+        "gobierno"
       ],
-      "url": "/provinciales/2026/12/04/senado-el-oficialismo-obtuvo-dictamen-de-mayoria-para-la-suspension-de-las-paso",
-      "fuente": "Análisis Digital"
+      "url": "https://www.ellitoral.com/politica/argentina-islasmalvinas_0_7bXbqLSvNX.html",
+      "fuente": "El Litoral Política"
     },
     {
       "titulo": "Presupuesto. Los aliados exigieron a Bullrich y Santilli el aval de los rectores para revisar los fondos universitarios",
@@ -917,19 +995,6 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "resumen": "",
-      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
-      "fuente": "Análisis Digital"
-    },
-    {
       "titulo": "Lena en el debate por Ficha Limpia: “Saldamos una deuda histórica pendiente desde la Reforma Constitucional de 2008”",
       "resumen": "",
       "titulo_info": "La diputada Lena respaldó el proyecto de Ficha Limpia en el debate parlamentario",
@@ -955,6 +1020,19 @@
       ],
       "url": "/noticias/2026/12/02/481625-el-justicialismo-se-opuso-a-los-cambios-de-la-ley-de-obras-publicas-que-impulsa-frigerio-porque-convierten-la-excepcion-en-regla",
       "fuente": "APF Digital"
+    },
+    {
+      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "resumen": "",
+      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
+      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia: el voto fue unánime",
@@ -1508,59 +1586,6 @@
       ],
       "url": "/provinciales/2026/12/01/etica-publica-y-ficha-limpia-si-hay-dictamen-este-miercoles-ingresaria-en-la-sesion-adelanto-lena",
       "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Bajo un clima de reclamos, asumieron nuevas autoridades en el Hospital Escuela de Salud Mental de Paraná",
-      "resumen": "",
-      "titulo_info": "Asumieron nuevas autoridades en el Hospital Escuela de Salud Mental de Paraná en medio de un clima de reclamos gremiales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:44.345Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/provinciales/2026/12/01/bajo-un-clima-de-reclamos-asumieron-nuevas-autoridades-en-el-hospital-escuela-de-salud-mental-de-parana",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "La Provincia gestiona un financiamiento del BID para ser destinado a obras de agua potable y saneamiento",
-      "resumen": "",
-      "titulo_info": "El gobierno provincial gestiona un financiamiento ante el BID destinado a la ejecución de obras de agua potable y saneamiento",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:44.345Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/provinciales/2026/12/01/la-provincia-gestiona-un-financiamiento-del-bid-para-ser-destinado-obras-de-agua-potable-y-saneamiento",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Misión cumplida\". Diego Kravetz renunció a la SIDE y anunció que quiere ser candidato en Lanús",
-      "resumen": "El ahora ex “Señor 8″ había dejado el Ministerio de Seguridad porteño para desembarcar en el organismo de inteligencia; también había sido funcionario en el municipio del conurbano entre 2015 y 2023",
-      "titulo_info": "Diego Kravetz renunció a su cargo en la SIDE y anunció que quiere ser candidato a intendente en el municipio bonaerense de Lanús",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-01T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/diego-kravetz-renuncio-a-la-side-para-irse-al-municipio-de-lanus-nid01122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "La respuesta de la Cancillería. El ministro de Defensa de Chile aseguró que el vuelo a Malvinas no pasó por aguas argentinas",
-      "resumen": "Fernando Barros señaló que el único viaje registrado hacia el archipiélago se hizo el 9 de noviembre y que la aeronave tomó una ruta alternativa por el Cabo de Hornos; la aclaración de la Cancillería",
-      "titulo_info": "El ministro de Defensa de Chile Fernando Barros aseguró que un vuelo militar hacia Malvinas no atravesó espacio aéreo ni aguas argentinas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-01T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-ministro-de-defensa-de-chile-aseguro-que-el-vuelo-a-malvinas-no-paso-por-aguas-argentinas-nid01122026/",
-      "fuente": "La Nación Política"
     }
   ]
 }
