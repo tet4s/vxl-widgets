@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T14:16:12.681Z",
-  "timestamp_epoch": 1796480172,
+  "last_updated": "2026-12-05T22:18:24.642Z",
+  "timestamp_epoch": 1796509104,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
@@ -12,41 +12,63 @@
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 7
+      "total": 10
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 8
+      "total": 9
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 10
+      "total": 7
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 25
+      "total": 24
     }
   ],
   "noticias": [
     {
-      "titulo": "Sigue sin cumplirse el fallo para recomponer el daño ambiental de Amarras en Gualeguaychú",
-      "descripcion": "El STJ de Entre Ríos ordenó en 2019 recomponer el daño ambiental causado por el emprendimiento Amarras sobre el río Gualeguaychú. Pero, 7 años después la restauración sigue sin concretarse. Entre recursos judiciales, planes cuestionados y nuevos informes técnicos, el caso expone…",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/05/debilidad-o-hipocresia-del-estado-en-el-caso-amarras-una-sentencia-que-lleva-7-anos-esperando-su-cumplimiento",
-      "fecha": "2026-12-05T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Gualeguaychú",
+      "titulo": "Lo estafaron con seiscientos mil pesos por entradas para un partido",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/presunta-estafa-con-entradas-para-la-despedida-de-messi-una-mujer-denuncio-que-perdio-600-000.htm",
+      "fecha": "2026-12-05T22:17:35.934Z",
+      "fuente": "Elonce",
+      "lugar": "",
       "categorias": [
-        "causas"
+        "hechos"
       ]
     },
     {
-      "titulo": "Una mujer quedó herida tras un vuelco en la madrugada en San Salvador",
+      "titulo": "Secuestraron ciento cinco kilos de cocaína en operativos en Entre Ríos",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/fuerte-vuelco-en-san-salvador-un-automovil-termino-con-las-ruedas-hacia-arriba-y-una-mujer-herida.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
+      "url": "https://www.elonce.com/policiales/allanaron-en-entre-rios-por-una-red-narco-internacional-y-secuestraron-105-kilos-de-cocaina.htm",
+      "fecha": "2026-12-05T22:17:35.934Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron al organizador de un viaje a ver a Messi por una estafa",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-al-organizador-del-viaje-a-la-despedida-de-messi-por-la-venta-de-entradas-falsas.htm",
+      "fecha": "2026-12-05T22:17:35.934Z",
+      "fuente": "Elonce",
+      "lugar": "Cerrito",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Un hombre y su hija murieron en un choque frontal rumbo a visitar familiares",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/un-hombre-y-su-hija-de-14-anos-murieron-en-un-choque-frontal-cuando-viajaban-a-visitar-a-su-familia.htm",
+      "fecha": "2026-12-05T22:17:35.934Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,10 +76,32 @@
       ]
     },
     {
-      "titulo": "Una mujer fue hospitalizada tras volcar con su camioneta en Basavilbaso",
+      "titulo": "Disparos y una moto incendiada en la despedida a un joven fallecido",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/tiros-al-aire-y-una-moto-incendiada-en-la-despedida-a-un-joven-muerto-tras-un-intento-de-robo-video.htm",
+      "fecha": "2026-12-05T22:17:35.934Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Una mujer herida en un vuelco durante la madrugada en San Salvador",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/fuerte-vuelco-en-san-salvador-un-automovil-termino-con-las-ruedas-hacia-arriba-y-una-mujer-herida.htm",
+      "fecha": "2026-12-05T22:17:35.934Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Una mujer hospitalizada tras el vuelco de una camioneta en Basavilbaso",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/una-camioneta-volco-en-el-acceso-a-basavilbaso-y-una-mujer-debio-ser-hospitalizada.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
+      "fecha": "2026-12-05T22:17:35.934Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -68,7 +112,7 @@
       "titulo": "Confirman que el cuerpo calcinado en San José era de la mujer buscada",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/confirmaron-que-el-cuerpo-hallado-calcinado-en-san-jose-era-de-la-mujer-de-69-anos-desaparecida.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
+      "fecha": "2026-12-05T22:17:35.934Z",
       "fuente": "Elonce",
       "lugar": "San José",
       "categorias": [
@@ -76,10 +120,10 @@
       ]
     },
     {
-      "titulo": "Dos jóvenes heridas en un choque en Urdinarrain y un conductor dio positivo de alcohol",
+      "titulo": "Dos jóvenes heridas en un choque y un conductor con alcoholemia positiva",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-jovenes-resultaron-heridas-tras-un-choque-en-urdinarrain-uno-de-los-conductores-dio-positivo-de-alcoholemia.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
+      "fecha": "2026-12-05T22:17:35.934Z",
       "fuente": "Elonce",
       "lugar": "Urdinarrain",
       "categorias": [
@@ -87,10 +131,10 @@
       ]
     },
     {
-      "titulo": "Denuncian dos abusos sexuales en los festejos de fin de clases en Diamante",
+      "titulo": "Denuncian dos casos de abuso sexual en festejos estudiantiles en Diamante",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/denuncian-abuso-y-agresiones-contra-una-joven-durante-los-festejos-de-fin-de-clases-en-diamante.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
+      "fecha": "2026-12-05T22:17:35.934Z",
       "fuente": "Elonce",
       "lugar": "Diamante",
       "categorias": [
@@ -98,10 +142,10 @@
       ]
     },
     {
-      "titulo": "Detienen a un joven por intentar apuñalar a un hombre cerca del hospital San Martín",
+      "titulo": "Detuvieron a un joven por intentar apuñalar a un hombre cerca del hospital San Martín",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detenido-por-intentar-apunalar-a-un-hombre-mientras-dormia.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
+      "fecha": "2026-12-05T22:17:35.934Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -109,10 +153,10 @@
       ]
     },
     {
-      "titulo": "Un camión cargado con ajo volcó sobre la autovía Artigas",
+      "titulo": "Volcó un camión que llevaba ajo en la autovía Artigas",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/volco-un-camion-que-transportaba-ajo-en-la-autovia-artigas.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
+      "fecha": "2026-12-05T22:17:35.934Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -120,10 +164,10 @@
       ]
     },
     {
-      "titulo": "Buscan a un hombre que robó un auto, chocó y obligó a una mujer a llevarlo",
+      "titulo": "Buscan a un ladrón que robó un auto, chocó y obligó a una mujer a llevarlo en otro",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/hurto-un-auto-choco-y-escapo-intenso-operativo-de-busqueda.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
+      "fecha": "2026-12-05T22:17:35.934Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -131,10 +175,10 @@
       ]
     },
     {
-      "titulo": "Un acusado de homicidio pidió el traslado por amenazas contra su vida",
+      "titulo": "Un acusado de un crimen pidió el traslado porque teme que paguen para matarlo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/acusado-de-un-crimen-pidio-cambiar-de-carcel-porque-teme-por-su-vida.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
+      "fecha": "2026-12-05T22:17:35.934Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -142,10 +186,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un escribano en Paraná por truchar papeles de una camioneta",
+      "titulo": "Detuvieron en Paraná a un escribano por truchar papeles para transferir una camioneta",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-escribano-por-presunta-falsificacion-de-documentos.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
+      "fecha": "2026-12-05T22:17:35.934Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -153,14 +197,58 @@
       ]
     },
     {
-      "titulo": "Se prendió fuego una casa en Paraná y los vecinos dicen que fue adrede",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/incendio-de-una-vivienda-precaria-sospechan-que-fue-intencional.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
+      "titulo": "Desbarataron una red narco internacional con base en Dubái y hay seis detenidos",
+      "descripcion": "El operativo coordinado por fuerzas federales frenó un envío millonario en el puerto porteño. La organización operaba a escala global con base en los Emiratos.",
+      "url": "https://www.ellitoral.com/sucesos/policiafederalargentina-dubai-cocaina-organizacionnarcocriminal-puertodebuenosaires_0_TaInyk4SEG.html",
+      "fecha": "2026-12-05T19:44:35.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
       "categorias": [
-        "hechos"
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Avanzan en Santa Fe con un nuevo sistema para destituir a jueces y fiscales",
+      "descripcion": "La propuesta elaborada por representantes de la magistratura propone un procedimiento común para juzgar a integrantes del Poder Judicial y los ministerios públicos. Establece ocho causales de remoción, una integración plural del tribunal, audiencias orales y públicas y un plazo …",
+      "url": "https://www.ellitoral.com/sucesos/jurado-enjuiciamiento-destituir-jueces-fiscales-defensores-santafe-proyecto-corte-suprema_0_2CQgEivCzW.html",
+      "fecha": "2026-12-05T19:29:36.000Z",
+      "fuente": "El Litoral",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Imputaron a dos adolescentes en Chaco por instigación al suicidio tras la muerte de una joven",
+      "descripcion": "La investigación busca esclarecer los presuntos episodios de hostigamiento que habría sufrido la estudiante y determinar si las autoridades de su escuela actuaron ante las situaciones denunciadas.",
+      "url": "https://www.ellitoral.com/sucesos/denisseaguero-chaco-instigacionalsuicidio-hostigamiento-resistencia-violenciaescolar-adolescentes-bullying_0_my3STTxDCr.html",
+      "fecha": "2026-12-05T15:58:31.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Secuestraron 105 kilos de cocaína y detuvieron a seis personas en allanamientos en Concordia",
+      "descripcion": "La Policía Federal Argentina desarticuló parte de una estructura narcocriminal transnacional con base en Dubái. Durante los procedimientos en territorio nacional, se incautaron más de 105 kilos de cocaína y fueron detenidos seis hombres, entre ellos un ciudadano albanés señalado…",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/05/operativo-marea-blanca-una-banda-narco-allanamientos-en-concordia-y-105-kilos-de-cocaina-secuestrados",
+      "fecha": "2026-12-05T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Concordia",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Una sentencia por el caso Amarras lleva siete años sin cumplirse en la región",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/05/debilidad-o-hipocresia-del-estado-en-el-caso-amarras-una-sentencia-que-lleva-7-anos-esperando-su-cumplimiento",
+      "fecha": "2026-12-05T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "causas"
       ]
     },
     {
@@ -171,18 +259,18 @@
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
-        "detenciones"
+        "hechos"
       ]
     },
     {
-      "titulo": "Trasladaron a Néstor Pavón a la cárcel de Gualeguaychú por el caso Micaela",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/femicidio-de-micaela-garcia-trasladaron-a-pavon-a-la-carcel.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
-      "fuente": "Elonce",
-      "lugar": "Gualeguaychú",
+      "titulo": "Recapturaron a José Luis Ortega, uno de los presos fugados de la Comisaría 7a",
+      "descripcion": "Se trata de José Luis Ortega, un hombre de 31 años acusado de lesiones calificadas por el vínculo. Fue atrapado durante la tarde del mismo viernes, cerca de la seccional.",
+      "url": "https://www.ellitoral.com/sucesos/recapturaron-delincuentes-escaparon-comisaria7-fuga-evasion-policia_0_h0CjTOIjPo.html",
+      "fecha": "2026-12-05T11:46:48.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
       "categorias": [
-        "hechos"
+        "detenciones"
       ]
     },
     {
@@ -197,7 +285,7 @@
       ]
     },
     {
-      "titulo": "Imputaron a Barrelier por amenazar a la mamá de Agostina Vega",
+      "titulo": "Imputaron a Barrelier por amenazar a la madre de Agostina Vega desde la cárcel",
       "descripcion": "El implicado fue acusado por el delito de coacciones contra Melisa Heredia, progenitora de la adolescente asesinada. Se trata del video que filmó el 15 de octubre desde el penal de Cruz del Eje.",
       "url": "https://www.ellitoral.com/sucesos/claudiogabrielbarrelier-agostinavega-femicidio-cruzdeleje-carlosnayi-melisaheredia-coacciones-barrelier_0_ZqQQSdfe9q.html",
       "fecha": "2026-12-05T00:53:09.000Z",
@@ -252,29 +340,18 @@
       ]
     },
     {
-      "titulo": "Identificaron a la mujer hallada calcinada en San José y confirman que fue suicidio",
-      "descripcion": "La Justicia de Colón informó que ya se practicó la autopsia del cuerpo de una mujer calcinada hallada el jueves en San José. Mediante el cotejo de piezas dentarias, se constató que la persona fallecida era Laura Noemí Pereyra, de 69 años de edad.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/identifican-la-mujer-calcinada-en-san-jose-y-la-fiscalia-ratifica-la-hipotesis-de-la-autodeterminacion",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "San José",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Cuatro mujeres heridas tras el vuelco de un auto en la ruta 12 en Gualeguay",
+      "titulo": "Cuatro mujeres fueron hospitalizadas tras el vuelco de un auto en la ruta 12",
       "descripcion": "Un auto volcó en la ruta 12, a la altura del kilómetro 247. Cuatro personas que viajaban desde Gualeguay hacia Estación Lazo fueron trasladadas al hospital de Gualeguay para su evaluación. Dos de ellas sufrieron fracturas en el brazo derecho, según el parte policial.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/volco-un-auto-en-la-ruta-12-las-cuatro-ocupantes-fueron-trasladadas-al-hospital",
       "fecha": "2026-12-04T15:00:00.000Z",
       "fuente": "Análisis Digital",
-      "lugar": "Gualeguay",
+      "lugar": "",
       "categorias": [
         "accidentes"
       ]
     },
     {
-      "titulo": "Un joven en terapia intensiva tras chocar en moto con otro rodado en Paraná",
+      "titulo": "Un joven está en terapia intensiva tras un choque de motos en Paraná",
       "descripcion": "El acompañante de una Honda Tornado sufrió un traumatismo de cráneo y permanece sedado en el Hospital San Martín. Los dos conductores recibieron el alta médica.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/un-joven-esta-en-terapia-tras-fuerte-choque-entre-dos-motos-en-parana",
       "fecha": "2026-12-04T15:00:00.000Z",
@@ -285,7 +362,7 @@
       ]
     },
     {
-      "titulo": "Elevan a juicio una causa por un crimen en Cerrito con pedido de perpetua",
+      "titulo": "Elevan a juicio una causa por un crimen en Cerrito con pedido de prisión perpetua",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/04/dato-elevamos-la-causa-con-pedido-de-prision-perpetua-por-la-violencia-inusitada-del-crimen-en-cerrito",
       "fecha": "2026-12-04T15:00:00.000Z",
@@ -296,7 +373,7 @@
       ]
     },
     {
-      "titulo": "Candioti aseguró que al crimen organizado hay que golpearlo en su núcleo económico",
+      "titulo": "José Candioti aseguró que al crimen organizado hay que golpearlo en su núcleo económico",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/04/jose-candioti-al-crimen-organizado-se-lo-combate-golpeando-su-nucleo-economico-y-actuando-en-equipo",
       "fecha": "2026-12-04T15:00:00.000Z",
@@ -313,17 +390,6 @@
       "fecha": "2026-12-04T15:00:00.000Z",
       "fuente": "APF Digital",
       "lugar": "Gualeguay",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Un motociclista grave tras un choque entre dos motos en Paraná",
-      "descripcion": "El acompañante de una Honda Tornado sufrió un traumatismo de cráneo y permanece sedado en el Hospital San Martín. Los dos conductores recibieron el alta médica.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/un-joven-esta-en-terapia-tras-fuerte-choque-entre-dos-motos-en-parana",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Paraná",
       "categorias": [
         "accidentes"
       ]
@@ -450,7 +516,18 @@
       ]
     },
     {
-      "titulo": "Una mujer herida en un conflicto vecinal y ataques a la Policía en Victoria",
+      "titulo": "Investigan a un hombre tras hallar un cuerpo calcinado en San José",
+      "descripcion": "Un hombre de 68 años se presentó en la Jefatura Departamental de Colón para denunciar la desaparición de su pareja de 69 años, quien habría dejado una nota de despedida. La Justicia dispuso pericias inmediatas en el domicilio para determinar si existe vinculación con el cadáver …",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/03/mujer-calcinada-en-san-jose-investigan-la-version-de-un-hombre-que-denuncio-la-ausencia-de-su-pareja",
+      "fecha": "2026-12-03T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "San José",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Una mujer resultó herida en una pelea de vecinos y ataque a la Policía en Victoria",
       "descripcion": "El episodio ocurrió este miércoles por la tarde en el barrio Cuarto Cuartel de Victoria. La disputa se originó tras una denuncia por robo radicada hace dos meses.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/03/victoria-una-mujer-resulto-herida-en-medio-de-un-conflicto-vecinal-y-ataques-la-policia",
       "fecha": "2026-12-03T15:00:00.000Z",
@@ -461,7 +538,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un hombre en Urdinarrain por amenazar a sus hijos con un cuchillo",
+      "titulo": "Detuvieron a un hombre en Urdinarrain por amenazar con un cuchillo a sus hijos",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/03/481682-un-hombre-fue-detenido-en-urdinarrain-por-amenazar-con-un-cuchillo-a-sus-hijos-de-12-y-16-anos",
       "fecha": "2026-12-03T15:00:00.000Z",
@@ -604,18 +681,7 @@
       ]
     },
     {
-      "titulo": "Aceptó una condena de 18 años de cárcel por matar a la pareja de su ex",
-      "descripcion": "Patricio Benítez, de 28 años, reconoció haber asesinado a tiros a Leandro Mauricio Barrios, de 24, y aceptó cumplir una pena de 18 años de prisión. El crimen fue perpetrado el 5 de diciembre de 2024 en un camino rural de tierra que une Puerto Algarrobo y El Solar con la zona de …",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/02/un-joven-que-mato-la-pareja-de-su-ex-acepto-ser-condenado-18-anos-de-carcel",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Un joven denunció un abuso sexual grupal tras una fiesta",
+      "titulo": "Una joven denunció que sufrió un abuso sexual grupal en una fiesta",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/02/481510-joven-denuncio-haber-sido-victima-de-un-abuso-sexual-grupal-en-una-fiesta",
       "fecha": "2026-12-02T15:00:00.000Z",
@@ -623,72 +689,6 @@
       "lugar": "",
       "categorias": [
         "hechos"
-      ]
-    },
-    {
-      "titulo": "Designaron a Yedro como fiscal de coordinación en reemplazo de Piérola",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/02/designaron-yedro-como-fiscal-de-coordinacion-y-reemplazo-pierola",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "La fiscalía anticorrupción pidió el expediente y analiza la causa Adorni",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/02/la-fiscalia-anticorrupcion-se-presento-en-la-causa-adorni-pidio-ver-el-expediente-y-analiza-impulsar-el-caso",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Walser y su esposa fueron a Tribunales por la causa de la camioneta en Brasil",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/02/colon-walser-y-su-esposa-concurrieron-tribunales-por-la-causa-del-uso-de-una-camioneta-municipal-en-brasil",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Robaron en un departamento de Santa Fe e intoxicaron a policías y médicos",
-      "descripcion": "Un hombre de 54 años fue encontrado inconsciente en su departamento del centro de Santa Fe, donde también se constató la desaparición de dinero y numerosos objetos de valor. Pero el procedimiento adquirió características insólitas cuando policías, personal sanitario y bomberos q…",
-      "url": "https://www.ellitoral.com/sucesos/extrano-robo-departamento-centrico-intoxicacion-policias-medicos-bomberos_0_8Ym0JjgVA1.html",
-      "fecha": "2026-12-02T14:55:06.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Santa Fe",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Confirmaron las preventivas por el crimen de un empresario en San Justo",
-      "descripcion": "El juez de Cámara Bruno Netri ratificó la decisión de primera instancia contra el principal acusado, su madre y su pareja. Las intervenciones telefónicas ordenadas para esclarecer el asesinato, cometido en enero de 2016, permitieron descubrir además una presunta organización fam…",
-      "url": "https://www.ellitoral.com/sucesos/confirmaron-prisiones-preventivas-crimen-empresario-sanjusto-roque-zanutigh-tribunales-santafe_0_gjxUH1fa40.html",
-      "fecha": "2026-12-02T12:59:19.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Brondino seguirá detenido 30 días más por el femicidio de Daiana Mendieta",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/femicidio-de-daiana-mendieta-brondino-seguira-detenido-por-otros-30-dias-mientras-sigue-la-investigacion.htm",
-      "fecha": "2026-12-02T04:22:47.684Z",
-      "fuente": "Elonce",
-      "lugar": "Seguí",
-      "categorias": [
-        "detenciones"
       ]
     }
   ]

@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-05T14:15:22.930Z",
-  "timestamp_epoch": 1796480122,
-  "total_noticias": 116,
+  "last_updated": "2026-12-05T22:17:35.245Z",
+  "timestamp_epoch": 1796509055,
+  "total_noticias": 115,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 40
+      "total": 39
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 22
+      "total": 23
     },
     {
       "id": "gobierno",
@@ -22,14 +22,14 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 26
+      "total": 25
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 37
+      "total": 39
     },
     {
       "id": "santa_fe",
@@ -39,7 +39,7 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 52
+      "total": 47
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 7
+      "total": 9
     },
     {
       "id": "chaco",
@@ -64,6 +64,45 @@
   ],
   "noticias": [
     {
+      "titulo": "La fibromialgia ya tiene una ley bonaerense después de años de reclamos",
+      "resumen": "La Legislatura aprobó un régimen de protección integral para quienes padecen la enfermedad. La iniciativa fue impulsada por la diputada Ayelén Rasquetti y reunió proyectos de otras legisladoras. IOMA deberá garantizar cobertura integral. La norma también contempla derechos laborales, diagnóstico temprano y capacitación médica.",
+      "titulo_info": "La Legislatura aprobó la ley bonaerense de protección integral para pacientes con fibromialgia impulsada por la diputada Ayelén Rasquetti",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-05T22:15:47.549Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/05/la-fibromialgia-ya-tiene-una-ley-bonaerense-despues-de-anos-de-reclamos/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "La Motopapanoelada celebró su décima edición con una multitudinaria caravana al Hospital Pediátrico",
+      "resumen": "La concentración comenzó a las 17 en el Jardín Botánico, donde motociclistas de distintos puntos de Misiones se reunieron para llevar juguetes a los niños internados.",
+      "titulo_info": "La décima edición de la Motopapanoelada culminó con una caravana solidaria de motociclistas al Hospital Pediátrico de Misiones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-05T22:15:47.448Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/05/931436-la-motopapanoelada-celebro-su-decima-edicion-con-una-multitudinaria-caravana-al-hospital-pediatrico",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Ante cambios de usos de suelo, profesionales se ofrecen para debatir la reglamentación de la ley",
+      "resumen": "La legislatura provincial modificó la normativa y desde Eldorado, consideran necesario establecer una mesa técnica para debatir su puesta en marcha",
+      "titulo_info": "Profesionales de Eldorado reclaman una mesa técnica para debatir la reglamentación de la ley de cambios de uso de suelo aprobada en la Legislatura",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-05T22:15:47.448Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/05/931394-ante-cambios-de-usos-de-suelo-profesionales-se-ofrecen-para-debatir-la-reglamentacion-de-la-ley",
+      "fuente": "Territorio Digital"
+    },
+    {
       "titulo": "Nuevo estudio: hicieron un simulacro de interna en el Peronismo con 26.010 votos y un candidato arrasó con el 48,9%",
       "resumen": "",
       "titulo_info": "Un simulacro de interna del peronismo con 26.010 votos arrojó que un candidato se impuso con el 48,9%",
@@ -77,6 +116,19 @@
       "fuente": "Clarín Política"
     },
     {
+      "titulo": "Paritaria docente: La segunda audiencia conciliatoria se programó para el próximo miércoles",
+      "resumen": "",
+      "titulo_info": "La segunda audiencia de conciliación por la paritaria docente fue programada para el próximo miércoles",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-05T14:13:14.047Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/04/482012-paritaria-docente-la-segunda-audiencia-conciliatoria-se-programo-para-el-proximo-miercoles",
+      "fuente": "APF Digital"
+    },
+    {
       "titulo": "Capacitaron sobre la Boleta Única de Papel a referentes de áreas de discapacidad de toda la provincia",
       "resumen": "",
       "titulo_info": "Realizaron una capacitación sobre el uso de la Boleta Única de Papel destinada a referentes de áreas de discapacidad provinciales",
@@ -87,19 +139,6 @@
         "elecciones"
       ],
       "url": "/noticias/2026/12/05/482021-capacitaron-sobre-la-boleta-unica-de-papel-a-referentes-de-areas-de-discapacidad-de-toda-la-provincia",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Paritaria docente: La segunda audiencia conciliatoria se programó paraá el próximo miércoles",
-      "resumen": "",
-      "titulo_info": "La segunda audiencia conciliación en el marco de la paritaria docente fue programada oficialmente para el próximo miércoles",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T14:13:14.047Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/04/482012-paritaria-docente-la-segunda-audiencia-conciliatoria-se-programo-paraa-el-proximo-miercoles",
       "fuente": "APF Digital"
     },
     {
@@ -247,19 +286,6 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Senado: el oficialismo obtuvo dictamen de mayoría para la suspensión de las PASO",
-      "resumen": "",
-      "titulo_info": "El oficialismo en el Senado obtuvo dictamen de mayoría para el proyecto de ley de suspensión de las PASO",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T22:26:47.063Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/04/senado-el-oficialismo-obtuvo-dictamen-de-mayoria-para-la-suspension-de-las-paso",
-      "fuente": "Análisis Digital"
-    },
-    {
       "titulo": "Paritaria docente: la Justicia del Trabajo convocó a una segunda audiencia de conciliación obligatoria",
       "resumen": "",
       "titulo_info": "La Justicia del Trabajo convocó a una segunda audiencia de conciliación obligatoria en el marco de la paritaria docente",
@@ -270,6 +296,19 @@
         "gobierno"
       ],
       "url": "/provinciales/2026/12/04/paritaria-docente-la-justicia-del-trabajo-convoco-una-segunda-audiencia-de-conciliacion-obligatoria",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Senado: el oficialismo obtuvo dictamen de mayoría para la suspensión de las PASO",
+      "resumen": "",
+      "titulo_info": "El oficialismo en el Senado obtuvo dictamen de mayoría para el proyecto de ley de suspensión de las PASO",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-04T22:26:47.063Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/04/senado-el-oficialismo-obtuvo-dictamen-de-mayoria-para-la-suspension-de-las-paso",
       "fuente": "Análisis Digital"
     },
     {
@@ -995,6 +1034,19 @@
       "fuente": "APF Digital"
     },
     {
+      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "resumen": "",
+      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
+      "fuente": "Análisis Digital"
+    },
+    {
       "titulo": "Lena en el debate por Ficha Limpia: “Saldamos una deuda histórica pendiente desde la Reforma Constitucional de 2008”",
       "resumen": "",
       "titulo_info": "La diputada Lena respaldó el proyecto de Ficha Limpia en el debate parlamentario",
@@ -1020,19 +1072,6 @@
       ],
       "url": "/noticias/2026/12/02/481625-el-justicialismo-se-opuso-a-los-cambios-de-la-ley-de-obras-publicas-que-impulsa-frigerio-porque-convierten-la-excepcion-en-regla",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "resumen": "",
-      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
-      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia: el voto fue unánime",
@@ -1534,58 +1573,6 @@
       ],
       "url": "/noticias/2026/12/01/481437-en-noviembre-volvio-a-caer-la-coparticipacion-para-entre-rios",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Presentan un proyecto de ley para implementar espacios de cuidado para infancias en escuelas de adultos",
-      "resumen": "",
-      "titulo_info": "Presentaron un proyecto de ley para implementar espacios de cuidado para las infancias en las escuelas de adultos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:44.468Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/01/481407-presentan-un-proyecto-de-ley-para-implementar-espacios-de-cuidado-para-infancias-en-escuelas-de-adultos",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Elecciones España 2026: El debate, las últimas encuestas y las noticias del 29-N",
-      "resumen": "",
-      "titulo_info": "El 29 de noviembre se desarrollan las elecciones en España con debates y encuestas sobre el cierre de campaña",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:44.468Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/noticias/2026/11/28/481104-elecciones-espana-2026-el-debate-las-ultimas-encuestas-y-las-noticias-del-29-n",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "El PJ presentó un proyecto de ley para declarar la emergencia hídrica, social y habitacional en Entre Ríos",
-      "resumen": "",
-      "titulo_info": "El bloque del PJ presentó un proyecto de ley para declarar la emergencia hídrica, social y habitacional en Entre Ríos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:44.345Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/01/el-pj-presento-un-proyecto-de-ley-para-declarar-la-emergencia-hidrica-social-y-habitacional-en-entre-rios",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Ética Pública y Ficha Limpia: “Si hay dictamen, este miércoles ingresaría en la sesión”, adelantó Lena",
-      "resumen": "",
-      "titulo_info": "El proyecto de Ética Pública y Ficha Limpia cuenta con negociaciones para obtener dictamen e ingresar a la próxima sesión legislativa",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:44.345Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/01/etica-publica-y-ficha-limpia-si-hay-dictamen-este-miercoles-ingresaria-en-la-sesion-adelanto-lena",
-      "fuente": "Análisis Digital"
     }
   ]
 }
