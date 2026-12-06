@@ -1,149 +1,16 @@
 {
-  "timestamp": "2026-12-05T22:20:33.916Z",
-  "timestamp_epoch": 1796509233,
+  "timestamp": "2026-12-06T03:57:19.655Z",
+  "timestamp_epoch": 1796529439,
   "source": "vxl-transito-ar",
-  "cantidad": 9,
+  "cantidad": 8,
   "items": [
-    {
-      "id": "bing-apf-cortes:Paraná: Tras dos años, se rehabilitó el tránsito e…",
-      "titulo": "Paraná: Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde",
-      "categoria": "obras",
-      "tipo": "obra",
-      "fecha": "2026-12-05T00:00:00-03:00",
-      "fecha_raw": "2026-12-05T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "",
-      "calles": [
-        "Garrigó entre Newbery y Larralde",
-        "Diego Mackinnon entre Garrigó y Las Garzas"
-      ],
-      "resumen": "Garrigó entre Newbery y Larralde · Diego Mackinnon entre Garrigó y Las Garzas",
-      "descripcion": "Garrigó entre Newbery y Larralde · Diego Mackinnon entre Garrigó y Las Garzas",
-      "enlace": "https://www.apfdigital.com.ar/noticias/2020/02/01/352628-parana-tras-dos-anos-se-rehabilito-el-transito-en-calle-garrigo-entre-newbery-y-larralde",
-      "lat": -31.7740216,
-      "lon": -60.5070301,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "calle Garrigó",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-06T03:00:00.000Z",
-        "tipo": "estimada",
-        "detalle": "estimado: ruta (24 h)"
-      },
-      "vigente_hasta": "2026-12-06T03:00:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.7740216,
-              -60.5070301
-            ],
-            [
-              -31.7752159,
-              -60.5072961
-            ],
-            [
-              -31.775272,
-              -60.5073086
-            ],
-            [
-              -31.7756704,
-              -60.5073882
-            ],
-            [
-              -31.7762202,
-              -60.5075164
-            ],
-            [
-              -31.7774278,
-              -60.5077642
-            ],
-            [
-              -31.778904,
-              -60.5080671
-            ]
-          ],
-          "calle": "Garrigó",
-          "desde": "Newbery",
-          "hasta": "Larralde",
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde – El intendente de la capital provincia, Adán Bahl, recorrió este viernes y supervisó los trabajos de mejoramiento de calles que se vienen realizando en distintas zonas de la ciudad • En este marco, estuvo en calle Garrigó, arteria que estaba cortada e intransitable en el tramo entre Newbery y Larralde • “Poco a po",
-          "entre": "Newbery y Larralde",
-          "texto": "Garrigó entre Newbery y Larralde"
-        },
-        {
-          "puntos": [
-            [
-              -31.775272,
-              -60.5073086
-            ],
-            [
-              -31.7755064,
-              -60.5059017
-            ],
-            [
-              -31.7756412,
-              -60.5051631
-            ],
-            [
-              -31.7757732,
-              -60.5043265
-            ]
-          ],
-          "calle": "Diego Mackinnon",
-          "desde": "Garrigó",
-          "hasta": "Las Garzas",
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "En esa vecinal también se realizó el mejoramiento de calle Diego Mackinnon, entre Garrigó y Las Garzas.",
-          "entre": "Garrigó y Las Garzas",
-          "texto": "Diego Mackinnon entre Garrigó y Las Garzas"
-        }
-      ],
-      "puntos": [
-        [
-          -31.7740216,
-          -60.5070301
-        ],
-        [
-          -31.7752159,
-          -60.5072961
-        ],
-        [
-          -31.775272,
-          -60.5073086
-        ],
-        [
-          -31.7756704,
-          -60.5073882
-        ],
-        [
-          -31.7762202,
-          -60.5075164
-        ],
-        [
-          -31.7774278,
-          -60.5077642
-        ],
-        [
-          -31.778904,
-          -60.5080671
-        ]
-      ]
-    },
     {
       "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
       "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-05T00:00:00-03:00",
-      "fecha_raw": "2026-12-05T00:00:00-03:00",
+      "fecha": "2026-12-06T00:00:00-03:00",
+      "fecha_raw": "2026-12-06T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -162,11 +29,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-04-04T03:00:00.000Z",
+        "hasta": "2027-04-05T03:00:00.000Z",
         "tipo": "explicita",
-        "detalle": "120 días desde el 05/12 03:00"
+        "detalle": "120 días desde el 06/12 03:00"
       },
-      "vigente_hasta": "2027-04-04T03:00:00.000Z",
+      "vigente_hasta": "2027-04-05T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -206,8 +73,8 @@
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-05T00:00:00-03:00",
-      "fecha_raw": "2026-12-05T00:00:00-03:00",
+      "fecha": "2026-12-06T00:00:00-03:00",
+      "fecha_raw": "2026-12-06T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -227,11 +94,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2026-12-06T03:00:00.000Z",
+        "hasta": "2027-01-05T03:00:00.000Z",
         "tipo": "estimada",
-        "detalle": "estimado: ruta (24 h)"
+        "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2026-12-06T03:00:00.000Z",
+      "vigente_hasta": "2027-01-05T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -246,7 +113,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "sábado 5 de diciembre de 2026 22.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "domingo 6 de diciembre de 2026 18.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -262,7 +129,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "sábado 5 de diciembre de 2026 22.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "domingo 6 de diciembre de 2026 18.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -279,8 +146,8 @@
       "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-05T00:00:00-03:00",
-      "fecha_raw": "2026-12-05T00:00:00-03:00",
+      "fecha": "2026-12-06T00:00:00-03:00",
+      "fecha_raw": "2026-12-06T00:00:00-03:00",
       "horario": null,
       "motivo": "Mantenimiento de red cloacal",
       "franja": "",
@@ -299,11 +166,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2026-12-06T03:00:00.000Z",
+        "hasta": "2027-01-05T03:00:00.000Z",
         "tipo": "estimada",
-        "detalle": "estimado: ruta (24 h)"
+        "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2026-12-06T03:00:00.000Z",
+      "vigente_hasta": "2027-01-05T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -335,8 +202,8 @@
       "titulo": "El Municipio de Paraná realiza trabajos de mantenimiento y reparación en las redes de agua y cloaca",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-05T00:00:00-03:00",
-      "fecha_raw": "2026-12-05T00:00:00-03:00",
+      "fecha": "2026-12-06T00:00:00-03:00",
+      "fecha_raw": "2026-12-06T00:00:00-03:00",
       "horario": null,
       "motivo": "Mantenimiento de red de agua",
       "franja": "",
@@ -356,11 +223,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2026-12-06T03:00:00.000Z",
+        "hasta": "2027-01-05T03:00:00.000Z",
         "tipo": "estimada",
-        "detalle": "estimado: ruta (24 h)"
+        "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2026-12-06T03:00:00.000Z",
+      "vigente_hasta": "2027-01-05T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -420,8 +287,8 @@
       "titulo": "Paraná: Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-05T00:00:00-03:00",
-      "fecha_raw": "2026-12-05T00:00:00-03:00",
+      "fecha": "2026-12-06T00:00:00-03:00",
+      "fecha_raw": "2026-12-06T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -440,11 +307,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2026-12-06T03:00:00.000Z",
+        "hasta": "2027-01-05T03:00:00.000Z",
         "tipo": "estimada",
-        "detalle": "estimado: ruta (24 h)"
+        "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2026-12-06T03:00:00.000Z",
+      "vigente_hasta": "2027-01-05T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -478,7 +345,7 @@
       "tipo": "obra",
       "fecha": "2026-11-24T13:26:15.000Z",
       "fecha_raw": "2026-11-24T13:26:15.000Z",
-      "horario": null,
+      "horario": "hasta 33",
       "motivo": "Obra en la vía pública",
       "franja": "",
       "calles": [
