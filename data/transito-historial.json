@@ -1,6 +1,85 @@
 {
-  "actualizado": "2026-12-06T13:21:49.009Z",
+  "actualizado": "2026-12-06T21:53:29.209Z",
   "items": {
+    "parana|francia~rio negro|obra en la via publica": {
+      "item": {
+        "id": "elonce:Conducía alcoholizado, sin licencia ni seguro y re…",
+        "titulo": "Conducía alcoholizado, sin licencia ni seguro y realizaba maniobras peligrosas a la salida de un recital en Paraná",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-06T00:00:00-03:00",
+        "fecha_raw": "2026-12-06T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Francia",
+          "Río Negro"
+        ],
+        "resumen": "Francia · Río Negro",
+        "descripcion": "Francia · Río Negro",
+        "enlace": "https://www.elonce.com/parana/maniobras-peligrosas-a-la-salida-de-un-recital-en-parana.htm",
+        "lat": -31.75098795118118,
+        "lon": -60.497432887586356,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-07T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
+        },
+        "vigente_hasta": "2026-12-07T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.75098795118118,
+                -60.497432887586356
+              ]
+            ],
+            "calle": "Francia",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "El procedimiento se concretó entre las 6 y las 6.30, cuando efectivos policiales observaron un automóvil Peugeot 406 que realizaba maniobras peligrosas en inmediaciones de calles Francia y Río Negro.",
+            "entre": "",
+            "texto": "Francia"
+          },
+          {
+            "puntos": [
+              [
+                -31.751755377566223,
+                -60.498140944799324
+              ]
+            ],
+            "calle": "Río Negro",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "El procedimiento se concretó entre las 6 y las 6.30, cuando efectivos policiales observaron un automóvil Peugeot 406 que realizaba maniobras peligrosas en inmediaciones de calles Francia y Río Negro.",
+            "entre": "",
+            "texto": "Río Negro"
+          }
+        ],
+        "puntos": [
+          [
+            -31.75098795118118,
+            -60.497432887586356
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-06T21:53:29.209Z",
+      "ultima_vez_vista": "2026-12-06T21:53:29.209Z",
+      "recuperada": false
+    },
     "parana|diego mackinnon entre garrigo y las garzas~garrigo entre newbery y larralde|obra en la via publica": {
       "item": {
         "id": "bing-apf-cortes:Paraná: Tras dos años, se rehabilitó el tránsito e…",
@@ -256,7 +335,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "domingo 6 de diciembre de 2026 19.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "domingo 6 de diciembre de 2026 28.4ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -272,7 +351,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "domingo 6 de diciembre de 2026 19.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "domingo 6 de diciembre de 2026 28.4ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
