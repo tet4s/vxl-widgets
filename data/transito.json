@@ -1,9 +1,142 @@
 {
-  "timestamp": "2026-12-06T03:57:19.655Z",
-  "timestamp_epoch": 1796529439,
+  "timestamp": "2026-12-06T13:21:49.010Z",
+  "timestamp_epoch": 1796563309,
   "source": "vxl-transito-ar",
-  "cantidad": 8,
+  "cantidad": 9,
   "items": [
+    {
+      "id": "bing-apf-cortes:Paraná: Tras dos años, se rehabilitó el tránsito e…",
+      "titulo": "Paraná: Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde",
+      "categoria": "obras",
+      "tipo": "obra",
+      "fecha": "2026-12-06T00:00:00-03:00",
+      "fecha_raw": "2026-12-06T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "Garrigó entre Newbery y Larralde",
+        "Diego Mackinnon entre Garrigó y Las Garzas"
+      ],
+      "resumen": "Garrigó entre Newbery y Larralde · Diego Mackinnon entre Garrigó y Las Garzas",
+      "descripcion": "Garrigó entre Newbery y Larralde · Diego Mackinnon entre Garrigó y Las Garzas",
+      "enlace": "https://www.apfdigital.com.ar/noticias/2020/02/01/352628-parana-tras-dos-anos-se-rehabilito-el-transito-en-calle-garrigo-entre-newbery-y-larralde",
+      "lat": -31.7740216,
+      "lon": -60.5070301,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle Garrigó",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2027-01-05T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
+      },
+      "vigente_hasta": "2027-01-05T03:00:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.7740216,
+              -60.5070301
+            ],
+            [
+              -31.7752159,
+              -60.5072961
+            ],
+            [
+              -31.775272,
+              -60.5073086
+            ],
+            [
+              -31.7756704,
+              -60.5073882
+            ],
+            [
+              -31.7762202,
+              -60.5075164
+            ],
+            [
+              -31.7774278,
+              -60.5077642
+            ],
+            [
+              -31.778904,
+              -60.5080671
+            ]
+          ],
+          "calle": "Garrigó",
+          "desde": "Newbery",
+          "hasta": "Larralde",
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde – El intendente de la capital provincia, Adán Bahl, recorrió este viernes y supervisó los trabajos de mejoramiento de calles que se vienen realizando en distintas zonas de la ciudad • En este marco, estuvo en calle Garrigó, arteria que estaba cortada e intransitable en el tramo entre Newbery y Larralde • “Poco a po",
+          "entre": "Newbery y Larralde",
+          "texto": "Garrigó entre Newbery y Larralde"
+        },
+        {
+          "puntos": [
+            [
+              -31.775272,
+              -60.5073086
+            ],
+            [
+              -31.7755064,
+              -60.5059017
+            ],
+            [
+              -31.7756412,
+              -60.5051631
+            ],
+            [
+              -31.7757732,
+              -60.5043265
+            ]
+          ],
+          "calle": "Diego Mackinnon",
+          "desde": "Garrigó",
+          "hasta": "Las Garzas",
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "En esa vecinal también se realizó el mejoramiento de calle Diego Mackinnon, entre Garrigó y Las Garzas.",
+          "entre": "Garrigó y Las Garzas",
+          "texto": "Diego Mackinnon entre Garrigó y Las Garzas"
+        }
+      ],
+      "puntos": [
+        [
+          -31.7740216,
+          -60.5070301
+        ],
+        [
+          -31.7752159,
+          -60.5072961
+        ],
+        [
+          -31.775272,
+          -60.5073086
+        ],
+        [
+          -31.7756704,
+          -60.5073882
+        ],
+        [
+          -31.7762202,
+          -60.5075164
+        ],
+        [
+          -31.7774278,
+          -60.5077642
+        ],
+        [
+          -31.778904,
+          -60.5080671
+        ]
+      ]
+    },
     {
       "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
       "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
@@ -113,7 +246,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "domingo 6 de diciembre de 2026 18.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "domingo 6 de diciembre de 2026 19.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -129,7 +262,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "domingo 6 de diciembre de 2026 18.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "domingo 6 de diciembre de 2026 19.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
