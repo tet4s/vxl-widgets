@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T21:49:58.807Z",
-  "timestamp_epoch": 1796593798,
+  "last_updated": "2026-12-07T03:23:54.591Z",
+  "timestamp_epoch": 1796613834,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
@@ -12,17 +12,17 @@
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 10
+      "total": 12
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 14
+      "total": 13
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 7
+      "total": 6
     },
     {
       "id": "hechos",
@@ -32,10 +32,10 @@
   ],
   "noticias": [
     {
-      "titulo": "Atraparon a un prófugo por homicidio con cocaína y dólares",
+      "titulo": "Atraparon a un prófugo por homicidio con droga y dólares",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-buscado-por-homicidio-y-secuestraron-mas-de-6-kilos-de-cocaina.htm",
-      "fecha": "2026-12-06T21:49:09.950Z",
+      "fecha": "2026-12-07T03:23:05.768Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "titulo": "Una vela provocó un incendio de pastizales en un cementerio",
+      "titulo": "Una vela causó un incendio de pastizales en Médanos",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/una-vela-habria-provocado-un-incendio-de-pastizales-en-el-cementerio-de-medanos.htm",
-      "fecha": "2026-12-06T21:49:09.950Z",
+      "fecha": "2026-12-07T03:23:05.768Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,9 +54,108 @@
       ]
     },
     {
-      "titulo": "Mataron a una joven brigadista al salir de trabajar",
+      "titulo": "Detuvieron a un hombre armado y con cocaína que era buscado",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-con-armas-y-cocaina-en-villaguay.htm",
+      "fecha": "2026-12-07T03:23:05.768Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Una joven brigadista fue asesinada por su expareja al salir",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/femicidio-asesinaron-a-una-joven-brigadista-de-22-anos.htm",
+      "fecha": "2026-12-07T03:23:05.768Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Estafas con viajes para ver a Tevez: detuvieron al organizador",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/el-detenido-por-presuntas-estafas-ofrecia-viajes-para-ver-a-tevez-confiamos-en-el-aseguro-damnificada.htm",
+      "fecha": "2026-12-07T03:23:05.768Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Secuestraron dos armas de fuego en un operativo en Paraná",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/parana-secuestraron-dos-armas-de-fuego-durante-un-allanamiento-en-barrio-santa-rita.htm",
+      "fecha": "2026-12-07T03:23:05.768Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Un hombre resultó herido tras una pelea con su hermano",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/herido-arma-blanca-barrio-balbi-parana-pelea-hermanos.htm",
+      "fecha": "2026-12-07T03:23:05.768Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un hombre y recuperaron una moto robada en San José",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detenido-san-jose-sustraccion-vehiculos-moto-colonia-hocker.htm",
+      "fecha": "2026-12-07T03:23:05.768Z",
+      "fuente": "Elonce",
+      "lugar": "San José",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Un auto despistó y volcó en la Autovía Artigas sin heridos",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/despiste-vuelco-autovia-artigas-colon.htm",
+      "fecha": "2026-12-07T03:23:05.768Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Atraparon a un hombre que tiraba piedras a un auto en el Parque Gazzano",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detenido-danos-auto-parque-gazzano-parana.htm",
+      "fecha": "2026-12-07T03:23:05.768Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Un conductor volcó ebrio tras chocar dos palmeras en Chajarí",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/vuelco-chajari-conductor-alcoholemia-positiva.htm",
+      "fecha": "2026-12-07T03:23:05.768Z",
+      "fuente": "Elonce",
+      "lugar": "Chajarí",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Una vela provocó un incendio de pastizales en un cementerio",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/una-vela-habria-provocado-un-incendio-de-pastizales-en-el-cementerio-de-medanos.htm",
       "fecha": "2026-12-06T21:49:09.950Z",
       "fuente": "Elonce",
       "lugar": "",
@@ -72,7 +171,7 @@
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
-        "detenciones"
+        "hechos"
       ]
     },
     {
@@ -81,20 +180,9 @@
       "url": "https://www.elonce.com/policiales/parana-secuestraron-dos-armas-de-fuego-durante-un-allanamiento-en-barrio-santa-rita.htm",
       "fecha": "2026-12-06T21:49:09.950Z",
       "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Un hombre quedó herido tras una pelea entre hermanos en barrio Balbi",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/herido-arma-blanca-barrio-balbi-parana-pelea-hermanos.htm",
-      "fecha": "2026-12-06T21:49:09.950Z",
-      "fuente": "Elonce",
       "lugar": "",
       "categorias": [
-        "hechos"
+        "allanamientos"
       ]
     },
     {
@@ -103,42 +191,9 @@
       "url": "https://www.elonce.com/policiales/detenido-san-jose-sustraccion-vehiculos-moto-colonia-hocker.htm",
       "fecha": "2026-12-06T21:49:09.950Z",
       "fuente": "Elonce",
-      "lugar": "San José",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Un auto volcó en la Autovía Artigas y el conductor salió ileso",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/despiste-vuelco-autovia-artigas-colon.htm",
-      "fecha": "2026-12-06T21:49:09.950Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Atrapan a un hombre que tiraba piedras a los autos en el Parque Gazzano",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detenido-danos-auto-parque-gazzano-parana.htm",
-      "fecha": "2026-12-06T21:49:09.950Z",
-      "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "detenciones"
-      ]
-    },
-    {
-      "titulo": "Volcó borracho tras chocar contra dos palmeras en Chajarí",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/vuelco-chajari-conductor-alcoholemia-positiva.htm",
-      "fecha": "2026-12-06T21:49:09.950Z",
-      "fuente": "Elonce",
-      "lugar": "Chajarí",
-      "categorias": [
-        "accidentes"
       ]
     },
     {
@@ -164,7 +219,7 @@
       ]
     },
     {
-      "titulo": "Detienen a un policía santafesino por filtrar datos y cobrar coimas",
+      "titulo": "Detuvieron a un policía en el norte santafesino por filtrar datos y cohecho",
       "descripcion": "Un efectivo que prestaba servicios en esa ciudad del norte santafesino quedó detenido por disposición del fiscal Sebastián Galleano. La investigación apunta a establecer su posible participación en maniobras vinculadas con el ejercicio de la función pública. Durante un allanamie…",
       "url": "https://www.ellitoral.com/sucesos/detuvieron-policia-filtrar-datos-encubrimiento-agravado-cohecho_0_LQ7JC5iVjI.html",
       "fecha": "2026-12-06T15:09:22.000Z",
@@ -175,18 +230,29 @@
       ]
     },
     {
-      "titulo": "Detienen al cómplice de un prófugo en la zona de islas",
+      "titulo": "Un prófugo desde 2018 cayó en Concordia con cocaína, pesos y dólares",
+      "descripcion": "Un control vehicular en Concordia permitió identificar a un hombre que era buscado desde 2018 por una causa de homicidio simple. El procedimiento derivó en un allanamiento donde secuestraron cocaína, más de un millón de pesos y 20.000 dólares.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/06/cayo-en-un-control-vehicular-tenia-pedido-de-captura-desde-2018-le-secuestraron-cocaina-y-miles-de-dolares",
+      "fecha": "2026-12-06T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Concordia",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron al cómplice de un prófugo acusado de llevarlo en lancha a Victoria",
       "descripcion": "Carlos Alfredo Beltrán sigue prófugo por el crimen de su vecino Raúl Castañeda en Zárate. Los investigadores sospechan que el aprehendido lo llevó en lancha desde Villa Constitución, en Santa Fe, hasta Victoria, en Entre Ríos. Las inundaciones en la zona complican la búsqueda.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/06/buscaban-un-profugo-por-el-que-ofrecen-5-millones-y-cayo-su-complice-sospechan-que-lo-traslado-en-lancha",
       "fecha": "2026-12-06T15:00:00.000Z",
       "fuente": "Análisis Digital",
-      "lugar": "",
+      "lugar": "Victoria",
       "categorias": [
         "detenciones"
       ]
     },
     {
-      "titulo": "Dos choques graves en menos de dos días en la Recoleta santafesina",
+      "titulo": "Dos choques en menos de 48 horas afectaron a la Recoleta santafesina",
       "descripcion": "En la madrugada del domingo un automóvil embistió el deck gastronómico del bar El Japo, en Rivadavia 2300. Hubo importantes daños materiales y un joven de 19 años terminó aprehendido. Pero horas antes (madrugada del sábado) un motociclista de 21 años sufrió fracturas luego de qu…",
       "url": "https://www.ellitoral.com/sucesos/graves-accidentes-sacudieron-48-horas-recoleta-santafesina_0_1YRBGwGpXn.html",
       "fecha": "2026-12-06T14:40:57.000Z",
@@ -318,7 +384,7 @@
       ]
     },
     {
-      "titulo": "Desbaratan una red narco internacional con base en Dubái y seis detenidos",
+      "titulo": "Desbarataron una red narco con base en Dubái y detuvieron a seis personas",
       "descripcion": "El operativo coordinado por fuerzas federales frenó un envío millonario en el puerto porteño. La organización operaba a escala global con base en los Emiratos.",
       "url": "https://www.ellitoral.com/sucesos/policiafederalargentina-dubai-cocaina-organizacionnarcocriminal-puertodebuenosaires_0_TaInyk4SEG.html",
       "fecha": "2026-12-05T19:44:35.000Z",
@@ -340,7 +406,7 @@
       ]
     },
     {
-      "titulo": "Impulsan un nuevo sistema para destituir jueces y fiscales en Santa Fe",
+      "titulo": "Santa Fe proyecta un nuevo procedimiento para destituir a jueces y fiscales",
       "descripcion": "La propuesta elaborada por representantes de la magistratura propone un procedimiento común para juzgar a integrantes del Poder Judicial y los ministerios públicos. Establece ocho causales de remoción, una integración plural del tribunal, audiencias orales y públicas y un plazo …",
       "url": "https://www.ellitoral.com/sucesos/jurado-enjuiciamiento-destituir-jueces-fiscales-defensores-santafe-proyecto-corte-suprema_0_2CQgEivCzW.html",
       "fecha": "2026-12-05T19:29:36.000Z",
@@ -351,7 +417,7 @@
       ]
     },
     {
-      "titulo": "Imputan a dos menores en Chaco por la muerte de una joven tras presunto hostigamiento",
+      "titulo": "Imputaron a dos adolescentes en Chaco por instigación al suicidio",
       "descripcion": "La investigación busca esclarecer los presuntos episodios de hostigamiento que habría sufrido la estudiante y determinar si las autoridades de su escuela actuaron ante las situaciones denunciadas.",
       "url": "https://www.ellitoral.com/sucesos/denisseaguero-chaco-instigacionalsuicidio-hostigamiento-resistencia-violenciaescolar-adolescentes-bullying_0_my3STTxDCr.html",
       "fecha": "2026-12-05T15:58:31.000Z",
@@ -362,7 +428,7 @@
       ]
     },
     {
-      "titulo": "Demora de siete años en el cumplimiento de una sentencia judicial por el caso Amarras",
+      "titulo": "Advierten demoras en el cumplimiento de la sentencia judicial por el caso Amarras",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/05/debilidad-o-hipocresia-del-estado-en-el-caso-amarras-una-sentencia-que-lleva-7-anos-esperando-su-cumplimiento",
       "fecha": "2026-12-05T15:00:00.000Z",
@@ -472,7 +538,7 @@
       ]
     },
     {
-      "titulo": "Identifican en San José a una mujer calcinada y la Justicia ratifica la autodeterminación",
+      "titulo": "Identificaron a la mujer hallada calcinada en San José y confirman que se trató de un suicidio",
       "descripcion": "La Justicia de Colón informó que ya se practicó la autopsia del cuerpo de una mujer calcinada hallada el jueves en San José. Mediante el cotejo de piezas dentarias, se constató que la persona fallecida era Laura Noemí Pereyra, de 69 años de edad.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/identifican-la-mujer-calcinada-en-san-jose-y-la-fiscalia-ratifica-la-hipotesis-de-la-autodeterminacion",
       "fecha": "2026-12-04T15:00:00.000Z",
@@ -483,23 +549,34 @@
       ]
     },
     {
-      "titulo": "Cuatro heridas al volcar un auto en la ruta 12 a la altura de Gualeguay",
+      "titulo": "Cuatro mujeres terminaron en el hospital tras volcar con su auto en la ruta 12",
       "descripcion": "Un auto volcó en la ruta 12, a la altura del kilómetro 247. Cuatro personas que viajaban desde Gualeguay hacia Estación Lazo fueron trasladadas al hospital de Gualeguay para su evaluación. Dos de ellas sufrieron fracturas en el brazo derecho, según el parte policial.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/volco-un-auto-en-la-ruta-12-las-cuatro-ocupantes-fueron-trasladadas-al-hospital",
       "fecha": "2026-12-04T15:00:00.000Z",
       "fuente": "Análisis Digital",
-      "lugar": "Gualeguay",
+      "lugar": "",
       "categorias": [
         "accidentes"
       ]
     },
     {
-      "titulo": "Un joven está en terapia intensiva tras un choque de motos en Paraná",
+      "titulo": "Un joven sigue en terapia intensiva tras chocar con su moto en Paraná",
       "descripcion": "El acompañante de una Honda Tornado sufrió un traumatismo de cráneo y permanece sedado en el Hospital San Martín. Los dos conductores recibieron el alta médica.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/un-joven-esta-en-terapia-tras-fuerte-choque-entre-dos-motos-en-parana",
       "fecha": "2026-12-04T15:00:00.000Z",
       "fuente": "Análisis Digital",
       "lugar": "Paraná",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Un ciclista murió tras ser atropellado por una camioneta en Gualeguay",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/04/481856-un-ciclista-murio-atropellado-por-una-camioneta-en-gualeguay",
+      "fecha": "2026-12-04T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "Gualeguay",
       "categorias": [
         "accidentes"
       ]
@@ -513,17 +590,6 @@
       "lugar": "Cerrito",
       "categorias": [
         "causas"
-      ]
-    },
-    {
-      "titulo": "Un ciclista murió tras ser atropellado por una camioneta en Gualeguay",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/04/481856-un-ciclista-murio-atropellado-por-una-camioneta-en-gualeguay",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "Gualeguay",
-      "categorias": [
-        "accidentes"
       ]
     },
     {
@@ -623,72 +689,6 @@
       "lugar": "Ramírez",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Un detenido y marihuana en operativos por fraude al Pami en Santa Fe",
-      "descripcion": "La Policía Federal realizó tres operativos en la gran ciudad del sur santafesino. Investigan una maniobra millonaria con recetas médicas falsificadas que involucraría también a empleados hospitalarios y farmacias.",
-      "url": "https://www.ellitoral.com/sucesos/operativo-defraudacion-pami-detenido-kilos-marihuana-secuestrados_0_uWn1wjxbA3.html",
-      "fecha": "2026-12-03T23:05:19.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Santa Fe",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Bomberos rescataron a un operario que cayó a un pozo en barrio Mayoraz",
-      "descripcion": "La víctima tiene 31 años y tuvo que ser hospitalizada. Todo ocurrió este jueves en un predio que la empresa Aguas Santafesinas tiene en barrio Jardín Mayoraz.",
-      "url": "https://www.ellitoral.com/sucesos/bomberos-rescataron-operario-cayo-profundo-pozo_0_hYxCNc0EOL.html",
-      "fecha": "2026-12-03T20:06:38.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Asaltaron una joyería en Temperley, usaron un escudo y siguen prófugos",
-      "descripcion": "Una banda armada irrumpió en un comercio de Temperley, robó dinero y joyas y protagonizó un tiroteo con la Policía. Los delincuentes lograron escapar y permanecen prófugos.",
-      "url": "https://www.ellitoral.com/sucesos/elsultan-lomasdezamora-temperley-asaltocomando-escudohumano-balacera-joyeria-camarasdeseguridad-asaltantes-tiroteo_0_nxcJzxH0l5.html",
-      "fecha": "2026-12-03T15:54:29.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Investigan la desaparición de una mujer tras hallar un cuerpo calcinado en San José",
-      "descripcion": "Un hombre de 68 años se presentó en la Jefatura Departamental de Colón para denunciar la desaparición de su pareja de 69 años, quien habría dejado una nota de despedida. La Justicia dispuso pericias inmediatas en el domicilio para determinar si existe vinculación con el cadáver …",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/03/mujer-calcinada-en-san-jose-investigan-la-version-de-un-hombre-que-denuncio-la-ausencia-de-su-pareja",
-      "fecha": "2026-12-03T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "San José",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre en Urdinarrain por amenazar a sus hijos con un cuchillo",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/03/481682-un-hombre-fue-detenido-en-urdinarrain-por-amenazar-con-un-cuchillo-a-sus-hijos-de-12-y-16-anos",
-      "fecha": "2026-12-03T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "Urdinarrain",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Una mujer resultó herida en Victoria durante un violento enfrentamiento vecinal y ataque a la Policía",
-      "descripcion": "El episodio ocurrió este miércoles por la tarde en el barrio Cuarto Cuartel de Victoria. La disputa se originó tras una denuncia por robo radicada hace dos meses.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/03/victoria-una-mujer-resulto-herida-en-medio-de-un-conflicto-vecinal-y-ataques-la-policia",
-      "fecha": "2026-12-03T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Victoria",
-      "categorias": [
-        "hechos"
       ]
     }
   ]

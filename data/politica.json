@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-06T21:49:09.376Z",
-  "timestamp_epoch": 1796593749,
-  "total_noticias": 111,
+  "last_updated": "2026-12-07T03:23:05.294Z",
+  "timestamp_epoch": 1796613785,
+  "total_noticias": 114,
   "window_days": 7,
   "categorias": [
     {
@@ -12,12 +12,12 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 21
+      "total": 22
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 41
+      "total": 42
     },
     {
       "id": "elecciones",
@@ -29,17 +29,17 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 37
+      "total": 41
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 14
+      "total": 15
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 43
+      "total": 39
     },
     {
       "id": "corrientes",
@@ -54,7 +54,7 @@
     {
       "id": "chaco",
       "nombre": "CHACO",
-      "total": 0
+      "total": 2
     },
     {
       "id": "formosa",
@@ -63,6 +63,123 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "La reactivación del Hospital Regional Sur: la gestión de Pullaro avanza con trabajos en los tres niveles del edificio",
+      "resumen": "El ministro de Obras Públicas, Lisandro Enrico, informó que los trabajos avanzan en simultáneo en los tres niveles del edificio. El hospital tendrá más de 38.000 metros cuadrados y brindará atención de alta complejidad a adultos, niños y embarazadas.",
+      "titulo_info": "El gobierno de Pullaro avanza con obras de reactivación en el Hospital Regional Sur que está en ejecución",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T03:22:17.436Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288106/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Zdero supervisó el avance de la obra de pavimento en Villa Altabe",
+      "resumen": "",
+      "titulo_info": "El gobernador Zdero supervisó la obra de pavimento en Villa Altabe que se encuentra en ejecución",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T03:21:09.822Z",
+      "jurisdiccion": "chaco",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://source.datachaco.com/content/bucket/1/211401w440h250c.jpg",
+      "fuente": "DataChaco"
+    },
+    {
+      "titulo": "Enojado, “Chiqui” Tapia presiona por una candidatura para tener fueros, pero el peronismo lo resiste",
+      "resumen": "",
+      "titulo_info": "Claudio Chiqui Tapia presiona por una candidatura para obtener fueros ante la resistencia del peronismo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T03:21:00.645Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "La UCR de Misiones abrió el juego para 2027 y estalló la interna por un posible pacto con el gobernador Passalacqua",
+      "resumen": "",
+      "titulo_info": "La UCR de Misiones abrió el juego para 2027 y generó una interna por un posible pacto con el gobernador Passalacqua",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T03:21:00.645Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Rescataron a un adolescente que se encontraba extraviado en inmediaciones de Casa de Gobierno",
+      "resumen": "",
+      "titulo_info": "Rescataron a un adolescente que se encontraba extraviado en las inmediaciones de la Casa de Gobierno",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T03:21:09.822Z",
+      "jurisdiccion": "chaco",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://source.datachaco.com/content/bucket/7/211407w440h250c.jpg",
+      "fuente": "DataChaco"
+    },
+    {
+      "titulo": "El “Milei bilardista” que quiere el Gabinete, el indulto a Francos y un pedido a la Iglesia por Salvia",
+      "resumen": "",
+      "titulo_info": "Analizan la conformación del Gabinete nacional, un indulto a Francos y un pedido a la Iglesia por Salvia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T03:21:00.645Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "La pelea de los primos Macri por el poder en la Ciudad: Mauricio insiste con De Andreis y Jorge busca blindar su acuerdo con los libertarios",
+      "resumen": "",
+      "titulo_info": "Mauricio Macri insiste con De Andreis mientras Jorge Macri busca blindar su acuerdo con los libertarios en la Ciudad",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T03:21:00.645Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Las lágrimas de Adrián Puente y Flor Andersen en adiós de Telemétrico, el programa que acompañó el fenómeno Colapinto en la Fórmula 1",
+      "resumen": "",
+      "titulo_info": "Adrián Puente y Flor Andersen se despidieron de Telemétrico, el programa que acompañó a Colapinto en la Fórmula 1",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T03:21:00.645Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Eisenkot le dice al presidente que la coalición está asegurada y promete ampliar el gobierno",
+      "resumen": "Gadi Eisenkot, líder del partido Yashar, dio un paso más hacia el fin del mandato de Benjamin Netanyahu como primer ministro, tras informar al presidente israelí, Isaac Herzog, de que había sentado las bases para un nuevo gobierno.",
+      "titulo_info": "Gadi Eisenkot le informó al presidente israelí Isaac Herzog que las bases para un nuevo gobierno están sentadas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T03:21:00.645Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.clarin.com/videos/eisenkot-dice-presidente-coalicion-asegurada-promete-ampliar-gobierno_3_gQpCQwyCYS.html",
+      "fuente": "Clarín Política"
+    },
     {
       "titulo": "La UCR Misiones aprobó negociar un frente electoral sin restricciones para 2027",
       "resumen": "La votación terminó con 46 votos afirmativos, 23 negativos y una abstención, tras más de cuatro horas de debate.",
@@ -88,6 +205,19 @@
       ],
       "url": "https://www.ellitoral.com/politica/leytributaria2027-maximilianopullaro-santafe-ingresosbrutos-mipymes-florenciogalindez-impuestodesellos_0_3MwpJBc66p.html",
       "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "El Congreso, sin tregua. Tres leyes encaminadas y una agenda de Milei que amenaza con desbordar diciembre",
+      "resumen": "El Poder Ejecutivo no descarta extender las sesiones extraordinarias; las dificultades para sancionar el presupuesto 2027 y la ley Malvinas; los proyectos que podrían postergarse",
+      "titulo_info": "El Congreso avanza con tres leyes mientras la agenda del Poder Ejecutivo para diciembre podría incluir sesiones extraordinarias",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-06T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-congreso-sin-tregua-tres-leyes-encaminadas-y-una-agenda-de-milei-que-amenaza-con-desbordar-nid06122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "La fibromialgia ya tiene una ley bonaerense después de años de reclamos",
@@ -1073,6 +1203,19 @@
       "fuente": "APF Digital"
     },
     {
+      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "resumen": "",
+      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
+      "fuente": "Análisis Digital"
+    },
+    {
       "titulo": "Lena en el debate por Ficha Limpia: “Saldamos una deuda histórica pendiente desde la Reforma Constitucional de 2008”",
       "resumen": "",
       "titulo_info": "La diputada Lena respaldó el proyecto de Ficha Limpia en el debate parlamentario",
@@ -1098,19 +1241,6 @@
       ],
       "url": "/noticias/2026/12/02/481625-el-justicialismo-se-opuso-a-los-cambios-de-la-ley-de-obras-publicas-que-impulsa-frigerio-porque-convierten-la-excepcion-en-regla",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "resumen": "",
-      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
-      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia: el voto fue unánime",
@@ -1426,98 +1556,6 @@
         "gobierno"
       ],
       "url": "/politica/hospital-escuela-de-salud-mental-trabajadores-cuestionaron-el-cambio-de-gestion-y-reclamaron-mayor-presupuesto.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Profesionales del Hospital de Puerto Rico se capacitaron en Soporte Vital Avanzado en Trauma",
-      "resumen": "El programa ATLS constituye un estándar de educación médica continua con reconocimiento internacional, desarrollado por el Comité de Trauma del Colegio Americano de Cirujanos.",
-      "titulo_info": "Profesionales del Hospital de Puerto Rico se capacitaron en Soporte Vital Avanzado en Trauma mediante el programa ATLS",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.676Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/01/930540-profesionales-del-hospital-de-puerto-rico-se-capacitaron-en-soporte-vital-avanzado-en-trauma",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Diputados: el oficialismo confía en que tiene los números para un dictamen exprés de la reforma electoral que suspende las PASO",
-      "resumen": "",
-      "titulo_info": "El oficialismo en Diputados confía en conseguir un dictamen exprés para el proyecto de reforma electoral que suspende las PASO",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.890Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Recategorización de Enfermería: convocaron a la Paritaria Sectorial de Salud",
-      "resumen": "",
-      "titulo_info": "Convocaron a la Paritaria Sectorial de Salud para tratar la recategorización de enfermería",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.908Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/recategorizacion-de-enfermeria-convocaron-a-la-paritaria-sectorial-de-salud.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Mauricio Macri presentó su documental, se mostró con Karina Milei y Patricia Bullrich y dejó un guiño electoral: “No podemos volver atrás”",
-      "resumen": "",
-      "titulo_info": "El expresidente Mauricio Macri presentó su documental acompañado por Karina Milei y Patricia Bullrich en un evento con guiños electorales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.890Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Entre Ríos avanza en las gestiones para un nuevo financiamiento del BID destinado a saneamiento y agua potable",
-      "resumen": "",
-      "titulo_info": "El gobierno de Entre Ríos avanza en las gestiones para obtener un nuevo financiamiento del BID destinado a obras de saneamiento y agua potable",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.908Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/politica/entre-rios-avanza-en-gestiones-para-nuevo-financiamiento-del-bid.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Tras ser increpado por una madre, habló el decano de Famaf: “Mi deber es defender el presupuesto para que los próximos puedan tener el mismo título que su hijo”",
-      "resumen": "",
-      "titulo_info": "El decano de Famaf defendió el presupuesto universitario tras ser increpado por una madre en el ámbito de la institución académica",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.890Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Germán López Segura confirmó su precandidatura a intendente: “Quiero cambiar Paraná”",
-      "resumen": "",
-      "titulo_info": "Germán López Segura confirmó su precandidatura a intendente de la ciudad de Paraná con el objetivo de impulsar cambios en la gestión local",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.908Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/german-lopez-segura-confirmo-su-precandidatura-a-intendente-quiero-cambiar-parana.htm",
       "fuente": "Elonce Política"
     }
   ]

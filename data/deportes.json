@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T21:49:59.006Z",
+  "actualizado": "2026-12-07T03:23:54.832Z",
   "ciudades": [
     {
       "id": "parana",
@@ -54,15 +54,15 @@
                   "pts": 64,
                   "cambio_fuente": 0,
                   "ultimo": {
-                    "fecha": "2026-12-02T23:00Z",
+                    "fecha": "2026-12-07T00:00Z",
                     "contexto": "Reducido · Semifinales",
-                    "local": "Colón (Santa Fe)",
-                    "visitante": "Tristán Suárez",
+                    "local": "Tristán Suárez",
+                    "visitante": "Colón (Santa Fe)",
                     "marcador_local": 1,
-                    "marcador_visitante": 0,
+                    "marcador_visitante": 1,
                     "estado": "finalizado",
-                    "logo_local": null,
-                    "logo_visitante": "https://a.espncdn.com/i/teamlogos/soccer/500/10163.png"
+                    "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/10163.png",
+                    "logo_visitante": null
                   },
                   "proximo": null,
                   "cambio": 0,
@@ -83,15 +83,15 @@
                   "pts": 62,
                   "cambio_fuente": 0,
                   "ultimo": {
-                    "fecha": "2026-12-02T23:00Z",
+                    "fecha": "2026-12-06T22:00Z",
                     "contexto": "Reducido · Semifinales",
-                    "local": "Deportivo Madryn",
-                    "visitante": "Atlanta",
-                    "marcador_local": 2,
+                    "local": "Atlanta",
+                    "visitante": "Deportivo Madryn",
+                    "marcador_local": 1,
                     "marcador_visitante": 1,
                     "estado": "finalizado",
-                    "logo_local": null,
-                    "logo_visitante": "https://a.espncdn.com/i/teamlogos/soccer/500/10146.png"
+                    "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/10146.png",
+                    "logo_visitante": null
                   },
                   "proximo": null,
                   "cambio": 0,
@@ -899,15 +899,15 @@
                   "pts": 33,
                   "cambio_fuente": 0,
                   "ultimo": {
-                    "fecha": "2026-11-29T23:30Z",
-                    "contexto": "Clausura · Cuartos de Final",
-                    "local": "Boca Juniors",
-                    "visitante": "Gimnasia La Plata",
-                    "marcador_local": 1,
+                    "fecha": "2026-12-07T01:00Z",
+                    "contexto": "Clausura · Semifinales",
+                    "local": "Rosario Central",
+                    "visitante": "Boca Juniors",
+                    "marcador_local": 2,
                     "marcador_visitante": 0,
                     "estado": "finalizado",
-                    "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-                    "logo_visitante": null
+                    "logo_local": null,
+                    "logo_visitante": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png"
                   },
                   "proximo": null,
                   "cambio": 0,
@@ -1044,14 +1044,14 @@
                   "pts": 23,
                   "cambio_fuente": 0,
                   "ultimo": {
-                    "fecha": "2026-11-28T23:00Z",
-                    "contexto": "Clausura · Cuartos de Final",
-                    "local": "Vélez Sarsfield",
+                    "fecha": "2026-12-06T22:00Z",
+                    "contexto": "Clausura · Semifinales",
+                    "local": "River Plate",
                     "visitante": "Independiente",
-                    "marcador_local": 1,
+                    "marcador_local": 6,
                     "marcador_visitante": 1,
                     "estado": "finalizado",
-                    "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21.png",
+                    "logo_local": null,
                     "logo_visitante": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png"
                   },
                   "proximo": null,
@@ -1833,20 +1833,20 @@
                   "pos": 3,
                   "equipo": "REGATAS (SN)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2149/114733",
-                  "pj": 9,
-                  "g": 6,
+                  "pj": 10,
+                  "g": 7,
                   "p": 3,
-                  "gf": 735,
-                  "gc": 752,
-                  "pts": 15,
-                  "pct": "66,6",
+                  "gf": 822,
+                  "gc": 831,
+                  "pts": 17,
+                  "pct": "70,0",
                   "ultimo": {
                     "fecha": "2026-12-06T20:30:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "REGATAS (SN)",
                     "visitante": "PERGAMINO BASQUET",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 87,
+                    "marcador_visitante": 79,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2149/114733",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2254/114918"
@@ -2127,6 +2127,43 @@
                 },
                 {
                   "pos": 11,
+                  "equipo": "ROCAMORA",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1385/112972",
+                  "pj": 9,
+                  "g": 4,
+                  "p": 5,
+                  "gf": 668,
+                  "gc": 696,
+                  "pts": 13,
+                  "pct": "44,4",
+                  "ultimo": {
+                    "fecha": "2026-12-06T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "ROCAMORA",
+                    "visitante": "RACING (A)",
+                    "marcador_local": 77,
+                    "marcador_visitante": 69,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-11T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "ROCAMORA",
+                    "visitante": "UNIÓN (MDP)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2378/115029"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 2,
+                  "destacado": true
+                },
+                {
+                  "pos": 12,
                   "equipo": "QUILMES (MDP)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2377/112559",
                   "pj": 9,
@@ -2159,11 +2196,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2377/112559"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
-                  "pos": 12,
+                  "pos": 13,
                   "equipo": "PROVINCIAL (R)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1761/114897",
                   "pj": 9,
@@ -2196,81 +2233,44 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1761/114897"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
-                },
-                {
-                  "pos": 13,
-                  "equipo": "ROCAMORA",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1385/112972",
-                  "pj": 8,
-                  "g": 3,
-                  "p": 5,
-                  "gf": 591,
-                  "gc": 627,
-                  "pts": 11,
-                  "pct": "37,5",
-                  "ultimo": {
-                    "fecha": "2026-11-30T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "ROCAMORA",
-                    "visitante": "DEP. VIEDMA",
-                    "marcador_local": 73,
-                    "marcador_visitante": 85,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2173/114689"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-06T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "ROCAMORA",
-                    "visitante": "RACING (A)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 1,
-                  "destacado": true
                 },
                 {
                   "pos": 14,
                   "equipo": "RACING (A)",
                   "logo": "https://www.laliganacional.com.ar/escudos/83/113741",
-                  "pj": 9,
+                  "pj": 10,
                   "g": 3,
-                  "p": 6,
-                  "gf": 751,
-                  "gc": 758,
-                  "pts": 12,
-                  "pct": "33,3",
+                  "p": 7,
+                  "gf": 820,
+                  "gc": 835,
+                  "pts": 13,
+                  "pct": "30,0",
                   "ultimo": {
-                    "fecha": "2026-12-04T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "LA UNIÓN (C)",
-                    "visitante": "RACING (A)",
-                    "marcador_local": 97,
-                    "marcador_visitante": 80,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1420/113925",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-06T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "ROCAMORA",
                     "visitante": "RACING (A)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
+                    "marcador_local": 77,
+                    "marcador_visitante": 69,
+                    "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
                   },
+                  "proximo": {
+                    "fecha": "2026-12-11T20:30:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "RACING (A)",
+                    "visitante": "RIVER",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/83/113741",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/85/114766"
+                  },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2307,7 +2307,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2378/115029"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2344,27 +2344,27 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2378/115029"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
                   "pos": 17,
                   "equipo": "PERGAMINO BASQUET",
                   "logo": "https://www.laliganacional.com.ar/escudos/2254/114918",
-                  "pj": 7,
+                  "pj": 8,
                   "g": 1,
-                  "p": 6,
-                  "gf": 558,
-                  "gc": 597,
-                  "pts": 8,
-                  "pct": "14,2",
+                  "p": 7,
+                  "gf": 637,
+                  "gc": 684,
+                  "pts": 9,
+                  "pct": "12,5",
                   "ultimo": {
                     "fecha": "2026-12-06T20:30:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "REGATAS (SN)",
                     "visitante": "PERGAMINO BASQUET",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 87,
+                    "marcador_visitante": 79,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2149/114733",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2254/114918"
@@ -2386,17 +2386,28 @@
                 }
               ],
               "partido": {
-                "fecha": "2026-11-30T21:00:00-03:00",
+                "fecha": "2026-12-06T21:00:00-03:00",
                 "contexto": "Conferencia Sur",
                 "local": "ROCAMORA",
-                "visitante": "DEP. VIEDMA",
-                "marcador_local": 73,
-                "marcador_visitante": 85,
+                "visitante": "RACING (A)",
+                "marcador_local": 77,
+                "marcador_visitante": 69,
                 "estado": "finalizado",
                 "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
-                "logo_visitante": "https://www.laliganacional.com.ar/escudos/2173/114689"
+                "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
               },
               "ultimos": [
+                {
+                  "fecha": "2026-12-06T21:00:00-03:00",
+                  "contexto": "Conferencia Sur",
+                  "local": "ROCAMORA",
+                  "visitante": "RACING (A)",
+                  "marcador_local": 77,
+                  "marcador_visitante": 69,
+                  "estado": "finalizado",
+                  "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
+                  "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
+                },
                 {
                   "fecha": "2026-11-30T21:00:00-03:00",
                   "contexto": "Conferencia Sur",
@@ -2451,17 +2462,6 @@
                   "estado": "finalizado",
                   "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
                   "logo_visitante": "https://www.laliganacional.com.ar/escudos/85/114766"
-                },
-                {
-                  "fecha": "2026-10-22T21:00:00-03:00",
-                  "contexto": "Conferencia Sur",
-                  "local": "ROCAMORA",
-                  "visitante": "PERGAMINO BASQUET",
-                  "marcador_local": 77,
-                  "marcador_visitante": 75,
-                  "estado": "finalizado",
-                  "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
-                  "logo_visitante": "https://www.laliganacional.com.ar/escudos/2254/114918"
                 }
               ]
             }
@@ -2488,43 +2488,6 @@
               "tabla": [
                 {
                   "pos": 1,
-                  "equipo": "SAN ISIDRO",
-                  "logo": "https://www.laliganacional.com.ar/escudos/2043/114446",
-                  "pj": 7,
-                  "g": 7,
-                  "p": 0,
-                  "gf": 524,
-                  "gc": 434,
-                  "pts": 14,
-                  "pct": "100,0",
-                  "ultimo": {
-                    "fecha": "2026-11-22T21:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "MITRE (POSADAS)",
-                    "visitante": "SAN ISIDRO",
-                    "marcador_local": 59,
-                    "marcador_visitante": 64,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-06T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "SAN ISIDRO",
-                    "visitante": "UNION (SF)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2043/114446",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 1,
-                  "destacado": false
-                },
-                {
-                  "pos": 2,
                   "equipo": "SALTA BASKET",
                   "logo": "https://www.laliganacional.com.ar/escudos/2641/112545",
                   "pj": 8,
@@ -2555,6 +2518,43 @@
                     "estado": "programado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1836/112840",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 2,
+                  "equipo": "SAN ISIDRO",
+                  "logo": "https://www.laliganacional.com.ar/escudos/2043/114446",
+                  "pj": 8,
+                  "g": 7,
+                  "p": 1,
+                  "gf": 608,
+                  "gc": 520,
+                  "pts": 15,
+                  "pct": "87,5",
+                  "ultimo": {
+                    "fecha": "2026-12-06T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SAN ISIDRO",
+                    "visitante": "UNION (SF)",
+                    "marcador_local": 84,
+                    "marcador_visitante": 86,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2043/114446",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-13T20:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SAN ISIDRO",
+                    "visitante": "SANTA PAULA (G)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2043/114446",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1691/114985"
                   },
                   "cambio_fuente": null,
                   "cambio": -1,
@@ -2599,6 +2599,43 @@
                 },
                 {
                   "pos": 4,
+                  "equipo": "UNION (SF)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1913/115314",
+                  "pj": 9,
+                  "g": 6,
+                  "p": 3,
+                  "gf": 825,
+                  "gc": 785,
+                  "pts": 15,
+                  "pct": "66,6",
+                  "ultimo": {
+                    "fecha": "2026-12-06T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SAN ISIDRO",
+                    "visitante": "UNION (SF)",
+                    "marcador_local": 84,
+                    "marcador_visitante": 86,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2043/114446",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-08T21:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "EL CEIBO (SF)",
+                    "visitante": "UNION (SF)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2039/114853",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 1,
+                  "destacado": true
+                },
+                {
+                  "pos": 5,
                   "equipo": "EL CEIBO (SF)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2039/114853",
                   "pj": 9,
@@ -2631,45 +2668,8 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
                   },
                   "cambio_fuente": null,
-                  "cambio": 2,
-                  "destacado": false
-                },
-                {
-                  "pos": 5,
-                  "equipo": "UNION (SF)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1913/115314",
-                  "pj": 8,
-                  "g": 5,
-                  "p": 3,
-                  "gf": 739,
-                  "gc": 701,
-                  "pts": 13,
-                  "pct": "62,5",
-                  "ultimo": {
-                    "fecha": "2026-12-04T21:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "BOCHAS (CC)",
-                    "visitante": "UNION (SF)",
-                    "marcador_local": 111,
-                    "marcador_visitante": 106,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1672/113545",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-06T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "SAN ISIDRO",
-                    "visitante": "UNION (SF)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2043/114446",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
-                  },
-                  "cambio_fuente": null,
                   "cambio": -1,
-                  "destacado": true
+                  "destacado": false
                 },
                 {
                   "pos": 6,
@@ -2705,7 +2705,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2729/112674"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2742,7 +2742,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2779,11 +2779,48 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
                   "pos": 9,
+                  "equipo": "BARRIO JARDIN (T)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/2501/114142",
+                  "pj": 11,
+                  "g": 6,
+                  "p": 5,
+                  "gf": 898,
+                  "gc": 886,
+                  "pts": 17,
+                  "pct": "54,5",
+                  "ultimo": {
+                    "fecha": "2026-12-06T22:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "BARRIO JARDIN (T)",
+                    "visitante": "RIACHUELO (LR)",
+                    "marcador_local": 91,
+                    "marcador_visitante": 69,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-16T00:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SANTA PAULA (G)",
+                    "visitante": "BARRIO JARDIN (T)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1691/114985",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 10,
                   "equipo": "SANTA PAULA (G)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1691/114985",
                   "pj": 10,
@@ -2816,44 +2853,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1883/114369"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 10,
-                  "equipo": "BARRIO JARDIN (T)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                  "pj": 10,
-                  "g": 5,
-                  "p": 5,
-                  "gf": 807,
-                  "gc": 817,
-                  "pts": 15,
-                  "pct": "50,0",
-                  "ultimo": {
-                    "fecha": "2026-12-01T22:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "BARRIO JARDIN (T)",
-                    "visitante": "BARRIO PARQUE",
-                    "marcador_local": 97,
-                    "marcador_visitante": 92,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-06T22:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "BARRIO JARDIN (T)",
-                    "visitante": "RIACHUELO (LR)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
@@ -2890,7 +2890,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1725/115054"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2927,7 +2927,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1725/115054"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -3038,44 +3038,44 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1672/113545"
                   },
                   "cambio_fuente": null,
-                  "cambio": 2,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
                   "pos": 16,
                   "equipo": "RIACHUELO (LR)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1903/115104",
-                  "pj": 11,
+                  "pj": 12,
                   "g": 2,
-                  "p": 9,
-                  "gf": 835,
-                  "gc": 972,
-                  "pts": 13,
-                  "pct": "18,1",
+                  "p": 10,
+                  "gf": 904,
+                  "gc": 1063,
+                  "pts": 14,
+                  "pct": "16,6",
                   "ultimo": {
-                    "fecha": "2026-12-02T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "RIACHUELO (LR)",
-                    "visitante": "COMUNICACIONES",
-                    "marcador_local": 90,
-                    "marcador_visitante": 97,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1903/115104",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1435/112548"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-06T22:00:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "BARRIO JARDIN (T)",
                     "visitante": "RIACHUELO (LR)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
+                    "marcador_local": 91,
+                    "marcador_visitante": 69,
+                    "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
                   },
+                  "proximo": {
+                    "fecha": "2026-12-07T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "INDEPENDIENTE (SDE)",
+                    "visitante": "RIACHUELO (LR)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1883/114369",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
+                  },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -3112,22 +3112,33 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 }
               ],
               "partido": {
-                "fecha": "2026-12-04T21:00:00-03:00",
+                "fecha": "2026-12-06T21:30:00-03:00",
                 "contexto": "Conferencia Norte",
-                "local": "BOCHAS (CC)",
+                "local": "SAN ISIDRO",
                 "visitante": "UNION (SF)",
-                "marcador_local": 111,
-                "marcador_visitante": 106,
+                "marcador_local": 84,
+                "marcador_visitante": 86,
                 "estado": "finalizado",
-                "logo_local": "https://www.laliganacional.com.ar/escudos/1672/113545",
+                "logo_local": "https://www.laliganacional.com.ar/escudos/2043/114446",
                 "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
               },
               "ultimos": [
+                {
+                  "fecha": "2026-12-06T21:30:00-03:00",
+                  "contexto": "Conferencia Norte",
+                  "local": "SAN ISIDRO",
+                  "visitante": "UNION (SF)",
+                  "marcador_local": 84,
+                  "marcador_visitante": 86,
+                  "estado": "finalizado",
+                  "logo_local": "https://www.laliganacional.com.ar/escudos/2043/114446",
+                  "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
+                },
                 {
                   "fecha": "2026-12-04T21:00:00-03:00",
                   "contexto": "Conferencia Norte",
@@ -3182,17 +3193,6 @@
                   "estado": "finalizado",
                   "logo_local": "https://www.laliganacional.com.ar/escudos/2168/112811",
                   "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
-                },
-                {
-                  "fecha": "2026-10-30T21:00:00-03:00",
-                  "contexto": "Conferencia Norte",
-                  "local": "UNION (SF)",
-                  "visitante": "COMUNICACIONES",
-                  "marcador_local": 96,
-                  "marcador_visitante": 82,
-                  "estado": "finalizado",
-                  "logo_local": "https://www.laliganacional.com.ar/escudos/1913/115314",
-                  "logo_visitante": "https://www.laliganacional.com.ar/escudos/1435/112548"
                 }
               ]
             },
