@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07T03:23:05.294Z",
-  "timestamp_epoch": 1796613785,
-  "total_noticias": 114,
+  "last_updated": "2026-12-07T15:06:18.199Z",
+  "timestamp_epoch": 1796655978,
+  "total_noticias": 118,
   "window_days": 7,
   "categorias": [
     {
@@ -12,24 +12,24 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 22
+      "total": 23
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 42
+      "total": 41
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 24
+      "total": 27
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 41
+      "total": 43
     },
     {
       "id": "santa_fe",
@@ -39,7 +39,7 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 39
+      "total": 41
     },
     {
       "id": "corrientes",
@@ -63,6 +63,97 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Una funcionaria británica habla de “fracaso” por la apelación argentina al Tribunal del Mar y lanzó una velada advertencia sobre la ley Malvinas",
+      "resumen": "",
+      "titulo_info": "Una funcionaria británica cuestiona la apelación argentina al Tribunal del Mar por la ley Malvinas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T15:04:09.412Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Iprodha prevé construir 500 viviendas en el primer tramo del 2027 y reconocen demoras por falta de fondos nacionales",
+      "resumen": "Juan Carlos Pereira, presidente del organismo, anticipó que el primer semestre entrante estará marcado por la finalización de obras en ejecución y el inicio de nuevos proyectos habitacionales en municipios como Oberá y Alem. Confirmó que habrá nuevas convocatorias y que se mantendrán los cupos para familias con o sin menores a cargo.",
+      "titulo_info": "El Iprodha prevé construir 500 viviendas en el primer tramo de 2027 tras demoras por fondos nacionales y el proyecto está anunciado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T15:04:09.226Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/07/931589-iprodha-preve-construir-500-viviendas-en-el-primer-tramo-del-2027-y-reconocen-demoras-por-falta-de-fondos-nacionales",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Frigerio destacó “el equilibrio fiscal de Entre Ríos” en Seminario Nacional de Presupuesto Público",
+      "resumen": "",
+      "titulo_info": "Rogelio Frigerio destaca el equilibrio fiscal de Entre Ríos en el Seminario Nacional de Presupuesto Público",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T15:04:07.903Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/frigerio-destaco-el-equilibrio-fiscal-de-entre-rios-en-seminario.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Gastón Gaudio estalló tras el 6-1 de River a Independiente y lanzó una advertencia a una semana de las elecciones: \"No necesita mendigar favores a la AFA",
+      "resumen": "",
+      "titulo_info": "Gastón Gaudio critica a la AFA tras el partido entre River e Independiente a una semana de las elecciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T15:04:09.412Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El PJ convocará a elecciones para febrero si se suspenden las PASO",
+      "resumen": "",
+      "titulo_info": "El PJ convoca a elecciones partidarias para febrero ante una posible suspensión de las PASO y el proyecto está presentado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T15:04:07.903Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/04/481847-el-pj-convocara-a-elecciones-para-febrero-si-se-suspenden-las-paso",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Prohíben uso de un lote de fentanilo tras una alerta de un hospital de La Pampa",
+      "resumen": "La medida preventiva dispuesta por Anmat rige en todo el país y alcanza a unidades elaboradas por VEINFAR. El organismo pidió a los centros de salud que no utilicen el lote mientras investiga un presunto desvío de calidad.",
+      "titulo_info": "La Anmat prohíbe el uso de un lote de fentanilo en todo el país tras una alerta hospitalaria y la medida está dispuesta",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T15:04:09.226Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/07/931628-prohiben-uso-de-un-lote-de-fentanilo-tras-una-alerta-de-un-hospital-de-la-pampa",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "“No creo que esté buscando competir”. Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina y sus ataques a la prensa",
+      "resumen": "El Presidente aseguró que el Gobierno está preparado para afrontar un escenario político adverso, elogió el armado de La Libertad Avanza y justificó sus cuestionamientos a periodistas",
+      "titulo_info": "Javier Milei analiza el escenario económico para el año electoral y descarta una candidatura de Karina Milei",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/milei-hablo-de-la-economia-en-un-ano-electoral-una-eventual-candidatura-de-karina-y-sus-criticas-a-nid07122026/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "La reactivación del Hospital Regional Sur: la gestión de Pullaro avanza con trabajos en los tres niveles del edificio",
       "resumen": "El ministro de Obras Públicas, Lisandro Enrico, informó que los trabajos avanzan en simultáneo en los tres niveles del edificio. El hospital tendrá más de 38.000 metros cuadrados y brindará atención de alta complejidad a adultos, niños y embarazadas.",
@@ -1203,19 +1294,6 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "resumen": "",
-      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
-      "fuente": "Análisis Digital"
-    },
-    {
       "titulo": "Lena en el debate por Ficha Limpia: “Saldamos una deuda histórica pendiente desde la Reforma Constitucional de 2008”",
       "resumen": "",
       "titulo_info": "La diputada Lena respaldó el proyecto de Ficha Limpia en el debate parlamentario",
@@ -1241,6 +1319,19 @@
       ],
       "url": "/noticias/2026/12/02/481625-el-justicialismo-se-opuso-a-los-cambios-de-la-ley-de-obras-publicas-que-impulsa-frigerio-porque-convierten-la-excepcion-en-regla",
       "fuente": "APF Digital"
+    },
+    {
+      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "resumen": "",
+      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
+      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia: el voto fue unánime",
@@ -1516,46 +1607,6 @@
         "elecciones"
       ],
       "url": "/politica/santa-fe-oficializo-el-calendario-electoral-2027-cuando-seran-las-paso-y-las-generales.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Casi un metro de agua y complicaciones en calle Gobernador Barreyro por las intensas lluvias",
-      "resumen": "La cantidad de lluvia caída hizo que en pocos minutos se eleve el cauce del arroyo que cruza la zona, lo que sumado al agua que baja de la zona alta, inundó el lugar.",
-      "titulo_info": "Se registraron complicaciones e inundaciones en la calle Gobernador Barreyro debido a las intensas lluvias y al desborde de un arroyo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.676Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/01/930603-casi-un-metro-de-agua-y-complicaciones-en-calle-gobernador-barreyro-por-las-intensas-lluvias",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Ley de soberanía: organizaciones civiles alertaron al Congreso por los riesgos ocultos del proyecto",
-      "resumen": "Unas 25 organizaciones, entre ellas el CELS y Amnistía Internacional, denunciaron ante Diputados que el proyecto de Ley de Soberanía amplía las facultades del Ejecutivo para sancionar a entidades críticas y que reciben financiamiento extranjero.",
-      "titulo_info": "Organizaciones civiles alertaron en el Congreso sobre los riesgos del proyecto de Ley de Soberanía presentado ante Diputados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:46.339Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/01/ley-de-soberania-organizaciones-civiles-alertaron-al-congreso-por-los-riesgos-ocultos-del-proyecto/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Hospital Escuela de Salud Mental: trabajadores cuestionaron el cambio de gestión y reclamaron mayor presupuesto",
-      "resumen": "",
-      "titulo_info": "Trabajadores del Hospital Escuela de Salud Mental cuestionaron el cambio de gestión y reclamaron mayor presupuesto",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.908Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras",
-        "gobierno"
-      ],
-      "url": "/politica/hospital-escuela-de-salud-mental-trabajadores-cuestionaron-el-cambio-de-gestion-y-reclamaron-mayor-presupuesto.htm",
       "fuente": "Elonce Política"
     }
   ]
