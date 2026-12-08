@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-08T04:19:33.540Z",
-  "timestamp_epoch": 1796703573,
-  "total_noticias": 115,
+  "last_updated": "2026-12-08T16:36:24.967Z",
+  "timestamp_epoch": 1796747784,
+  "total_noticias": 116,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 36
+      "total": 37
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 20
+      "total": 19
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 44
+      "total": 46
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 28
+      "total": 27
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 43
+      "total": 42
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 13
+      "total": 12
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 41
+      "total": 42
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 10
+      "total": 12
     },
     {
       "id": "chaco",
@@ -64,18 +64,96 @@
   ],
   "noticias": [
     {
-      "titulo": "El intendente Forest Gump: caminó 400 kilómetros para lanzarse como candidato a gobernador en la Provincia",
+      "titulo": "Sergio Paz anunció que será precandidato a intendente por el Partido Justicialista",
       "resumen": "",
-      "titulo_info": "El intendente conocido como Forest Gump lanzó su candidatura a gobernador en la provincia tras caminar 400 kilómetros",
+      "titulo_info": "Sergio Paz oficializó su precandidatura a intendente de la ciudad por el Partido Justicialista",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-08T04:17:27.874Z",
-      "jurisdiccion": "nacional",
+      "fecha": "2026-12-08T16:34:13.345Z",
+      "jurisdiccion": "entre_rios",
       "categorias": [
         "gobierno",
         "elecciones"
       ],
+      "url": "/politica/sergio-paz-anuncio-que-sera-precandidato-a-intendente-por-el-partido-justicialista.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "CTA Misiones firmará acuerdo con gremios de Brasil para proteger a trabajadores migrantes",
+      "resumen": "Dirigentes sindicales de ambos países, celebrarán convenio, mañana miércoles, para hacer respetar los derechos laborales de misioneros que salen de la argentina en busca de empleo",
+      "titulo_info": "La CTA Misiones firmará mañana un acuerdo con sindicatos de Brasil para proteger a los trabajadores migrantes",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T16:34:12.639Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931826-cta-misiones-firmara-acuerdo-con-gremios-de-brasil-para-proteger-a-trabajadores-migrantes",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Duro mensaje de la Iglesia por la ley del juego en la Provincia: “No se puede jugar con la vida”",
+      "resumen": "",
+      "titulo_info": "La Iglesia cuestionó duramente la ley del juego en la provincia en un mensaje difundido recientemente",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T16:34:13.287Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Malvinas: Reino Unido advirtió que responderá si Argentina avanza con una nueva ley",
+      "resumen": "La ministra británica de Territorios de Ultramar y el Caribe, Uma Kumaran, anticipó una respuesta “firme y proporcionada” si el Congreso sanciona el proyecto que busca endurecer las sanciones contra las empresas que exploten recursos naturales en las islas sin autorización argentina. El canciller Pablo Quirno cuestionó la postura de Londres y ratificó el reclamo de soberanía.",
+      "titulo_info": "Reino Unido advirtió que responderá si el Congreso aprueba el proyecto de ley que endurece sanciones por la explotación de recursos en Malvinas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T16:34:12.639Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931802-malvinas-reino-unido-advirtio-que-respondera-si-argentina-avanza-con-una-nueva-ley",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El primer ministro de Canadá abre la puerta a un acuerdo con Brasil y crece el riesgo de ruptura del Mercosur",
+      "resumen": "",
+      "titulo_info": "El primer ministro de Canadá abrió la puerta a un acuerdo con Brasil y puso en riesgo la continuidad del Mercosur",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T16:34:13.287Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
+      "resumen": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
+      "titulo_info": "Santa Fe fijó el calendario para las elecciones provinciales de gobernador previstas para 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T15:00:00.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Malestar por las demoras. La Iglesia les pidió a los senadores bonaerenses que aprueben la ley de ludopatía “con urgencia”",
+      "resumen": "Los obispos reclamaron que los legisladores completen la media sanción que la norma logró en la Cámara de Diputados provincial; la semana pasada, fracasó una sesión y se prevé otra el jueves",
+      "titulo_info": "La Iglesia reclamó a los senadores bonaerenses la pronta aprobación del proyecto con media sanción sobre ludopatía",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/la-iglesia-les-pidio-a-los-senadores-bonaerenses-que-aprueben-la-ley-de-ludopatia-con-urgencia-nid08122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "Manuel Troncoso hizo un balance de gestión, habló de la agenda electoral y anticipó nueva paritaria salarial docente",
@@ -92,13 +170,14 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Crisis en uno de los gremios más grandes del país: la Justicia apartó al jefe de la UATRE y suspendió las elecciones del sindicato de peones rurales",
+      "titulo": "El intendente Forest Gump: caminó 400 kilómetros para lanzarse como candidato a gobernador en la Provincia",
       "resumen": "",
-      "titulo_info": "La Justicia apartó al jefe de la UATRE y suspendió las elecciones del gremio de peones rurales por una crisis interna",
+      "titulo_info": "El intendente conocido como Forest Gump lanzó su candidatura a gobernador en la provincia tras caminar 400 kilómetros",
       "titulo_info_src": "llm",
       "fecha": "2026-12-08T04:17:27.874Z",
       "jurisdiccion": "nacional",
       "categorias": [
+        "gobierno",
         "elecciones"
       ],
       "url": "",
@@ -116,6 +195,19 @@
       ],
       "url": "/provinciales/2026/12/07/el-miercoles-el-senado-aprobara-el-presupuesto-la-integracion-del-banco-de-entre-rios-y-la-reforma-politica",
       "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Crisis en uno de los gremios más grandes del país: la Justicia apartó al jefe de la UATRE y suspendió las elecciones del sindicato de peones rurales",
+      "resumen": "",
+      "titulo_info": "La Justicia apartó al jefe de la UATRE y suspendió las elecciones del gremio de peones rurales por una crisis interna",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T04:17:27.874Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
     },
     {
       "titulo": "The Wall Street Journal afirma que el argentino Rafael Grossi es “por lejos” el mejor candidato para conducir la ONU",
@@ -222,19 +314,6 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "Presupuesto. Santilli negocia más fondos con los rectores, pero depende del aval de Caputo y el acuerdo está lejos",
-      "resumen": "El número que baraja el oficialismo es de $9 billones, por debajo de los $10 billones que reclaman desde el Consejo Interuniversitario Nacional y los $11 billones que aprobó la oposición en Diputados; la mira en Economía",
-      "titulo_info": "Diego Santilli negocia con los rectores un presupuesto universitario de 9 billones de pesos pero el acuerdo con el aval de Caputo está lejos de aprobarse",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-07T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/presupuesto-santilli-negocia-mas-fondos-con-los-rectores-pero-depende-del-aval-de-caputo-y-el-nid07122026/",
-      "fuente": "La Nación Política"
-    },
-    {
       "titulo": "La UCR no juega desde 2007. Un intendente radical llegó a La Plata a pie para promocionarse como candidato a gobernador",
       "resumen": "Franco Flexas, de General Viamonte, hizo un recorrido con paradas en pueblos que comenzó el 17 de noviembre; la última fórmula radical fue Alfonsín-Brandoni, en 2007",
       "titulo_info": "El intendente radical de General Viamonte Franco Flexas llegó a La Plata a pie para promocionarse como candidato a gobernador con proyecto presentado",
@@ -246,6 +325,19 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/un-intendente-radical-llego-a-la-plata-a-pie-para-promocionarse-como-candidato-a-gobernador-nid07122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Presupuesto. Santilli negocia más fondos con los rectores, pero depende del aval de Caputo y el acuerdo está lejos",
+      "resumen": "El número que baraja el oficialismo es de $9 billones, por debajo de los $10 billones que reclaman desde el Consejo Interuniversitario Nacional y los $11 billones que aprobó la oposición en Diputados; la mira en Economía",
+      "titulo_info": "Diego Santilli negocia con los rectores un presupuesto universitario de 9 billones de pesos pero el acuerdo con el aval de Caputo está lejos de aprobarse",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/presupuesto-santilli-negocia-mas-fondos-con-los-rectores-pero-depende-del-aval-de-caputo-y-el-nid07122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -1401,19 +1493,6 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "resumen": "",
-      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
-      "fuente": "Análisis Digital"
-    },
-    {
       "titulo": "Lena en el debate por Ficha Limpia: “Saldamos una deuda histórica pendiente desde la Reforma Constitucional de 2008”",
       "resumen": "",
       "titulo_info": "La diputada Lena respaldó el proyecto de Ficha Limpia en el debate parlamentario",
@@ -1439,6 +1518,19 @@
       ],
       "url": "/noticias/2026/12/02/481625-el-justicialismo-se-opuso-a-los-cambios-de-la-ley-de-obras-publicas-que-impulsa-frigerio-porque-convierten-la-excepcion-en-regla",
       "fuente": "APF Digital"
+    },
+    {
+      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "resumen": "",
+      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
+      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia: el voto fue unánime",
@@ -1491,85 +1583,6 @@
       ],
       "url": "/provinciales/2026/12/02/pj-los-intendentes-de-hernandez-y-aranguren-respaldaron-la-candidatura-de-bahillo",
       "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "ANÁLISIS El crédito del BID para saneamiento sumará a Concordia y Paraná: el anteproyecto debe estar listo en marzo",
-      "resumen": "",
-      "titulo_info": "El crédito del BID para saneamiento en Concordia y Paraná tiene su anteproyecto previsto para marzo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/provinciales/2026/12/02/el-credito-del-bid-para-saneamiento-sumara-concordia-y-parana-el-anteproyecto-debe-estar-listo-en-marzo",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Santa Fe y Buenos Aires firmaron un amplio convenio de cooperación y asistencia mutua",
-      "resumen": "El acuerdo rubricado en la capital santafesina busca coordinar políticas públicas en áreas como producción, conectividad y seguridad entre ambas gestiones.",
-      "titulo_info": "Santa Fe y Buenos Aires firmaron un convenio de cooperación y asistencia mutua en áreas clave",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T20:22:58.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/santafe-buenosaires-axelkicillof-convenio-felipemichlig-fabianbastia-seguridad-federalismo-cooperacion_0_01rDHE8J4u.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Martín Menem presidirá por cuarta vez la Cámara de Diputados de la Nación",
-      "resumen": "Si bien cosechó un alto número de apoyos, hubo planteos por el escaso o nulo funcionamiento de algunas comisiones lideradas por el oficialismo y por el ajuste sobre los empleados. Críticas al Congreso “blindado” por fuerzas de seguridad.",
-      "titulo_info": "Martín Menem fue elegido para presidir por cuarta vez la Cámara de Diputados de la Nación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T18:00:12.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.ellitoral.com/politica/diputados-nacion-mene-malvinas-petri-moreau_0_7KMdBCcijv.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "El cronograma completo de las elecciones 2027 en Santa Fe: fechas clave, campaña y comicios",
-      "resumen": "Establece el 18 de abril para las primarias y el 13 de junio para las generales. También fija plazos para alianzas, listas y campañas. El calendario completo, en un menú interactivo.",
-      "titulo_info": "Santa Fe estableció el 18 de abril para las primarias y el 13 de junio para las generales de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T15:26:15.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.ellitoral.com/politica/tribunalelectoral-calendarioelectoral-paso-santafe-comiciosgenerales-campanaelectoral-escrutiniodefinitivo-padronesprovisorios_0_vgTHGORHRj.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Presupuesto: con una reunión secreta, el Gobierno empezó a negociar más fondos para las universidades",
-      "resumen": "Patricia Bullrich recibió a dos representantes de las casas de altos estudios; el oficialismo se acerca a la demanda de los rectores, pero no la completa; fallo inminente",
-      "titulo_info": "El Gobierno inició negociaciones con representantes universitarios para asignar más fondos en el Presupuesto",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/presupuesto-el-gobierno-negocia-mas-fondos-para-las-universidades-pero-mantiene-la-amenaza-del-veto-nid02122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Incluye la suspensión de las PASO. Obtuvo dictamen la reforma electoral y se tratará en Diputados",
-      "resumen": "El proyecto podría tratarse en el recinto en las próximas semanas; la iniciativa había tenido media sanción la semana pasada en el Senado",
-      "titulo_info": "La reforma electoral que incluye la suspensión de las PASO obtuvo dictamen en el Senado y se tratará en Diputados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/la-reforma-electoral-obtuvo-dictamen-en-comision-y-se-tratara-en-diputados-nid02122026/",
-      "fuente": "La Nación Política"
     }
   ]
 }

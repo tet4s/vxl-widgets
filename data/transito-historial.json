@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T04:22:27.791Z",
+  "actualizado": "2026-12-08T16:39:28.961Z",
   "items": {
     "parana|diego mackinnon entre garrigo y las garzas~garrigo entre newbery y larralde|obra en la via publica": {
       "item": {
@@ -140,76 +140,6 @@
       "ultima_vez_vista": "2026-12-06T13:21:49.009Z",
       "recuperada": false
     },
-    "parana|crisologo larralde entre avenida de las americas y division de los andes|obra en la via publica": {
-      "item": {
-        "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
-        "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-08T00:00:00-03:00",
-        "fecha_raw": "2026-12-08T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
-        ],
-        "resumen": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
-        "descripcion": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
-        "enlace": "https://www.apfdigital.com.ar/noticias/2018/08/13/329736-el-municipio-de-parana-adjudico-dos-importantes-obras-de-agua-y-cloaca-por-14-millones-de-pesos",
-        "lat": -31.7769427,
-        "lon": -60.5200978,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-04-07T03:00:00.000Z",
-          "tipo": "explicita",
-          "detalle": "120 días desde el 08/12 03:00"
-        },
-        "vigente_hasta": "2027-04-07T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.7769427,
-                -60.5200978
-              ],
-              [
-                -31.7770183,
-                -60.5195376
-              ]
-            ],
-            "calle": "Crisólogo Larralde",
-            "desde": "Avenida de las Américas",
-            "hasta": "División de los Andes",
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Crisólogo Larralde, entre Avenida de las Américas y División de los Andes; y Vecinal Parque Mayor, más precisamente en calles Estación Sosa, Las Garzas, La Picada, Aldea Santa María, Juan Garrigó, Aldea María Luisa y Villa Tabossi.",
-            "entre": "Avenida de las Américas y División de los Andes",
-            "texto": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
-          }
-        ],
-        "puntos": [
-          [
-            -31.7769427,
-            -60.5200978
-          ],
-          [
-            -31.7770183,
-            -60.5195376
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-11-20T01:44:05.549Z",
-      "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
-      "recuperada": false
-    },
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
         "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
@@ -256,7 +186,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "martes 8 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "martes 8 de diciembre de 2026 23.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -272,7 +202,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "martes 8 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "martes 8 de diciembre de 2026 23.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -442,6 +372,76 @@
       "ultima_vez_vista": "2026-11-09T21:18:10.563Z",
       "recuperada": false
     },
+    "parana|crisologo larralde entre avenida de las americas y division de los andes|obra en la via publica": {
+      "item": {
+        "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
+        "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-08T00:00:00-03:00",
+        "fecha_raw": "2026-12-08T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
+        ],
+        "resumen": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
+        "descripcion": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
+        "enlace": "https://www.apfdigital.com.ar/noticias/2018/08/13/329736-el-municipio-de-parana-adjudico-dos-importantes-obras-de-agua-y-cloaca-por-14-millones-de-pesos",
+        "lat": -31.7769427,
+        "lon": -60.5200978,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-04-07T03:00:00.000Z",
+          "tipo": "explicita",
+          "detalle": "120 días desde el 08/12 03:00"
+        },
+        "vigente_hasta": "2027-04-07T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.7769427,
+                -60.5200978
+              ],
+              [
+                -31.7770183,
+                -60.5195376
+              ]
+            ],
+            "calle": "Crisólogo Larralde",
+            "desde": "Avenida de las Américas",
+            "hasta": "División de los Andes",
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Crisólogo Larralde, entre Avenida de las Américas y División de los Andes; y Vecinal Parque Mayor, más precisamente en calles Estación Sosa, Las Garzas, La Picada, Aldea Santa María, Juan Garrigó, Aldea María Luisa y Villa Tabossi.",
+            "entre": "Avenida de las Américas y División de los Andes",
+            "texto": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
+          }
+        ],
+        "puntos": [
+          [
+            -31.7769427,
+            -60.5200978
+          ],
+          [
+            -31.7770183,
+            -60.5195376
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-11-20T01:44:05.549Z",
+      "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
+      "recuperada": true
+    },
     "parana|la paz|obra en la via publica": {
       "item": {
         "id": "bing-apf-corrientes:Paraná: Modifican los recorridos del transporte ur…",
@@ -502,7 +502,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-11-20T01:44:05.549Z",
       "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|corrientes~urquiza|obra en la via publica": {
       "item": {
