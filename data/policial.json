@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-07T15:06:58.037Z",
-  "timestamp_epoch": 1796656018,
+  "last_updated": "2026-12-08T04:20:11.029Z",
+  "timestamp_epoch": 1796703611,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 10
+      "total": 11
     },
     {
       "id": "allanamientos",
@@ -17,25 +17,80 @@
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 13
+      "total": 15
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 6
+      "total": 7
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 19
+      "total": 15
     }
   ],
   "noticias": [
     {
-      "titulo": "Atraparon en Colón a un hombre buscado por el crimen de una nena",
+      "titulo": "Detuvieron a un hombre en Santa Fe tras amenazar a su sobrino con un arma frente a la Policía",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/amenazo-sobrino-arma-policia-detenido-santa-fe.htm",
+      "fecha": "2026-12-08T04:19:34.330Z",
+      "fuente": "Elonce",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Rescataron un pichón de halcón colorado en Paraná y detuvieron al hombre que lo vendía",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/rescataron-un-pichon-de-halcon-colorado-que-era-ofrecido-a-la-venta-y-detuvieron-a-un-hombre-en-parana.htm",
+      "fecha": "2026-12-08T04:19:34.330Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Investigan las causas de la muerte de un hombre hallado sin vida en su casa",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/hallaron-a-un-hombre-muerto-en-su-vivienda-e-investigan-las-causas-del-fallecimiento.htm",
+      "fecha": "2026-12-08T04:19:34.330Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Un motociclista murió tras chocar contra un auto en la Ruta 12 a la altura de Nogoyá",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/accidente-fatal-en-ruta-12-motociclista-murio-tras-chocar-contra-un-auto-en-nogoya.htm",
+      "fecha": "2026-12-08T04:19:34.330Z",
+      "fuente": "Elonce",
+      "lugar": "Nogoyá",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Volcó con el auto en Chajarí y el test de alcoholemia le dio 2,21 gramos de alcohol en sangre",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/perdio-el-control-de-su-auto-y-volco-en-chajari-tenia-2-21-gramos-de-alcohol-por-litro-de-sangre.htm",
+      "fecha": "2026-12-08T04:19:34.330Z",
+      "fuente": "Elonce",
+      "lugar": "Chajarí",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Detuvieron en Colón a un hombre buscado por el crimen de una nena en un ajuste narco",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-en-entre-rios-a-un-acusado-del-crimen-de-candela-urquiza.htm",
-      "fecha": "2026-12-07T15:06:18.870Z",
+      "fecha": "2026-12-08T04:19:34.330Z",
       "fuente": "Elonce",
       "lugar": "Colón",
       "categorias": [
@@ -43,14 +98,80 @@
       ]
     },
     {
-      "titulo": "Robó en un local de Seguí y lo agarraron en la Terminal de Paraná",
+      "titulo": "Investigan la ruta del dinero en la causa por estafas con venta de entradas de fútbol",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/estafas-con-entradas-para-ver-a-messi-perjuicio-de-30-millones.htm",
+      "fecha": "2026-12-08T04:19:34.330Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Robó una billetera en un bar de Seguí y lo atraparon en la Terminal de Paraná",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/robo-una-billetera-en-un-local-gastronomico-y-localizaron-al-sospechoso-en-la-terminal.htm",
-      "fecha": "2026-12-07T15:06:18.870Z",
+      "fecha": "2026-12-08T04:19:34.330Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
         "detenciones"
+      ]
+    },
+    {
+      "titulo": "Atraparon en Entre Ríos a dos prófugos buscados por homicidio y drogas",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-dos-profugos-con-pedido-de-captura-internacional-por-homicidio-y-drogas.htm",
+      "fecha": "2026-12-08T04:19:34.330Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Preso tras pelear con su sobrino y amenazarlo con un arma en Barranquitas",
+      "descripcion": "El hombre, de 50 años, terminó preso. Todo ocurrió en la cuadra de calle Córdoba al 3100, en barrio Barranquitas de la capital provincial.",
+      "url": "https://www.ellitoral.com/sucesos/peleo-sobrino-aviso-policia-proxima-vez-usaria-pistola-cintura_0_ucFaXqbESC.html",
+      "fecha": "2026-12-07T22:03:02.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a dos jóvenes con un revólver en barrio Candioti Norte",
+      "descripcion": "El procedimiento fue realizado por el Comando Radioeléctrico, en horas de la siesta de este lunes. Los policías secuestraron un revólver calibre .22 largo.",
+      "url": "https://www.ellitoral.com/sucesos/detuvieron-jovenes-tiratiros-barrio-candioti-norte-revolver-calibre-tiros-arma-fuego_0_YAWwDiGbpN.html",
+      "fecha": "2026-12-07T19:37:33.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Falsos gendarmes simularon un asalto comando en una fábrica de Ciudadela",
+      "descripcion": "Alrededor de 20 delincuentes armados se hicieron pasar por efectivos de Gendarmería Nacional y agentes de ARCA. Redujeron a decenas de trabajadores, pero escaparon sin concretar el robo",
+      "url": "https://www.ellitoral.com/sucesos/ciudadela-tresdefebrero-gendarmerianacional-arca-falsoallanamiento_0_XgNOUij0RV.html",
+      "fecha": "2026-12-07T17:52:32.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Vecinos de barrio San Martín reclaman por robos reiterados y falta de seguridad",
+      "descripcion": "Vecinos de un sector comprendido entre Boneo, Juan Díaz de Solís, Espora y Castelli denuncian que grupos de personas recorren las calles durante la noche, ingresan a patios, roban cables y sustraen pertenencias de vehículos. Aseguran que tienen filmaciones de distintos episodios…",
+      "url": "https://www.ellitoral.com/sucesos/cansados-desesperado-reclamo-vecinos-barrio-san-martin-robos-reiterados_0_z4LqSE45I0.html",
+      "fecha": "2026-12-07T16:07:51.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
       ]
     },
     {
@@ -83,7 +204,7 @@
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
-        "allanamientos"
+        "detenciones"
       ]
     },
     {
@@ -98,17 +219,6 @@
       ]
     },
     {
-      "titulo": "Una vela habría iniciado el fuego en el cementerio de Médanos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/una-vela-habria-provocado-un-incendio-de-pastizales-en-el-cementerio-de-medanos.htm",
-      "fecha": "2026-12-07T15:06:18.870Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
       "titulo": "Pagó para ir al Superclásico y denunció por estafa al organizador",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/pago-900-000-para-ver-el-superclasico-y-denuncio-una-estafa.htm",
@@ -116,22 +226,33 @@
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Una joven brigadista fue asesinada por su expareja al salir de trabajar",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/femicidio-asesinaron-a-una-joven-brigadista-de-22-anos.htm",
-      "fecha": "2026-12-07T15:06:18.870Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
         "hechos"
       ]
     },
     {
-      "titulo": "Detuvieron en Colastiné a un ciclista acusado de manosear a una nena",
+      "titulo": "Registran 105 muertes en siniestros viales en Entre Ríos en lo que va del año",
+      "descripcion": "Los siniestros viales en Entre Ríos provocaron la muerte de 105 personas entre el 1 de enero y el 7 de diciembre de 2026, según datos de la Dirección de Prevención y Seguridad Vial de la Policía provincial. La última víctima incorporada al registro fue un motociclista de 45 años…",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/07/suman-105-las-muertes-en-siniestros-viales-en-entre-rios-en-lo-que-va-de-2026",
+      "fecha": "2026-12-07T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Viale",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Cristina y Máximo Kirchner serán citados a declarar en el juicio en 2027",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/07/juicio-hotesur-los-sauces-cristina-y-maximo-kirchner-seran-citados-declarar-en-2027",
+      "fecha": "2026-12-07T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un hombre acusado de manosear a una niña en Colastiné",
       "descripcion": "El procedimiento se realizó sobre la Ruta Provincial 1, a la altura del kilómetro 1,8, luego de que un testigo advirtiera la situación y siguiera al sospechoso, que se desplazaba en bicicleta. La niña fue encontrada en estado de shock y quedó bajo intervención de la Comisaría de…",
       "url": "https://www.ellitoral.com/sucesos/colastine-detuvieron-hombre-acusado-manosear-nina-7-anos_0_xTCukFFYhj.html",
       "fecha": "2026-12-07T14:11:29.000Z",
@@ -142,28 +263,6 @@
       ]
     },
     {
-      "titulo": "Vecinos de barrio Ciudadela denuncian robos reiterados y piden más patrullaje",
-      "descripcion": "Residentes de Gobernador Freyre al 5100 aseguran que vienen sufriendo la sustracción de medidores de gas, robos de celulares y distintos episodios de inseguridad en la vía pública. Una vecina advirtió que cinco personas habrían quedado registradas por cámaras particulares durant…",
-      "url": "https://www.ellitoral.com/sucesos/barrio-ciudadela-vecinos-denuncian-ola-robos-reclaman-patrullajes-nocturnos_0_cZSDZY25Dz.html",
-      "fecha": "2026-12-07T13:22:39.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Un adolescente de 13 años entró otra vez a la escuela incendiada en Calchaquí",
-      "descripcion": "La alarma de seguridad de la escuela 6117 alertó a la policía durante la madrugada del domingo. En el interior del establecimiento encontraron desorden y una prenda que permitió identificar al adolescente de 13 años, cuya madre había denunciado que se había escapado de su casa. …",
-      "url": "https://www.ellitoral.com/sucesos/calchaqui-menor-involucrado-incendio-escuela-volvio-ingresar-rompio-vidrio_0_Fccp15wEAU.html",
-      "fecha": "2026-12-07T12:32:24.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
       "titulo": "Investigan los últimos movimientos de la turista desaparecida en El Calafate",
       "descripcion": "Romina Lescano Díaz, de 38 años, salió a realizar una caminata el 30 de noviembre y tenía previsto regresar ese mismo día. Los investigadores analizan registros telefónicos y cámaras de seguridad para reconstruir su recorrido.",
       "url": "https://www.ellitoral.com/sucesos/rominalescanodiaz-cerroelcalafate-operativoderescate-rastrillajes-drones-desaparicion_0_thTqUWEx1J.html",
@@ -171,7 +270,7 @@
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "hechos"
+        "causas"
       ]
     },
     {
@@ -225,17 +324,6 @@
       "fecha": "2026-12-07T03:23:05.768Z",
       "fuente": "Elonce",
       "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Un conductor volcó ebrio tras chocar dos palmeras en Chajarí",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/vuelco-chajari-conductor-alcoholemia-positiva.htm",
-      "fecha": "2026-12-07T03:23:05.768Z",
-      "fuente": "Elonce",
-      "lugar": "Chajarí",
       "categorias": [
         "accidentes"
       ]
@@ -307,7 +395,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron en Concordia a un hombre buscado por homicidio desde 2018",
+      "titulo": "Atrapan en Concordia a un hombre buscado por homicidio con drogas y dólares",
       "descripcion": "Un control vehicular en Concordia permitió identificar a un hombre que era buscado desde 2018 por una causa de homicidio simple. El procedimiento derivó en un allanamiento donde secuestraron cocaína, más de un millón de pesos y 20.000 dólares.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/06/cayo-en-un-control-vehicular-tenia-pedido-de-captura-desde-2018-le-secuestraron-cocaina-y-miles-de-dolares",
       "fecha": "2026-12-06T15:00:00.000Z",
@@ -318,7 +406,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un sospechoso de ayudar a escapar en lancha a un prófugo en Zárate",
+      "titulo": "Detienen a un sospechoso de ayudar a escapar en lancha a un prófugo en Zárate",
       "descripcion": "Carlos Alfredo Beltrán sigue prófugo por el crimen de su vecino Raúl Castañeda en Zárate. Los investigadores sospechan que el aprehendido lo llevó en lancha desde Villa Constitución, en Santa Fe, hasta Victoria, en Entre Ríos. Las inundaciones en la zona complican la búsqueda.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/06/buscaban-un-profugo-por-el-que-ofrecen-5-millones-y-cayo-su-complice-sospechan-que-lo-traslado-en-lancha",
       "fecha": "2026-12-06T15:00:00.000Z",
@@ -461,7 +549,7 @@
       ]
     },
     {
-      "titulo": "Una sentencia por el caso Amarras lleva siete años sin cumplirse",
+      "titulo": "Reclaman el cumplimiento de una sentencia judicial demorada hace siete años",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/05/debilidad-o-hipocresia-del-estado-en-el-caso-amarras-una-sentencia-que-lleva-7-anos-esperando-su-cumplimiento",
       "fecha": "2026-12-05T15:00:00.000Z",
@@ -469,6 +557,17 @@
       "lugar": "",
       "categorias": [
         "causas"
+      ]
+    },
+    {
+      "titulo": "Desarticulan una red narco internacional con allanamientos y un detenido",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/05/482096-allanamientos-y-un-detenido-en-concordia-por-una-red-narco-internacional-decomisaron-100-kilos-de-cocaina",
+      "fecha": "2026-12-05T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "Concordia",
+      "categorias": [
+        "allanamientos"
       ]
     },
     {
@@ -571,29 +670,7 @@
       ]
     },
     {
-      "titulo": "Identifican a la mujer hallada calcinada en San José y descartan otra hipótesis",
-      "descripcion": "La Justicia de Colón informó que ya se practicó la autopsia del cuerpo de una mujer calcinada hallada el jueves en San José. Mediante el cotejo de piezas dentarias, se constató que la persona fallecida era Laura Noemí Pereyra, de 69 años de edad.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/identifican-la-mujer-calcinada-en-san-jose-y-la-fiscalia-ratifica-la-hipotesis-de-la-autodeterminacion",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "San José",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Cuatro mujeres heridas tras volcar con el auto en la ruta 12 en Gualeguay",
-      "descripcion": "Un auto volcó en la ruta 12, a la altura del kilómetro 247. Cuatro personas que viajaban desde Gualeguay hacia Estación Lazo fueron trasladadas al hospital de Gualeguay para su evaluación. Dos de ellas sufrieron fracturas en el brazo derecho, según el parte policial.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/04/volco-un-auto-en-la-ruta-12-las-cuatro-ocupantes-fueron-trasladadas-al-hospital",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Gualeguay",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Muere un ciclista tras ser atropellado por una camioneta en Gualeguay",
+      "titulo": "Un ciclista murió tras ser atropellado por una camioneta en Gualeguay",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/04/481856-un-ciclista-murio-atropellado-por-una-camioneta-en-gualeguay",
       "fecha": "2026-12-04T15:00:00.000Z",
@@ -610,83 +687,6 @@
       "fecha": "2026-12-04T15:00:00.000Z",
       "fuente": "Análisis Digital",
       "lugar": "Cerrito",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "José Candioti señaló que al crimen organizado se lo combate golpeando su economía",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/04/jose-candioti-al-crimen-organizado-se-lo-combate-golpeando-su-nucleo-economico-y-actuando-en-equipo",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Investigan un robo millonario en una estancia de Federal y hacen allanamientos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/investigan-la-faltante-de-4-millones-en-un-campo-y-secuestraron-mas-de-1-5-millones.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
-      "fuente": "Elonce",
-      "lugar": "Federal",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Secuestraron cocaína y dinero durante allanamientos por narcomenudeo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/allanamientos-por-narcomenudeo-secuestraron-mas-de-80-envoltorios-de-cocaina-y-dinero.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Identificaron al matrimonio que murió en el incendio de una casa en General Ramírez",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/identificaron-al-matrimonio-que-murio-durante-el-incendio-de-una-vivienda.htm",
-      "fecha": "2026-12-04T14:43:34.309Z",
-      "fuente": "Elonce",
-      "lugar": "Ramírez",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Tres detenidos se fugaron de la Seccional 7ma de Santa Fe",
-      "descripcion": "Alvino Barrera, José Luis Ortega y Alexis Pedro Acosta fueron señalados como los protagonistas de la evasión registrada el jueves por la mañana. Los tres estaban detenidos por distintas causas: robo, lesiones leves calificadas por el vínculo y hurto. Todavía no se conocen detall…",
-      "url": "https://www.ellitoral.com/sucesos/detenidos-escaparon-seccional-7-santa-fe_0_2WHyKtPnOl.html",
-      "fecha": "2026-12-04T14:19:09.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Santa Fe",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Preocupan los robos de motos en Santa Fe durante noviembre",
-      "descripcion": "Noviembre fue un mes atravesado por una sucesión de sustracciones de motocicletas en la ciudad y localidades cercanas. Hubo vehículos robados mientras permanecían estacionados y otros que fueron arrebatados a sus propietarios mediante amenazas y agresiones. Durante el mismo perí…",
-      "url": "https://www.ellitoral.com/sucesos/video-viral-mapa-robo-motos-santafe-ataques-piranas-agresiones-armas-inseguridad-pdi-policia-recupero-ciudad-montevera_0_BXp1o1l40u.html",
-      "fecha": "2026-12-04T13:41:43.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Santa Fe",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Investigan posible contaminación en Comodoro Rivadavia tras un incendio",
-      "descripcion": "Los líquidos alcanzaron la costa a través del arroyo La Mata y motivaron la intervención de la Justicia Federal. Las autoridades tomaron muestras de agua y arena para identificar las sustancias y determinar sus posibles consecuencias ambientales.",
-      "url": "https://www.ellitoral.com/sucesos/comodororivadavia-pecom-arroyolamata-derrame-chubut-prefectura-incendio_0_EpQ1tslEiZ.html",
-      "fecha": "2026-12-04T11:18:54.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
       "categorias": [
         "causas"
       ]

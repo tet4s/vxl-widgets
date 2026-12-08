@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T15:06:58.269Z",
+  "actualizado": "2026-12-08T04:20:11.243Z",
   "ciudades": [
     {
       "id": "parana",
@@ -2520,7 +2520,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2557,7 +2557,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1691/114985"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2631,7 +2631,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": true
                 },
                 {
@@ -2668,7 +2668,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2816,7 +2816,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2853,7 +2853,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1883/114369"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -3006,6 +3006,43 @@
                 },
                 {
                   "pos": 15,
+                  "equipo": "INDEPENDIENTE (SDE)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1883/114369",
+                  "pj": 9,
+                  "g": 2,
+                  "p": 7,
+                  "gf": 639,
+                  "gc": 730,
+                  "pts": 11,
+                  "pct": "22,2",
+                  "ultimo": {
+                    "fecha": "2026-12-07T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "INDEPENDIENTE (SDE)",
+                    "visitante": "RIACHUELO (LR)",
+                    "marcador_local": 72,
+                    "marcador_visitante": 65,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1883/114369",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-10T21:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SANTA PAULA (G)",
+                    "visitante": "INDEPENDIENTE (SDE)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1691/114985",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1883/114369"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 2,
+                  "destacado": false
+                },
+                {
+                  "pos": 16,
                   "equipo": "BOCHAS (CC)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1672/113545",
                   "pj": 11,
@@ -3038,81 +3075,44 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1672/113545"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 16,
-                  "equipo": "RIACHUELO (LR)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1903/115104",
-                  "pj": 12,
-                  "g": 2,
-                  "p": 10,
-                  "gf": 904,
-                  "gc": 1063,
-                  "pts": 14,
-                  "pct": "16,6",
-                  "ultimo": {
-                    "fecha": "2026-12-06T22:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "BARRIO JARDIN (T)",
-                    "visitante": "RIACHUELO (LR)",
-                    "marcador_local": 91,
-                    "marcador_visitante": 69,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-07T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "INDEPENDIENTE (SDE)",
-                    "visitante": "RIACHUELO (LR)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1883/114369",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
                   "pos": 17,
-                  "equipo": "INDEPENDIENTE (SDE)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1883/114369",
-                  "pj": 8,
-                  "g": 1,
-                  "p": 7,
-                  "gf": 567,
-                  "gc": 665,
-                  "pts": 9,
-                  "pct": "12,5",
+                  "equipo": "RIACHUELO (LR)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1903/115104",
+                  "pj": 13,
+                  "g": 2,
+                  "p": 11,
+                  "gf": 969,
+                  "gc": 1135,
+                  "pts": 15,
+                  "pct": "15,3",
                   "ultimo": {
-                    "fecha": "2026-11-30T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "INDEPENDIENTE (SDE)",
-                    "visitante": "COMUNICACIONES",
-                    "marcador_local": 69,
-                    "marcador_visitante": 79,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1883/114369",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1435/112548"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-07T21:30:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "INDEPENDIENTE (SDE)",
                     "visitante": "RIACHUELO (LR)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
+                    "marcador_local": 72,
+                    "marcador_visitante": 65,
+                    "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1883/114369",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
                   },
+                  "proximo": {
+                    "fecha": "2026-12-12T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "RIACHUELO (LR)",
+                    "visitante": "JUJUY BASQUET",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1903/115104",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2729/112674"
+                  },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 }
               ],
@@ -3836,8 +3836,251 @@
             "LA SALLE"
           ],
           "metrica": "PTS",
-          "liga_default": "segunda",
+          "liga_default": "top10",
           "ligas": [
+            {
+              "id": "top10",
+              "nombre": "Top 10",
+              "prioridad": 1,
+              "division": null,
+              "zona": "Regional del Litoral",
+              "temporada": "2026",
+              "fuente": "Wikipedia",
+              "url": "https://es.wikipedia.org/wiki/Torneo_Regional_del_Litoral_2026",
+              "tabla": [
+                {
+                  "pos": 1,
+                  "equipo": "Duendes",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/duendes.webp",
+                  "pj": 18,
+                  "g": 13,
+                  "e": 0,
+                  "p": 5,
+                  "dg": 225,
+                  "pts": 65,
+                  "ultimo": {
+                    "fecha": "2026-11-14T21:00:00.000Z",
+                    "contexto": "Fase final",
+                    "local": "Duendes",
+                    "visitante": "Estudiantes de Paraná",
+                    "marcador_local": 23,
+                    "marcador_visitante": 20,
+                    "estado": "finalizado"
+                  },
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 2,
+                  "destacado": false
+                },
+                {
+                  "pos": 2,
+                  "equipo": "Jockey Club (R)",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/jockeyrosario.webp",
+                  "pj": 18,
+                  "g": 12,
+                  "e": 1,
+                  "p": 5,
+                  "dg": 110,
+                  "pts": 62,
+                  "ultimo": {
+                    "fecha": "2026-11-14T21:00:00.000Z",
+                    "contexto": "Fase final",
+                    "local": "Jockey Club (R)",
+                    "visitante": "Santa Fe RC",
+                    "marcador_local": 21,
+                    "marcador_visitante": 31,
+                    "estado": "finalizado",
+                    "logo_local": "https://usr.org.ar/wp-content/uploads/2025/07/jockeyrosario.webp",
+                    "logo_visitante": "https://usr.org.ar/wp-content/uploads/2024/09/logosantafe.png"
+                  },
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": false
+                },
+                {
+                  "pos": 3,
+                  "equipo": "Estudiantes de Paraná",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/cae.webp",
+                  "pj": 18,
+                  "g": 13,
+                  "e": 0,
+                  "p": 5,
+                  "dg": 82,
+                  "pts": 61,
+                  "ultimo": {
+                    "fecha": "2026-11-14T21:00:00.000Z",
+                    "contexto": "Fase final",
+                    "local": "Duendes",
+                    "visitante": "Estudiantes de Paraná",
+                    "marcador_local": 23,
+                    "marcador_visitante": 20,
+                    "estado": "finalizado"
+                  },
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": false
+                },
+                {
+                  "pos": 4,
+                  "equipo": "Santa Fe RC",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2024/09/logosantafe.png",
+                  "pj": 18,
+                  "g": 10,
+                  "e": 1,
+                  "p": 7,
+                  "dg": 55,
+                  "pts": 58,
+                  "ultimo": {
+                    "fecha": "2026-11-14T21:00:00.000Z",
+                    "contexto": "Fase final",
+                    "local": "Jockey Club (R)",
+                    "visitante": "Santa Fe RC",
+                    "marcador_local": 21,
+                    "marcador_visitante": 31,
+                    "estado": "finalizado",
+                    "logo_local": "https://usr.org.ar/wp-content/uploads/2025/07/jockeyrosario.webp",
+                    "logo_visitante": "https://usr.org.ar/wp-content/uploads/2024/09/logosantafe.png"
+                  },
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": true
+                },
+                {
+                  "pos": 5,
+                  "equipo": "CRAI",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2024/09/logocrai.png",
+                  "pj": 18,
+                  "g": 9,
+                  "e": 0,
+                  "p": 9,
+                  "dg": 21,
+                  "pts": 51,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": -3,
+                  "destacado": true
+                },
+                {
+                  "pos": 6,
+                  "equipo": "GER",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/ger.webp",
+                  "pj": 18,
+                  "g": 9,
+                  "e": 1,
+                  "p": 8,
+                  "dg": -81,
+                  "pts": 51,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": -2,
+                  "destacado": false
+                },
+                {
+                  "pos": 7,
+                  "equipo": "Paraná Rowing",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/rowing.webp",
+                  "pj": 18,
+                  "g": 9,
+                  "e": 1,
+                  "p": 8,
+                  "dg": -10,
+                  "pts": 49,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": false
+                },
+                {
+                  "pos": 8,
+                  "equipo": "Universitario (R)",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/uniros.webp",
+                  "pj": 18,
+                  "g": 7,
+                  "e": 0,
+                  "p": 11,
+                  "dg": -74,
+                  "pts": 39,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": false
+                },
+                {
+                  "pos": 9,
+                  "equipo": "Old Resian",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/old.webp",
+                  "pj": 18,
+                  "g": 5,
+                  "e": 0,
+                  "p": 13,
+                  "dg": -123,
+                  "pts": 33,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": -2,
+                  "destacado": false
+                },
+                {
+                  "pos": 10,
+                  "equipo": "Jockey Club (VT)",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/jockeyvenado.webp",
+                  "pj": 18,
+                  "g": 2,
+                  "e": 0,
+                  "p": 16,
+                  "dg": -210,
+                  "pts": 18,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": false
+                }
+              ],
+              "partido": {
+                "fecha": "2026-11-14T21:00:00.000Z",
+                "contexto": "Fase final",
+                "local": "Jockey Club (R)",
+                "visitante": "Santa Fe RC",
+                "marcador_local": 21,
+                "marcador_visitante": 31,
+                "estado": "finalizado",
+                "logo_local": "https://usr.org.ar/wp-content/uploads/2025/07/jockeyrosario.webp",
+                "logo_visitante": "https://usr.org.ar/wp-content/uploads/2024/09/logosantafe.png"
+              },
+              "ultimos": [
+                {
+                  "fecha": "2026-11-14T21:00:00.000Z",
+                  "contexto": "Fase final",
+                  "local": "Jockey Club (R)",
+                  "visitante": "Santa Fe RC",
+                  "marcador_local": 21,
+                  "marcador_visitante": 31,
+                  "estado": "finalizado",
+                  "logo_local": "https://usr.org.ar/wp-content/uploads/2025/07/jockeyrosario.webp",
+                  "logo_visitante": "https://usr.org.ar/wp-content/uploads/2024/09/logosantafe.png"
+                },
+                {
+                  "fecha": "2026-11-07T21:00:00.000Z",
+                  "contexto": "Fase final",
+                  "local": "Duendes",
+                  "visitante": "Santa Fe RC",
+                  "marcador_local": 43,
+                  "marcador_visitante": 33,
+                  "estado": "finalizado",
+                  "logo_local": "https://usr.org.ar/wp-content/uploads/2025/07/duendes.webp",
+                  "logo_visitante": "https://usr.org.ar/wp-content/uploads/2024/09/logosantafe.png"
+                }
+              ]
+            },
             {
               "id": "segunda",
               "nombre": "Segunda",

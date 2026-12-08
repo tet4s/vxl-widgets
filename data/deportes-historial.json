@@ -218,8 +218,8 @@
     }
   },
   "basquet:santa_fe:principal": {
-    "hash": "1:SALTA BASKET|2:SAN ISIDRO|3:BARRIO PARQUE|4:UNION SF|5:EL CEIBO SF|6:AMANCAY LR|7:SP SUARDI|8:HINDU C|9:BARRIO JARDIN T|10:SANTA PAULA G|11:COMUNICACIONES|12:MITRE POSADAS|13:JUJUY BASQUET|14:VILLA SAN MARTIN|15:BOCHAS CC|16:RIACHUELO LR|17:INDEPENDIENTE SDE",
-    "fecha": "2026-12-07T03:23:59.968Z",
+    "hash": "1:SALTA BASKET|2:SAN ISIDRO|3:BARRIO PARQUE|4:UNION SF|5:EL CEIBO SF|6:AMANCAY LR|7:SP SUARDI|8:HINDU C|9:BARRIO JARDIN T|10:SANTA PAULA G|11:COMUNICACIONES|12:MITRE POSADAS|13:JUJUY BASQUET|14:VILLA SAN MARTIN|15:INDEPENDIENTE SDE|16:BOCHAS CC|17:RIACHUELO LR",
+    "fecha": "2026-12-08T04:20:20.155Z",
     "posiciones": {
       "salta-basket": 1,
       "san-isidro": 2,
@@ -235,28 +235,28 @@
       "mitre-posadas": 12,
       "jujuy-basquet": 13,
       "villa-san-martin": 14,
-      "bochas-cc": 15,
-      "riachuelo-lr": 16,
-      "independiente-sde": 17
+      "independiente-sde": 15,
+      "bochas-cc": 16,
+      "riachuelo-lr": 17
     },
     "cambios": {
-      "salta-basket": 1,
-      "san-isidro": -1,
+      "salta-basket": 0,
+      "san-isidro": 0,
       "barrio-parque": 0,
-      "union-sf": 1,
-      "el-ceibo-sf": -1,
+      "union-sf": 0,
+      "el-ceibo-sf": 0,
       "amancay-lr": 0,
       "sp-suardi": 0,
       "hindu-c": 0,
-      "barrio-jardin-t": 1,
-      "santa-paula-g": -1,
+      "barrio-jardin-t": 0,
+      "santa-paula-g": 0,
       "comunicaciones": 0,
       "mitre-posadas": 0,
       "jujuy-basquet": 0,
       "villa-san-martin": 0,
-      "bochas-cc": 0,
-      "riachuelo-lr": 0,
-      "independiente-sde": 0
+      "independiente-sde": 2,
+      "bochas-cc": -1,
+      "riachuelo-lr": -1
     }
   },
   "rugby:parana:top10": {

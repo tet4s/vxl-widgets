@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-07T15:06:18.199Z",
-  "timestamp_epoch": 1796655978,
-  "total_noticias": 118,
+  "last_updated": "2026-12-08T04:19:33.540Z",
+  "timestamp_epoch": 1796703573,
+  "total_noticias": 115,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 39
+      "total": 36
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 23
+      "total": 20
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 41
+      "total": 44
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 27
+      "total": 28
     }
   ],
   "jurisdicciones": [
@@ -34,7 +34,7 @@
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 15
+      "total": 13
     },
     {
       "id": "entre_rios",
@@ -44,7 +44,7 @@
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 4
+      "total": 3
     },
     {
       "id": "misiones",
@@ -63,6 +63,86 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "El intendente Forest Gump: caminó 400 kilómetros para lanzarse como candidato a gobernador en la Provincia",
+      "resumen": "",
+      "titulo_info": "El intendente conocido como Forest Gump lanzó su candidatura a gobernador en la provincia tras caminar 400 kilómetros",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T04:17:27.874Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Manuel Troncoso hizo un balance de gestión, habló de la agenda electoral y anticipó nueva paritaria salarial docente",
+      "resumen": "",
+      "titulo_info": "El ministro Manuel Troncoso presentó un balance de su gestión y anticipó una nueva paritaria salarial docente",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T04:17:27.992Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "/politica/manuel-troncoso-hizo-un-balance-de-gestion-hablo-de-la-agenda-electoral-y-anticipo-nueva-paritaria-salarial-docente.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Crisis en uno de los gremios más grandes del país: la Justicia apartó al jefe de la UATRE y suspendió las elecciones del sindicato de peones rurales",
+      "resumen": "",
+      "titulo_info": "La Justicia apartó al jefe de la UATRE y suspendió las elecciones del gremio de peones rurales por una crisis interna",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T04:17:27.874Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El miércoles el Senado aprobará el Presupuesto, la integración del Banco de Entre Ríos y la reforma política",
+      "resumen": "",
+      "titulo_info": "El Senado aprobará este miércoles el Presupuesto, la integración del Banco de Entre Ríos y la reforma política",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T04:17:26.266Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/provinciales/2026/12/07/el-miercoles-el-senado-aprobara-el-presupuesto-la-integracion-del-banco-de-entre-rios-y-la-reforma-politica",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "The Wall Street Journal afirma que el argentino Rafael Grossi es “por lejos” el mejor candidato para conducir la ONU",
+      "resumen": "",
+      "titulo_info": "El diario The Wall Street Journal posicionó al argentino Rafael Grossi como el mejor candidato para conducir la ONU",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T04:17:27.874Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El intendente de Los Toldos hizo a pie los 350 kilómetros que separan su ciudad de La Plata",
+      "resumen": "Franco Flexas había iniciado su insólita travesía a mediados de noviembre en el marco de su lanzamiento como candidato a gobernador.",
+      "titulo_info": "El intendente de Los Toldos Franco Flexas caminó los 350 kilómetros hasta La Plata en el marco de su lanzamiento como candidato a gobernador presentado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T04:17:27.874Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.clarin.com/videos/intendente-toldos-hizo-pie-350-kilometros-separan-ciudad-plata_3_oHs3CM4VqN.html",
+      "fuente": "Clarín Política"
+    },
     {
       "titulo": "Una funcionaria británica habla de “fracaso” por la apelación argentina al Tribunal del Mar y lanzó una velada advertencia sobre la ley Malvinas",
       "resumen": "",
@@ -140,6 +220,33 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/07/931628-prohiben-uso-de-un-lote-de-fentanilo-tras-una-alerta-de-un-hospital-de-la-pampa",
       "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Presupuesto. Santilli negocia más fondos con los rectores, pero depende del aval de Caputo y el acuerdo está lejos",
+      "resumen": "El número que baraja el oficialismo es de $9 billones, por debajo de los $10 billones que reclaman desde el Consejo Interuniversitario Nacional y los $11 billones que aprobó la oposición en Diputados; la mira en Economía",
+      "titulo_info": "Diego Santilli negocia con los rectores un presupuesto universitario de 9 billones de pesos pero el acuerdo con el aval de Caputo está lejos de aprobarse",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/presupuesto-santilli-negocia-mas-fondos-con-los-rectores-pero-depende-del-aval-de-caputo-y-el-nid07122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "La UCR no juega desde 2007. Un intendente radical llegó a La Plata a pie para promocionarse como candidato a gobernador",
+      "resumen": "Franco Flexas, de General Viamonte, hizo un recorrido con paradas en pueblos que comenzó el 17 de noviembre; la última fórmula radical fue Alfonsín-Brandoni, en 2007",
+      "titulo_info": "El intendente radical de General Viamonte Franco Flexas llegó a La Plata a pie para promocionarse como candidato a gobernador con proyecto presentado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-07T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/un-intendente-radical-llego-a-la-plata-a-pie-para-promocionarse-como-candidato-a-gobernador-nid07122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "“No creo que esté buscando competir”. Milei habló sobre la economía de cara a un año electoral, una eventual candidatura de Karina y sus ataques a la prensa",
@@ -1121,19 +1228,6 @@
       "fuente": "La Nación Política"
     },
     {
-      "titulo": "Santa Fe firmó un convenio de colaboración con la provincia de Buenos Aires",
-      "resumen": "Fue durante el encuentro que mantuvieron este miércoles, el presidente provisional de la Cámara de Senadores de Santa Fe, Felipe Michlig, y el ministro de Gobierno e Innovación Pública, Fabián Bastia, con el gobernador bonaerense, Axel Kicillof.",
-      "titulo_info": "El gobernador de Santa Fe firmó un convenio de colaboración con Buenos Aires y entregó 65 nuevas unidades en Rosario",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:52:49.092Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288090/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
       "titulo": "Tributaria 2027: Santa Fe profundiza la baja de impuestos, amplía los beneficios al sector productivo y suma alivio fiscal para las familias",
       "resumen": "El Gobierno de Santa Fe presentó el proyecto de Ley Tributaria 2027, que mantiene la baja de impuestos, especialmente en Ingresos Brutos y sellos.",
       "titulo_info": "El Gobierno de Santa Fe presentó el proyecto de ley Tributaria 2027 que reduce impuestos y suma alivio fiscal",
@@ -1144,6 +1238,19 @@
         "gobierno"
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288012/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Santa Fe firmó un convenio de colaboración con la provincia de Buenos Aires",
+      "resumen": "Fue durante el encuentro que mantuvieron este miércoles, el presidente provisional de la Cámara de Senadores de Santa Fe, Felipe Michlig, y el ministro de Gobierno e Innovación Pública, Fabián Bastia, con el gobernador bonaerense, Axel Kicillof.",
+      "titulo_info": "El gobernador de Santa Fe firmó un convenio de colaboración con Buenos Aires y entregó 65 nuevas unidades en Rosario",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:52:49.092Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288090/",
       "fuente": "Gobierno de Santa Fe"
     },
     {
@@ -1294,6 +1401,19 @@
       "fuente": "APF Digital"
     },
     {
+      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "resumen": "",
+      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-03T04:51:21.008Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
+      "fuente": "Análisis Digital"
+    },
+    {
       "titulo": "Lena en el debate por Ficha Limpia: “Saldamos una deuda histórica pendiente desde la Reforma Constitucional de 2008”",
       "resumen": "",
       "titulo_info": "La diputada Lena respaldó el proyecto de Ficha Limpia en el debate parlamentario",
@@ -1319,19 +1439,6 @@
       ],
       "url": "/noticias/2026/12/02/481625-el-justicialismo-se-opuso-a-los-cambios-de-la-ley-de-obras-publicas-que-impulsa-frigerio-porque-convierten-la-excepcion-en-regla",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "resumen": "",
-      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
-      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia: el voto fue unánime",
@@ -1463,151 +1570,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/la-reforma-electoral-obtuvo-dictamen-en-comision-y-se-tratara-en-diputados-nid02122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "“Cacatúas, callensé”. El enojo de Myriam Bregman durante la discusión de la reforma electoral",
-      "resumen": "La diputada del Frente de Izquierda-Unidad cuestionó el tratamiento del proyecto aprobado en el Senado; en plena comisión, protagonizó un fuerte intercambio con legisladores libertarios",
-      "titulo_info": "La diputada Myriam Bregman cuestionó el proyecto de reforma electoral aprobado en el Senado durante su tratamiento en comisión",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-enojo-de-myriam-bregman-durante-la-discusion-de-la-reforma-electoral-nid02122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Expediente paralelo. Citaron a indagatoria a Chocolate Rigau en un caso de empleados “ñoquis” en el municipio de La Plata",
-      "resumen": "El puntero peronista está en prisión domiciliaria por la causa de la Legislatura bonaerense; un fiscal lo llamó a declarar por un esquema ilegal que habría funcionado durante la gestión de Julio Garro",
-      "titulo_info": "La fiscalía citó a indagatoria a Chocolate Rigau por un caso de empleados ñ_oquis en el municipio de La Plata",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/citaron-a-indagatoria-a-chocolate-rigau-en-una-investigacion-sobre-empleados-noquis-en-el-municipio-nid02122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Rechazo opositor. Advierten que la reforma electoral que impulsa Orrego en San Juan pone en riesgo la libertad de expresión",
-      "resumen": "El proyecto del oficialismo local, que elimina la ley de lemas, incluye artículos que penan la difusión de información falsa y la manipulación de imágenes durante la campaña; rechazo de la oposición y del gremio de prensa de la provincia",
-      "titulo_info": "La oposición rechazó el proyecto de reforma electoral impulsado por el gobernador Orrego en San Juan",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/advierten-que-la-reforma-electoral-que-impulsa-marcelo-orrego-en-san-juan-pone-en-riesgo-la-libertad-nid02122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Medición. Una encuesta midió la imagen del gabinete de Milei: Pettovello y Caputo encabezan el ranking y Mahiques está último",
-      "resumen": "En noviembre mejoró la evaluación del Gobierno; Cristina Kirchner y Axel Kicillof lideran la opinión pública",
-      "titulo_info": "Una encuesta midió la imagen del gabinete de Milei y ubicó a Pettovello y Caputo al frente del ranking",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/una-encuesta-midio-la-imagen-del-gabinete-de-milei-pettovello-y-caputo-encabezan-el-ranking-y-nid02122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Decreto de Milei. El Gobierno reordenó la Unidad Médica Presidencial: recategorizó a algunos integrantes y delimitó funciones",
-      "resumen": "Cristian Martelleti, responsable del área, tiene rango de subsecretario de Estado; los gastos que demanda esta dependencia son afrontados por la secretaría de Karina Milei",
-      "titulo_info": "El Gobierno reordenó la Unidad Médica Presidencial mediante un decreto que delimitó funciones y recategorizó personal",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-reordeno-la-unidad-medica-presidencial-categorizo-a-algunos-integrantes-y-delimito-las-nid02122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Enriquecimiento. La fiscalía anticorrupción se presentó en el caso Adorni: pidió ver el expediente y analiza impulsar la causa",
-      "resumen": "La Procuraduría de Investigaciones Administrativas (PIA) solicitó acceder a las actuaciones y el juez Lijo lo aceptó; podría pedir medidas después de que Pollicita, fiscal del expediente, sostuvo que no hay elementos para acusar de enriquecimiento ilícito al exjefe de Gabinete",
-      "titulo_info": "La fiscalía anticorrupción solicitó acceder al expediente en la causa contra Adorni para analizar los siguientes pasos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/la-fiscalia-anticorrupcion-se-presento-en-la-causa-adorni-pidio-ver-el-expediente-y-analiza-impulsar-nid02122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Hospital Alassia: asumió una nueva directora para fortalecer la gestión",
-      "resumen": "El Gobierno de Santa Fe anunció incrementos en las asignaciones por tareas operativas y de calle, una nueva remuneración para investigadores de la Policía de Investigaciones y un marco regulatorio común para los servicios adicionales y extraordinarios.",
-      "titulo_info": "El Gobierno de Santa Fe designó a una nueva directora y oficializó aumentos salariales y un marco regulatorio para la policía",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:20:13.254Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras",
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288067/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Villa Suramericana: la Provincia publicó el padrón definitivo para el sorteo de las 104 viviendas",
-      "resumen": "El listado reúne a 10.222 postulantes habilitados, que participarán del sorteo que se realizará el miércoles 2 de diciembre a través de la Lotería de Santa Fe.",
-      "titulo_info": "El gobierno provincial publicó el padrón definitivo de 10.222 postulantes para el sorteo de 104 viviendas en la Villa Suramericana",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:20:13.254Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288040/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Yatay Tí Calle celebró sus 146 años con nuevas viviendas y obras inauguradas por el Gobernador",
-      "resumen": "El gobernador Juan Pablo Valdés encabezó este sábado el acto de aniversario de la localidad de Yatay Tí Calle, donde además habilitó 10 viviendas y anunció la construcción de otras 10. También inauguró una pileta semiolímpica en el Club Social y Deportivo y se habilitó el enripiado sobre la RP 152 y 84 en pos de apuntalar el desarrollo en la zona.",
-      "titulo_info": "El gobernador Juan Pablo Valdés inauguró 10 viviendas, una pileta y obras viales en el marco de los 146 años de Yatay Tí Calle",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:52.787Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "obras",
-        "gobierno"
-      ],
-      "url": "https://www.corrientes.gob.ar/29226/yatay-ti-calle-celebro-sus-146-anos-con-nuevas-viviendas-y-obras-inauguradas-por-el-gobernador",
-      "fuente": "Gobierno de Corrientes"
-    },
-    {
-      "titulo": "Macri, en formato electoral, se mostró con Karina Milei y Patricia Bullrich",
-      "resumen": "La primera etapa de la campaña es onda intelectual. Milei presentó un libro y ahora Macri su documental en La Rural. La hermana del presidente se sentó junto al exmandatario. Luego reconoció que hay charlas con vistas a las elecciones.",
-      "titulo_info": "Mauricio Macri se mostró junto a Karina Milei y Patricia Bullrich en La Rural y reconoció que existen charlas con vistas a las próximas elecciones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:46.339Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/02/macri-en-formato-electoral-se-mostro-con-karina-milei-y-patricia-bullrich/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Santa Fe oficializó el calendario electoral 2027: cuándo serán las PASO y las generales",
-      "resumen": "",
-      "titulo_info": "El gobierno provincial oficializó el calendario electoral 2027 en Santa Fe con las fechas de las PASO y las generales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-02T04:18:45.908Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/politica/santa-fe-oficializo-el-calendario-electoral-2027-cuando-seran-las-paso-y-las-generales.htm",
-      "fuente": "Elonce Política"
     }
   ]
 }
