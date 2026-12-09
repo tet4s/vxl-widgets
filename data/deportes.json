@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T02:33:26.860Z",
+  "actualizado": "2026-12-09T16:28:58.051Z",
   "ciudades": [
     {
       "id": "parana",
@@ -2668,7 +2668,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2729/112674"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2705,7 +2705,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2747,43 +2747,6 @@
                 },
                 {
                   "pos": 8,
-                  "equipo": "HINDU (C)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1789/114045",
-                  "pj": 9,
-                  "g": 5,
-                  "p": 4,
-                  "gf": 781,
-                  "gc": 725,
-                  "pts": 14,
-                  "pct": "55,5",
-                  "ultimo": {
-                    "fecha": "2026-12-08T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "VILLA SAN MARTÍN",
-                    "visitante": "HINDU (C)",
-                    "marcador_local": 65,
-                    "marcador_visitante": 61,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1836/112840",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-10T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "COMUNICACIONES",
-                    "visitante": "HINDU (C)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1435/112548",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 9,
                   "equipo": "COMUNICACIONES",
                   "logo": "https://www.laliganacional.com.ar/escudos/1435/112548",
                   "pj": 9,
@@ -2816,11 +2779,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
                   },
                   "cambio_fuente": null,
-                  "cambio": 2,
+                  "cambio": 1,
                   "destacado": false
                 },
                 {
-                  "pos": 10,
+                  "pos": 9,
                   "equipo": "BARRIO JARDIN (T)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2501/114142",
                   "pj": 11,
@@ -2853,11 +2816,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 1,
                   "destacado": false
                 },
                 {
-                  "pos": 11,
+                  "pos": 10,
                   "equipo": "SANTA PAULA (G)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1691/114985",
                   "pj": 10,
@@ -2890,7 +2853,44 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1883/114369"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 11,
+                  "equipo": "HINDU (C)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1789/114045",
+                  "pj": 10,
+                  "g": 5,
+                  "p": 5,
+                  "gf": 842,
+                  "gc": 791,
+                  "pts": 15,
+                  "pct": "50,0",
+                  "ultimo": {
+                    "fecha": "2026-12-08T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "VILLA SAN MARTÍN",
+                    "visitante": "HINDU (C)",
+                    "marcador_local": 66,
+                    "marcador_visitante": 61,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1836/112840",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-10T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "COMUNICACIONES",
+                    "visitante": "HINDU (C)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1435/112548",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -3,
                   "destacado": false
                 },
                 {
@@ -2932,6 +2932,43 @@
                 },
                 {
                   "pos": 13,
+                  "equipo": "VILLA SAN MARTÍN",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1836/112840",
+                  "pj": 11,
+                  "g": 4,
+                  "p": 7,
+                  "gf": 775,
+                  "gc": 826,
+                  "pts": 15,
+                  "pct": "36,3",
+                  "ultimo": {
+                    "fecha": "2026-12-08T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "VILLA SAN MARTÍN",
+                    "visitante": "HINDU (C)",
+                    "marcador_local": 66,
+                    "marcador_visitante": 61,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1836/112840",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-10T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "VILLA SAN MARTÍN",
+                    "visitante": "SALTA BASKET",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1836/112840",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 14,
                   "equipo": "JUJUY BASQUET",
                   "logo": "https://www.laliganacional.com.ar/escudos/2729/112674",
                   "pj": 9,
@@ -2964,44 +3001,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2729/112674"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 14,
-                  "equipo": "VILLA SAN MARTÍN",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1836/112840",
-                  "pj": 10,
-                  "g": 3,
-                  "p": 7,
-                  "gf": 709,
-                  "gc": 765,
-                  "pts": 13,
-                  "pct": "30,0",
-                  "ultimo": {
-                    "fecha": "2026-12-08T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "VILLA SAN MARTÍN",
-                    "visitante": "HINDU (C)",
-                    "marcador_local": 65,
-                    "marcador_visitante": 61,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1836/112840",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-10T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "VILLA SAN MARTÍN",
-                    "visitante": "SALTA BASKET",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1836/112840",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {

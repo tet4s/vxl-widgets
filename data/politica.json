@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-09T02:32:48.525Z",
-  "timestamp_epoch": 1796783568,
-  "total_noticias": 115,
+  "last_updated": "2026-12-09T16:28:13.354Z",
+  "timestamp_epoch": 1796833693,
+  "total_noticias": 117,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 32
+      "total": 28
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 22
+      "total": 24
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 48
+      "total": 51
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 25
+      "total": 22
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 46
+      "total": 50
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 12
+      "total": 8
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 34
+      "total": 33
     },
     {
       "id": "corrientes",
@@ -49,12 +49,12 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 15
+      "total": 17
     },
     {
       "id": "chaco",
       "nombre": "CHACO",
-      "total": 2
+      "total": 3
     },
     {
       "id": "formosa",
@@ -63,6 +63,201 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Milei adelanta la campaña electoral y desembarca en la provincia de Buenos Aires",
+      "resumen": "Tras el encuentro de la juventud libertaria en Rosario, el Presidente participará del congreso provincial que organiza Sebastián Pareja. También se mostrará con empresarios en la ciudad balnearia.",
+      "titulo_info": "Milei desembarca en Buenos Aires para congreso libertario y encuentro con empresarios",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:46.121Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/07/milei-adelanta-la-campana-electoral-y-desembarca-en-la-provincia-de-buenos-aires/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Candelaria sufrió importantes daños por el temporal y continúa con problemas de luz y agua potable",
+      "resumen": "El intendente Carlos Flores aseguró que trabajaron durante toda la noche para despejar calles y asistir a las familias afectadas por la caída de árboles, postes y voladuras de techos. Gran parte de la localidad permanece sin energía eléctrica, situación que también afecta el suministro de agua potable y las comunicaciones.",
+      "titulo_info": "Temporal dejó a Candelaria con serios daños, sin luz ni agua potable tras caída de árboles y techos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:44.871Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/09/931983-candelaria-sufrio-importantes-danos-por-el-temporal-y-continua-con-problemas-de-luz-y-agua-potable",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Este jueves trabajadores del Hospital Escuela de Salud Mental se movilizarán al Ministerio para exigir la emergencia presupuestaria",
+      "resumen": "",
+      "titulo_info": "Trabajadores del Hospital Escuela de Salud Mental se movilizan al Ministerio por emergencia presupuestaria",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:43.790Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/09/482262-este-jueves-trabajadores-del-hospital-escuela-de-salud-mental-se-movilizaran-al-ministerio-para-exigir-la-emergencia-presupuestaria",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Ubajay: Una camioneta con una familia de Chaco despistó sobre la autovía Gervasio Artigas",
+      "resumen": "",
+      "titulo_info": "Camioneta con familia chaqueña despistó en la autovía Gervasio Artigas en Ubajay",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:43.790Z",
+      "jurisdiccion": "chaco",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/09/482208-ubajay-una-camioneta-con-una-familia-de-chaco-despisto-sobre-la-autovia-gervasio-artigas",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Presupuesto: el Gobierno le ofrece a las universidades $ 9,3 billones, una propuesta intermedia entre el proyecto original y lo que aprobó Diputados",
+      "resumen": "",
+      "titulo_info": "Gobierno ofrece $9,3 billones a universidades, un punto intermedio entre proyecto original y media sanción de Diputados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:45.297Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Dengue en Posadas: comenzó un nuevo operativo Liraa para detectar criaderos de mosquitos en 6.500 viviendas",
+      "resumen": "Durante seis días, los técnicos recorrerán patios para detectar criaderos del mosquito Aedes aegypti. El relevamiento permitirá actualizar los índices de infestación en la ciudad",
+      "titulo_info": "Comenzó operativo Liraa en Posadas para detectar criaderos de mosquitos en 6.500 viviendas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:44.871Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/09/931977-dengue-en-posadas-comenzo-un-nuevo-operativo-liraa-para-detectar-criaderos-de-mosquitos-en-6500-viviendas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Bullrich confirmó la oferta para universidades y busca destrabar el debate del Presupuesto",
+      "resumen": "",
+      "titulo_info": "Bullrich confirma oferta a universidades y busca destrabar debate del Presupuesto",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:43.790Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/09/482259-bullrich-confirmo-la-oferta-para-universidades-y-busca-destrabar-el-debate-del-presupuesto",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Tras la polémica en el Mercosur, Pablo Quirno defendió el acuerdo con EE.UU. y apunta a que Trump reciba a Milei en el G20",
+      "resumen": "",
+      "titulo_info": "Quirno defiende acuerdo con EE.UU. tras polémica en Mercosur y busca que Trump reciba a Milei en el G20",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:45.297Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales de turistas",
+      "resumen": "",
+      "titulo_info": "El ministro de Defensa de Chile acusó a militares argentinos de hacer ejercicios en su territorio y denunció incursiones ilegales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:45.297Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Alerta entre los gobernadores por un cambio en el Presupuesto que pasó inadvertido en Diputados",
+      "resumen": "",
+      "titulo_info": "Preocupa a los gobernadores un cambio en el Presupuesto que pasó inadvertido en Diputados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:43.790Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/09/482202-alerta-entre-los-gobernadores-por-un-cambio-en-el-presupuesto-que-paso-inadvertido-en-diputados",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "A la par que avanza el acuerdo electoral con LLA, en el gobierno porteño reconocen los efectos de la crisis económica",
+      "resumen": "",
+      "titulo_info": "El gobierno porteño reconoce los efectos de la crisis económica mientras avanza el acuerdo electoral con LLA",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:45.297Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "“Jurisdicción 91”: qué es y cómo funciona la partida que puede destrabar la negociación por los fondos universitarios en el Presupuesto 2027",
+      "resumen": "",
+      "titulo_info": "Analizan la partida Jurisdicción 91 que puede destrabar la negociación por los fondos universitarios en el Presupuesto 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:45.297Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Presupuesto universitario. El Gobierno les envió una propuesta económica a los rectores para evitar un nuevo veto de Milei",
+      "resumen": "La senadora Patricia Bullrich le comunicó a un grupo de rectores, que se reúne hoy, que el Poder Ejecutivo estaría dispuesto a concederle a las universidades $9,3 billones, un 26% más que los $7,4 billones originales",
+      "titulo_info": "El Gobierno le envió una propuesta económica a los rectores para evitar un nuevo veto de Milei tras la comunicación de Patricia Bullrich",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/presupuesto-universitario-el-gobierno-les-envio-una-propuesta-economica-a-los-rectores-para-evitar-nid09122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "En la previa del acto. El Gobierno promulgó la reforma de la carta orgánica del Banco Central",
+      "resumen": "En la previa del acto que hará el Presidente, el Poder Ejecutivo promulgó la ley 27.833 en el Boletín Oficial que establece cambios para la autoridad monetaria",
+      "titulo_info": "El Poder Ejecutivo promulgó en el Boletín Oficial la ley 27.833 de reforma de la carta orgánica del Banco Central",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-oficializo-la-reforma-de-la-carta-organica-del-banco-central-nid09122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Mostró su tobillera. El gesto de Cristina Kirchner desde el balcón mientras la militancia clamaba por su candidatura presidencial",
+      "resumen": "La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria",
+      "titulo_info": "Cristina Kirchner mostró su tobillera electrónica desde el balcón de su domicilio donde cumple prisión domiciliaria tras el clamor de su militancia por su candidatura",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/cristina-kirchner-salio-al-balcon-de-san-jose-1111-para-saludar-a-la-militancia-y-mostro-la-nid08122026/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "Córdoba encendió el árbol de Navidad más alto del país e inauguró un paseo cultural de cinco hectáreas",
       "resumen": "El gobernador Martín Llaryora y el intendente Daniel Passerini lideraron la ceremonia frente al Faro del Bicentenario. El nuevo circuito une museos provinciales con el Parque Sarmiento e incorpora 140.000 plantas autóctonas.",
@@ -75,19 +270,6 @@
       ],
       "url": "https://www.pagina12.com.ar/2026/12/09/cordoba-encendio-el-arbol-de-navidad-mas-alto-del-pais-e-inauguro-un-paseo-cultural-de-cinco-hectareas/",
       "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "El temporal arrancó el techo de un tinglado y causó daños en viviendas de Candelaria",
-      "resumen": "Las fuertes ráfagas de viento y la intensa tormenta ocasionaron daños en viviendas y estructuras durante la noche de este martes. Un tinglado perdió completamente su techo sobre la colectora de la ruta nacional 12 y calle Belgrano, donde bomberos y voluntarios trabajan para retirar las chapas de la calzada",
-      "titulo_info": "Un temporal de fuertes vientos arrancó el techo de un tinglado y causó daños en viviendas de Candelaria durante la noche del martes",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T02:30:41.940Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931928-el-temporal-arranco-el-techo-de-un-tinglado-y-causo-danos-en-viviendas-de-candelaria",
-      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Alem recibió a la CDA y avanzan las obras de ampliación del Kartódromo",
@@ -116,16 +298,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Comenzó el asfaltado de los primeros metros de la ruta provincial 15 en El Soberbio",
-      "resumen": "La obra abarca un tramo total de 16 kilómetros entre la ruta nacional 12 y Colonia La Flor, beneficiando a cerca de 10 parajes de la zona.",
-      "titulo_info": "Comenzó el asfaltado de los primeros metros de la obra de pavimentación de la ruta provincial 15 en El Soberbio",
+      "titulo": "El temporal arrancó el techo de un tinglado y causó daños en viviendas de Candelaria",
+      "resumen": "Las fuertes ráfagas de viento y la intensa tormenta ocasionaron daños en viviendas y estructuras durante la noche de este martes. Un tinglado perdió completamente su techo sobre la colectora de la ruta nacional 12 y calle Belgrano, donde bomberos y voluntarios trabajan para retirar las chapas de la calzada",
+      "titulo_info": "Un temporal de fuertes vientos arrancó el techo de un tinglado y causó daños en viviendas de Candelaria durante la noche del martes",
       "titulo_info_src": "llm",
       "fecha": "2026-12-09T02:30:41.940Z",
       "jurisdiccion": "misiones",
       "categorias": [
         "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931853-comenzo-el-asfaltado-de-los-primeros-metros-de-la-ruta-provincial-15-en-el-soberbio",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931928-el-temporal-arranco-el-techo-de-un-tinglado-y-causo-danos-en-viviendas-de-candelaria",
       "fuente": "Territorio Digital"
     },
     {
@@ -140,6 +322,19 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Comenzó el asfaltado de los primeros metros de la ruta provincial 15 en El Soberbio",
+      "resumen": "La obra abarca un tramo total de 16 kilómetros entre la ruta nacional 12 y Colonia La Flor, beneficiando a cerca de 10 parajes de la zona.",
+      "titulo_info": "Comenzó el asfaltado de los primeros metros de la obra de pavimentación de la ruta provincial 15 en El Soberbio",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T02:30:41.940Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931853-comenzo-el-asfaltado-de-los-primeros-metros-de-la-ruta-provincial-15-en-el-soberbio",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Sergio Paz anunció que será precandidato a intendente por el Partido Justicialista",
@@ -208,16 +403,16 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "Presupuesto universitario. El Gobierno evalúa acercarse al pedido de los rectores, que definen mañana su postura",
-      "resumen": "Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre",
-      "titulo_info": "El Gobierno evalúa otorgar 9,3 billones de pesos para el presupuesto universitario en medio de la desconfianza del sector",
+      "titulo": "Voy a presentarme\". Rolando Figueroa anunció que buscará la relección como gobernador en Neuquén",
+      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "titulo_info": "El gobernador de Neuquén Rolando Figueroa anunció que se presentará para buscar su reelección en el cargo",
       "titulo_info_src": "llm",
       "fecha": "2026-12-08T15:00:00.000Z",
       "jurisdiccion": "nacional",
       "categorias": [
         "gobierno"
       ],
-      "url": "https://www.lanacion.com.ar/politica/presupuesto-universitario-el-gobierno-evalua-flexibilizar-sus-numeros-y-se-acerca-al-pedido-de-los-nid08122026/",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-si-yo-tuviera-que-invertir-lo-haria-en-el-sector-del-nid08122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -244,6 +439,19 @@
         "leyes"
       ],
       "url": "https://www.lanacion.com.ar/politica/la-iglesia-les-pidio-a-los-senadores-bonaerenses-que-aprueben-la-ley-de-ludopatia-con-urgencia-nid08122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Presupuesto universitario. El Gobierno evalúa acercarse al pedido de los rectores, que definen mañana su postura",
+      "resumen": "Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre",
+      "titulo_info": "El Gobierno evalúa otorgar 9,3 billones de pesos para el presupuesto universitario en medio de la desconfianza del sector",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/presupuesto-universitario-el-gobierno-evalua-flexibilizar-sus-numeros-y-se-acerca-al-pedido-de-los-nid08122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -1383,192 +1591,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/ludopatia-atravesada-por-internas-politicas-la-provincia-no-logra-avanzar-con-la-ley-que-pide-la-nid03122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Baja histórica\". El presupuesto porteño para 2027 contempla una reducción en las patentes y en el ABL",
-      "resumen": "Las medidas están incluidas en la ley que aprobó este jueves la Legislatura; Jorge Macri las calificó como una “baja histórica”",
-      "titulo_info": "La Legislatura porteña aprobó el presupuesto para 2027 que contempla una reducción en las patentes y en el ABL",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-presupuesto-porteno-para-2027-contempla-una-reduccion-en-las-patentes-y-en-el-abl-nid03122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Opinión. Ludopatía y federalismo: lo que enseñó la ley antitabaco",
-      "resumen": "La autora sostiene que, como con los cigarrillos, la prohibición de publicidad del juego en línea debería regir en todo el país, incluso donde las provincias no adhieran",
-      "titulo_info": "La autora propone que la prohibición de publicidad del juego en línea rija en todo el país como la ley antitabaco",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/ludopatia-y-federalismo-lo-que-enseno-la-ley-antitabaco-nid03122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Tributaria 2027: Santa Fe profundiza la baja de impuestos, amplía los beneficios al sector productivo y suma alivio fiscal para las familias",
-      "resumen": "El Gobierno de Santa Fe presentó el proyecto de Ley Tributaria 2027, que mantiene la baja de impuestos, especialmente en Ingresos Brutos y sellos.",
-      "titulo_info": "El Gobierno de Santa Fe presentó el proyecto de ley Tributaria 2027 que reduce impuestos y suma alivio fiscal",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:52:49.092Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288012/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Santa Fe firmó un convenio de colaboración con la provincia de Buenos Aires",
-      "resumen": "Fue durante el encuentro que mantuvieron este miércoles, el presidente provisional de la Cámara de Senadores de Santa Fe, Felipe Michlig, y el ministro de Gobierno e Innovación Pública, Fabián Bastia, con el gobernador bonaerense, Axel Kicillof.",
-      "titulo_info": "El gobernador de Santa Fe firmó un convenio de colaboración con Buenos Aires y entregó 65 nuevas unidades en Rosario",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:52:49.092Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288090/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Salud pública: Pullaro entregó ambulancias y habilitó obras en Constitución y General López",
-      "resumen": "Durante su recorrida por Alcorta, el mandatario otorgó tres móviles 0 km para el departamento Constitución y habilitó la remodelación de la guardia del hospital local.",
-      "titulo_info": "El gobernador Pullaro entregó tres ambulancias en el departamento Constitución y habilitó obras en el hospital local",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:52:49.092Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288041/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Reforma electoral: el Gobierno logró dictamen para suspender las PASO y se votará en diciembre",
-      "resumen": "",
-      "titulo_info": "El Gobierno logró dictamen para el proyecto de reforma electoral que suspende las PASO y se votará en diciembre",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:24.424Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "/politica/reforma-electoral-el-gobierno-logro-dictamen-para-suspender-las-paso-y-se-votara-en-diciembre.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Milei les hizo un guiño electoral a los gobernadores y otra vez apuntó contra el kirchnerismo: “Esa Argentina ya se murió”",
-      "resumen": "",
-      "titulo_info": "El presidente Milei envió un guiño electoral a los gobernadores y cuestionó duramente al kirchnerismo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:22.309Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "A diferencia de Santa Fe, el gobernador de Córdoba descartó convocar a elecciones “tan temprano”",
-      "resumen": "",
-      "titulo_info": "El gobernador de Córdoba se diferenció de Santa Fe y descartó convocar a elecciones provinciales de forma anticipada",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:22.309Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Ficha limpia\": es ley el Régimen Legal de Ética y Transparencia de la Función Pública en Entre Ríos",
-      "resumen": "",
-      "titulo_info": "Entre Ríos aprobó el Régimen Legal de Ética y Transparencia de la Función Pública conocido como Ficha limpia",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:24.424Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/ficha-limpia-es-ley-el-regimen-legal-de-etica-y-transparencia-de-la-funcion-publica-en-entre-rios.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "En forma exprés, el oficialismo dictaminó la Reforma Electoral y buscará convertirla en ley en dos semanas",
-      "resumen": "",
-      "titulo_info": "El oficialismo emitió dictamen exprés a la Reforma Electoral y buscará convertirla en ley en dos semanas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:22.309Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El Senado emitió dictamen de mayoría al Presupuesto Provincial 2027 y tratará el proyecto",
-      "resumen": "",
-      "titulo_info": "El Senado emitió dictamen de mayoría al proyecto del Presupuesto Provincial 2027 y se prepara para tratarlo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:24.424Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "/politica/el-senado-emitio-dictamen-de-mayoria-al-presupuesto-provincial-2027-y-tratara-el-proyecto.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Lilia Lemoine pidió que Manuel Adorni vuelva al Gobierno y hasta propuso que sea candidato a diputado",
-      "resumen": "",
-      "titulo_info": "La diputada Lilia Lemoine pidió el regreso de Manuel Adorni al Gobierno y propuso que sea candidato",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:22.309Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El exsecretario del Hospital de Salud Mental acusó al Ministerio de no comunicarle su desvinculación",
-      "resumen": "",
-      "titulo_info": "El exsecretario del Hospital de Salud Mental denunció públicamente que el Ministerio de Salud provincial nunca le comunicó formalmente su desvinculación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.218Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/noticias/2026/12/02/481628-el-exsecretario-del-hospital-de-salud-mental-acuso-al-ministerio-de-no-comunicarle-su-desvinculacion",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "La jugada del vocero de Milei en La Pampa apura a un peronismo dividido, que ya tiene un candidato lanzado",
-      "resumen": "",
-      "titulo_info": "La jugada política del vocero presidencial en La Pampa presiona a un peronismo dividido que ya lanzó un candidato",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:22.309Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
     }
   ]
 }
