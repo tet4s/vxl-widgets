@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-08T16:37:13.241Z",
-  "timestamp_epoch": 1796747833,
+  "last_updated": "2026-12-09T02:33:26.691Z",
+  "timestamp_epoch": 1796783606,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 13
+      "total": 14
     },
     {
       "id": "allanamientos",
@@ -17,20 +17,130 @@
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 15
+      "total": 14
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 6
+      "total": 5
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 17
+      "total": 18
     }
   ],
   "noticias": [
+    {
+      "titulo": "Inhabilitaron de por vida al conductor ebrio que atropelló a un joven",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/inhabilitaron-de-por-vida-al-conductor-alcoholizado-que-atropello-a-un-joven-los-videos-del-choque-y-el-test-de-alcoholemia.htm",
+      "fecha": "2026-12-09T02:32:49.112Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Piden dadores de sangre para el joven herido en el choque de Concepción del Uruguay",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/video-de-choque-solicitan-donantes-de-sangre-para-joven-grave.htm",
+      "fecha": "2026-12-09T02:32:49.112Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Detuvieron en Santa Fe a un hombre que amenazó a su sobrino con un arma",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/amenazo-sobrino-arma-policia-detenido-santa-fe.htm",
+      "fecha": "2026-12-09T02:32:49.112Z",
+      "fuente": "Elonce",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Un motociclista murió tras chocar contra un auto en la Ruta 12 en Nogoyá",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/accidente-fatal-en-ruta-12-motociclista-murio-tras-chocar-contra-un-auto-en-nogoya.htm",
+      "fecha": "2026-12-09T02:32:49.112Z",
+      "fuente": "Elonce",
+      "lugar": "Nogoyá",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Volcó borracho con el auto en Chajarí y le dio 2,21 el test de alcoholemia",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/perdio-el-control-de-su-auto-y-volco-en-chajari-tenia-2-21-gramos-de-alcohol-por-litro-de-sangre.htm",
+      "fecha": "2026-12-09T02:32:49.112Z",
+      "fuente": "Elonce",
+      "lugar": "Chajarí",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Detuvieron en Colón a un hombre buscado por el crimen de una nena",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-en-entre-rios-a-un-acusado-del-crimen-de-candela-urquiza.htm",
+      "fecha": "2026-12-09T02:32:49.112Z",
+      "fuente": "Elonce",
+      "lugar": "Colón",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Investigan la ruta del dinero en la causa por estafas con entradas",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/estafas-con-entradas-para-ver-a-messi-perjuicio-de-30-millones.htm",
+      "fecha": "2026-12-09T02:32:49.112Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Recapturaron en la zona noreste al preso que se habia evadido",
+      "descripcion": "Albino Barrera tiene 34 años, estaba preso por robo y tenía un cuchillo oculto cuando fue perseguido y atrapado por la policía, en la zona noreste de la ciudad.",
+      "url": "https://www.ellitoral.com/sucesos/recapturaron-evadidos-comisaria-presos-evasion-fuga-seccional_0_ZcfsYAbM7j.html",
+      "fecha": "2026-12-09T01:10:39.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Atraparon a un joven de 20 años robando caños de oxígeno en el Samco",
+      "descripcion": "El ladrón tiene 20 años y fue atrapada por la policía cerca del centro público de salud, luego de que una trabajadora lo descubriera en plena \"tarea\".",
+      "url": "https://www.ellitoral.com/sucesos/robo-canos-oxigeno-samco-lagunapaiva-atraparon_0_DbPb1UY1ya.html",
+      "fecha": "2026-12-08T19:46:01.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Hallaron muerta en una grieta del cerro a la turista desaparecida",
+      "descripcion": "El cuerpo de la turista bonaerense estaba en una profunda grieta tras un intenso rastrillaje con drones y rescatistas en las laderas del cerro.",
+      "url": "https://www.ellitoral.com/sucesos/rominalescanodiaz-elcalafate-cerrocalafate-rominasoledadlescanodiaz-elchalten-tigre_0_wIxWqJ8iqm.html",
+      "fecha": "2026-12-08T18:39:04.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
     {
       "titulo": "Murió en un choque en moto horas despues de salir campeón con su club",
       "descripcion": "",
@@ -65,34 +175,12 @@
       ]
     },
     {
-      "titulo": "Una joven grave tras chocar en moto con una camioneta en Concepción",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/joven-corre-riesgo-de-muerte-tras-choque-en-concepcion-del-uruguay.htm",
-      "fecha": "2026-12-08T16:36:25.651Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre en Santa Fe por amenazar a su sobrino armado",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/amenazo-sobrino-arma-policia-detenido-santa-fe.htm",
-      "fecha": "2026-12-08T16:36:25.651Z",
-      "fuente": "Elonce",
-      "lugar": "Santa Fe",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
       "titulo": "Rescataron un pichón de halcón colorado a la venta y detuvieron a un hombre",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/rescataron-un-pichon-de-halcon-colorado-que-era-ofrecido-a-la-venta-y-detuvieron-a-un-hombre-en-parana.htm",
       "fecha": "2026-12-08T16:36:25.651Z",
       "fuente": "Elonce",
-      "lugar": "Paraná",
+      "lugar": "",
       "categorias": [
         "detenciones"
       ]
@@ -109,50 +197,6 @@
       ]
     },
     {
-      "titulo": "Un motociclista murió en la Ruta 12 tras chocar contra un auto en Nogoyá",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/accidente-fatal-en-ruta-12-motociclista-murio-tras-chocar-contra-un-auto-en-nogoya.htm",
-      "fecha": "2026-12-08T16:36:25.651Z",
-      "fuente": "Elonce",
-      "lugar": "Nogoyá",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Volcó con el auto en Chajarí y manejaba con más de dos gramos de alcohol",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/perdio-el-control-de-su-auto-y-volco-en-chajari-tenia-2-21-gramos-de-alcohol-por-litro-de-sangre.htm",
-      "fecha": "2026-12-08T16:36:25.651Z",
-      "fuente": "Elonce",
-      "lugar": "Chajarí",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Detuvieron en Colón a un hombre buscado por el crimen de una niña",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-en-entre-rios-a-un-acusado-del-crimen-de-candela-urquiza.htm",
-      "fecha": "2026-12-08T16:36:25.651Z",
-      "fuente": "Elonce",
-      "lugar": "Colón",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Investigan la ruta del dinero por estafas con entradas de fútbol",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/estafas-con-entradas-para-ver-a-messi-perjuicio-de-30-millones.htm",
-      "fecha": "2026-12-08T16:36:25.651Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
       "titulo": "Atrapan en la terminal de Paraná a un ladrón que robó en Seguí",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/robo-una-billetera-en-un-local-gastronomico-y-localizaron-al-sospechoso-en-la-terminal.htm",
@@ -160,7 +204,7 @@
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
-        "detenciones"
+        "hechos"
       ]
     },
     {
@@ -175,7 +219,7 @@
       ]
     },
     {
-      "titulo": "Matan a una mujer en una pelea familiar en Concordia y detienen al esposo",
+      "titulo": "Mataron a una mujer durante una pelea familiar en Concordia y hay un detenido",
       "descripcion": "El detenido quiso dispararle a su cuñada, cuando Mercedes Catalina Salas se interpuso para evitarlo y recibió el disparo mortal. Luego otros parientes lo apuñalaron. Una mujer y su hijo también resultaron baleados.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/08/una-mujer-fue-asesinada-durante-una-violenta-pelea-familiar-en-concordia-y-detuvieron-al-esposo",
       "fecha": "2026-12-08T15:00:00.000Z",
@@ -197,7 +241,7 @@
       ]
     },
     {
-      "titulo": "Encuentran sanos y salvos a los seis pescadores perdidos en Traslasierra",
+      "titulo": "Encontraron con vida a los seis pescadores perdidos en el Dique La Viña",
       "descripcion": "Los cinco amigos y el guía habían salido a pescar el sábado en el Dique La Viña y no regresaron en el horario previsto. Fueron localizados este martes durante un operativo de rescate que se extendió durante 48 horas. Todos están fuera de peligro.",
       "url": "https://www.ellitoral.com/sucesos/cordoba-traslasierra-pescadores-diquelavina-duar-lastapias-diquenivelador-villadelasrosas_0_ZVMTaXWtoO.html",
       "fecha": "2026-12-08T13:33:55.000Z",
@@ -208,7 +252,7 @@
       ]
     },
     {
-      "titulo": "Golpean y asaltan a un adolescente a la salida de un boliche en Totoras",
+      "titulo": "Atacaron y robaron a un adolescente a la salida de un boliche en Totoras",
       "descripcion": "Un grupo de jóvenes lo atacó y lo dejó inconsciente. Estaría todos identificados, según trascendió. Además, le robaron el celular y sus zapatillas.",
       "url": "https://www.ellitoral.com/sucesos/salvaje-agresion-adolescente-salida-boliche-totoras_0_MrPomupylp.html",
       "fecha": "2026-12-08T13:12:08.000Z",
@@ -219,7 +263,7 @@
       ]
     },
     {
-      "titulo": "Tres mujeres apuñalaron a una joven y la amenazaron con un arma tumbera",
+      "titulo": "Tres mujeres apuñalaron y amenazaron a una joven a plena luz del día",
       "descripcion": "La víctima tiene 29 años y terminó con una herida de arma blanca en una de sus piernas. Todo sucedió a plena luz del día, en horas de la tarde del lunes.",
       "url": "https://www.ellitoral.com/sucesos/mujeres-apunalaron-joven-amenazarontumbera-santo-tome_0_5AK30vjUVn.html",
       "fecha": "2026-12-08T12:30:25.000Z",
@@ -318,18 +362,7 @@
       ]
     },
     {
-      "titulo": "Cristina y Máximo Kirchner irán a juicio oral por la causa Hotesur en 2027",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/07/juicio-hotesur-los-sauces-cristina-y-maximo-kirchner-seran-citados-declarar-en-2027",
-      "fecha": "2026-12-07T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Registran 105 muertes en siniestros viales en Entre Ríos en lo que va del año",
+      "titulo": "Ya son 105 las muertes por siniestros viales en Entre Ríos en 2026",
       "descripcion": "Los siniestros viales en Entre Ríos provocaron la muerte de 105 personas entre el 1 de enero y el 7 de diciembre de 2026, según datos de la Dirección de Prevención y Seguridad Vial de la Policía provincial. La última víctima incorporada al registro fue un motociclista de 45 años…",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/07/suman-105-las-muertes-en-siniestros-viales-en-entre-rios-en-lo-que-va-de-2026",
       "fecha": "2026-12-07T15:00:00.000Z",
@@ -337,6 +370,17 @@
       "lugar": "Viale",
       "categorias": [
         "accidentes"
+      ]
+    },
+    {
+      "titulo": "Cristina y Máximo Kirchner serán citados a declarar en el juicio en 2027",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/07/juicio-hotesur-los-sauces-cristina-y-maximo-kirchner-seran-citados-declarar-en-2027",
+      "fecha": "2026-12-07T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "causas"
       ]
     },
     {
@@ -348,17 +392,6 @@
       "lugar": "",
       "categorias": [
         "detenciones"
-      ]
-    },
-    {
-      "titulo": "Investigan los últimos movimientos de la turista desaparecida en El Calafate",
-      "descripcion": "Romina Lescano Díaz, de 38 años, salió a realizar una caminata el 30 de noviembre y tenía previsto regresar ese mismo día. Los investigadores analizan registros telefónicos y cámaras de seguridad para reconstruir su recorrido.",
-      "url": "https://www.ellitoral.com/sucesos/rominalescanodiaz-cerroelcalafate-operativoderescate-rastrillajes-drones-desaparicion_0_thTqUWEx1J.html",
-      "fecha": "2026-12-07T10:10:18.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "causas"
       ]
     },
     {
@@ -483,7 +516,7 @@
       ]
     },
     {
-      "titulo": "Atrapan en Concordia a un hombre buscado por homicidio con drogas y dinero",
+      "titulo": "Detuvieron en Concordia a un hombre buscado por homicidio con droga y dinero",
       "descripcion": "Un control vehicular en Concordia permitió identificar a un hombre que era buscado desde 2018 por una causa de homicidio simple. El procedimiento derivó en un allanamiento donde secuestraron cocaína, más de un millón de pesos y 20.000 dólares.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/06/cayo-en-un-control-vehicular-tenia-pedido-de-captura-desde-2018-le-secuestraron-cocaina-y-miles-de-dolares",
       "fecha": "2026-12-06T15:00:00.000Z",
@@ -656,39 +689,6 @@
       "lugar": "",
       "categorias": [
         "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Atraparon a dos ladrones en Paraná y recuperaron bronce y una rueda",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/dos-detenidos-por-robos-durante-la-madrugada-en-parana.htm",
-      "fecha": "2026-12-05T14:15:23.491Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Ofrecen una recompensa para esclarecer el crimen de Julián Ezequiel Acosta en Santa Fe",
-      "descripcion": "El Ministerio de Justicia y Seguridad provincial oficializó el ofrecimiento a pedido del fiscal Estanislao Giavedoni para esclarecer el ataque armado ocurrido el 23 de diciembre de 2023.",
-      "url": "https://www.ellitoral.com/sucesos/recompensa-homicidio-barrio-centenario-santa-fe-ministerio-de-justicia-y-seguridad-mpa_0_gRkEtMfRpd.html",
-      "fecha": "2026-12-05T12:48:16.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Santa Fe",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Recapturaron a José Luis Ortega, uno de los presos fugados de la Comisaría 7a",
-      "descripcion": "Se trata de José Luis Ortega, un hombre de 31 años acusado de lesiones calificadas por el vínculo. Fue atrapado durante la tarde del mismo viernes, cerca de la seccional.",
-      "url": "https://www.ellitoral.com/sucesos/recapturaron-delincuentes-escaparon-comisaria7-fuga-evasion-policia_0_h0CjTOIjPo.html",
-      "fecha": "2026-12-05T11:46:48.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T16:33:58.976Z",
-  "timestamp_epoch": 1796747638,
+  "last_updated": "2026-12-09T02:30:32.487Z",
+  "timestamp_epoch": 1796783432,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -20,7 +20,7 @@
       "nombre": "Blue",
       "compra": 1640,
       "venta": 1660,
-      "fechaActualizacion": "2026-12-08T16:06:00.000Z",
+      "fechaActualizacion": "2026-12-08T23:26:00.000Z",
       "variacion": 0
     },
     {
@@ -29,7 +29,7 @@
       "nombre": "Bolsa",
       "compra": 1612.5,
       "venta": 1662.9,
-      "fechaActualizacion": "2026-12-08T16:06:00.000Z",
+      "fechaActualizacion": "2026-12-08T23:26:00.000Z",
       "variacion": -0.11
     },
     {
@@ -38,7 +38,7 @@
       "nombre": "Contado con liquidación",
       "compra": 1746.8,
       "venta": 1749.1,
-      "fechaActualizacion": "2026-12-08T16:06:00.000Z",
+      "fechaActualizacion": "2026-12-08T23:26:00.000Z",
       "variacion": 0
     },
     {
@@ -54,10 +54,10 @@
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1723.96,
-      "venta": 1751.07,
-      "fechaActualizacion": "2026-12-08T16:06:00.000Z",
-      "variacion": -0.36
+      "compra": 1700.94,
+      "venta": 1741.24,
+      "fechaActualizacion": "2026-12-08T23:26:00.000Z",
+      "variacion": -0.92
     },
     {
       "moneda": "USD",
@@ -77,7 +77,7 @@
       "bolsa": 1662.9,
       "contadoconliqui": 1749.1,
       "mayorista": 1621,
-      "cripto": 1751.07,
+      "cripto": 1741.24,
       "tarjeta": 2138.5
     },
     "fecha_cierre": "2026-12-07",

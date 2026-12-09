@@ -1,35 +1,35 @@
 {
-  "last_updated": "2026-12-08T16:36:24.967Z",
-  "timestamp_epoch": 1796747784,
-  "total_noticias": 116,
+  "last_updated": "2026-12-09T02:32:48.525Z",
+  "timestamp_epoch": 1796783568,
+  "total_noticias": 115,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 37
+      "total": 32
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 19
+      "total": 22
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 46
+      "total": 48
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 27
+      "total": 25
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 42
+      "total": 46
     },
     {
       "id": "santa_fe",
@@ -39,7 +39,7 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 42
+      "total": 34
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 12
+      "total": 15
     },
     {
       "id": "chaco",
@@ -64,6 +64,84 @@
   ],
   "noticias": [
     {
+      "titulo": "Córdoba encendió el árbol de Navidad más alto del país e inauguró un paseo cultural de cinco hectáreas",
+      "resumen": "El gobernador Martín Llaryora y el intendente Daniel Passerini lideraron la ceremonia frente al Faro del Bicentenario. El nuevo circuito une museos provinciales con el Parque Sarmiento e incorpora 140.000 plantas autóctonas.",
+      "titulo_info": "El gobernador Martín Llaryora y el intendente Daniel Passerini inauguraron el árbol de Navidad más alto del país y un paseo cultural en Córdoba",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T02:30:43.303Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/09/cordoba-encendio-el-arbol-de-navidad-mas-alto-del-pais-e-inauguro-un-paseo-cultural-de-cinco-hectareas/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "El temporal arrancó el techo de un tinglado y causó daños en viviendas de Candelaria",
+      "resumen": "Las fuertes ráfagas de viento y la intensa tormenta ocasionaron daños en viviendas y estructuras durante la noche de este martes. Un tinglado perdió completamente su techo sobre la colectora de la ruta nacional 12 y calle Belgrano, donde bomberos y voluntarios trabajan para retirar las chapas de la calzada",
+      "titulo_info": "Un temporal de fuertes vientos arrancó el techo de un tinglado y causó daños en viviendas de Candelaria durante la noche del martes",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T02:30:41.940Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931928-el-temporal-arranco-el-techo-de-un-tinglado-y-causo-danos-en-viviendas-de-candelaria",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Alem recibió a la CDA y avanzan las obras de ampliación del Kartódromo",
+      "resumen": "En la jornada de hoy, las autoridades del municipio recibieron a Rubén “Pipa” Anselmo, integrante de la Comisión Deportiva Automovilística (CDA), para terminar de definir el nuevo trazado y que Misiones tenga un trazado con certificación internacional.",
+      "titulo_info": "Las autoridades del municipio de Alem y la Comisión Deportiva Automovilística avanzan en las obras de ampliación del Kartódromo para lograr certificación internacional",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T02:30:41.940Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931886-alem-recibio-a-la-cda-y-avanzan-las-obras-de-ampliacion-del-kartodromo",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "La pelea por el Presupuesto: el Gobierno demora una propuesta a las universidades y los rectores se aferran a lo aprobado en Diputados",
+      "resumen": "",
+      "titulo_info": "El Gobierno demora una propuesta sobre el Presupuesto a las universidades mientras los rectores se aferran a lo aprobado en Diputados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T02:30:42.690Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Comenzó el asfaltado de los primeros metros de la ruta provincial 15 en El Soberbio",
+      "resumen": "La obra abarca un tramo total de 16 kilómetros entre la ruta nacional 12 y Colonia La Flor, beneficiando a cerca de 10 parajes de la zona.",
+      "titulo_info": "Comenzó el asfaltado de los primeros metros de la obra de pavimentación de la ruta provincial 15 en El Soberbio",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T02:30:41.940Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931853-comenzo-el-asfaltado-de-los-primeros-metros-de-la-ruta-provincial-15-en-el-soberbio",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Rolando Figueroa confirmó que buscará su reelección como gobernador de Neuquén",
+      "resumen": "",
+      "titulo_info": "El gobernador Rolando Figueroa confirmó que buscará su reelección en Neuquén",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T02:30:42.690Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
       "titulo": "Sergio Paz anunció que será precandidato a intendente por el Partido Justicialista",
       "resumen": "",
       "titulo_info": "Sergio Paz oficializó su precandidatura a intendente de la ciudad por el Partido Justicialista",
@@ -76,19 +154,6 @@
       ],
       "url": "/politica/sergio-paz-anuncio-que-sera-precandidato-a-intendente-por-el-partido-justicialista.htm",
       "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "CTA Misiones firmará acuerdo con gremios de Brasil para proteger a trabajadores migrantes",
-      "resumen": "Dirigentes sindicales de ambos países, celebrarán convenio, mañana miércoles, para hacer respetar los derechos laborales de misioneros que salen de la argentina en busca de empleo",
-      "titulo_info": "La CTA Misiones firmará mañana un acuerdo con sindicatos de Brasil para proteger a los trabajadores migrantes",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T16:34:12.639Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931826-cta-misiones-firmara-acuerdo-con-gremios-de-brasil-para-proteger-a-trabajadores-migrantes",
-      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Duro mensaje de la Iglesia por la ley del juego en la Provincia: “No se puede jugar con la vida”",
@@ -128,6 +193,32 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "CTA Misiones firmará acuerdo con gremios de Brasil para proteger a trabajadores migrantes",
+      "resumen": "Dirigentes sindicales de ambos países, celebrarán convenio, mañana miércoles, para hacer respetar los derechos laborales de misioneros que salen de la argentina en busca de empleo",
+      "titulo_info": "La CTA Misiones firmará mañana un acuerdo con sindicatos de Brasil para proteger a los trabajadores migrantes",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T16:34:12.639Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931826-cta-misiones-firmara-acuerdo-con-gremios-de-brasil-para-proteger-a-trabajadores-migrantes",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Presupuesto universitario. El Gobierno evalúa acercarse al pedido de los rectores, que definen mañana su postura",
+      "resumen": "Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre",
+      "titulo_info": "El Gobierno evalúa otorgar 9,3 billones de pesos para el presupuesto universitario en medio de la desconfianza del sector",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-08T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/presupuesto-universitario-el-gobierno-evalua-flexibilizar-sus-numeros-y-se-acerca-al-pedido-de-los-nid08122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
@@ -1478,111 +1569,6 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "La fusión del Nuevo Banco de Entre Ríos obtuvo dictamen en Senado",
-      "resumen": "",
-      "titulo_info": "El proyecto de fusión del Nuevo Banco de Entre Ríos obtuvo dictamen en el Senado provincial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.218Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/02/481670-la-fusion-del-nuevo-banco-de-entre-rios-obtuvo-dictamen-en-senado",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Lena en el debate por Ficha Limpia: “Saldamos una deuda histórica pendiente desde la Reforma Constitucional de 2008”",
-      "resumen": "",
-      "titulo_info": "La diputada Lena respaldó el proyecto de Ficha Limpia en el debate parlamentario",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.218Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/02/481649-lena-en-el-debate-por-ficha-limpia-saldamos-una-deuda-historica-pendiente-desde-la-reforma-constitucional-de-2008",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "El justicialismo se opuso a los cambios de la ley de obras públicas que impulsa Frigerio porque “convierten la excepción en regla”",
-      "resumen": "",
-      "titulo_info": "El bloque justicialista rechazó el proyecto de ley de obras públicas impulsado por el gobernador Frigerio",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.218Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "obras"
-      ],
-      "url": "/noticias/2026/12/02/481625-el-justicialismo-se-opuso-a-los-cambios-de-la-ley-de-obras-publicas-que-impulsa-frigerio-porque-convierten-la-excepcion-en-regla",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "La entrerriana Carolina Gaillard juró como secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "resumen": "",
-      "titulo_info": "La dirigente entrerriana Carolina Gaillard juró en su cargo como nueva secretaria de Coordinación de la Cámara de Diputados de la Nación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/02/la-entrerriana-carolina-gaillard-juro-como-secretaria-de-coordinacion-de-la-camara-de-diputados-de-la-nacion",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia: el voto fue unánime",
-      "resumen": "",
-      "titulo_info": "Se convirtió en ley el proyecto de Ética Pública y Ficha Limpia tras una votación unánime",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/02/se-convirtio-en-ley-el-proyecto-de-etica-publica-y-ficha-limpia-el-voto-fue-unanime",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Partidos políticos expusieron en el Senado sus posturas sobre la reforma electoral",
-      "resumen": "",
-      "titulo_info": "Diversos partidos políticos expusieron sus posturas sobre la reforma electoral en el Senado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/02/partidos-politicos-expusieron-en-el-senado-sus-posturas-sobre-la-reforma-electoral",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "El Presupuesto 2027 y la integración del Banco Entre Ríos lograron despacho en el Senado entrerriano",
-      "resumen": "",
-      "titulo_info": "El Senado entrerriano dio despacho al Presupuesto 2027 y a la integración del Banco Entre Ríos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/provinciales/2026/12/02/el-presupuesto-2027-y-la-integracion-del-banco-entre-rios-lograron-despacho-en-el-senado-entrerriano",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "PJ: los intendentes de Hernández y Aranguren respaldaron la candidatura de Bahillo",
-      "resumen": "",
-      "titulo_info": "Los intendentes de Hernández y Aranguren respaldaron la candidatura de Bahillo dentro del PJ",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-03T04:51:21.008Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/02/pj-los-intendentes-de-hernandez-y-aranguren-respaldaron-la-candidatura-de-bahillo",
-      "fuente": "Análisis Digital"
     }
   ]
 }
