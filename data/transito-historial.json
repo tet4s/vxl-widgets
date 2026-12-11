@@ -1,365 +1,87 @@
 {
-  "actualizado": "2026-12-11T00:05:24.212Z",
+  "actualizado": "2026-12-11T15:01:26.466Z",
   "items": {
-    "santa fe|9 de julio entre salta y mendoza|": {
+    "parana|cordoba~la paz|obra en la via publica": {
       "item": {
-        "id": "ellitoral:Santa Fe:2026-12-10",
-        "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-10T14:01:00-03:00",
-        "fecha_raw": "2026-12-10T14:01:00-03:00",
-        "horario": "de 9 a 17",
-        "motivo": "",
-        "franja": "09:00 a 17:00",
-        "calles": [
-          "9 de Julio entre Salta y Mendoza"
-        ],
-        "resumen": "9 de Julio entre Salta y Mendoza",
-        "descripcion": "9 de Julio entre Salta y Mendoza",
-        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-autopistas-ciudaddesantafe-rutas-provinciadesantafe-accesos_0_fawvJ0impV.html",
-        "lat": -31.649625,
-        "lon": -60.7101508,
-        "sin_ubicacion": false,
-        "localidad": "Santa Fe",
-        "provincia": "Santa Fe",
-        "via": "RN 11 · Ruta Provincial 10-s · Autopista Santa Fe - Rosario · calle Peñaloza · calle Mendo",
-        "km_desde": "67",
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-11T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "boletín del día"
-        },
-        "vigente_hasta": "2026-12-11T02:59:00.000Z",
-        "fuente_tipo": "estado",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.649625,
-                -60.7101508
-              ],
-              [
-                -31.6485814,
-                -60.7098484
-              ],
-              [
-                -31.6484941,
-                -60.7098283
-              ]
-            ],
-            "calle": "9 de Julio",
-            "desde": "Salta",
-            "hasta": "Mendoza",
-            "motivo": "Bacheo",
-            "franja": "09:00 a 17:00",
-            "ctx": "Este jueves 10 de diciembre, de 9 a 17 horas, se interrumpirá totalmente la circulación en calle 9 de Julio, entre Salta y Mendoza, por tareas de mantenimiento y bacheo localizado.",
-            "vence": "2026-12-11T02:59:00.000Z",
-            "vigencia": "diaria",
-            "entre": "Salta y Mendoza",
-            "texto": "9 de Julio entre Salta y Mendoza"
-          }
-        ],
-        "puntos": [
-          [
-            -31.649625,
-            -60.7101508
-          ],
-          [
-            -31.6485814,
-            -60.7098484
-          ],
-          [
-            -31.6484941,
-            -60.7098283
-          ]
-        ]
-      },
-      "fuente_tipo": "estado",
-      "primera_vez": "2026-12-11T00:05:24.212Z",
-      "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
-      "recuperada": false
-    },
-    "parana|jozami~lopez jordan|obra en la via publica": {
-      "item": {
-        "id": "elonce-obras:Por obras de ampliación de la red de agua, podría…",
-        "titulo": "Por obras de ampliación de la red de agua, podría faltar el suministro en la zona norte de Paraná",
+        "id": "elonce:Desde este viernes, 15 líneas de colectivos retoma…",
+        "titulo": "Desde este viernes, 15 líneas de colectivos retoman sus recorridos habituales en Paraná",
         "categoria": "obras",
         "tipo": "obra",
-        "fecha": "2026-12-10T11:40:32.000Z",
-        "fecha_raw": "2026-12-10T11:40:32.000Z",
-        "horario": null,
+        "fecha": "2026-12-11T00:00:00-03:00",
+        "fecha_raw": "2026-12-11T00:00:00-03:00",
+        "horario": "de 7 a 13",
         "motivo": "Obra en la vía pública",
         "franja": "",
         "calles": [
-          "López Jordán",
-          "Jozami"
+          "La Paz",
+          "Córdoba"
         ],
-        "resumen": "López Jordán · Jozami",
-        "descripcion": "López Jordán · Jozami",
-        "enlace": "https://www.elonce.com/parana/habilitan-red-de-agua-potable-en-un-nuevo-loteo-urbano-en-zona-norte.htm",
-        "lat": -31.747475909050234,
-        "lon": -60.48350850360021,
+        "resumen": "La Paz · Córdoba",
+        "descripcion": "La Paz · Córdoba",
+        "enlace": "https://www.elonce.com/parana/parana-15-lineas-de-colectivos-retoman-sus-recorridos-habituales.htm",
+        "lat": -31.729742474037238,
+        "lon": -60.524545354427055,
         "sin_ubicacion": false,
         "localidad": "Paraná",
         "provincia": "Entre Ríos",
-        "via": "calle Pirán",
+        "via": "",
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2026-12-11T02:59:00.000Z",
+          "hasta": "2026-12-12T02:59:00.000Z",
           "tipo": "diaria",
           "detalle": "solo ese día"
         },
-        "vigente_hasta": "2026-12-11T02:59:00.000Z",
+        "vigente_hasta": "2026-12-12T02:59:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
             "puntos": [
               [
-                -31.747475909050234,
-                -60.48350850360021
+                -31.729742474037238,
+                -60.524545354427055
               ]
             ],
-            "calle": "López Jordán",
+            "calle": "La Paz",
             "desde": null,
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "Personal municipal ejecuta en la mañana de este jueves los trabajos de enlaces de cañerías distribuidoras del servicio para dejar en funcionamiento un nuevo sistema para abastecer del suministro a un complejo habitacional situado en calles López Jordán y Jozami, de la ciudad de Paraná.",
-            "vence": "2026-12-11T02:59:00.000Z",
+            "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+            "vence": "2026-12-12T02:59:00.000Z",
             "vigencia": "diaria",
             "entre": "",
-            "texto": "López Jordán"
+            "texto": "La Paz"
           },
           {
             "puntos": [
               [
-                -31.71415741408291,
-                -60.4911032305967
+                -31.729116334904372,
+                -60.53339305996011
               ]
             ],
-            "calle": "Jozami",
+            "calle": "Córdoba",
             "desde": null,
             "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Personal municipal ejecuta en la mañana de este jueves los trabajos de enlaces de cañerías distribuidoras del servicio para dejar en funcionamiento un nuevo sistema para abastecer del suministro a un complejo habitacional situado en calles López Jordán y Jozami, de la ciudad de Paraná.",
-            "vence": "2026-12-11T02:59:00.000Z",
-            "vigencia": "diaria",
-            "entre": "",
-            "texto": "Jozami"
-          }
-        ],
-        "puntos": [
-          [
-            -31.747475909050234,
-            -60.48350850360021
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-11T00:05:24.212Z",
-      "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
-      "recuperada": false
-    },
-    "parana|larramendi|obra en la via publica": {
-      "item": {
-        "id": "elonce:El Club de Pescadores rehabilitó su ingreso por la…",
-        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-        "categoria": "cortes",
-        "tipo": "reduccion",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Larramendi"
-        ],
-        "resumen": "Larramendi",
-        "descripcion": "Larramendi",
-        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
-        "lat": -31.71204004163131,
-        "lon": -60.55855622038711,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Larramendi",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-17T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 17/12 02:59"
-        },
-        "vigente_hasta": "2026-12-17T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.71204004163131,
-                -60.55855622038711
-              ]
-            ],
-            "calle": "Larramendi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
-            "vence": "2026-12-17T02:59:00.000Z",
-            "vigencia": "explicita",
-            "entre": "",
-            "texto": "Larramendi"
-          }
-        ],
-        "puntos": [
-          [
-            -31.71204004163131,
-            -60.55855622038711
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-11T00:05:24.212Z",
-      "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
-      "recuperada": false
-    },
-    "parana|piran|obra en la via publica": {
-      "item": {
-        "id": "elonce:Surgió una nueva pista sobre Marcia Caraballo: un…",
-        "titulo": "Surgió una nueva pista sobre Marcia Caraballo: un vecino aseguró haberla visto en calle Pirán",
-        "categoria": "cortes",
-        "tipo": "reduccion",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Pirán"
-        ],
-        "resumen": "Pirán",
-        "descripcion": "Pirán",
-        "enlace": "https://www.elonce.com/parana/surgio-una-nueva-pista-sobre-marcia-caraballo-un-vecino-aseguro-haberla-visto-en-calle-piran.htm",
-        "lat": -31.746931764002195,
-        "lon": -60.540818218538185,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Pirán",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-11T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
-        },
-        "vigente_hasta": "2026-12-11T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.746931764002195,
-                -60.540818218538185
-              ]
-            ],
-            "calle": "Pirán",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Según pudo conocer Elonce, un vecino manifestó a los familiares que habría visto a la mujer durante las primeras horas de este jueves, mientras caminaba por la zona de un hipermercado ubicado sobre calle Pirán.",
-            "vence": "2026-12-11T02:59:00.000Z",
-            "vigencia": "diaria",
-            "entre": "",
-            "texto": "Pirán"
-          }
-        ],
-        "puntos": [
-          [
-            -31.746931764002195,
-            -60.540818218538185
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-11T00:05:24.212Z",
-      "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
-      "recuperada": false
-    },
-    "parana|jose rondeau entre darwin y ambrosetti|obra en la via publica": {
-      "item": {
-        "id": "elonce:Se abrió un amparo colectivo ambiental por movimie…",
-        "titulo": "Se abrió un amparo colectivo ambiental por movimientos de suelo en Paraná",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "José Rondeau entre Darwin y Ambrosetti"
-        ],
-        "resumen": "José Rondeau entre Darwin y Ambrosetti",
-        "descripcion": "José Rondeau entre Darwin y Ambrosetti",
-        "enlace": "https://www.elonce.com/parana/se-abrio-un-amparo-colectivo-ambiental-por-movimientos-de-suelo-en-parana.htm",
-        "lat": -31.7210064,
-        "lon": -60.495628,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle José",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-15T03:00:00.000Z",
-          "tipo": "explicita",
-          "detalle": "cinco días desde el 10/12 03:00"
-        },
-        "vigente_hasta": "2026-12-15T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.7210064,
-                -60.495628
-              ],
-              [
-                -31.7234236,
-                -60.496185
-              ]
-            ],
-            "calle": "José Rondeau",
-            "desde": "Darwin",
-            "hasta": "Ambrosetti",
             "motivo": "Obra en la vía pública",
             "franja": "",
             "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
-            "entre": "Darwin y Ambrosetti",
-            "texto": "José Rondeau entre Darwin y Ambrosetti"
+            "vence": "2026-12-12T02:59:00.000Z",
+            "vigencia": "diaria",
+            "entre": "",
+            "texto": "Córdoba"
           }
         ],
         "puntos": [
           [
-            -31.7210064,
-            -60.495628
-          ],
-          [
-            -31.7234236,
-            -60.496185
+            -31.729742474037238,
+            -60.524545354427055
           ]
         ]
       },
       "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-11T00:05:24.213Z",
-      "ultima_vez_vista": "2026-12-11T00:05:24.213Z",
+      "primera_vez": "2026-12-11T15:01:26.467Z",
+      "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
       "recuperada": false
     },
     "parana|diego mackinnon entre garrigo y las garzas~garrigo entre newbery y larralde|obra en la via publica": {
@@ -368,8 +90,8 @@
         "titulo": "Paraná: Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde",
         "categoria": "obras",
         "tipo": "obra",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "fecha": "2026-12-11T00:00:00-03:00",
+        "fecha_raw": "2026-12-11T00:00:00-03:00",
         "horario": null,
         "motivo": "Obra en la vía pública",
         "franja": "",
@@ -389,11 +111,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-09T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
+          "hasta": "2026-12-12T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
         },
-        "vigente_hasta": "2027-01-09T03:00:00.000Z",
+        "vigente_hasta": "2026-12-12T02:59:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -433,6 +155,8 @@
             "motivo": "Obra en la vía pública",
             "franja": "",
             "ctx": "Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde – El intendente de la capital provincia, Adán Bahl, recorrió este viernes y supervisó los trabajos de mejoramiento de calles que se vienen realizando en distintas zonas de la ciudad • En este marco, estuvo en calle Garrigó, arteria que estaba cortada e intransitable en el tramo entre Newbery y Larralde • “Poco a po",
+            "vence": "2026-12-12T02:59:00.000Z",
+            "vigencia": "diaria",
             "entre": "Newbery y Larralde",
             "texto": "Garrigó entre Newbery y Larralde"
           },
@@ -507,8 +231,8 @@
         "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
         "categoria": "obras",
         "tipo": "obra",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "fecha": "2026-12-11T00:00:00-03:00",
+        "fecha_raw": "2026-12-11T00:00:00-03:00",
         "horario": null,
         "motivo": "Obra en la vía pública",
         "franja": "",
@@ -527,11 +251,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-04-09T03:00:00.000Z",
+          "hasta": "2027-04-10T03:00:00.000Z",
           "tipo": "explicita",
-          "detalle": "120 días desde el 10/12 03:00"
+          "detalle": "120 días desde el 11/12 03:00"
         },
-        "vigente_hasta": "2027-04-09T03:00:00.000Z",
+        "vigente_hasta": "2027-04-10T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -577,8 +301,8 @@
         "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "fecha": "2026-12-11T00:00:00-03:00",
+        "fecha_raw": "2026-12-11T00:00:00-03:00",
         "horario": null,
         "motivo": "Obra en la vía pública",
         "franja": "",
@@ -598,11 +322,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-09T03:00:00.000Z",
+          "hasta": "2027-01-10T03:00:00.000Z",
           "tipo": "estimada",
           "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2027-01-09T03:00:00.000Z",
+        "vigente_hasta": "2027-01-10T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -617,7 +341,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "jueves 10 de diciembre de 2026 28.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "viernes 11 de diciembre de 2026 24ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -633,7 +357,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "jueves 10 de diciembre de 2026 28.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "viernes 11 de diciembre de 2026 24ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -656,8 +380,8 @@
         "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
         "categoria": "obras",
         "tipo": "obra",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "fecha": "2026-12-11T00:00:00-03:00",
+        "fecha_raw": "2026-12-11T00:00:00-03:00",
         "horario": null,
         "motivo": "Mantenimiento de red cloacal",
         "franja": "",
@@ -676,11 +400,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2026-12-11T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
+          "hasta": "2027-01-10T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2026-12-11T02:59:00.000Z",
+        "vigente_hasta": "2027-01-10T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -696,8 +420,6 @@
             "motivo": "Mantenimiento de red cloacal",
             "franja": "",
             "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
-            "vence": "2026-12-11T02:59:00.000Z",
-            "vigencia": "diaria",
             "entre": "",
             "texto": "25 de Mayo"
           }
@@ -720,8 +442,8 @@
         "titulo": "El Municipio de Paraná realiza trabajos de mantenimiento y reparación en las redes de agua y cloaca",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "fecha": "2026-12-11T00:00:00-03:00",
+        "fecha_raw": "2026-12-11T00:00:00-03:00",
         "horario": null,
         "motivo": "Mantenimiento de red de agua",
         "franja": "",
@@ -741,11 +463,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-09T03:00:00.000Z",
+          "hasta": "2027-01-10T03:00:00.000Z",
           "tipo": "estimada",
           "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2027-01-09T03:00:00.000Z",
+        "vigente_hasta": "2027-01-10T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -804,6 +526,242 @@
       "primera_vez": "2026-10-28T00:00:00-03:00",
       "ultima_vez_vista": "2026-11-09T21:18:10.563Z",
       "recuperada": false
+    },
+    "parana|larramendi|": {
+      "item": {
+        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
+        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-10T00:00:00-03:00",
+        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "horario": null,
+        "motivo": "",
+        "franja": "",
+        "calles": [
+          "Larramendi"
+        ],
+        "resumen": "Larramendi",
+        "descripcion": "Larramendi",
+        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
+        "lat": -31.71204004163131,
+        "lon": -60.55855622038711,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Larramendi",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-17T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 17/12 02:59"
+        },
+        "vigente_hasta": "2026-12-17T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.71204004163131,
+                -60.55855622038711
+              ]
+            ],
+            "calle": "Larramendi",
+            "desde": null,
+            "hasta": null,
+            "motivo": "",
+            "franja": "",
+            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
+            "vence": "2026-12-17T02:59:00.000Z",
+            "vigencia": "explicita",
+            "entre": "",
+            "texto": "Larramendi"
+          }
+        ],
+        "puntos": [
+          [
+            -31.71204004163131,
+            -60.55855622038711
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-11T15:01:26.467Z",
+      "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
+      "recuperada": false
+    },
+    "santa fe||obra en la via publica": {
+      "item": {
+        "id": "ellitoral:Santa Fe:2026-12-11",
+        "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+        "categoria": "cortes",
+        "tipo": "reduccion",
+        "fecha": "2026-12-11T10:37:00-03:00",
+        "fecha_raw": "2026-12-11T10:37:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [],
+        "resumen": "",
+        "descripcion": "",
+        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-rutas-autopistas-accesos-caminos_0_b2CfIqJxyW.html",
+        "lat": null,
+        "lon": null,
+        "sin_ubicacion": true,
+        "localidad": "Santa Fe",
+        "provincia": "Santa Fe",
+        "via": "Autopista Santa Fe - Rosario · Ruta Provincial 1 · RP 25 · calle Candioti",
+        "km_desde": "16",
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-12T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "boletín del día"
+        },
+        "vigente_hasta": "2026-12-12T02:59:00.000Z",
+        "fuente_tipo": "estado",
+        "segmentos": [],
+        "puntos": null
+      },
+      "fuente_tipo": "estado",
+      "primera_vez": "2026-12-11T15:01:26.467Z",
+      "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
+      "recuperada": false
+    },
+    "parana|larramendi|obra en la via publica": {
+      "item": {
+        "id": "elonce:El Club de Pescadores rehabilitó su ingreso por la…",
+        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
+        "categoria": "cortes",
+        "tipo": "reduccion",
+        "fecha": "2026-12-10T00:00:00-03:00",
+        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Larramendi"
+        ],
+        "resumen": "Larramendi",
+        "descripcion": "Larramendi",
+        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
+        "lat": -31.71204004163131,
+        "lon": -60.55855622038711,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Larramendi",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-17T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 17/12 02:59"
+        },
+        "vigente_hasta": "2026-12-17T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.71204004163131,
+                -60.55855622038711
+              ]
+            ],
+            "calle": "Larramendi",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
+            "vence": "2026-12-17T02:59:00.000Z",
+            "vigencia": "explicita",
+            "entre": "",
+            "texto": "Larramendi"
+          }
+        ],
+        "puntos": [
+          [
+            -31.71204004163131,
+            -60.55855622038711
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-11T00:05:24.212Z",
+      "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
+      "recuperada": true
+    },
+    "parana|jose rondeau entre darwin y ambrosetti|obra en la via publica": {
+      "item": {
+        "id": "elonce:Se abrió un amparo colectivo ambiental por movimie…",
+        "titulo": "Se abrió un amparo colectivo ambiental por movimientos de suelo en Paraná",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-10T00:00:00-03:00",
+        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "José Rondeau entre Darwin y Ambrosetti"
+        ],
+        "resumen": "José Rondeau entre Darwin y Ambrosetti",
+        "descripcion": "José Rondeau entre Darwin y Ambrosetti",
+        "enlace": "https://www.elonce.com/parana/se-abrio-un-amparo-colectivo-ambiental-por-movimientos-de-suelo-en-parana.htm",
+        "lat": -31.7210064,
+        "lon": -60.495628,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle José",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-15T03:00:00.000Z",
+          "tipo": "explicita",
+          "detalle": "cinco días desde el 10/12 03:00"
+        },
+        "vigente_hasta": "2026-12-15T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.7210064,
+                -60.495628
+              ],
+              [
+                -31.7234236,
+                -60.496185
+              ]
+            ],
+            "calle": "José Rondeau",
+            "desde": "Darwin",
+            "hasta": "Ambrosetti",
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+            "entre": "Darwin y Ambrosetti",
+            "texto": "José Rondeau entre Darwin y Ambrosetti"
+          }
+        ],
+        "puntos": [
+          [
+            -31.7210064,
+            -60.495628
+          ],
+          [
+            -31.7234236,
+            -60.496185
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-11T00:05:24.213Z",
+      "ultima_vez_vista": "2026-12-11T00:05:24.213Z",
+      "recuperada": true
     },
     "parana|la paz|obra en la via publica": {
       "item": {
@@ -865,7 +823,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-11-20T01:44:05.549Z",
       "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|corrientes~urquiza|obra en la via publica": {
       "item": {
