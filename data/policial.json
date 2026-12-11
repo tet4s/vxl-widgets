@@ -1,36 +1,223 @@
 {
-  "last_updated": "2026-12-10T06:50:34.217Z",
-  "timestamp_epoch": 1796885434,
+  "last_updated": "2026-12-11T00:03:03.704Z",
+  "timestamp_epoch": 1796947383,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 13
+      "total": 10
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 8
+      "total": 9
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 12
+      "total": 11
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 7
+      "total": 11
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 20
+      "total": 19
     }
   ],
   "noticias": [
+    {
+      "titulo": "Siguen buscando a Marcia Caraballo con rastrillajes y nuevos testimonios",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/continua-la-busqueda-de-marcia-caraballo-hubo-rastrillajes-y-nuevos-testimonios.htm",
+      "fecha": "2026-12-11T00:02:02.798Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Imputaron a un policía en Santa Fe por tenencia de material de abuso infantil",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/santa-fe-policia-acusado-de-abusar-de-siete-sobrinos-fue-imputado-por-tenencia-de-material-de-agresion-sexual-infantil.htm",
+      "fecha": "2026-12-11T00:02:02.798Z",
+      "fuente": "Elonce",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a seis policías por irregularidades en las horas extras de BTS",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-cuatro-comisarios-por-irregularidades-con-el-dinero-de-los-operativos-de-seguridad-de-bts.htm",
+      "fecha": "2026-12-11T00:02:02.798Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Investigan un posible femicidio tras hallar muertos a dos adultos mayores en Santa Fe",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/encontraron-muerta-a-una-pareja-de-adultos-mayores-en-santa-fe-e-investigan-un-posible-femicidio.htm",
+      "fecha": "2026-12-11T00:02:02.798Z",
+      "fuente": "Elonce",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Un motociclista fue hospitalizado tras chocar contra un auto en Concordia",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/fuerte-choque-en-concordia-una-moto-impacto-contra-un-auto-y-su-conductor-fue-hospitalizado.htm",
+      "fecha": "2026-12-11T00:02:02.798Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Demoraron a una mujer por robar plata y joyas en una casa de San José",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/demoraron-a-una-mujer-por-el-robo-de-una-casa-en-san-jose.htm",
+      "fecha": "2026-12-11T00:02:02.798Z",
+      "fuente": "Elonce",
+      "lugar": "San José",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Secuestraron cocaína compactada y envoltorios en un operativo en Concordia",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/secuestraron-un-ladrillo-de-cocaina-y-26-envoltorios-en-concordia.htm",
+      "fecha": "2026-12-11T00:02:02.798Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a dos personas que quisieron retirar una moto con papeles truchos",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/concordia-detenidos-motocicleta-documentacion-falsa.htm",
+      "fecha": "2026-12-11T00:02:02.798Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Secuestraron droga y plata en allanamientos realizados en barrio Mosconi",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/allanamiento-barrio-mosconi-parana-resultados-droga-detenidos.htm",
+      "fecha": "2026-12-11T00:02:02.798Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Ordenan detener a un condenado por abusar de su sobrina en el sur provincial",
+      "descripcion": "La medida cautelar fue dispuesta el pasado viernes, luego de que la Cámara confirmara la responsabilidad penal del hombre y redujera a siete años y nueve meses la pena de prisión efectiva. El ataque ocurrió en octubre de 2019, el día que la víctima cumplía 18 años. El juicio ora…",
+      "url": "https://www.ellitoral.com/sucesos/detuvieron-condenado-abusar-sobrina-campo-sur-provincial-clason-tribunales-santafe_0_8Ex1caCnco.html",
+      "fecha": "2026-12-10T16:24:46.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Un joven de 21 años sufrió fractura de cráneo en un choque en Victoria",
+      "descripcion": "Un joven de 21 años resultó con lesiones de gravedad tras protagonizar un fuerte siniestro vial en la intersección de calles Catamarca y Vélez Sarsfield, en Victoria.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/10/un-joven-sufrio-fractura-de-craneo-en-un-choque-en-victoria-y-fue-trasladado-parana",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Victoria",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Bomberos apagaron un incendio originado en un horno de una pollería en Paraná",
+      "descripcion": "Según se supo mano de Bomberos Voluntarios, el fuego se originó en un horno y se propagó, pero fue rápidamente sofocado por los brigadistas",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/10/bomberos-apagaron-un-incendio-en-una-polleria-de-la-ciudad-de-parana",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Paraná",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Investigan a unos 800 policías de Entre Ríos por faltas y delitos",
+      "descripcion": "La Policía de Entre Ríos tiene más de 10.000 mujeres y hombres distribuidos en toda la provincia, en múltiples funciones. Por hechos cometidos tanto dentro como fuera de sus ámbitos laborales, hay unos 800 que están bajo la lupa ante eventuales sanciones, días de arresto, el ret…",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/10/investigaciones-internas-unos-800-policias-bajo-la-lupa-por-faltas-y-delitos",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a dos personas y secuestraron más de 400 dosis de droga en Paraná",
+      "descripcion": "Un operativo realizado por la Dirección General de Drogas Peligrosas en el barrio Mosconi de Paraná culminó con la detención de dos personas y el secuestro de más de 400 envoltorios de estupefacientes, además de dinero en efectivo y otros elementos vinculados a una presunta acti…",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/10/dos-detenidos-y-mas-de-400-dosis-de-droga-secuestradas-en-allanamiento-en-el-barrio-mosconi-de-parana",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Paraná",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Un abogado condenado enfrenta nuevas denuncias por cuatro estafas",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/10/el-abogado-condenado-por-asociacion-ilicita-fiscal-ahora-enfrenta-denuncias-por-cuatro-estafas-millonarias",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Entre Ríos quedó a mitad de tabla en el ranking de eficacia fiscal",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/10/entre-rios-mitad-de-tabla-en-el-5deg-ranking-de-eficacia-politico-criminal-de-ministerios-publicos-fiscales",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Una adolescente de 14 años evadió un control policial en moto y fue interceptada",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/10/482355-una-chica-de-14-anos-evadio-un-control-policial-en-moto-y-fue-interceptada",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
     {
       "titulo": "Robaron en el aeroclub de Concordia y el perjuicio pasa los 10 millones de pesos",
       "descripcion": "",
@@ -98,17 +285,6 @@
       ]
     },
     {
-      "titulo": "Un conductor chocó a una pareja en moto en la Ruta 12, huyó y los dejó heridos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/una-camioneta-choco-a-una-pareja-de-motociclistas-y-se-dio-a-la-fuga-en-la-ruta-12-.htm",
-      "fecha": "2026-12-10T06:49:45.581Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "Buscaban a un sospechoso de robo en Santa Fe y lo hallaron en su cama con la novia",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/santa-fe-fueron-a-detener-a-un-acusado-de-robo-y-lo-encontraron-desnudo-en-la-cama-con-su-novia.htm",
@@ -142,34 +318,12 @@
       ]
     },
     {
-      "titulo": "Desvalijan una casa de retiros cristiana en Recreo y piden colaboración",
-      "descripcion": "Delincuentes robaron cables y provocaron importantes destrozos que inhabilitaron el local. Sus autoridades piden ayuda para mejorar la seguridad.",
-      "url": "https://www.ellitoral.com/sucesos/robos-reiterados-ponen-jaque-casa-retiros-cristiana-recreo_0_9EstN8jjWa.html",
-      "fecha": "2026-12-09T21:41:27.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Recreo",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Detienen a un hombre acusado de balear a su exmujer en Los Zapallos",
-      "descripcion": "El sospechoso fue atrapado por la Policía de Investigaciones, adentro de una vivienda, escondido detrás de un mueble. Durante el operativo se secuestró un arma de fuego y otros elementos que serían relevantes para la causa.",
-      "url": "https://www.ellitoral.com/sucesos/detuvieron-hombre-acusado-balear-exmujer-loszapallos-departamento-garay_0_E10AAYyZx9.html",
-      "fecha": "2026-12-09T20:28:19.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
       "titulo": "Investigan un posible femicidio y suicidio en Granadero Baigorria",
       "descripcion": "En la mañana de este miércoles 9 fueron hallados los cuerpos de una mujer de 83 años y un hombre de 85 en una vivienda de barrio Santa Rita. Ambos tenían impactos de balas en el pecho.",
       "url": "https://www.ellitoral.com/sucesos/granaderobaigorria-femicidio-suicidio-rosario-barriosantarita-armadefuego-institutodemedicinalegal_0_FceTrbfF7W.html",
       "fecha": "2026-12-09T18:48:40.000Z",
       "fuente": "El Litoral",
-      "lugar": "Seguí",
+      "lugar": "",
       "categorias": [
         "causas"
       ]
@@ -180,17 +334,6 @@
       "url": "https://www.ellitoral.com/sucesos/justicia-santafe-revoco-prescripcion-causa-abuso-sexual-padrastro-omision-estado-camara-penal_0_iKNX1Z0BjM.html",
       "fecha": "2026-12-09T16:52:04.000Z",
       "fuente": "El Litoral",
-      "lugar": "Santa Fe",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Busudaron a un acusado de robo en Santa Fe y lo hallaron en su cama",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/santa-fe-fueron-a-detener-a-un-acusado-de-robo-y-lo-encontraron-desnudo-en-la-cama-con-su-novia.htm",
-      "fecha": "2026-12-09T16:28:14.641Z",
-      "fuente": "Elonce",
       "lugar": "Santa Fe",
       "categorias": [
         "hechos"
@@ -296,17 +439,6 @@
       ]
     },
     {
-      "titulo": "Un hombre borracho roba una ambulancia nueva en Córdoba y choca contra un árbol",
-      "descripcion": "El vehículo había sido incorporado pocos días antes al servicio de emergencias de un hospital de La Paz. El sospechoso escapó tras encontrarlo con las llaves colocadas y fue detenido por la Policía.",
-      "url": "https://www.ellitoral.com/sucesos/cordoba-lapaz-ambulancia-robo-hurtoagravado-hombre-borracho-choque-arbol_0_kK6bImDwKk.html",
-      "fecha": "2026-12-09T16:00:34.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
       "titulo": "Filmges a dos ladrones robando cables en el barrio San Martín",
       "descripcion": "Dos personas quedaron registradas por una cámara de seguridad mientras sustraían cableado en Espora al 4200, en barrio San Martín. Una de ellas escaló una reja para alcanzar los conductores y su acompañante colaboró desde la calle. Los vecinos aseguran que ya hubo otros episodio…",
       "url": "https://www.ellitoral.com/sucesos/ladrones-quedaron-filmados-robaban-cables-barrio-san-martin_0_0UH0LJxKqV.html",
@@ -318,14 +450,25 @@
       ]
     },
     {
-      "titulo": "Una camioneta chocó a una pareja en la ruta 12 y se dio a la fuga",
+      "titulo": "Una camioneta chocó a una pareja en la ruta 12 en Crespo y huyó",
       "descripcion": "Una pareja de motociclistas sufrió diversas lesiones luego de que una camioneta los chocara y se diera a la fuga en la Ruta Nacional 12, a la altura del kilómetro 409, en jurisdicción de Crespo. El siniestro vial ocurrió el lunes 7 de diciembre, alrededor de las 10:45.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/09/un-conductor-choco-una-pareja-de-motociclistas-y-huyo-en-la-ruta-12-ambos-sufrieron-quemaduras",
       "fecha": "2026-12-09T15:00:00.000Z",
       "fuente": "Análisis Digital",
-      "lugar": "",
+      "lugar": "Crespo",
       "categorias": [
         "accidentes"
+      ]
+    },
+    {
+      "titulo": "Mataron a una mujer de un disparo en el pecho en Concordia y analizan un conflicto familiar",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/09/482184-concordia-una-mujer-fue-asesinada-de-un-disparo-en-el-pecho-e-investigan-un-conflicto-familiar",
+      "fecha": "2026-12-09T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "Concordia",
+      "categorias": [
+        "causas"
       ]
     },
     {
@@ -347,7 +490,7 @@
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "allanamientos"
+        "hechos"
       ]
     },
     {
@@ -439,7 +582,7 @@
       ]
     },
     {
-      "titulo": "Mataron a una mujer durante una pelea familiar en Concordia",
+      "titulo": "Detuvieron al esposo por matar a su esposa de un tiro durante una pelea familiar en Concordia",
       "descripcion": "El detenido quiso dispararle a su cuñada, cuando Mercedes Catalina Salas se interpuso para evitarlo y recibió el disparo mortal. Luego otros parientes lo apuñalaron. Una mujer y su hijo también resultaron baleados.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/08/una-mujer-fue-asesinada-durante-una-violenta-pelea-familiar-en-concordia-y-detuvieron-al-esposo",
       "fecha": "2026-12-08T15:00:00.000Z",
@@ -542,149 +685,6 @@
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-buscado-por-homicidio-y-secuestraron-mas-de-6-kilos-de-cocaina.htm",
       "fecha": "2026-12-07T15:06:18.870Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Pagó para ir al Superclásico y denunció por estafa al organizador",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/pago-900-000-para-ver-el-superclasico-y-denuncio-una-estafa.htm",
-      "fecha": "2026-12-07T15:06:18.870Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Suman 105 las muertes en choques viales en Entre Ríos este año",
-      "descripcion": "Los siniestros viales en Entre Ríos provocaron la muerte de 105 personas entre el 1 de enero y el 7 de diciembre de 2026, según datos de la Dirección de Prevención y Seguridad Vial de la Policía provincial. La última víctima incorporada al registro fue un motociclista de 45 años…",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/07/suman-105-las-muertes-en-siniestros-viales-en-entre-rios-en-lo-que-va-de-2026",
-      "fecha": "2026-12-07T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Viale",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Murió un motociclista en la Ruta 12 tras chocar contra un auto en Nogoyá",
-      "descripcion": "El siniestro vial ocurrió cuando un automóvil ingresaba a una estación de servicio. El conductor de la moto fue trasladado al hospital, donde falleció.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/07/murio-un-motociclista-tras-chocar-con-un-auto-en-la-ruta-12-en-nogoya",
-      "fecha": "2026-12-07T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Nogoyá",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Citarán a Cristina y Máximo Kirchner a declarar en el juicio Hotesur",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/07/juicio-hotesur-los-sauces-cristina-y-maximo-kirchner-seran-citados-declarar-en-2027",
-      "fecha": "2026-12-07T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre acusado de manosear a una niña en Colastiné",
-      "descripcion": "El procedimiento se realizó sobre la Ruta Provincial 1, a la altura del kilómetro 1,8, luego de que un testigo advirtiera la situación y siguiera al sospechoso, que se desplazaba en bicicleta. La niña fue encontrada en estado de shock y quedó bajo intervención de la Comisaría de…",
-      "url": "https://www.ellitoral.com/sucesos/colastine-detuvieron-hombre-acusado-manosear-nina-7-anos_0_xTCukFFYhj.html",
-      "fecha": "2026-12-07T14:11:29.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Un músico de Río Tercero murió tras un vuelco en la Ruta 9",
-      "descripcion": "Walter Acevedo, oriundo de Río Tercero, falleció luego de que su Ford EcoSport despistara y diera varios tumbos en un tramo de la ruta, por causas que aún se investigan.",
-      "url": "https://www.ellitoral.com/sucesos/cordoba-ruta9-walteracevedo-riotercero-muerte-musico-choque-vuelco-accidente_0_KAr8cvu3oC.html",
-      "fecha": "2026-12-07T09:50:00.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Estafas con viajes para ver a Tevez: detuvieron al organizador",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/el-detenido-por-presuntas-estafas-ofrecia-viajes-para-ver-a-tevez-confiamos-en-el-aseguro-damnificada.htm",
-      "fecha": "2026-12-07T03:23:05.768Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Secuestraron dos armas de fuego en un operativo en Paraná",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/parana-secuestraron-dos-armas-de-fuego-durante-un-allanamiento-en-barrio-santa-rita.htm",
-      "fecha": "2026-12-07T03:23:05.768Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre y recuperaron una moto robada en San José",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detenido-san-jose-sustraccion-vehiculos-moto-colonia-hocker.htm",
-      "fecha": "2026-12-07T03:23:05.768Z",
-      "fuente": "Elonce",
-      "lugar": "San José",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Un auto despistó y volcó en la Autovía Artigas sin heridos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/despiste-vuelco-autovia-artigas-colon.htm",
-      "fecha": "2026-12-07T03:23:05.768Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Una vela provocó un incendio de pastizales en un cementerio",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/una-vela-habria-provocado-un-incendio-de-pastizales-en-el-cementerio-de-medanos.htm",
-      "fecha": "2026-12-06T21:49:09.950Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Damnificados por estafas con viajes contaron cómo operaba el acusado",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/el-detenido-por-presuntas-estafas-ofrecia-viajes-para-ver-a-tevez-confiamos-en-el-aseguro-damnificada.htm",
-      "fecha": "2026-12-06T21:49:09.950Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Secuestraron dos armas en un allanamiento en barrio Santa Rita",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/parana-secuestraron-dos-armas-de-fuego-durante-un-allanamiento-en-barrio-santa-rita.htm",
-      "fecha": "2026-12-06T21:49:09.950Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [

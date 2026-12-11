@@ -1,40 +1,40 @@
 {
-  "last_updated": "2026-12-10T06:49:45.134Z",
-  "timestamp_epoch": 1796885385,
-  "total_noticias": 113,
+  "last_updated": "2026-12-11T00:02:02.120Z",
+  "timestamp_epoch": 1796947322,
+  "total_noticias": 102,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 24
+      "total": 18
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 23
+      "total": 19
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 52
+      "total": 53
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 25
+      "total": 24
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 52
+      "total": 48
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 8
+      "total": 7
     },
     {
       "id": "entre_rios",
@@ -44,17 +44,17 @@
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 3
+      "total": 4
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 16
+      "total": 10
     },
     {
       "id": "chaco",
       "nombre": "CHACO",
-      "total": 3
+      "total": 2
     },
     {
       "id": "formosa",
@@ -64,17 +64,410 @@
   ],
   "noticias": [
     {
-      "titulo": "Advierten por una colecta falsa que menciona al Hospital de Niños Dr. Orlando Alassia",
-      "resumen": "El Gobierno de Santa Fe presentó el proyecto de Ley Tributaria 2027, que mantiene la baja de impuestos, especialmente en Ingresos Brutos y sellos.",
-      "titulo_info": "El Gobierno de Santa Fe presentó el proyecto de Ley Tributaria 2027 que mantiene la baja de impuestos en Ingresos Brutos y sellos",
+      "titulo": "Presupuesto 2027: Reunión ampliada de Diputados con el Ministro de Hacienda",
+      "resumen": "",
+      "titulo_info": "Diputados realiza una reunión ampliada con el Ministro de Hacienda para debatir el Presupuesto 2027",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:48:34.685Z",
+      "fecha": "2026-12-10T23:59:04.220Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/01-1-768x512.jfif",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "El Hospital Escuela “General San Martín” celebra 50 años de trayectoria al servicio de la salud pública",
+      "resumen": "Este viernes, a las 11, se realizará un acto conmemorativo en el salón auditorio de la institución, centro de referencia regional en emergencias y neurotraumat…",
+      "titulo_info": "El Hospital Escuela General San Martín celebra 50 años de trayectoria al servicio de la salud pública con un acto conmemorativo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:59:00.316Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.corrientes.gob.ar/noticias/salud/el-hospital-escuela-general-san-martin-celebra-50-anos-de-trayectoria-al-servicio-de-la-salud-publica",
+      "fuente": "Gobierno de Corrientes"
+    },
+    {
+      "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
+      "resumen": "",
+      "titulo_info": "El Vicegobernador Eber Solís recibió a estudiantes de Laguna Blanca en la última visita institucional del año",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:59.557Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/284/el-vicegobernador-el-dr-eber-sols-recibi-a-estudiantes-de-laguna-blanca-en-la-ltima-visita-del-ao",
+      "fuente": "Legislatura Formosa"
+    },
+    {
+      "titulo": "Presupuesto 2027: el Senado emitió dictamen con cambios en el financiamiento universitario",
+      "resumen": "",
+      "titulo_info": "El Senado emitió dictamen con modificaciones en el financiamiento universitario para el proyecto de Presupuesto 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:59.244Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "/politica/presupuesto-2027-el-senado-emitio-dictamen-con-cambios-en-el-financiamiento-universitario.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "La Libertad Avanza asumió la conducción del Concejo Deliberante de Caraguatay tras un reacomodamiento de bloques",
+      "resumen": "Con el pase de las ediles Alejandra Sotelo y Norma Gularte al espacio libertario, el bloque conformado junto a Gustavo Giménez alcanzó la mayoría en el recinto. Sotelo asumió como presidenta y Giménez como vicepresidente para el período 2027",
+      "titulo_info": "La Libertad Avanza asumió la conducción del Concejo Deliberante de Caraguatay tras conseguir la mayoría con el pase de dos ediles",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:58.705Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/10/932478-la-libertad-avanza-asumio-la-conduccion-del-concejo-deliberante-de-caraguatay-tras-un-reacomodamiento-de-bloques",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Mauricio Macri pone en duda el acuerdo con La Libertad Avanza",
+      "resumen": "Antes de ingresar al cierre anual de la Escuela de Dirigentes del PRO, el expresidente envió un dardo al Gobierno nacional mientras Milei encara la campaña por la reelección.",
+      "titulo_info": "Mauricio Macri puso en duda el acuerdo con La Libertad Avanza antes del cierre anual de la Escuela de Dirigentes del PRO",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:59.664Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/10/mauricio-macri-pone-en-duda-el-acuerdo-con-la-libertad-avanza/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "El Gobierno modificó la Ley de Educación y podrán difundirse las evaluaciones por escuela",
+      "resumen": "",
+      "titulo_info": "El Gobierno modificó la Ley de Educación y oficializó que podrán difundirse las evaluaciones por escuela",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:59.244Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/modificaron-la-ley-de-educacion-podran-difundir-datos-por-escuela.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "“La madurez política es sentarse a resolver”: Patricia Bullrich celebró el acuerdo con las universidades que destraba el Presupuesto 2027",
+      "resumen": "",
+      "titulo_info": "Patricia Bullrich celebró el acuerdo con las universidades que destraba el Presupuesto 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:59.175Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El Gobierno cedió más fondos a las universidades y hay acuerdo para tratar el Presupuesto",
+      "resumen": "",
+      "titulo_info": "El Gobierno cedió más fondos a las universidades nacionales y hay acuerdo para tratar el Presupuesto",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:59.175Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Dirigentes del PJ cuestionaron la reforma electoral en Entre Ríos y reclamaron cambios en el calendario",
+      "resumen": "",
+      "titulo_info": "Dirigentes del PJ cuestionaron la reforma electoral impulsada en Entre Ríos y reclamaron cambios en el calendario",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:59.244Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/politica/dirigentes-del-pj-cuestionaron-la-reforma-electoral-en-entre-rios-y-reclamaron-cambios-en-el-calendario.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Récord de renuncias y vacantes cubiertas en la Justicia, 124 DNU, 6 provincias sin pisar y alertas en la imagen y la economía: Javier Milei inicia su cuarto año de ges…",
+      "resumen": "",
+      "titulo_info": "Javier Milei inicia su cuarto año de gestión con récord de renuncias y 124 DNU firmados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:59.175Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Los rectores acordaron con el Gobierno el presupuesto para universidades: \"Hemos podido avanzar sustancialmente",
+      "resumen": "",
+      "titulo_info": "Los rectores universitarios acordaron con el Gobierno nacional el presupuesto tras avanzar sustancialmente",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.686Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/10/482496-los-rectores-acordaron-con-el-gobierno-el-presupuesto-para-universidades-hemos-podido-avanzar-sustancialmente",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Tras la presión de la Iglesia, la Legislatura bonaerense aprobó la Ley de Ludopatía que impulsó La Cámpora",
+      "resumen": "",
+      "titulo_info": "La Legislatura bonaerense aprobó la Ley de Ludopatía impulsada por La Cámpora tras la presión de la Iglesia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:59.175Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Paraná: Buscan a Marcia Caraballo, de 63 años, vista por última vez en un centro de salud",
+      "resumen": "",
+      "titulo_info": "Buscan en Paraná a Marcia Caraballo, de 63 años, quien fue vista por última vez en un centro de salud de la capital provincial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.686Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/10/482436-parana-buscan-a-marcia-caraballo-de-63-anos-vista-por-ultima-vez-en-un-centro-de-salud",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Gadi Eisenkot fue elegido primer ministro de Israel tras obtener el respaldo del Parlamento",
+      "resumen": "",
+      "titulo_info": "Gadi Eisenkot fue designado como primer ministro de Israel luego de conseguir el apoyo necesario en el Parlamento de ese país",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.686Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/10/482487-gadi-eisenkot-fue-elegido-primer-ministro-de-israel-tras-obtener-el-respaldo-del-parlamento",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Mauricio Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”",
+      "resumen": "Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad",
+      "titulo_info": "Mauricio Macri afirmó que el acuerdo electoral entre el Pro y La Libertad Avanza se encuentra en suspenso y se definirá entre marzo y abril de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/mauricio-macri-dijo-que-el-acuerdo-electoral-con-la-libertad-avanza-esta-en-stand-by-nid10122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Ley de concesiones : “La reforma debilita la responsabilidad del Estado”, advirtió Conti",
+      "resumen": "",
+      "titulo_info": "La legisladora Conti advirtió que el proyecto de ley de concesiones reduce la responsabilidad del Estado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.686Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/10/482457-ley-de-concesiones--la-reforma-debilita-la-responsabilidad-del-estado-advirtio-conti",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Conmoción en Brasil: mataron a un intendente de Río de Janeiro a plena luz del día",
+      "resumen": "",
+      "titulo_info": "Asesinaron a un intendente de Río de Janeiro en Brasil a plena luz del día",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.686Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/10/482409-conmocion-en-brasil-mataron-a-un-intendente-de-rio-de-janeiro-a-plena-luz-del-dia",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "ANÁLISIS El Senado aprobó el Presupuesto 2027, la reforma Electoral y las autorizaciones para el Agente Financiero",
+      "resumen": "",
+      "titulo_info": "El Senado aprobó el Presupuesto 2027, la reforma electoral y las autorizaciones para el agente financiero",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.566Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/10/el-senado-aprobo-el-presupuesto-2027-la-reforma-electoral-y-las-autorizaciones-para-el-agente-financiero",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "El PJ rechazó en el Senado la suspensión de las PASO y modificaciones del sistema electoral entrerriano",
+      "resumen": "",
+      "titulo_info": "El PJ rechazó en el Senado la suspensión de las PASO y las modificaciones al sistema electoral entrerriano",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.566Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/10/el-pj-rechazo-en-el-senado-la-suspension-de-las-paso-y-modificaciones-del-sistema-electoral-entrerriano",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "ANÁLISIS Sebastián Etchevehere no descartó una posible candidatura: “Me han vuelto a invitar para participar”",
+      "resumen": "",
+      "titulo_info": "Sebastián Etchevehere no descartó una posible candidatura tras recibir nuevas invitaciones para participar",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.566Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/10/sebastian-etchevehere-no-descarto-una-posible-candidatura-me-han-vuelto-invitar-para-participar",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Cortes de tránsito en Paraná por obras en el centro: calles y horarios",
+      "resumen": "",
+      "titulo_info": "Implementan cortes de tránsito en el centro de Paraná debido a la realización de distintas obras",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.566Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/locales/2026/12/10/cortes-de-transito-en-parana-por-obras-en-el-centro-calles-y-horarios",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Habilitan una nueva red de agua potable para unas 80 familias en la zona norte de Paraná",
+      "resumen": "",
+      "titulo_info": "Inauguraron una nueva red de agua potable destinada a unas 80 familias en la zona norte de Paraná",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.566Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/locales/2026/12/10/habilitan-una-nueva-red-de-agua-potable-para-unas-80-familias-en-la-zona-norte-de-parana",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "El senador nacional Adán Bahl consideró que “el mejor sistema electoral es tener una buena gestión”",
+      "resumen": "",
+      "titulo_info": "El senador nacional Adán Bahl sostuvo que el mejor sistema electoral consiste en tener una buena gestión",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.566Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/10/el-senador-nacional-adan-bahl-considero-que-el-mejor-sistema-electoral-es-tener-una-buena-gestion",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "El oficialismo encontró la fórmula para avanzar en el Presupuesto con fondos para las universidades",
+      "resumen": "El bloque libertario consiguió dictamen con una propuesta de $9,3 billones para las casas de altos estudios, mediante una reasignación de recursos del Tesoro que preserva el equilibrio fiscal. El texto establece garantías de distribución y límites para la negociación salarial. También hubo cambios sobre ARCA y el INTA.",
+      "titulo_info": "El bloque libertario consiguió dictamen para el Presupuesto con $9,3 billones destinados a las universidades mediante una reasignación de recursos del Tesoro",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T22:00:14.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/senado-presupuesto2027-universidadesnacionales-bullrich-equilibriofiscal-arca_0_pNcpWJyktx.html",
+      "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "Telepase exclusivo en la autopista Santa Fe - Rosario: qué sucede con el personal de las cabinas",
+      "resumen": "Los tres accesos en los que el peaje, desde la semana pasada, se cobra de manera automática sólo cuentan con cámaras. Los trabajadores fueron reubicados en otras áreas, pero ya hubo varios retiros. Progresivamente, todo el corredor se sumará a esa dinámica.",
+      "titulo_info": "La empresa implementó el telepase exclusivo con cámaras en tres accesos de la autopista Santa Fe - Rosario y reubicó al personal de las cabinas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T20:33:10.000Z",
       "jurisdiccion": "santa_fe",
       "categorias": [
         "obras"
       ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288155/",
-      "fuente": "Gobierno de Santa Fe"
+      "url": "https://www.ellitoral.com/politica/autopista-santa-fe-rosario-pablo-seghezzo-telepase-retiros-voluntarios-sauce-viejo-san-lorenzo-seguridad-vial_0_WRxNRv5X35.html",
+      "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "Cambio sustancial\". El Gobierno logró dictaminar el presupuesto 2027 tras llegar a un acuerdo con las universidades",
+      "resumen": "Con 10 firmas de senadores libertarios y de la UCR el Gobierno se aseguró un despacho que modifica la media sanción en Diputados para llevar el Presupuesto a la Cámara alta el próximo jueves 17 de diciembre",
+      "titulo_info": "Senadores libertarios y de la UCR firmaron el dictamen para modificar el presupuesto 2027 que llegará al recinto de la Cámara alta el 17 de diciembre",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/patricia-bullrich-convoco-a-los-rectores-antes-del-tratamiento-en-comision-del-presupuesto-nid10122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Senado. El oficialismo logró dictamen para la alianza estratégica con EE.UU., entre críticas del PJ y un reparo de Pro",
+      "resumen": "La iniciativa quedó en condiciones de ser debatida en el recinto del Senado; Jorge Taiana y Felipe Solá advirtieron sobre la pérdida de autonomía y un senador macrista cuestionó su impacto en una economía regional",
+      "titulo_info": "El Senado obtuvo dictamen para el proyecto de alianza estratégica con EE.UU. que quedó en condiciones de ser debatido en el recinto",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-oficialismo-logro-dictamen-para-la-alianza-estrategica-con-estados-unidos-entre-criticas-del-nid10122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Apoyo unánime. El Senado bonaerense aprobó la ley provincial contra la ludopatía",
+      "resumen": "La iniciativa consiguió apoyo unánime de los bloques; la oposición votó a favor en general y rechazó algunos artículos en la evaluación en particular",
+      "titulo_info": "El Senado bonaerense aprobó por unanimidad la ley provincial contra la ludopatía tras el respaldo de todos los bloques",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-senado-bonaerense-aprobo-la-ley-provincial-contra-la-ludopatia-nid10122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Salta. Rechazan apartar al juez Bavio de la causa por lavado que involucra a un exfuncionario del gobernador Sáenz",
+      "resumen": "La pesquisa tiene como protagonista al exsecretario de Hacienda, sospechado de protagonizar una trama de facturas truchas y blanqueo",
+      "titulo_info": "La justicia rechazó apartar al juez Bavio de la causa por lavado de dinero y facturas truchas que involucra a un exfuncionario del gobernador Sáenz",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/salta-la-camara-federal-rechazo-apartar-al-juez-bavio-de-la-causa-por-lavado-que-involucra-a-un-nid10122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Senado busca dictaminar el Presupuesto 2027 en medio de la negociación por los fondos universitarios",
+      "resumen": "Con el financiamiento educativo en el centro del debate, La Libertad Avanza dialoga con bloques aliados para asegurar los votos previos a la sesión general.",
+      "titulo_info": "La Libertad Avanza negocia votos con bloques aliados en el Senado para lograr el dictamen del Presupuesto 2027 y definir el financiamiento universitario",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T09:01:27.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/presupuesto2027-senadodelanacion-financiamientouniversitario-patriciabullrich-consejointeruniversitarionacional-lalibertadavanza-francobartolacci_0_kZqxkFlolp.html",
+      "fuente": "El Litoral Política"
     },
     {
       "titulo": "Tributaria 2027: Santa Fe profundiza la baja de impuestos, amplía los beneficios al sector productivo y suma alivio fiscal para las familias",
@@ -87,6 +480,19 @@
         "gobierno"
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288012/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Advierten por una colecta falsa que menciona al Hospital de Niños Dr. Orlando Alassia",
+      "resumen": "Se trata de una campaña fraudulenta en la que se piden más de 41 millones de pesos para un supuesto trasplante de médula ósea de una niña de cinco años. Los registros oficiales confirman que no existen datos de la paciente ni de la profesional citada.",
+      "titulo_info": "El Gobierno de Santa Fe presentó el proyecto de Ley Tributaria 2027 que mantiene la baja de impuestos en Ingresos Brutos y sellos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T06:48:34.685Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288155/",
       "fuente": "Gobierno de Santa Fe"
     },
     {
@@ -117,6 +523,19 @@
       "fuente": "Página/12 El País"
     },
     {
+      "titulo": "Allende destacó el convenio colectivo: “No vamos a depender de quién gane la Gobernación”",
+      "resumen": "",
+      "titulo_info": "Allende destacó el convenio colectivo y afirmó que no van a depender de quién gane la Gobernación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T06:47:15.071Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/allende-destaco-el-convenio-colectivo-no-vamos-a-depender-de-quien-gane-la-gobernacion.htm",
+      "fuente": "Elonce Política"
+    },
+    {
       "titulo": "Valdés anunció obras para mejorar la infraestructura de Itatí",
       "resumen": "El Gobernador presidió el acto central y el desfile cívico-militar. Confirmó una obra de defensa hídrica en la zona baja para mitigar los efectos del fenómeno…",
       "titulo_info": "El gobernador Valdés anunció una obra de defensa hídrica en la zona baja de Itatí para mejorar la infraestructura",
@@ -143,33 +562,6 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Allende destacó el convenio colectivo: “No vamos a depender de quién gane la Gobernación”",
-      "resumen": "",
-      "titulo_info": "Allende destacó el convenio colectivo y afirmó que no van a depender de quién gane la Gobernación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:15.071Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/allende-destaco-el-convenio-colectivo-no-vamos-a-depender-de-quien-gane-la-gobernacion.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "En medio de frenéticas negociaciones, Patricia Bullrich busca convencer a las universidades y sacar dictamen del Presupuesto",
-      "resumen": "",
-      "titulo_info": "Patricia Bullrich negocia con las universidades para lograr dictamen para el Presupuesto",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:15.021Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
       "titulo": "Frigerio repasó con su gabinete la agenda legislativa y las obras previstas para 2027",
       "resumen": "",
       "titulo_info": "Rogelio Frigerio repasó con su gabinete la agenda legislativa y las obras para 2027",
@@ -183,13 +575,14 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "La pelea por la Magistratura: Menem completó la designación de consejeros por un acuerdo entre el PRO y los gobernadores",
+      "titulo": "En medio de frenéticas negociaciones, Patricia Bullrich busca convencer a las universidades y sacar dictamen del Presupuesto",
       "resumen": "",
-      "titulo_info": "Martín Menem completó la designación de consejeros de la Magistratura tras un acuerdo político",
+      "titulo_info": "Patricia Bullrich negocia con las universidades para lograr dictamen para el Presupuesto",
       "titulo_info_src": "llm",
       "fecha": "2026-12-10T06:47:15.021Z",
       "jurisdiccion": "nacional",
       "categorias": [
+        "leyes",
         "gobierno"
       ],
       "url": "",
@@ -210,9 +603,9 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "“Hay que romper el cepo al voto”: un histórico intendente peronista presenta el proyecto que habilita las reelecciones indefinidas en la Provincia",
+      "titulo": "La pelea por la Magistratura: Menem completó la designación de consejeros por un acuerdo entre el PRO y los gobernadores",
       "resumen": "",
-      "titulo_info": "Un intendente peronista presentó el proyecto para habilitar las reelecciones indefinidas en la Provincia",
+      "titulo_info": "Martín Menem completó la designación de consejeros de la Magistratura tras un acuerdo político",
       "titulo_info_src": "llm",
       "fecha": "2026-12-10T06:47:15.021Z",
       "jurisdiccion": "nacional",
@@ -236,9 +629,9 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Presupuesto: el Gobierno les ofreció a las universidades $ 9,3 billones, pero los rectores lo rechazaron por considerarlo insuficiente",
+      "titulo": "“Hay que romper el cepo al voto”: un histórico intendente peronista presenta el proyecto que habilita las reelecciones indefinidas en la Provincia",
       "resumen": "",
-      "titulo_info": "El Gobierno ofreció nueve coma tres billones de pesos para las universidades pero los rectores lo rechazaron",
+      "titulo_info": "Un intendente peronista presentó el proyecto para habilitar las reelecciones indefinidas en la Provincia",
       "titulo_info_src": "llm",
       "fecha": "2026-12-10T06:47:15.021Z",
       "jurisdiccion": "nacional",
@@ -260,6 +653,19 @@
       ],
       "url": "/noticias/2026/12/09/482280-allende-destaco-el-convenio-colectivo-como-garantia-para-el-futuro-de-los-trabajadores-estatales",
       "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Presupuesto: el Gobierno les ofreció a las universidades $ 9,3 billones, pero los rectores lo rechazaron por considerarlo insuficiente",
+      "resumen": "",
+      "titulo_info": "El Gobierno ofreció nueve coma tres billones de pesos para las universidades pero los rectores lo rechazaron",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T06:47:15.021Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
     },
     {
       "titulo": "Suspensión de las PASO: Dirigentes piden al Consejo Provincial del PJ que inste a los legisladores del sector a plantear la reformulación del calendario electoral",
@@ -342,19 +748,6 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "Este jueves trabajadores del Hospital Escuela de Salud Mental se movilizarán al Ministerio para exigir la emergencia presupuestaria",
-      "resumen": "",
-      "titulo_info": "Trabajadores del Hospital Escuela de Salud Mental se movilizan al Ministerio por emergencia presupuestaria",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T16:25:43.790Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/noticias/2026/12/09/482262-este-jueves-trabajadores-del-hospital-escuela-de-salud-mental-se-movilizaran-al-ministerio-para-exigir-la-emergencia-presupuestaria",
-      "fuente": "APF Digital"
-    },
-    {
       "titulo": "Ubajay: Una camioneta con una familia de Chaco despistó sobre la autovía Gervasio Artigas",
       "resumen": "",
       "titulo_info": "Camioneta con familia chaqueña despistó en la autovía Gervasio Artigas en Ubajay",
@@ -365,6 +758,19 @@
         "obras"
       ],
       "url": "/noticias/2026/12/09/482208-ubajay-una-camioneta-con-una-familia-de-chaco-despisto-sobre-la-autovia-gervasio-artigas",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Este jueves trabajadores del Hospital Escuela de Salud Mental se movilizarán al Ministerio para exigir la emergencia presupuestaria",
+      "resumen": "",
+      "titulo_info": "Trabajadores del Hospital Escuela de Salud Mental se movilizan al Ministerio por emergencia presupuestaria",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-09T16:25:43.790Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/09/482262-este-jueves-trabajadores-del-hospital-escuela-de-salud-mental-se-movilizaran-al-ministerio-para-exigir-la-emergencia-presupuestaria",
       "fuente": "APF Digital"
     },
     {
@@ -994,554 +1400,6 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Rescataron a un adolescente que se encontraba extraviado en inmediaciones de Casa de Gobierno",
-      "resumen": "",
-      "titulo_info": "Rescataron a un adolescente que se encontraba extraviado en las inmediaciones de la Casa de Gobierno",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-07T03:21:09.822Z",
-      "jurisdiccion": "chaco",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://source.datachaco.com/content/bucket/7/211407w440h250c.jpg",
-      "fuente": "DataChaco"
-    },
-    {
-      "titulo": "El “Milei bilardista” que quiere el Gabinete, el indulto a Francos y un pedido a la Iglesia por Salvia",
-      "resumen": "",
-      "titulo_info": "Analizan la conformación del Gabinete nacional, un indulto a Francos y un pedido a la Iglesia por Salvia",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-07T03:21:00.645Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "La pelea de los primos Macri por el poder en la Ciudad: Mauricio insiste con De Andreis y Jorge busca blindar su acuerdo con los libertarios",
-      "resumen": "",
-      "titulo_info": "Mauricio Macri insiste con De Andreis mientras Jorge Macri busca blindar su acuerdo con los libertarios en la Ciudad",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-07T03:21:00.645Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Las lágrimas de Adrián Puente y Flor Andersen en adiós de Telemétrico, el programa que acompañó el fenómeno Colapinto en la Fórmula 1",
-      "resumen": "",
-      "titulo_info": "Adrián Puente y Flor Andersen se despidieron de Telemétrico, el programa que acompañó a Colapinto en la Fórmula 1",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-07T03:21:00.645Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "obras"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Eisenkot le dice al presidente que la coalición está asegurada y promete ampliar el gobierno",
-      "resumen": "Gadi Eisenkot, líder del partido Yashar, dio un paso más hacia el fin del mandato de Benjamin Netanyahu como primer ministro, tras informar al presidente israelí, Isaac Herzog, de que había sentado las bases para un nuevo gobierno.",
-      "titulo_info": "Gadi Eisenkot le informó al presidente israelí Isaac Herzog que las bases para un nuevo gobierno están sentadas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-07T03:21:00.645Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.clarin.com/videos/eisenkot-dice-presidente-coalicion-asegurada-promete-ampliar-gobierno_3_gQpCQwyCYS.html",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "La UCR Misiones aprobó negociar un frente electoral sin restricciones para 2027",
-      "resumen": "La votación terminó con 46 votos afirmativos, 23 negativos y una abstención, tras más de cuatro horas de debate.",
-      "titulo_info": "La UCR de Misiones aprobó un frente electoral sin restricciones para 2027 tras una votación partidaria que reunió 46 votos afirmativos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-06T21:47:03.222Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/06/931541-la-ucr-misiones-aprobo-negociar-un-frente-electoral-sin-restricciones-para-2027",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Alivio fiscal en Santa Fe: el Gobierno profundiza beneficios para comercios y nuevos empleos",
-      "resumen": "La iniciativa oficial busca fortalecer al comercio provincial con una fuerte baja tributaria, que incluye exenciones en sellos y beneficios al tomar personal.",
-      "titulo_info": "El gobierno de Santa Fe envió un proyecto de ley con rebajas impositivas y exenciones de sellos para comercios y nuevas contrataciones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-06T15:35:30.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/leytributaria2027-maximilianopullaro-santafe-ingresosbrutos-mipymes-florenciogalindez-impuestodesellos_0_3MwpJBc66p.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "El Congreso, sin tregua. Tres leyes encaminadas y una agenda de Milei que amenaza con desbordar diciembre",
-      "resumen": "El Poder Ejecutivo no descarta extender las sesiones extraordinarias; las dificultades para sancionar el presupuesto 2027 y la ley Malvinas; los proyectos que podrían postergarse",
-      "titulo_info": "El Congreso avanza con tres leyes mientras la agenda del Poder Ejecutivo para diciembre podría incluir sesiones extraordinarias",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-06T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-congreso-sin-tregua-tres-leyes-encaminadas-y-una-agenda-de-milei-que-amenaza-con-desbordar-nid06122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "La fibromialgia ya tiene una ley bonaerense después de años de reclamos",
-      "resumen": "La Legislatura aprobó un régimen de protección integral para quienes padecen la enfermedad. La iniciativa fue impulsada por la diputada Ayelén Rasquetti y reunió proyectos de otras legisladoras. IOMA deberá garantizar cobertura integral. La norma también contempla derechos laborales, diagnóstico temprano y capacitación médica.",
-      "titulo_info": "La Legislatura aprobó la ley bonaerense de protección integral para pacientes con fibromialgia impulsada por la diputada Ayelén Rasquetti",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T22:15:47.549Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/05/la-fibromialgia-ya-tiene-una-ley-bonaerense-despues-de-anos-de-reclamos/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "La Motopapanoelada celebró su décima edición con una multitudinaria caravana al Hospital Pediátrico",
-      "resumen": "La concentración comenzó a las 17 en el Jardín Botánico, donde motociclistas de distintos puntos de Misiones se reunieron para llevar juguetes a los niños internados.",
-      "titulo_info": "La décima edición de la Motopapanoelada culminó con una caravana solidaria de motociclistas al Hospital Pediátrico de Misiones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T22:15:47.448Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/05/931436-la-motopapanoelada-celebro-su-decima-edicion-con-una-multitudinaria-caravana-al-hospital-pediatrico",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Ante cambios de usos de suelo, profesionales se ofrecen para debatir la reglamentación de la ley",
-      "resumen": "La legislatura provincial modificó la normativa y desde Eldorado, consideran necesario establecer una mesa técnica para debatir su puesta en marcha",
-      "titulo_info": "Profesionales de Eldorado reclaman una mesa técnica para debatir la reglamentación de la ley de cambios de uso de suelo aprobada en la Legislatura",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T22:15:47.448Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/05/931394-ante-cambios-de-usos-de-suelo-profesionales-se-ofrecen-para-debatir-la-reglamentacion-de-la-ley",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El laberinto de la unidad. En el PJ ya evalúan fórmulas para definir el candidato sin PASO, pero están lejos de un acuerdo",
-      "resumen": "Frente a la posible suspensión de las primarias en 2027, los jefes partidarios discuten la chance de organizar una interna cerrada o una elección abierta; reparos sobre el costo y la capacidad de logística",
-      "titulo_info": "El PJ evalúa alternativas sin PASO para definir sus candidatos de cara a 2027 ante la posible suspensión de las primarias",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/en-el-peronismo-ya-evaluan-alternativas-para-definir-el-candidato-sin-paso-pero-estan-lejos-de-un-nid05122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Nuevo estudio: hicieron un simulacro de interna en el Peronismo con 26.010 votos y un candidato arrasó con el 48,9%",
-      "resumen": "",
-      "titulo_info": "Un simulacro de interna del peronismo con 26.010 votos arrojó que un candidato se impuso con el 48,9%",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T14:13:15.058Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Paritaria docente: La segunda audiencia conciliatoria se programó para el próximo miércoles",
-      "resumen": "",
-      "titulo_info": "La segunda audiencia de conciliación por la paritaria docente fue programada para el próximo miércoles",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T14:13:14.047Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/04/482012-paritaria-docente-la-segunda-audiencia-conciliatoria-se-programo-para-el-proximo-miercoles",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Capacitaron sobre la Boleta Única de Papel a referentes de áreas de discapacidad de toda la provincia",
-      "resumen": "",
-      "titulo_info": "Realizaron una capacitación sobre el uso de la Boleta Única de Papel destinada a referentes de áreas de discapacidad provinciales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T14:13:14.047Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/05/482021-capacitaron-sobre-la-boleta-unica-de-papel-a-referentes-de-areas-de-discapacidad-de-toda-la-provincia",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "En el Seminario Nacional de Presupuesto Público, el gobernador destacó el equilibrio fiscal de Entre Ríos",
-      "resumen": "",
-      "titulo_info": "El gobernador remarcó el orden fiscal de Entre Ríos en el marco del Seminario Nacional de Presupuesto Público",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T14:13:13.730Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/provinciales/2026/12/05/en-el-seminario-nacional-de-presupuesto-publico-el-gobernador-destaco-el-equilibrio-fiscal-de-entre-rios",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Diputados abrirá el miércoles las Extraordinarias de la Legislatura de Santa Fe",
-      "resumen": "La Cámara Baja tratará el Presupuesto y la Ley Tributaria pero además elegirá autoridades para el resto del mandato. El Senado fue convocado para el jueves. Los nueve temas en agenda.",
-      "titulo_info": "La Cámara de Diputados dará inicio este miércoles al período de sesiones extraordinarias en la Legislatura de Santa Fe con el tratamiento del Presupuesto y la Ley Tributaria",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T10:08:07.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/camaradediputados-extraordinarias-presupuesto-santafe-maximilianopullaro-leytributaria-asamblealegislativa-senado-pabloolivares_0_x998M927iv.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "EL GOBIERNO DE MISIONES AVANZA CON OBRAS VIALES EN SAN IGNACIO CON FONDOS PROVINCIALES",
-      "resumen": "La intervención en San Ignacio inició en la calle Paraguay con la colocación de una nueva carpeta asfáltica sobre la calzada empedrada existente. El Gobierno provincial, mediante la Dirección Provincial...",
-      "titulo_info": "El Gobierno de Misiones inauguró obras viales con fondos provinciales en la calle Paraguay de San Ignacio",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T04:14:03.138Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://misiones.gob.ar/el-gobierno-de-misiones-avanza-con-obras-viales-en-san-ignacio-con-fondos-provinciales/",
-      "fuente": "Gobierno de Misiones"
-    },
-    {
-      "titulo": "Argentina asumió la presidencia del Mercosur: Milei pidió apertura comercial y reclamó por Malvinas",
-      "resumen": "",
-      "titulo_info": "Argentina asumió la presidencia pro tempore del Mercosur tras el pedido de apertura comercial del presidente Milei",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T04:14:02.780Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/argentina-asumio-la-presidencia-del-mercosur-milei-pidio-apertura-comercial-y-reclamo-por-malvinas.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "PASSALACQUA PUSO EN MARCHA LA APERTURA DE SOBRES PARA LA CONSTRUCCIÓN DEL PUENTE PIRAY MINÍ Y LA REHABILITACIÓN DE LA RUTA 17, UNA OBRA ESTRATÉGICA PARA FORTALECER LA …",
-      "resumen": "La licitación contempla la construcción de un nuevo puente sobre el arroyo Piray Miní y la rehabilitación de 74 kilómetros de la Ruta Provincial N.º 17, con una inversión estimada...",
-      "titulo_info": "El gobernador Passalacqua puso en marcha la licitación para construir el puente Piray Miní y rehabilitar la Ruta 17",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T04:14:03.138Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://misiones.gob.ar/passalacqua-puso-en-marcha-la-apertura-de-sobres-para-la-construccion-del-puente-piray-mini-y-la-rehabilitacion-de-la-ruta-17-una-obra-estrategica-para-fortalecer-la-seguridad-vial-y-la-conectividad/",
-      "fuente": "Gobierno de Misiones"
-    },
-    {
-      "titulo": "La pelea por una caja millonaria detrás de la ley contra la ludopatía en Buenos Aires",
-      "resumen": "",
-      "titulo_info": "El bloque legislativo de Buenos Aires debate el proyecto de ley contra la ludopatía y el control de su financiamiento",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-05T04:14:02.761Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El vocero presidencial se mete en la pelea por el petróleo de La Pampa tras otra licitación fallida",
-      "resumen": "",
-      "titulo_info": "El vocero presidencial intervino en la disputa por la explotación de petróleo en La Pampa luego de una licitación fallida",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T22:26:48.479Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "obras"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Posadas derogó su adhesión a la Ley de Lemas y tendrá un régimen electoral propio",
-      "resumen": "El intendente Leonardo Stelatto promulgó la ordenanza que deja sin efecto la adhesión al sistema electoral provincial y establece nuevas reglas para los comicios municipales. La normativa comenzará a regir con su publicación en el Boletín Oficial y se aplicará a las elecciones convocadas con posterioridad.",
-      "titulo_info": "El intendente Leonardo Stelatto promulgó la ordenanza que deroga la adhesión de Posadas a la Ley de Lemas para establecer un régimen electoral propio",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T22:26:48.210Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/04/931319-posadas-derogo-su-adhesion-a-la-ley-de-lemas-y-tendra-un-regimen-electoral-propio",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Entre Ríos presentó el proyecto del primer Convenio Colectivo de Trabajo para la Administración Pública",
-      "resumen": "",
-      "titulo_info": "El gobierno de Entre Ríos presentó el proyecto del primer Convenio Colectivo de Trabajo para la Administración Pública",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T22:26:47.371Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/entre-rios-presento-el-proyecto-del-primer-convenio-colectivo-de-trabajo-para-la-administracion-publica.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Hospital Madariaga atenderá solo por guardia de emergencias el fin de semana largo",
-      "resumen": "El lunes 7 y el martes 8 de diciembre no habrá consultorios externos ni turnos programados.",
-      "titulo_info": "Las autoridades del Hospital Madariaga informaron que el centro de salud atenderá únicamente por guardia de emergencias durante el próximo fin de semana largo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T22:26:48.210Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/04/931259-hospital-madariaga-atendera-solo-por-guardia-de-emergencias-el-fin-de-semana-largo",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "La Cámara de Diputados de Entre Ríos convoca a concurso público para cubrir 10 cargos en planta permanente",
-      "resumen": "",
-      "titulo_info": "La Cámara de Diputados de Entre Ríos abrió la convocatoria a concurso público para cubrir diez cargos vacantes en su planta permanente",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T22:26:47.371Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/04/481928-la-camara-de-diputados-de-entre-rios-convoca-a-concurso-publico-para-cubrir-10-cargos-en-planta-permanente",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Paritaria docente: la Justicia del Trabajo convocó a una segunda audiencia de conciliación obligatoria",
-      "resumen": "",
-      "titulo_info": "La Justicia del Trabajo convocó a una segunda audiencia de conciliación obligatoria en el marco de la paritaria docente",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T22:26:47.063Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/provinciales/2026/12/04/paritaria-docente-la-justicia-del-trabajo-convoco-una-segunda-audiencia-de-conciliacion-obligatoria",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Senado: el oficialismo obtuvo dictamen de mayoría para la suspensión de las PASO",
-      "resumen": "",
-      "titulo_info": "El oficialismo en el Senado obtuvo dictamen de mayoría para el proyecto de ley de suspensión de las PASO",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T22:26:47.063Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/04/senado-el-oficialismo-obtuvo-dictamen-de-mayoria-para-la-suspension-de-las-paso",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Mercosur: Milei asumió la presidencia y planteó la necesidad de modificar las reglas del organismo",
-      "resumen": "El mandatario recibió de Uruguay la conducción temporal del organismo y cuestionó las restricciones comerciales entre los países miembros",
-      "titulo_info": "Javier Milei asumió la presidencia pro tempore del Mercosur por parte de Uruguay y planteó la necesidad de modificar las reglas del organismo regional",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T16:45:27.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/argentina-islasmalvinas_0_7bXbqLSvNX.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Presupuesto. Los aliados exigieron a Bullrich y Santilli el aval de los rectores para revisar los fondos universitarios",
-      "resumen": "El jefe de Gabinete se comprometió a dar una respuesta a los senadores antes del próximo jueves, cuando el oficialismo buscará dictaminar; los bloques dialoguistas reclaman garantías de que el Ejecutivo cumpla lo acordado",
-      "titulo_info": "Los aliados exigieron al Ejecutivo el aval de los rectores para revisar los fondos universitarios en el Presupuesto y el oficialismo busca dictamen",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/presupuesto-2027-santilli-y-bullrich-se-reunen-con-los-rectores-para-destrabar-la-pulseada-por-los-nid03122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Pullaro inauguró tres nuevos edificios educativos en noviembre: el último esta tarde, en Humberto Primo",
-      "resumen": "El gobernador abrió durante este mes las nuevas sedes del Jardín de Infantes Nº 365 de Pueblo Esther, de la Escuela Esteban Echeverría de Santa Fe y de la Escuela Técnica Nº 565 de Humberto Primo.",
-      "titulo_info": "El gobernador Pullaro inauguró tres nuevos edificios educativos en noviembre tras dejar abierta esta tarde la Escuela Técnica Nº 565 de Humberto Primo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T14:42:42.382Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288062/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "El Gobierno autorizó por DNU un ejercicio militar conjunto con Estados Unidos",
-      "resumen": "",
-      "titulo_info": "El Gobierno nacional autorizó por decreto de necesidad y urgencia un ejercicio militar conjunto con las fuerzas de Estados Unidos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T14:41:27.565Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/autorizaron-un-ejercicio-militar-conjunto-con-estados-unidos.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Analizan cambios en la normativa de manejo de suelos para agilizar obras contra la erosión",
-      "resumen": "",
-      "titulo_info": "Analizan modificaciones en la normativa vigente de manejo de suelos con el objetivo de agilizar las obras destinadas a combatir la erosión",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T14:41:26.718Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/04/481880-analizan-cambios-en-la-normativa-de-manejo-de-suelos-para-agilizar-obras-contra-la-erosion",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Por las negociaciones en torno a las partidas para universidades, se postergó el dictamen del Presupuesto",
-      "resumen": "",
-      "titulo_info": "Se postergó la firma del dictamen del proyecto de Presupuesto debido a las negociaciones abiertas en torno a las partidas destinadas a las universidades",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T14:41:26.718Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/04/481868-por-las-negociaciones-en-torno-a-las-partidas-para-universidades-se-postergo-el-dictamen-del-presupuesto",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Santilli y Bullrich negocian con los bloques dialoguistas los fondos universitarios del Presupuesto 2027",
-      "resumen": "",
-      "titulo_info": "Santilli y Bullrich negocian con los bloques dialoguistas los fondos universitarios del Presupuesto 2027 presentados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T14:41:26.718Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/04/481862-santilli-y-bullrich-negocian-con-los-bloques-dialoguistas-los-fondos-universitarios-del-presupuesto-2027",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Elecciones 2027: “Sin duda el radicalismo va a defender su lugar en la Vicegobernación”, afirmó López",
-      "resumen": "",
-      "titulo_info": "El radicalismo defenderá su lugar en la Vicegobernación de cara a las elecciones de 2027 según afirmó López",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T14:41:26.291Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/04/elecciones-2027-sin-duda-el-radicalismo-va-defender-su-lugar-en-la-vicegobernacion-afirmo-lopez",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Diputados de JxER sostiene que la sanción de Ética Pública consolida el compromiso con la transparencia",
-      "resumen": "",
-      "titulo_info": "Diputados de JxER sostienen que la sanción de la ley de Ética Pública consolida el compromiso con la transparencia",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T14:41:26.291Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/03/diputados-de-jxer-sostiene-que-la-sancion-de-etica-publica-consolida-el-compromiso-con-la-transparencia",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Concejales de JxER Paraná respaldaron la sanción de la Ley de Ética y Transparencia Pública",
-      "resumen": "",
-      "titulo_info": "Concejales de JxER Paraná respaldaron la sanción de la Ley de Ética y Transparencia Pública aprobada",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T14:41:26.291Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/locales/2026/12/02/concejales-de-jxer-parana-respaldaron-la-sancion-de-la-ley-de-etica-y-transparencia-publica",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "El Senado reconoció el apoyo de la CAF a la infraestructura de la provincia",
-      "resumen": "\"Saber lo que hacemos con los préstamos vale la pena\" dijo Cristian Asinelli, vicepresidente de la entidad. Michlig destacó que Santa Fe tiene políticas de estado y continuidad institucional. Recorrida por obras en marcha financiadas por la institución.",
-      "titulo_info": "El Senado reconoció el apoyo financiero de la CAF a la infraestructura de la provincia de Santa Fe en obras en marcha",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T09:01:49.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.ellitoral.com/politica/caf-santafe-senado-infraestructura-creditos-pabloolivares-rosario-felipemichlig-ciroseisas_0_0mc2ajv8GE.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Juan Pablo Valdés anunció obras viales para impulsar el crecimiento de Santa Ana",
-      "resumen": "",
-      "titulo_info": "El gobernador Juan Pablo Valdés anunció obras viales para la pavimentación de la Ruta Provincial 43 en Santa Ana",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T05:52:38.219Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.corrientes.gob.ar/noticias/gobernador/juan-pablo-valdes-anuncio-obras-viales-para-impulsar-el-crecimiento-de-santa-ana",
-      "fuente": "Gobierno de Corrientes"
-    },
-    {
-      "titulo": "Se enfrió el dictamen del Fortalecimiento de la Alianza Estratégica con Trump",
-      "resumen": "El oficialismo intentó aprobar rápidamente el acuerdo de libre comercio con Estados Unidos, pero la oposición y parte del oficialismo frenaron el dictamen en el Senado.",
-      "titulo_info": "El Senado frenó el dictamen del proyecto de ley de Fortalecimiento de la Alianza Estratégica con Estados Unidos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T05:52:32.165Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/04/se-enfrio-el-dictamen-del-fortalecimiento-de-la-alianza-estrategica-con-trump/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "En un emotivo acto encabezado por el Gobernador Insfrán y el Vicegobernador Solís, 21 empleados y empleadas legislativas celebraron la finalización del secundario",
-      "resumen": "",
-      "titulo_info": "21 empleados legislativos terminaron el secundario en acto con Insfrán y Solís",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-04T05:52:32.058Z",
-      "jurisdiccion": "formosa",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/285/en-un-emotivo-acto-encabezado-por-el-gobernador-insfrn-y-el-vicegobernador-sols-21-empleados-y-empleadas-legislativas-celebraron-la-finalizacin-del-secundario",
-      "fuente": "Legislatura Formosa"
     }
   ]
 }
