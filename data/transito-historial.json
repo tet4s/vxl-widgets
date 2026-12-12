@@ -1,97 +1,14 @@
 {
-  "actualizado": "2026-12-11T15:01:26.466Z",
+  "actualizado": "2026-12-12T07:44:03.448Z",
   "items": {
-    "parana|cordoba~la paz|obra en la via publica": {
-      "item": {
-        "id": "elonce:Desde este viernes, 15 líneas de colectivos retoma…",
-        "titulo": "Desde este viernes, 15 líneas de colectivos retoman sus recorridos habituales en Paraná",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-11T00:00:00-03:00",
-        "fecha_raw": "2026-12-11T00:00:00-03:00",
-        "horario": "de 7 a 13",
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "La Paz",
-          "Córdoba"
-        ],
-        "resumen": "La Paz · Córdoba",
-        "descripcion": "La Paz · Córdoba",
-        "enlace": "https://www.elonce.com/parana/parana-15-lineas-de-colectivos-retoman-sus-recorridos-habituales.htm",
-        "lat": -31.729742474037238,
-        "lon": -60.524545354427055,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-12T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
-        },
-        "vigente_hasta": "2026-12-12T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.729742474037238,
-                -60.524545354427055
-              ]
-            ],
-            "calle": "La Paz",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
-            "vence": "2026-12-12T02:59:00.000Z",
-            "vigencia": "diaria",
-            "entre": "",
-            "texto": "La Paz"
-          },
-          {
-            "puntos": [
-              [
-                -31.729116334904372,
-                -60.53339305996011
-              ]
-            ],
-            "calle": "Córdoba",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
-            "vence": "2026-12-12T02:59:00.000Z",
-            "vigencia": "diaria",
-            "entre": "",
-            "texto": "Córdoba"
-          }
-        ],
-        "puntos": [
-          [
-            -31.729742474037238,
-            -60.524545354427055
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-11T15:01:26.467Z",
-      "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
-      "recuperada": false
-    },
     "parana|diego mackinnon entre garrigo y las garzas~garrigo entre newbery y larralde|obra en la via publica": {
       "item": {
         "id": "bing-apf-cortes:Paraná: Tras dos años, se rehabilitó el tránsito e…",
         "titulo": "Paraná: Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde",
         "categoria": "obras",
         "tipo": "obra",
-        "fecha": "2026-12-11T00:00:00-03:00",
-        "fecha_raw": "2026-12-11T00:00:00-03:00",
+        "fecha": "2026-12-12T00:00:00-03:00",
+        "fecha_raw": "2026-12-12T00:00:00-03:00",
         "horario": null,
         "motivo": "Obra en la vía pública",
         "franja": "",
@@ -111,11 +28,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2026-12-12T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
+          "hasta": "2027-01-11T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2026-12-12T02:59:00.000Z",
+        "vigente_hasta": "2027-01-11T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -155,8 +72,6 @@
             "motivo": "Obra en la vía pública",
             "franja": "",
             "ctx": "Tras dos años, se rehabilitó el tránsito en calle Garrigó, entre Newbery y Larralde – El intendente de la capital provincia, Adán Bahl, recorrió este viernes y supervisó los trabajos de mejoramiento de calles que se vienen realizando en distintas zonas de la ciudad • En este marco, estuvo en calle Garrigó, arteria que estaba cortada e intransitable en el tramo entre Newbery y Larralde • “Poco a po",
-            "vence": "2026-12-12T02:59:00.000Z",
-            "vigencia": "diaria",
             "entre": "Newbery y Larralde",
             "texto": "Garrigó entre Newbery y Larralde"
           },
@@ -223,6 +138,302 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-06T13:21:49.009Z",
       "ultima_vez_vista": "2026-12-06T13:21:49.009Z",
+      "recuperada": false
+    },
+    "parana|montevideo~paraguay|obra en la via publica": {
+      "item": {
+        "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
+        "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-12T00:00:00-03:00",
+        "fecha_raw": "2026-12-12T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Paraguay",
+          "Montevideo"
+        ],
+        "resumen": "Paraguay · Montevideo",
+        "descripcion": "Paraguay · Montevideo",
+        "enlace": "https://www.apfdigital.com.ar/noticias/2024/11/22/426912-realizan-obras-en-las-redes-de-agua-y-cloaca-sobre-calle-pellegrini-de-parana",
+        "lat": -31.733901575748387,
+        "lon": -60.53809628939044,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Pellegrini",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-11T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
+        },
+        "vigente_hasta": "2027-01-11T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.733901575748387,
+                -60.53809628939044
+              ]
+            ],
+            "calle": "Paraguay",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "sábado 12 de diciembre de 2026 20.5ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "entre": "",
+            "texto": "Paraguay"
+          },
+          {
+            "puntos": [
+              [
+                -31.735974343618533,
+                -60.53661560393757
+              ]
+            ],
+            "calle": "Montevideo",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "sábado 12 de diciembre de 2026 20.5ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "entre": "",
+            "texto": "Montevideo"
+          }
+        ],
+        "puntos": [
+          [
+            -31.733901575748387,
+            -60.53809628939044
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-11-19T21:29:16.198Z",
+      "ultima_vez_vista": "2026-11-19T21:29:16.198Z",
+      "recuperada": false
+    },
+    "parana|25 de mayo|mantenimiento de red cloacal": {
+      "item": {
+        "id": "bing-apf-obras:Paraná: Corte de tránsito por reparación de cloaca…",
+        "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-12T00:00:00-03:00",
+        "fecha_raw": "2026-12-12T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Mantenimiento de red cloacal",
+        "franja": "",
+        "calles": [
+          "25 de Mayo"
+        ],
+        "resumen": "25 de Mayo",
+        "descripcion": "25 de Mayo",
+        "enlace": "https://www.apfdigital.com.ar/noticias/2015/08/06/276350-parana-corte-de-transito-por-reparacion-de-cloacas",
+        "lat": -31.737032534185293,
+        "lon": -60.520768253695216,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-11T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
+        },
+        "vigente_hasta": "2027-01-11T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.737032534185293,
+                -60.520768253695216
+              ]
+            ],
+            "calle": "25 de Mayo",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Mantenimiento de red cloacal",
+            "franja": "",
+            "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
+            "entre": "",
+            "texto": "25 de Mayo"
+          }
+        ],
+        "puntos": [
+          [
+            -31.737032534185293,
+            -60.520768253695216
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-03T04:57:23.913Z",
+      "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
+      "recuperada": false
+    },
+    "parana|corrientes entre la paz y colon~villaguay entre alsina y cura alvarez|mantenimiento de red de agua": {
+      "item": {
+        "id": "bing-apf-obras:El Municipio de Paraná realiza trabajos de manteni…",
+        "titulo": "El Municipio de Paraná realiza trabajos de mantenimiento y reparación en las redes de agua y cloaca",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-12T00:00:00-03:00",
+        "fecha_raw": "2026-12-12T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Mantenimiento de red de agua",
+        "franja": "",
+        "calles": [
+          "Corrientes entre La Paz y Colón",
+          "Villaguay entre Alsina y Cura Álvarez"
+        ],
+        "resumen": "Corrientes entre La Paz y Colón · Villaguay entre Alsina y Cura Álvarez",
+        "descripcion": "Corrientes entre La Paz y Colón · Villaguay entre Alsina y Cura Álvarez",
+        "enlace": "https://www.apfdigital.com.ar/noticias/2026/10/28/476715-el-municipio-de-parana-realiza-trabajos-de-mantenimiento-y-reparacion-en-las-redes-de-agua-y-cloaca",
+        "lat": -31.7290563,
+        "lon": -60.5270386,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Corrientes",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-11T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
+        },
+        "vigente_hasta": "2027-01-11T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.7290563,
+                -60.5270386
+              ],
+              [
+                -31.7278727,
+                -60.5264172
+              ]
+            ],
+            "calle": "Corrientes",
+            "desde": "La Paz",
+            "hasta": "Colón",
+            "motivo": "Desvío de tránsito",
+            "franja": "",
+            "ctx": "En calle Corrientes, en el tramo entre calles La Paz y Colón, se relocalizará mediante un desvío, una cañería distribuidora de agua potable de 100 milímetros, debido a la construcción de un nuevo sistema de desagües pluviales de gran diámetro –en el marco del avance de la obra de sistematización del arroyo La Santiagueña–, para reconducir los excedentes pluviales hacia el río Paraná.",
+            "entre": "La Paz y Colón",
+            "texto": "Corrientes entre La Paz y Colón"
+          },
+          {
+            "puntos": [
+              [
+                -31.7438224,
+                -60.5216426
+              ],
+              [
+                -31.7432956,
+                -60.5227917
+              ]
+            ],
+            "calle": "Villaguay",
+            "desde": "Alsina",
+            "hasta": "Cura Álvarez",
+            "motivo": "Mantenimiento de red cloacal",
+            "franja": "",
+            "ctx": "Solo pueden registrarse casos de baja presión en los hogares frentistas o aledaños al epicentro de esos trabajos.Mientras que para optimizar el funcionamiento de la red cloacal se desarrollará un operativo sobre calle Villaguay, en el tramo entre calles Alsina y Cura Álvarez.",
+            "entre": "Alsina y Cura Álvarez",
+            "texto": "Villaguay entre Alsina y Cura Álvarez"
+          }
+        ],
+        "puntos": [
+          [
+            -31.7290563,
+            -60.5270386
+          ],
+          [
+            -31.7278727,
+            -60.5264172
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-10-28T00:00:00-03:00",
+      "ultima_vez_vista": "2026-11-09T21:18:10.563Z",
+      "recuperada": false
+    },
+    "parana|larramendi|choque": {
+      "item": {
+        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
+        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
+        "categoria": "accidentes",
+        "tipo": "choque",
+        "fecha": "2026-12-10T00:00:00-03:00",
+        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Choque",
+        "franja": "",
+        "calles": [
+          "Larramendi"
+        ],
+        "resumen": "Larramendi",
+        "descripcion": "Larramendi",
+        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
+        "lat": -31.71204004163131,
+        "lon": -60.55855622038711,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Larramendi",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-17T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 17/12 02:59"
+        },
+        "vigente_hasta": "2026-12-17T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.71204004163131,
+                -60.55855622038711
+              ]
+            ],
+            "calle": "Larramendi",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Choque",
+            "franja": "",
+            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
+            "vence": "2026-12-17T02:59:00.000Z",
+            "vigencia": "explicita",
+            "entre": "",
+            "texto": "Larramendi"
+          }
+        ],
+        "puntos": [
+          [
+            -31.71204004163131,
+            -60.55855622038711
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-12T07:44:03.448Z",
+      "ultima_vez_vista": "2026-12-12T07:44:03.448Z",
       "recuperada": false
     },
     "parana|crisologo larralde entre avenida de las americas y division de los andes|obra en la via publica": {
@@ -293,239 +504,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-11-20T01:44:05.549Z",
       "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
-      "recuperada": false
-    },
-    "parana|montevideo~paraguay|obra en la via publica": {
-      "item": {
-        "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
-        "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-11T00:00:00-03:00",
-        "fecha_raw": "2026-12-11T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Paraguay",
-          "Montevideo"
-        ],
-        "resumen": "Paraguay · Montevideo",
-        "descripcion": "Paraguay · Montevideo",
-        "enlace": "https://www.apfdigital.com.ar/noticias/2024/11/22/426912-realizan-obras-en-las-redes-de-agua-y-cloaca-sobre-calle-pellegrini-de-parana",
-        "lat": -31.733901575748387,
-        "lon": -60.53809628939044,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Pellegrini",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-01-10T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2027-01-10T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.733901575748387,
-                -60.53809628939044
-              ]
-            ],
-            "calle": "Paraguay",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "viernes 11 de diciembre de 2026 24ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
-            "entre": "",
-            "texto": "Paraguay"
-          },
-          {
-            "puntos": [
-              [
-                -31.735974343618533,
-                -60.53661560393757
-              ]
-            ],
-            "calle": "Montevideo",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "viernes 11 de diciembre de 2026 24ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
-            "entre": "",
-            "texto": "Montevideo"
-          }
-        ],
-        "puntos": [
-          [
-            -31.733901575748387,
-            -60.53809628939044
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-11-19T21:29:16.198Z",
-      "ultima_vez_vista": "2026-11-19T21:29:16.198Z",
-      "recuperada": false
-    },
-    "parana|25 de mayo|mantenimiento de red cloacal": {
-      "item": {
-        "id": "bing-apf-obras:Paraná: Corte de tránsito por reparación de cloaca…",
-        "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-11T00:00:00-03:00",
-        "fecha_raw": "2026-12-11T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Mantenimiento de red cloacal",
-        "franja": "",
-        "calles": [
-          "25 de Mayo"
-        ],
-        "resumen": "25 de Mayo",
-        "descripcion": "25 de Mayo",
-        "enlace": "https://www.apfdigital.com.ar/noticias/2015/08/06/276350-parana-corte-de-transito-por-reparacion-de-cloacas",
-        "lat": -31.737032534185293,
-        "lon": -60.520768253695216,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-01-10T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2027-01-10T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.737032534185293,
-                -60.520768253695216
-              ]
-            ],
-            "calle": "25 de Mayo",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Mantenimiento de red cloacal",
-            "franja": "",
-            "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
-            "entre": "",
-            "texto": "25 de Mayo"
-          }
-        ],
-        "puntos": [
-          [
-            -31.737032534185293,
-            -60.520768253695216
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-03T04:57:23.913Z",
-      "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
-      "recuperada": false
-    },
-    "parana|corrientes entre la paz y colon~villaguay entre alsina y cura alvarez|mantenimiento de red de agua": {
-      "item": {
-        "id": "bing-apf-obras:El Municipio de Paraná realiza trabajos de manteni…",
-        "titulo": "El Municipio de Paraná realiza trabajos de mantenimiento y reparación en las redes de agua y cloaca",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-11T00:00:00-03:00",
-        "fecha_raw": "2026-12-11T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Mantenimiento de red de agua",
-        "franja": "",
-        "calles": [
-          "Corrientes entre La Paz y Colón",
-          "Villaguay entre Alsina y Cura Álvarez"
-        ],
-        "resumen": "Corrientes entre La Paz y Colón · Villaguay entre Alsina y Cura Álvarez",
-        "descripcion": "Corrientes entre La Paz y Colón · Villaguay entre Alsina y Cura Álvarez",
-        "enlace": "https://www.apfdigital.com.ar/noticias/2026/10/28/476715-el-municipio-de-parana-realiza-trabajos-de-mantenimiento-y-reparacion-en-las-redes-de-agua-y-cloaca",
-        "lat": -31.7290563,
-        "lon": -60.5270386,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Corrientes",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-01-10T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2027-01-10T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.7290563,
-                -60.5270386
-              ],
-              [
-                -31.7278727,
-                -60.5264172
-              ]
-            ],
-            "calle": "Corrientes",
-            "desde": "La Paz",
-            "hasta": "Colón",
-            "motivo": "Desvío de tránsito",
-            "franja": "",
-            "ctx": "En calle Corrientes, en el tramo entre calles La Paz y Colón, se relocalizará mediante un desvío, una cañería distribuidora de agua potable de 100 milímetros, debido a la construcción de un nuevo sistema de desagües pluviales de gran diámetro –en el marco del avance de la obra de sistematización del arroyo La Santiagueña–, para reconducir los excedentes pluviales hacia el río Paraná.",
-            "entre": "La Paz y Colón",
-            "texto": "Corrientes entre La Paz y Colón"
-          },
-          {
-            "puntos": [
-              [
-                -31.7438224,
-                -60.5216426
-              ],
-              [
-                -31.7432956,
-                -60.5227917
-              ]
-            ],
-            "calle": "Villaguay",
-            "desde": "Alsina",
-            "hasta": "Cura Álvarez",
-            "motivo": "Mantenimiento de red cloacal",
-            "franja": "",
-            "ctx": "Solo pueden registrarse casos de baja presión en los hogares frentistas o aledaños al epicentro de esos trabajos.Mientras que para optimizar el funcionamiento de la red cloacal se desarrollará un operativo sobre calle Villaguay, en el tramo entre calles Alsina y Cura Álvarez.",
-            "entre": "Alsina y Cura Álvarez",
-            "texto": "Villaguay entre Alsina y Cura Álvarez"
-          }
-        ],
-        "puntos": [
-          [
-            -31.7290563,
-            -60.5270386
-          ],
-          [
-            -31.7278727,
-            -60.5264172
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-10-28T00:00:00-03:00",
-      "ultima_vez_vista": "2026-11-09T21:18:10.563Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|larramendi|": {
       "item": {
@@ -589,45 +568,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-11T15:01:26.467Z",
       "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
-      "recuperada": false
-    },
-    "santa fe||obra en la via publica": {
-      "item": {
-        "id": "ellitoral:Santa Fe:2026-12-11",
-        "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
-        "categoria": "cortes",
-        "tipo": "reduccion",
-        "fecha": "2026-12-11T10:37:00-03:00",
-        "fecha_raw": "2026-12-11T10:37:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [],
-        "resumen": "",
-        "descripcion": "",
-        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-rutas-autopistas-accesos-caminos_0_b2CfIqJxyW.html",
-        "lat": null,
-        "lon": null,
-        "sin_ubicacion": true,
-        "localidad": "Santa Fe",
-        "provincia": "Santa Fe",
-        "via": "Autopista Santa Fe - Rosario · Ruta Provincial 1 · RP 25 · calle Candioti",
-        "km_desde": "16",
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-12T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "boletín del día"
-        },
-        "vigente_hasta": "2026-12-12T02:59:00.000Z",
-        "fuente_tipo": "estado",
-        "segmentos": [],
-        "puntos": null
-      },
-      "fuente_tipo": "estado",
-      "primera_vez": "2026-12-11T15:01:26.467Z",
-      "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|larramendi|obra en la via publica": {
       "item": {

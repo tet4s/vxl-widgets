@@ -1,35 +1,35 @@
 {
-  "last_updated": "2026-12-11T14:58:03.024Z",
-  "timestamp_epoch": 1797001083,
-  "total_noticias": 106,
+  "last_updated": "2026-12-12T07:41:17.164Z",
+  "timestamp_epoch": 1797061277,
+  "total_noticias": 100,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 22
+      "total": 24
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 19
+      "total": 20
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 57
+      "total": 52
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 20
+      "total": 16
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 47
+      "total": 39
     },
     {
       "id": "santa_fe",
@@ -39,17 +39,17 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 33
+      "total": 32
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 5
+      "total": 7
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 12
+      "total": 11
     },
     {
       "id": "chaco",
@@ -59,35 +59,259 @@
     {
       "id": "formosa",
       "nombre": "FORMOSA",
-      "total": 1
+      "total": 3
     }
   ],
   "noticias": [
     {
-      "titulo": "“Desde las sombras del tiempo” se presenta en la Cámara de Diputados",
-      "resumen": "El trabajo es el resultado de una investigación de Jorge Meza sobre los crímenes del terrorismo de Estado cometidos en la zona centro de la provincia de Buenos Aires. La presentación del libro es impulsada por el diputado peronista Santiago Roberto.",
-      "titulo_info": "El diputado peronista Santiago Roberto impulsó la presentación del libro de Jorge Meza sobre crímenes de Estado en la Cámara de Diputados",
+      "titulo": "Sesión 19: Es Ley la Declaración de Emergencia Climática e Hídrica en la provincia",
+      "resumen": "",
+      "titulo_info": "Es ley la declaración de emergencia climática e hídrica en la provincia tras su sanción",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:22.008Z",
+      "fecha": "2026-12-12T07:38:38.989Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/01-768x512.jpeg",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "En un emotivo acto encabezado por el Gobernador Insfrán y el Vicegobernador Solís, 21 empleados y empleadas legislativas celebraron la finalización del secundario",
+      "resumen": "",
+      "titulo_info": "El gobernador Insfrán y el vicegobernador Solís encabezaron el acto de finalización del secundario de 21 empleados legislativos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:34.622Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/285/en-un-emotivo-acto-encabezado-por-el-gobernador-insfrn-y-el-vicegobernador-sols-21-empleados-y-empleadas-legislativas-celebraron-la-finalizacin-del-secundario",
+      "fuente": "Legislatura Formosa"
+    },
+    {
+      "titulo": "Paritaria de Salud: firmaron el instructivo para reconocer la trayectoria del personal de Enfermería",
+      "resumen": "",
+      "titulo_info": "Salud firmó el instructivo paritario para reconocer la trayectoria del personal de enfermería",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:34.330Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/paritaria-de-salud-avanzan-en-el-reconocimiento-de-enfermeria.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "ECOLOGÍA ENTREGÓ MOBILIARIO REALIZADO CON MADERA RECUPERADA EN OPERATIVOS FORESTALES AL HOSPITAL RAMÓN CARRILLO PARA MEJORAR LOS ESPACIOS DE ATENCIÓN",
+      "resumen": "El Ministerio de Ecología y Recursos Naturales Renovables, a cargo del ministro Arq. Martín Recamán, realizó una nueva entrega de mobiliario en el Hospital de Rehabilitación en Salud Mental Dr....",
+      "titulo_info": "El Ministerio de Ecología entregó al Hospital Ramón Carrillo mobiliario fabricado con madera recuperada en operativos forestales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:34.035Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/ecologia-entrego-mobiliario-realizado-con-madera-recuperada-en-operativos-forestales-al-hospital-ramon-carrillo-para-mejorar-los-espacios-de-atencion/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "OBTUVO DICTAMEN LA EMERGENCIA PRODUCTIVA DE LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS",
+      "resumen": "",
+      "titulo_info": "Obtuvo dictamen el proyecto de emergencia productiva para las micro, pequeñas y medianas empresas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:44.548Z",
       "jurisdiccion": "nacional",
       "categorias": [
         "leyes"
       ],
-      "url": "https://www.pagina12.com.ar/2026/12/11/desde-las-sombras-del-tiempo-se-presenta-en-la-camara-de-diputados/",
-      "fuente": "Página/12 El País"
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/apymes171126.jpeg",
+      "fuente": "Diputados Nación"
     },
     {
-      "titulo": "El Senado dictaminó el Presupuesto 2027 tras un principio de acuerdo por los fondos universitarios",
-      "resumen": "El oficialismo consiguió el respaldo de aliados para avanzar con el proyecto, que contempla elevar de $7,3 billones a $9,3 billones las partidas destinadas a las universidades. La iniciativa será debatida en el recinto el próximo jueves 17 y podría regresar a Diputados.",
-      "titulo_info": "El Senado emitió dictamen favorable al proyecto de Presupuesto 2027 tras un acuerdo por los fondos universitarios",
+      "titulo": "El Hospital Escuela cumplió 50 años y proyecta una nueva etapa de crecimiento",
+      "resumen": "En el acto por el cincuentenario, el ministro de Salud Pública, Emilio Lanari Zubiaur, adelantó la ampliación de los quirófanos y la incorporación de tecnologí…",
+      "titulo_info": "El ministro de Salud Pública Emilio Lanari Zubiaur anunció la ampliación de quirófanos y más tecnología para el Hospital Escuela por su cincuentenario",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:21.455Z",
+      "fecha": "2026-12-12T07:38:35.463Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.corrientes.gob.ar/noticias/salud/el-hospital-escuela-cumplio-50-anos-y-proyecta-una-nueva-etapa-de-crecimiento",
+      "fuente": "Gobierno de Corrientes"
+    },
+    {
+      "titulo": "Día Histórico: se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial",
+      "resumen": "",
+      "titulo_info": "Fue sancionada la ley que declara la necesidad de reforma de la Constitución Provincial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:34.622Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/279/da-histrico-se-sancion-la-ley-que-declara-la-necesidad-de-reforma-de-la-constitucin-provincial",
+      "fuente": "Legislatura Formosa"
+    },
+    {
+      "titulo": "Daniel Rossi lanzó su candidatura a gobernador de Entre Ríos y cuestionó a referentes del PJ",
+      "resumen": "",
+      "titulo_info": "El dirigente Daniel Rossi lanzó su candidatura a gobernador de Entre Ríos y cuestionó a referentes del PJ",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:34.330Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "/politica/daniel-rossi-lanzo-su-candidatura-a-gobernador-de-entre-rios-y-cuestiono-a-referentes-del-pj.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "VIALIDAD: COMENZÓ EL ASFALTADO DE LOS PRIMEROS METROS EN LA RP 15",
+      "resumen": "La Dirección Provincial de Vialidad (DPV) sigue a ritmo sostenido con los trabajos de obra básica y pavimento en la Ruta Provincial Nº 15, desde la intersección con la Ruta...",
+      "titulo_info": "La Dirección Provincial de Vialidad comenzó el asfaltado de los primeros metros de obra en la Ruta Provincial 15",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:34.035Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/vialidad-comenzo-el-asfaltado-de-los-primeros-metros-en-la-rp-15/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "SE REUNIÓ LA COMISIÓN DE LEGISLACIÓN GENERAL Y ANALIZÓ UN AMPLIO TEMARIO DE PROYECTOS DE LEY",
+      "resumen": "",
+      "titulo_info": "La Comisión de Legislación General se reunió y analizó un amplio temario de proyectos de ley",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:44.548Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/aleggeneral191126.jpeg",
+      "fuente": "Diputados Nación"
+    },
+    {
+      "titulo": "A 43 años del regreso de la democracia, Puerto Rico inauguró la Plazoleta Presidente Raúl Alfonsín",
+      "resumen": "El nuevo espacio público rinde homenaje al ex presidente argentino considerado el Padre de la Democracia, conmemorando el 10 de diciembre de 1983 y poniendo en valor su legado de defensa institucional, diálogo y derechos humanos.",
+      "titulo_info": "Puerto Rico inauguró la Plazoleta Presidente Raúl Alfonsín al cumplirse 43 años del regreso de la democracia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:33.944Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/11/932757-a-43-anos-del-regreso-de-la-democracia-puerto-rico-inauguro-la-plazoleta-presidente-raul-alfonsin",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Puerto Esperanza firmó convenio con la UNaM y tendrá siete carreras universitarias gratuitas a partir de 2027",
+      "resumen": "El acuerdo permitirá incorporar a la localidad al programa Económicas en Territorio de la UNaM. La oferta incluirá cuatro carreras de grado y tres tecnicaturas, con cursado gratuito y modalidad híbrida desde el ciclo lectivo 2027, a través de un Polo Educativo municipal",
+      "titulo_info": "Puerto Esperanza firmó un convenio con la UNaM para dictar siete carreras universitarias gratuitas desde 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:33.944Z",
       "jurisdiccion": "misiones",
       "categorias": [
         "gobierno"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/11/932529-el-senado-dictamino-el-presupuesto-2027-tras-un-principio-de-acuerdo-por-los-fondos-universitarios",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/11/932769-puerto-esperanza-firmo-convenio-con-la-unam-y-tendra-siete-carreras-universitarias-gratuitas-a-partir-de-2027",
       "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El gobierno bajó al candidato a gobernador en Neuquén y le despejó el camino a Figueroa",
+      "resumen": "Tras un acuerdo con el oficialismo provincial, la Libertad Avanza no presentará un rival para la gobernación y concentrará su campaña en las bancas de la Legislatura y los municipios. Karina Milei dijo que la prioridad del partido es garantizar la reelección de Javier Milei en 2027.",
+      "titulo_info": "La Libertad Avanza bajó su candidato a gobernador en Neuquén tras un acuerdo con el oficialismo de Figueroa",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:34.579Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/11/el-gobierno-bajo-al-candidato-a-gobernador-en-neuquen-y-le-despejo-el-camino-a-figueroa/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Senador provincial Jaime Benedetti: “Aprobamos un Presupuesto 2027 orientado a la obra pública”",
+      "resumen": "",
+      "titulo_info": "El Senado provincial aprobó el Presupuesto 2027 orientado a la obra pública según informó el senador Jaime Benedetti",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:32.916Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras",
+        "gobierno"
+      ],
+      "url": "/provinciales/2026/12/11/senador-provincial-jaime-benedetti-aprobamos-un-presupuesto-2027-orientado-la-obra-publica",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Invitan a celebrar las fiestas sin estruendos y recuerdan vigencia de la ordenanza que prohíbe la pirotecnia sonora en Posadas",
+      "resumen": "La normativa alcanza la comercialización y el uso de artículos de alto impacto sonoro en todo el municipio. Solo están permitidos los productos con efectos lumínicos o fumígenos que no generen estruendos",
+      "titulo_info": "Recuerdan la vigencia de la ordenanza que prohíbe la pirotecnia sonora en Posadas para prohibir su comercialización y uso en todo el municipio",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:33.944Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/11/932601-invitan-a-celebrar-las-fiestas-sin-estruendos-y-recuerdan-vigencia-de-la-ordenanza-que-prohibe-la-pirotecnia-sonora-en-posadas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Insólita elección en un pueblo de Chubut: tiene que votar dos veces intendente con diferencia de 90 días y si uno de los cuatro candidatos reelige, no podrá volver a g…",
+      "resumen": "",
+      "titulo_info": "Un pueblo de Chubut deberá votar intendente dos veces con una diferencia de 90 días según lo establecido por el sistema electoral local",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:34.308Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Javier Milei inauguró un Centro de Formación de Capital Humano en Mar del Plata y anunció vouchers de oficios para el todo el país",
+      "resumen": "",
+      "titulo_info": "El presidente Javier Milei inauguró un Centro de Formación de Capital Humano en Mar del Plata y anunció vouchers de oficios para todo el país",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:33.031Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/11/482616-javier-milei-inauguro-un-centro-de-formacion-de-capital-humano-en-mar-del-plata-y-anuncio-vouchers-de-oficios-para-el-todo-el-pais",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "El Gobierno logró dictaminar el presupuesto en el Senado tras llegar a un acuerdo con las universidades",
+      "resumen": "Con 10 firmas de senadores libertarios y de la UCR el Gobierno se aseguró un despacho que modifica la media sanción en Diputados para llevar el Presupuesto a la Cámara alta el próximo jueves 17 de diciembre",
+      "titulo_info": "El Gobierno logró dictamen de mayoría en el Senado para el Presupuesto tras acordar con las universidades, de cara a la sesión prevista para el jueves 17 de diciembre",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T07:38:32.277Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/patricia-bullrich-convoco-a-los-rectores-antes-del-tratamiento-en-comision-del-presupuesto-nid10122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Ludopatia y apuestas online: piden que Santa fe adhiera a la ley votada en el Congreso",
+      "resumen": "El bloque Socialistas de la Cámara de Diputadas y Diputados presentó un proyecto para incorporar a la provincia a la normativa nacional, que establece restricciones a la publicidad, mecanismos de control de acceso y medidas de prevención. Gisel Mahmud fundamentó la iniciativa y advirtió sobre el avance de las apuestas entre adolescentes.",
+      "titulo_info": "El bloque socialista de la Cámara de Diputados de Santa Fe presentó un proyecto para que la provincia adhiera a la ley nacional contra la ludopatía",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-11T15:13:17.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.ellitoral.com/politica/santafe-apuestasenlinea-giselmahmud-ludopatia-senadodelanacion-adolescentes-sedronar-apuestas-controlesbiometricos_0_Exkpn6HRYR.html",
+      "fuente": "El Litoral Política"
     },
     {
       "titulo": "Juan Pablo Valdés anunció obras viales para impulsar el crecimiento de Santa Ana",
@@ -103,17 +327,17 @@
       "fuente": "Gobierno de Corrientes"
     },
     {
-      "titulo": "CON EL ACOMPAÑAMIENTO DEL GOBERNADOR, SE PUSO EN MARCHA “LA TERCERA OLA”, UNA INICIATIVA PARA PROMOVER LA RECREACIÓN Y EL BIENESTAR DE LOS ADULTOS MAYORES EN VACACIONES",
-      "resumen": "El gobernador participó de la presentación de “La Tercera Ola, Movimiento que nos une”, una propuesta impulsada por el Ministerio de Desarrollo Social que promueve la recreación, la actividad física...",
-      "titulo_info": "El gobernador participó del lanzamiento de La Tercera Ola, una iniciativa del Ministerio de Desarrollo Social para adultos mayores que ya está en marcha",
+      "titulo": "“Desde las sombras del tiempo” se presenta en la Cámara de Diputados",
+      "resumen": "El trabajo es el resultado de una investigación de Jorge Meza sobre los crímenes del terrorismo de Estado cometidos en la zona centro de la provincia de Buenos Aires. La presentación del libro es impulsada por el diputado peronista Santiago Roberto.",
+      "titulo_info": "El diputado peronista Santiago Roberto impulsó la presentación del libro de Jorge Meza sobre crímenes de Estado en la Cámara de Diputados",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:21.407Z",
-      "jurisdiccion": "misiones",
+      "fecha": "2026-12-11T14:55:22.008Z",
+      "jurisdiccion": "nacional",
       "categorias": [
-        "gobierno"
+        "leyes"
       ],
-      "url": "https://misiones.gob.ar/con-el-acompanamiento-del-gobernador-se-puso-en-marcha-la-tercera-ola-una-iniciativa-para-promover-la-recreacion-y-el-bienestar-de-los-adultos-mayores-en-vacaciones/",
-      "fuente": "Gobierno de Misiones"
+      "url": "https://www.pagina12.com.ar/2026/12/11/desde-las-sombras-del-tiempo-se-presenta-en-la-camara-de-diputados/",
+      "fuente": "Página/12 El País"
     },
     {
       "titulo": "El Senado debate este jueves el Presupuesto 2027 en medio del conflicto universitario",
@@ -129,17 +353,17 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "CARAGUATAY AVANZA JUNTO AL GOBIERNO DE MISIONES EN OBRAS VIALES, SOLUCIONES HABITACIONALES E INFRAESTRUCTURA DEPORTIVA",
-      "resumen": "La Municipalidad de Caraguatay articula con el Gobierno de Misiones respuestas a las demandas de infraestructura vial, viviendas y asistencia habitacional. A través del Plan Techo y el acompañamiento del...",
-      "titulo_info": "La Municipalidad de Caraguatay y el Gobierno de Misiones avanzan en obras viales y habitacionales que están en ejecución",
+      "titulo": "El Senado dictaminó el Presupuesto 2027 tras un principio de acuerdo por los fondos universitarios",
+      "resumen": "El oficialismo consiguió el respaldo de aliados para avanzar con el proyecto, que contempla elevar de $7,3 billones a $9,3 billones las partidas destinadas a las universidades. La iniciativa será debatida en el recinto el próximo jueves 17 y podría regresar a Diputados.",
+      "titulo_info": "El Senado emitió dictamen favorable al proyecto de Presupuesto 2027 tras un acuerdo por los fondos universitarios",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:21.407Z",
+      "fecha": "2026-12-11T14:55:21.455Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "obras"
+        "gobierno"
       ],
-      "url": "https://misiones.gob.ar/caraguatay-avanza-junto-al-gobierno-de-misiones-en-obras-viales-soluciones-habitacionales-e-infraestructura-deportiva/",
-      "fuente": "Gobierno de Misiones"
+      "url": "https://www.territoriodigital.com/noticias/2026/12/11/932529-el-senado-dictamino-el-presupuesto-2027-tras-un-principio-de-acuerdo-por-los-fondos-universitarios",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Alivio fiscal, cuentas equilibradas y plan de inversión pública",
@@ -168,17 +392,17 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "La Legislatura provincial acompaña las políticas destinadas a garantizar derechos de niños y adolescentes",
-      "resumen": "",
-      "titulo_info": "La Legislatura provincial ratificó el acompañamiento a las políticas destinadas a garantizar derechos de niños y adolescentes",
+      "titulo": "CON EL ACOMPAÑAMIENTO DEL GOBERNADOR, SE PUSO EN MARCHA “LA TERCERA OLA”, UNA INICIATIVA PARA PROMOVER LA RECREACIÓN Y EL BIENESTAR DE LOS ADULTOS MAYORES EN VACACIONES",
+      "resumen": "El gobernador participó de la presentación de “La Tercera Ola, Movimiento que nos une”, una propuesta impulsada por el Ministerio de Desarrollo Social que promueve la recreación, la actividad física...",
+      "titulo_info": "El gobernador participó del lanzamiento de La Tercera Ola, una iniciativa del Ministerio de Desarrollo Social para adultos mayores que ya está en marcha",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:20.494Z",
-      "jurisdiccion": "entre_rios",
+      "fecha": "2026-12-11T14:55:21.407Z",
+      "jurisdiccion": "misiones",
       "categorias": [
         "gobierno"
       ],
-      "url": "/noticias/2026/12/11/482511-la-legislatura-provincial-acompana-las-politicas-destinadas-a-garantizar-derechos-de-ninos-y-adolescentes",
-      "fuente": "APF Digital"
+      "url": "https://misiones.gob.ar/con-el-acompanamiento-del-gobernador-se-puso-en-marcha-la-tercera-ola-una-iniciativa-para-promover-la-recreacion-y-el-bienestar-de-los-adultos-mayores-en-vacaciones/",
+      "fuente": "Gobierno de Misiones"
     },
     {
       "titulo": "Volcó un camión en la autopista Illia y hay corte total sentido a provincia",
@@ -194,17 +418,30 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Blanzaco sobre el sistema de salud: “Hay desafíos de gestión y dificultades, pero las vamos sobrellevando” El ministro de Salud de Entre Ríos, Daniel Blanzaco, se refi…",
-      "resumen": "El ministro de Salud de Entre Ríos, Daniel Blanzaco, se refirió a los diversos reclamos que vienen sosteniendo los trabajadores y enfermeros de hospitales y centros de salud y puntualizó las respuestas brindadas. Habló del trabajo en relación a salud mental, obras de infraestructura y programas nacionales, entre otras temáticas.",
-      "titulo_info": "El ministro de Salud de Entre Ríos, Daniel Blanzaco, respondió a los reclamos de trabajadores y aseguró que superan las dificultades de gestión",
+      "titulo": "La Legislatura provincial acompaña las políticas destinadas a garantizar derechos de niños y adolescentes",
+      "resumen": "",
+      "titulo_info": "La Legislatura provincial ratificó el acompañamiento a las políticas destinadas a garantizar derechos de niños y adolescentes",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:20.258Z",
+      "fecha": "2026-12-11T14:55:20.494Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
         "gobierno"
       ],
-      "url": "/provinciales/2026/12/11/blanzaco-sobre-el-sistema-de-salud-hay-desafios-de-gestion-y-dificultades-pero-las-vamos-sobrellevando",
-      "fuente": "Análisis Digital"
+      "url": "/noticias/2026/12/11/482511-la-legislatura-provincial-acompana-las-politicas-destinadas-a-garantizar-derechos-de-ninos-y-adolescentes",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "CARAGUATAY AVANZA JUNTO AL GOBIERNO DE MISIONES EN OBRAS VIALES, SOLUCIONES HABITACIONALES E INFRAESTRUCTURA DEPORTIVA",
+      "resumen": "La Municipalidad de Caraguatay articula con el Gobierno de Misiones respuestas a las demandas de infraestructura vial, viviendas y asistencia habitacional. A través del Plan Techo y el acompañamiento del...",
+      "titulo_info": "La Municipalidad de Caraguatay y el Gobierno de Misiones avanzan en obras viales y habitacionales que están en ejecución",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-11T14:55:21.407Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/caraguatay-avanza-junto-al-gobierno-de-misiones-en-obras-viales-soluciones-habitacionales-e-infraestructura-deportiva/",
+      "fuente": "Gobierno de Misiones"
     },
     {
       "titulo": "Con la modificación de las partidas universitarias, el Senado nacional firmó el dictamen del Presupuesto 2027",
@@ -219,6 +456,19 @@
       ],
       "url": "/noticias/2026/12/11/482514-con-la-modificacion-de-las-partidas-universitarias-el-senado-nacional-firmo-el-dictamen-del-presupuesto-2027",
       "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Blanzaco sobre el sistema de salud: “Hay desafíos de gestión y dificultades, pero las vamos sobrellevando” El ministro de Salud de Entre Ríos, Daniel Blanzaco, se refi…",
+      "resumen": "El ministro de Salud de Entre Ríos, Daniel Blanzaco, se refirió a los diversos reclamos que vienen sosteniendo los trabajadores y enfermeros de hospitales y centros de salud y puntualizó las respuestas brindadas. Habló del trabajo en relación a salud mental, obras de infraestructura y programas nacionales, entre otras temáticas.",
+      "titulo_info": "El ministro de Salud de Entre Ríos, Daniel Blanzaco, respondió a los reclamos de trabajadores y aseguró que superan las dificultades de gestión",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-11T14:55:20.258Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/provinciales/2026/12/11/blanzaco-sobre-el-sistema-de-salud-hay-desafios-de-gestion-y-dificultades-pero-las-vamos-sobrellevando",
+      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Certificación pública de Santa Fe en una ley de trazabilidad agropecuaria",
@@ -378,16 +628,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Gadi Eisenkot fue elegido primer ministro de Israel tras obtener el respaldo del Parlamento",
+      "titulo": "Paraná: Buscan a Marcia Caraballo, de 63 años, vista por última vez en un centro de salud",
       "resumen": "",
-      "titulo_info": "Gadi Eisenkot fue designado como primer ministro de Israel luego de conseguir el apoyo necesario en el Parlamento de ese país",
+      "titulo_info": "Buscan en Paraná a Marcia Caraballo, de 63 años, quien fue vista por última vez en un centro de salud de la capital provincial",
       "titulo_info_src": "llm",
       "fecha": "2026-12-10T23:58:57.686Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
-        "gobierno"
+        "obras"
       ],
-      "url": "/noticias/2026/12/10/482487-gadi-eisenkot-fue-elegido-primer-ministro-de-israel-tras-obtener-el-respaldo-del-parlamento",
+      "url": "/noticias/2026/12/10/482436-parana-buscan-a-marcia-caraballo-de-63-anos-vista-por-ultima-vez-en-un-centro-de-salud",
       "fuente": "APF Digital"
     },
     {
@@ -405,16 +655,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Paraná: Buscan a Marcia Caraballo, de 63 años, vista por última vez en un centro de salud",
+      "titulo": "Gadi Eisenkot fue elegido primer ministro de Israel tras obtener el respaldo del Parlamento",
       "resumen": "",
-      "titulo_info": "Buscan en Paraná a Marcia Caraballo, de 63 años, quien fue vista por última vez en un centro de salud de la capital provincial",
+      "titulo_info": "Gadi Eisenkot fue designado como primer ministro de Israel luego de conseguir el apoyo necesario en el Parlamento de ese país",
       "titulo_info_src": "llm",
       "fecha": "2026-12-10T23:58:57.686Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
-        "obras"
+        "gobierno"
       ],
-      "url": "/noticias/2026/12/10/482436-parana-buscan-a-marcia-caraballo-de-63-anos-vista-por-ultima-vez-en-un-centro-de-salud",
+      "url": "/noticias/2026/12/10/482487-gadi-eisenkot-fue-elegido-primer-ministro-de-israel-tras-obtener-el-respaldo-del-parlamento",
       "fuente": "APF Digital"
     },
     {
@@ -471,6 +721,19 @@
       "fuente": "Análisis Digital"
     },
     {
+      "titulo": "Cortes de tránsito en Paraná por obras en el centro: calles y horarios",
+      "resumen": "",
+      "titulo_info": "Implementan cortes de tránsito en el centro de Paraná debido a la realización de distintas obras",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.566Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/locales/2026/12/10/cortes-de-transito-en-parana-por-obras-en-el-centro-calles-y-horarios",
+      "fuente": "Análisis Digital"
+    },
+    {
       "titulo": "El PJ rechazó en el Senado la suspensión de las PASO y modificaciones del sistema electoral entrerriano",
       "resumen": "",
       "titulo_info": "El PJ rechazó en el Senado la suspensión de las PASO y las modificaciones al sistema electoral entrerriano",
@@ -494,19 +757,6 @@
         "elecciones"
       ],
       "url": "/provinciales/2026/12/10/sebastian-etchevehere-no-descarto-una-posible-candidatura-me-han-vuelto-invitar-para-participar",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Cortes de tránsito en Paraná por obras en el centro: calles y horarios",
-      "resumen": "",
-      "titulo_info": "Implementan cortes de tránsito en el centro de Paraná debido a la realización de distintas obras",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T23:58:57.566Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/locales/2026/12/10/cortes-de-transito-en-parana-por-obras-en-el-centro-calles-y-horarios",
       "fuente": "Análisis Digital"
     },
     {
@@ -563,7 +813,7 @@
     },
     {
       "titulo": "Cambio sustancial\". El Gobierno logró dictaminar el presupuesto 2027 tras llegar a un acuerdo con las universidades",
-      "resumen": "Con 10 firmas de senadores libertarios y de la UCR el Gobierno se aseguró un despacho que modifica la media sanción en Diputados para llevar el Presupuesto a la Cámara alta el próximo jueves 17 de diciembre",
+      "resumen": "",
       "titulo_info": "Senadores libertarios y de la UCR firmaron el dictamen para modificar el presupuesto 2027 que llegará al recinto de la Cámara alta el 17 de diciembre",
       "titulo_info_src": "llm",
       "fecha": "2026-12-10T15:00:00.000Z",
@@ -720,7 +970,7 @@
     },
     {
       "titulo": "Valdés anunció obras para mejorar la infraestructura de Itatí",
-      "resumen": "El Gobernador presidió el acto central y el desfile cívico-militar. Confirmó una obra de defensa hídrica en la zona baja para mitigar los efectos del fenómeno…",
+      "resumen": "",
       "titulo_info": "El gobernador Valdés anunció una obra de defensa hídrica en la zona baja de Itatí para mejorar la infraestructura",
       "titulo_info_src": "llm",
       "fecha": "2026-12-10T06:47:16.410Z",
@@ -1124,334 +1374,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/el-gobierno-oficializo-la-reforma-de-la-carta-organica-del-banco-central-nid09122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Mostró su tobillera. El gesto de Cristina Kirchner desde el balcón mientras la militancia clamaba por su candidatura presidencial",
-      "resumen": "La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria",
-      "titulo_info": "Cristina Kirchner mostró su tobillera electrónica desde el balcón de su domicilio donde cumple prisión domiciliaria tras el clamor de su militancia por su candidatura",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/cristina-kirchner-salio-al-balcon-de-san-jose-1111-para-saludar-a-la-militancia-y-mostro-la-nid08122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Córdoba encendió el árbol de Navidad más alto del país e inauguró un paseo cultural de cinco hectáreas",
-      "resumen": "El gobernador Martín Llaryora y el intendente Daniel Passerini lideraron la ceremonia frente al Faro del Bicentenario. El nuevo circuito une museos provinciales con el Parque Sarmiento e incorpora 140.000 plantas autóctonas.",
-      "titulo_info": "El gobernador Martín Llaryora y el intendente Daniel Passerini inauguraron el árbol de Navidad más alto del país y un paseo cultural en Córdoba",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T02:30:43.303Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/09/cordoba-encendio-el-arbol-de-navidad-mas-alto-del-pais-e-inauguro-un-paseo-cultural-de-cinco-hectareas/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Alem recibió a la CDA y avanzan las obras de ampliación del Kartódromo",
-      "resumen": "En la jornada de hoy, las autoridades del municipio recibieron a Rubén “Pipa” Anselmo, integrante de la Comisión Deportiva Automovilística (CDA), para terminar de definir el nuevo trazado y que Misiones tenga un trazado con certificación internacional.",
-      "titulo_info": "Las autoridades del municipio de Alem y la Comisión Deportiva Automovilística avanzan en las obras de ampliación del Kartódromo para lograr certificación internacional",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T02:30:41.940Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931886-alem-recibio-a-la-cda-y-avanzan-las-obras-de-ampliacion-del-kartodromo",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "La pelea por el Presupuesto: el Gobierno demora una propuesta a las universidades y los rectores se aferran a lo aprobado en Diputados",
-      "resumen": "",
-      "titulo_info": "El Gobierno demora una propuesta sobre el Presupuesto a las universidades mientras los rectores se aferran a lo aprobado en Diputados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T02:30:42.690Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El temporal arrancó el techo de un tinglado y causó daños en viviendas de Candelaria",
-      "resumen": "Las fuertes ráfagas de viento y la intensa tormenta ocasionaron daños en viviendas y estructuras durante la noche de este martes. Un tinglado perdió completamente su techo sobre la colectora de la ruta nacional 12 y calle Belgrano, donde bomberos y voluntarios trabajan para retirar las chapas de la calzada",
-      "titulo_info": "Un temporal de fuertes vientos arrancó el techo de un tinglado y causó daños en viviendas de Candelaria durante la noche del martes",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T02:30:41.940Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931928-el-temporal-arranco-el-techo-de-un-tinglado-y-causo-danos-en-viviendas-de-candelaria",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Rolando Figueroa confirmó que buscará su reelección como gobernador de Neuquén",
-      "resumen": "",
-      "titulo_info": "El gobernador Rolando Figueroa confirmó que buscará su reelección en Neuquén",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T02:30:42.690Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Comenzó el asfaltado de los primeros metros de la ruta provincial 15 en El Soberbio",
-      "resumen": "La obra abarca un tramo total de 16 kilómetros entre la ruta nacional 12 y Colonia La Flor, beneficiando a cerca de 10 parajes de la zona.",
-      "titulo_info": "Comenzó el asfaltado de los primeros metros de la obra de pavimentación de la ruta provincial 15 en El Soberbio",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T02:30:41.940Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931853-comenzo-el-asfaltado-de-los-primeros-metros-de-la-ruta-provincial-15-en-el-soberbio",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Sergio Paz anunció que será precandidato a intendente por el Partido Justicialista",
-      "resumen": "",
-      "titulo_info": "Sergio Paz oficializó su precandidatura a intendente de la ciudad por el Partido Justicialista",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T16:34:13.345Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/politica/sergio-paz-anuncio-que-sera-precandidato-a-intendente-por-el-partido-justicialista.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Duro mensaje de la Iglesia por la ley del juego en la Provincia: “No se puede jugar con la vida”",
-      "resumen": "",
-      "titulo_info": "La Iglesia cuestionó duramente la ley del juego en la provincia en un mensaje difundido recientemente",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T16:34:13.287Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Malvinas: Reino Unido advirtió que responderá si Argentina avanza con una nueva ley",
-      "resumen": "La ministra británica de Territorios de Ultramar y el Caribe, Uma Kumaran, anticipó una respuesta “firme y proporcionada” si el Congreso sanciona el proyecto que busca endurecer las sanciones contra las empresas que exploten recursos naturales en las islas sin autorización argentina. El canciller Pablo Quirno cuestionó la postura de Londres y ratificó el reclamo de soberanía.",
-      "titulo_info": "Reino Unido advirtió que responderá si el Congreso aprueba el proyecto de ley que endurece sanciones por la explotación de recursos en Malvinas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T16:34:12.639Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931802-malvinas-reino-unido-advirtio-que-respondera-si-argentina-avanza-con-una-nueva-ley",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El primer ministro de Canadá abre la puerta a un acuerdo con Brasil y crece el riesgo de ruptura del Mercosur",
-      "resumen": "",
-      "titulo_info": "El primer ministro de Canadá abrió la puerta a un acuerdo con Brasil y puso en riesgo la continuidad del Mercosur",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T16:34:13.287Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "CTA Misiones firmará acuerdo con gremios de Brasil para proteger a trabajadores migrantes",
-      "resumen": "Dirigentes sindicales de ambos países, celebrarán convenio, mañana miércoles, para hacer respetar los derechos laborales de misioneros que salen de la argentina en busca de empleo",
-      "titulo_info": "La CTA Misiones firmará mañana un acuerdo con sindicatos de Brasil para proteger a los trabajadores migrantes",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T16:34:12.639Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/08/931826-cta-misiones-firmara-acuerdo-con-gremios-de-brasil-para-proteger-a-trabajadores-migrantes",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Voy a presentarme\". Rolando Figueroa anunció que buscará la relección como gobernador en Neuquén",
-      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-      "titulo_info": "El gobernador de Neuquén Rolando Figueroa anunció que se presentará para buscar su reelección en el cargo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-si-yo-tuviera-que-invertir-lo-haria-en-el-sector-del-nid08122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
-      "resumen": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
-      "titulo_info": "Santa Fe fijó el calendario para las elecciones provinciales de gobernador previstas para 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T15:00:00.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Malestar por las demoras. La Iglesia les pidió a los senadores bonaerenses que aprueben la ley de ludopatía “con urgencia”",
-      "resumen": "Los obispos reclamaron que los legisladores completen la media sanción que la norma logró en la Cámara de Diputados provincial; la semana pasada, fracasó una sesión y se prevé otra el jueves",
-      "titulo_info": "La Iglesia reclamó a los senadores bonaerenses la pronta aprobación del proyecto con media sanción sobre ludopatía",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/la-iglesia-les-pidio-a-los-senadores-bonaerenses-que-aprueben-la-ley-de-ludopatia-con-urgencia-nid08122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Presupuesto universitario. El Gobierno evalúa acercarse al pedido de los rectores, que definen mañana su postura",
-      "resumen": "Desde el oficialismo señalaron que podrían otorgar $9,3 billones a las universidades, donde impera todavía la desconfianza y la incertidumbre",
-      "titulo_info": "El Gobierno evalúa otorgar 9,3 billones de pesos para el presupuesto universitario en medio de la desconfianza del sector",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/presupuesto-universitario-el-gobierno-evalua-flexibilizar-sus-numeros-y-se-acerca-al-pedido-de-los-nid08122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Manuel Troncoso hizo un balance de gestión, habló de la agenda electoral y anticipó nueva paritaria salarial docente",
-      "resumen": "",
-      "titulo_info": "El ministro Manuel Troncoso presentó un balance de su gestión y anticipó una nueva paritaria salarial docente",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T04:17:27.992Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/politica/manuel-troncoso-hizo-un-balance-de-gestion-hablo-de-la-agenda-electoral-y-anticipo-nueva-paritaria-salarial-docente.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "El intendente Forest Gump: caminó 400 kilómetros para lanzarse como candidato a gobernador en la Provincia",
-      "resumen": "",
-      "titulo_info": "El intendente conocido como Forest Gump lanzó su candidatura a gobernador en la provincia tras caminar 400 kilómetros",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T04:17:27.874Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El miércoles el Senado aprobará el Presupuesto, la integración del Banco de Entre Ríos y la reforma política",
-      "resumen": "",
-      "titulo_info": "El Senado aprobará este miércoles el Presupuesto, la integración del Banco de Entre Ríos y la reforma política",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T04:17:26.266Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/provinciales/2026/12/07/el-miercoles-el-senado-aprobara-el-presupuesto-la-integracion-del-banco-de-entre-rios-y-la-reforma-politica",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Crisis en uno de los gremios más grandes del país: la Justicia apartó al jefe de la UATRE y suspendió las elecciones del sindicato de peones rurales",
-      "resumen": "",
-      "titulo_info": "La Justicia apartó al jefe de la UATRE y suspendió las elecciones del gremio de peones rurales por una crisis interna",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T04:17:27.874Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "The Wall Street Journal afirma que el argentino Rafael Grossi es “por lejos” el mejor candidato para conducir la ONU",
-      "resumen": "",
-      "titulo_info": "El diario The Wall Street Journal posicionó al argentino Rafael Grossi como el mejor candidato para conducir la ONU",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T04:17:27.874Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El intendente de Los Toldos hizo a pie los 350 kilómetros que separan su ciudad de La Plata",
-      "resumen": "Franco Flexas había iniciado su insólita travesía a mediados de noviembre en el marco de su lanzamiento como candidato a gobernador.",
-      "titulo_info": "El intendente de Los Toldos Franco Flexas caminó los 350 kilómetros hasta La Plata en el marco de su lanzamiento como candidato a gobernador presentado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-08T04:17:27.874Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.clarin.com/videos/intendente-toldos-hizo-pie-350-kilometros-separan-ciudad-plata_3_oHs3CM4VqN.html",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Una funcionaria británica habla de “fracaso” por la apelación argentina al Tribunal del Mar y lanzó una velada advertencia sobre la ley Malvinas",
-      "resumen": "",
-      "titulo_info": "Una funcionaria británica cuestiona la apelación argentina al Tribunal del Mar por la ley Malvinas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-07T15:04:09.412Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Iprodha prevé construir 500 viviendas en el primer tramo del 2027 y reconocen demoras por falta de fondos nacionales",
-      "resumen": "Juan Carlos Pereira, presidente del organismo, anticipó que el primer semestre entrante estará marcado por la finalización de obras en ejecución y el inicio de nuevos proyectos habitacionales en municipios como Oberá y Alem. Confirmó que habrá nuevas convocatorias y que se mantendrán los cupos para familias con o sin menores a cargo.",
-      "titulo_info": "El Iprodha prevé construir 500 viviendas en el primer tramo de 2027 tras demoras por fondos nacionales y el proyecto está anunciado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-07T15:04:09.226Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/07/931589-iprodha-preve-construir-500-viviendas-en-el-primer-tramo-del-2027-y-reconocen-demoras-por-falta-de-fondos-nacionales",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Frigerio destacó “el equilibrio fiscal de Entre Ríos” en Seminario Nacional de Presupuesto Público",
-      "resumen": "",
-      "titulo_info": "Rogelio Frigerio destaca el equilibrio fiscal de Entre Ríos en el Seminario Nacional de Presupuesto Público",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-07T15:04:07.903Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/frigerio-destaco-el-equilibrio-fiscal-de-entre-rios-en-seminario.htm",
-      "fuente": "Elonce Política"
     }
   ]
 }
