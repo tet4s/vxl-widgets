@@ -1,17 +1,17 @@
 {
-  "generado": "2026-12-12T23:10:16.355Z",
-  "cantidad": 21,
+  "generado": "2026-12-13T05:10:05.863Z",
+  "cantidad": 19,
   "ventana_dias": 30,
   "fuentes": [
     {
       "nombre": "Agenda Santa Fe Ciudad",
       "ok": true,
-      "nota": "36 registros leídos, 18 con fecha y ciudad válida"
+      "nota": "34 registros leídos, 17 con fecha y ciudad válida"
     },
     {
       "nombre": "Eventbrite",
       "ok": true,
-      "nota": "40 registros leídos, 7 con fecha y ciudad válida"
+      "nota": "40 registros leídos, 6 con fecha y ciudad válida"
     },
     {
       "nombre": "parana",
@@ -35,22 +35,6 @@
       "link": "",
       "fuente": "Agenda Santa Fe Ciudad",
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/andar-la-calle-una-sombra-de-hierba-muestra/"
-    },
-    {
-      "id": "sf-la-cupula-2",
-      "titulo": "La Cúpula",
-      "descripcion": "",
-      "fecha": "2026-10-31",
-      "hora": "",
-      "fin": "2026-12-13T23:59",
-      "lugar": "Estacionamiento Hiper Chango Más",
-      "ciudad": "Santa Fe",
-      "categoria": "muestras",
-      "gratis": false,
-      "precio": "Arancelado",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/la-cupula-2/"
     },
     {
       "id": "sf-los-hijos-tucuman-veinte-anos-despues-1996-2001-muestra",
@@ -133,22 +117,6 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/fuimos-otros-bajo-este-mismo-cielo-muestra/"
     },
     {
-      "id": "eb-piano-bar-tickets-2005629012366",
-      "titulo": "Piano Bar",
-      "descripcion": "Clásicos nacionales e internacionales a piano y voz con Maca Buscema. Una noche para cantar, bailar y compartir grandes canciones.",
-      "fecha": "2026-12-12",
-      "hora": "",
-      "fin": "2026-12-12T23:59",
-      "lugar": "Subsuelo Galeria Flamingo",
-      "ciudad": "Paraná",
-      "categoria": "muestras",
-      "gratis": false,
-      "precio": "",
-      "link": "",
-      "fuente": "Eventbrite",
-      "fuente_url": "https://www.eventbrite.com.ar/e/piano-bar-tickets-2005629012366"
-    },
-    {
       "id": "sf-feria-de-artesanos-y-emprendedores-murat",
       "titulo": "Feria de artesanos y emprendedores Murat",
       "descripcion": "",
@@ -181,54 +149,6 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/disena-santa-fe/"
     },
     {
-      "id": "sf-presentacion-de-la-misa-criolla-y-navidad-nuestra",
-      "titulo": "Presentación de la misa criolla y navidad nuestra",
-      "descripcion": "",
-      "fecha": "2026-12-12",
-      "hora": "19:30",
-      "fin": "2026-12-12T23:59",
-      "lugar": "Basílica de Guadalupe",
-      "ciudad": "Santa Fe",
-      "categoria": "charlas",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/presentacion-de-la-misa-criolla-y-navidad-nuestra/"
-    },
-    {
-      "id": "sf-lucas-upstein-la-isla-de-upstein",
-      "titulo": "Lucas Upstein: la isla de Upstein",
-      "descripcion": "",
-      "fecha": "2026-12-12",
-      "hora": "21:00",
-      "fin": "2026-12-12T23:59",
-      "lugar": "Centro Cultural Roma",
-      "ciudad": "Santa Fe",
-      "categoria": "muestras",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/lucas-upstein-la-isla-de-upstein/"
-    },
-    {
-      "id": "sf-rompiendo-espejos",
-      "titulo": "Rompiendo espejos",
-      "descripcion": "",
-      "fecha": "2026-12-12",
-      "hora": "21:00",
-      "fin": "2026-12-12T23:59",
-      "lugar": "Tribus Club de Arte",
-      "ciudad": "Santa Fe",
-      "categoria": "muestras",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/rompiendo-espejos/"
-    },
-    {
       "id": "sf-yeah-feria-edicion-navidena",
       "titulo": "Feria Yeah | Edición Navideña",
       "descripcion": "",
@@ -243,6 +163,38 @@
       "link": "",
       "fuente": "Agenda Santa Fe Ciudad",
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/yeah-feria-edicion-navidena/"
+    },
+    {
+      "id": "sf-copa-santa-fe-de-ciclismo-2026",
+      "titulo": "Copa Santa Fe de ciclismo 2026",
+      "descripcion": "",
+      "fecha": "2026-12-13",
+      "hora": "07:00",
+      "fin": "2026-12-13T23:59",
+      "lugar": "",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/copa-santa-fe-de-ciclismo-2026/"
+    },
+    {
+      "id": "sf-gulala-feria",
+      "titulo": "Gulalá Feria",
+      "descripcion": "",
+      "fecha": "2026-12-13",
+      "hora": "12:00",
+      "fin": "2026-12-15T18:00",
+      "lugar": "Ríos de Gula",
+      "ciudad": "Santa Fe",
+      "categoria": "ferias",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/gulala-feria/"
     },
     {
       "id": "sf-evento-solidario-por-una-santa-fe-digna",
@@ -275,6 +227,22 @@
       "link": "",
       "fuente": "Agenda Santa Fe Ciudad",
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/santa-fe-toys-edicion-navidena/"
+    },
+    {
+      "id": "sf-noche-de-compras-en-la-peatonal",
+      "titulo": "Noche de compras en la peatonal",
+      "descripcion": "",
+      "fecha": "2026-12-13",
+      "hora": "17:00",
+      "fin": "2026-12-13T21:00",
+      "lugar": "Peatonal San Martín",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/noche-de-compras-en-la-peatonal/"
     },
     {
       "id": "sf-feria-de-emprendedores-en-centro-friulano-edicion-navidena",
