@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-12T23:58:53.917Z",
-  "timestamp_epoch": 1797119933,
-  "total_noticias": 18,
+  "last_updated": "2026-12-13T13:13:03.591Z",
+  "timestamp_epoch": 1797167583,
+  "total_noticias": 20,
   "window_days": 7,
   "categorias": [
     {
@@ -12,23 +12,15 @@
           "titulo": "La suspensión de las PASO y la Constitución: el análisis crítico del exjuez Bernardo Salduna",
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-12T23:58:50.394Z",
+          "fecha": "2026-12-13T13:13:00.960Z",
           "fechaFormateada": "Ahora",
           "fuente": "El Entre Ríos"
-        },
-        {
-          "titulo": "Cae la inflación porteña: en noviembre fue del 1,6% por precios más bajos en verduras, ropa y turismo",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-12T23:58:49.798Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
         },
         {
           "titulo": "Créditos hipotecarios: los fondos de ANSES empujan la oferta de los bancos pero la colocación no despega",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-12T23:58:49.796Z",
+          "fecha": "2026-12-13T13:13:00.112Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -36,8 +28,16 @@
           "titulo": "Tras un mes y medio paralizada, Pauny reanudó sus actividades de manera temporal para fabricar dos tractores y pagar sueldos at…",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-12T23:58:49.794Z",
+          "fecha": "2026-12-13T13:13:00.111Z",
           "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Cae la inflación porteña: en noviembre fue del 1,6% por precios más bajos en verduras, ropa y turismo",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-12T23:58:49.798Z",
+          "fechaFormateada": "Hace 13 hs",
           "fuente": "Clarín"
         },
         {
@@ -45,7 +45,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-12T07:38:28.754Z",
-          "fechaFormateada": "Hace 16 hs",
+          "fechaFormateada": "Hace 1 día",
           "fuente": "Clarín"
         },
         {
@@ -53,14 +53,6 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-10T06:47:09.840Z",
-          "fechaFormateada": "Hace 2 días",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "Pelea por un negocio multimillonario: Mercado Pago vs. los bancos por las cuentas sueldo",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-09T16:25:31.581Z",
           "fechaFormateada": "Hace 3 días",
           "fuente": "Clarín"
         }
@@ -70,6 +62,22 @@
       "id": "servicios_hogar",
       "nombre": "SERVICIOS Y HOGAR",
       "noticias": [
+        {
+          "titulo": "¿Es más barato vivir en el interior? Las diferencias con Buenos Aires en alquileres, servicios y alimentos",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-13T13:13:00.108Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Por el miedo a las deudas y la baja del consumo, los gastos con tarjetas de crédito cayeron 12% en el último año",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-13T13:13:00.107Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
         {
           "titulo": "Reventó un neumático y despistó un colectivo de Crucero del Norte en Ruta 14: cuatro heridos",
           "descripcion": "",
@@ -91,7 +99,7 @@
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-10T06:47:10.434Z",
-          "fechaFormateada": "Hace 2 días",
+          "fechaFormateada": "Hace 3 días",
           "fuente": "El Entre Ríos"
         }
       ]
@@ -100,6 +108,14 @@
       "id": "consumo_masivo",
       "nombre": "CONSUMO MASIVO",
       "noticias": [
+        {
+          "titulo": "Por el miedo a las deudas y la baja del consumo, los gastos con tarjetas de crédito cayeron 12% en el último año",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-13T13:13:00.107Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
         {
           "titulo": "Acordaron los horarios de cierre de los comercios en Concordia para el 24 y 31 de diciembre",
           "descripcion": "",
@@ -113,7 +129,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-10T06:47:09.841Z",
-          "fechaFormateada": "Hace 2 días",
+          "fechaFormateada": "Hace 3 días",
           "fuente": "Clarín"
         },
         {
@@ -129,7 +145,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-09T02:30:37.269Z",
-          "fechaFormateada": "Hace 3 días",
+          "fechaFormateada": "Hace 4 días",
           "fuente": "Clarín"
         },
         {
@@ -137,7 +153,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-09T02:30:37.269Z",
-          "fechaFormateada": "Hace 3 días",
+          "fechaFormateada": "Hace 4 días",
           "fuente": "Clarín"
         },
         {
@@ -153,7 +169,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-08T04:17:10.198Z",
-          "fechaFormateada": "Hace 4 días",
+          "fechaFormateada": "Hace 5 días",
           "fuente": "Clarín"
         },
         {
@@ -161,7 +177,21 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-08T04:17:10.197Z",
-          "fechaFormateada": "Hace 4 días",
+          "fechaFormateada": "Hace 5 días",
+          "fuente": "Clarín"
+        }
+      ]
+    },
+    {
+      "id": "gobierno",
+      "nombre": "GOBIERNO",
+      "noticias": [
+        {
+          "titulo": "El FMI advirtió que la economía argentina “se ha debilitado un poco” y que hay que trabajar en el empleo y el crecimiento",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-13T13:13:00.114Z",
+          "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         }
       ]
@@ -172,7 +202,7 @@
       "titulo": "La suspensión de las PASO y la Constitución: el análisis crítico del exjuez Bernardo Salduna",
       "descripcion": "",
       "url": "https://www.elentrerios.com/",
-      "fecha": "2026-12-12T23:58:50.394Z",
+      "fecha": "2026-12-13T13:13:00.960Z",
       "fuente": "El Entre Ríos",
       "categorias": [
         "poder_adquisitivo"
@@ -180,13 +210,13 @@
       "titulo_src": "llm"
     },
     {
-      "titulo": "Cae la inflación porteña: en noviembre fue del 1,6% por precios más bajos en verduras, ropa y turismo",
+      "titulo": "El FMI advirtió que la economía argentina “se ha debilitado un poco” y que hay que trabajar en el empleo y el crecimiento",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-12T23:58:49.798Z",
+      "fecha": "2026-12-13T13:13:00.114Z",
       "fuente": "Clarín",
       "categorias": [
-        "poder_adquisitivo"
+        "gobierno"
       ],
       "titulo_src": "llm"
     },
@@ -194,7 +224,7 @@
       "titulo": "Créditos hipotecarios: los fondos de ANSES empujan la oferta de los bancos pero la colocación no despega",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-12T23:58:49.796Z",
+      "fecha": "2026-12-13T13:13:00.112Z",
       "fuente": "Clarín",
       "categorias": [
         "poder_adquisitivo"
@@ -205,7 +235,41 @@
       "titulo": "Tras un mes y medio paralizada, Pauny reanudó sus actividades de manera temporal para fabricar dos tractores y pagar sueldos at…",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-12T23:58:49.794Z",
+      "fecha": "2026-12-13T13:13:00.111Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "¿Es más barato vivir en el interior? Las diferencias con Buenos Aires en alquileres, servicios y alimentos",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-13T13:13:00.108Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "servicios_hogar"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Por el miedo a las deudas y la baja del consumo, los gastos con tarjetas de crédito cayeron 12% en el último año",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-13T13:13:00.107Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "servicios_hogar",
+        "consumo_masivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Cae la inflación porteña: en noviembre fue del 1,6% por precios más bajos en verduras, ropa y turismo",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-12T23:58:49.798Z",
       "fuente": "Clarín",
       "categorias": [
         "poder_adquisitivo"
@@ -290,17 +354,6 @@
       "titulo_src": "llm"
     },
     {
-      "titulo": "Pelea por un negocio multimillonario: Mercado Pago vs. los bancos por las cuentas sueldo",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-09T16:25:31.581Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "poder_adquisitivo"
-      ],
-      "titulo_src": "llm"
-    },
-    {
       "titulo": "De Canals al mundo: una plataforma argentina es la líder global en el comercio on line de productos lácteos",
       "descripcion": "",
       "url": "https://www.clarin.com/",
@@ -375,16 +428,22 @@
       "fuente": "El Entre Ríos"
     },
     {
-      "titulo": "Reventó un neumático y despistó un colectivo de Crucero del Norte en Ruta 14: cuatro heridos",
+      "titulo": "¿Es más barato vivir en el interior? Las diferencias con Buenos Aires en alquileres, servicios y alimentos",
       "impacto": "SERVICIOS Y HOGAR",
-      "tiempo": "Hace 1 día",
-      "fuente": "El Entre Ríos"
+      "tiempo": "Ahora",
+      "fuente": "Clarín"
     },
     {
-      "titulo": "Acordaron los horarios de cierre de los comercios en Concordia para el 24 y 31 de diciembre",
+      "titulo": "Por el miedo a las deudas y la baja del consumo, los gastos con tarjetas de crédito cayeron 12% en el último año",
       "impacto": "CONSUMO MASIVO",
-      "tiempo": "Hace 2 días",
-      "fuente": "El Entre Ríos"
+      "tiempo": "Ahora",
+      "fuente": "Clarín"
+    },
+    {
+      "titulo": "El FMI advirtió que la economía argentina “se ha debilitado un poco” y que hay que trabajar en el empleo y el crecimiento",
+      "impacto": "GOBIERNO",
+      "tiempo": "Ahora",
+      "fuente": "Clarín"
     }
   ]
 }

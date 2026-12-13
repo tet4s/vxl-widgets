@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T23:58:41.460Z",
-  "timestamp_epoch": 1797119921,
+  "last_updated": "2026-12-13T13:12:54.536Z",
+  "timestamp_epoch": 1797167574,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -20,8 +20,8 @@
       "nombre": "Blue",
       "compra": 1660,
       "venta": 1680,
-      "fechaActualizacion": "2026-12-12T21:05:00.000Z",
-      "variacion": 0.6
+      "fechaActualizacion": "2026-12-13T12:06:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -29,8 +29,8 @@
       "nombre": "Bolsa",
       "compra": 1650.8,
       "venta": 1665.4,
-      "fechaActualizacion": "2026-12-12T21:05:00.000Z",
-      "variacion": 0.4
+      "fechaActualizacion": "2026-12-13T12:06:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -38,8 +38,8 @@
       "nombre": "Contado con liquidación",
       "compra": 1758.9,
       "venta": 1761.2,
-      "fechaActualizacion": "2026-12-12T21:05:00.000Z",
-      "variacion": 0.33
+      "fechaActualizacion": "2026-12-13T12:06:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -48,16 +48,16 @@
       "compra": 1620,
       "venta": 1629,
       "fechaActualizacion": "2026-12-11T15:49:00.000Z",
-      "variacion": 0.06
+      "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1752.31,
-      "venta": 1755.49,
-      "fechaActualizacion": "2026-12-12T21:05:00.000Z",
-      "variacion": 0.11
+      "compra": 1754.55,
+      "venta": 1758.33,
+      "fechaActualizacion": "2026-12-13T12:06:00.000Z",
+      "variacion": 0.16
     },
     {
       "moneda": "USD",
@@ -70,24 +70,24 @@
     }
   ],
   "dolares_cierre": {
-    "fecha_ultimo": "2026-12-12",
+    "fecha_ultimo": "2026-12-13",
     "ultimo_del_dia": {
       "oficial": 1655,
       "blue": 1680,
       "bolsa": 1665.4,
       "contadoconliqui": 1761.2,
       "mayorista": 1629,
-      "cripto": 1755.49,
+      "cripto": 1758.33,
       "tarjeta": 2151.5
     },
-    "fecha_cierre": "2026-12-11",
+    "fecha_cierre": "2026-12-12",
     "cierre_anterior": {
       "oficial": 1655,
-      "blue": 1670,
-      "bolsa": 1658.7,
-      "contadoconliqui": 1755.4,
-      "mayorista": 1628,
-      "cripto": 1753.55,
+      "blue": 1680,
+      "bolsa": 1665.4,
+      "contadoconliqui": 1761.2,
+      "mayorista": 1629,
+      "cripto": 1755.49,
       "tarjeta": 2151.5
     }
   },

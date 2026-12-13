@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T00:01:36.863Z",
-  "timestamp_epoch": 1797120096,
+  "last_updated": "2026-12-13T13:15:12.560Z",
+  "timestamp_epoch": 1797167712,
   "total_noticias": 108,
   "window_days": 7,
   "categorias": [
@@ -22,24 +22,24 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 24
+      "total": 23
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 43
+      "total": 44
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 12
+      "total": 13
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 32
+      "total": 30
     },
     {
       "id": "corrientes",
@@ -63,6 +63,72 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Misiones avanza con importantes obras de infraestructura en varios municipios",
+      "resumen": "“Es impensable que una sociedad crezca, se desarrolle y avance hacia una mayor justicia, incluso social, sin infraestructura”, había planteado la semana pasada el gobernador Hugo Passalacqua en un encuentro con las cuatro principales cámaras constructoras de Misiones. En esa reunión, el mandatario provincial añadió: “Hoy podemos decir que, de cara a 2027, contamos con 287 millones de dólares de…",
+      "titulo_info": "El gobernador Hugo Passalacqua anunció que Misiones avanza hacia 2027 con obras de infraestructura financiadas por 287 millones de dólares",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-13T13:13:06.632Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/13/932679-misiones-avanza-con-importantes-obras-de-infraestructura-en-varios-municipios",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El Senado aprobó el Presupuesto 2027, la reforma del Código Electoral y las autorizaciones para el Agente Financiero",
+      "resumen": "",
+      "titulo_info": "El Senado aprobó los proyectos de Presupuesto 2027, la reforma del Código Electoral y las autorizaciones para el Agente Financiero",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.566Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "/politica/el-senado-aprobo-el-presupuesto-2027-la-reforma-del-codigo-electoral-y.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "La apuesta electoral de Javier Milei, los pronósticos fallidos y un nuevo enemigo",
+      "resumen": "",
+      "titulo_info": "Javier Milei definió su estrategia y sus apuestas electorales de cara a los próximos comicios",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-13T13:13:06.554Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Valenzuela pidió que Kicillof y el ministro de Seguridad den explicaciones por el escándalo de la Bonaerense y le contestaron que la denuncia la hizo la propia Provincia",
+      "resumen": "",
+      "titulo_info": "Diego Valenzuela exigió explicaciones a Kicillof por la Bonaerense y desde la Provincia respondieron que la denuncia la realizaron ellos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-13T13:13:06.554Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Nación rediseña su estrategia electoral rumbo al 2027: ejes, vínculo con provincias y la economía",
+      "resumen": "El mileísmo refuerza su presencia y discurso en los territorios en los que sabe que debe imponerse para un triunfo a nivel país mediante acuerdos con los gobernadores dialoguistas o presentando candidatos propios en los distritos opositores",
+      "titulo_info": "El oficialismo nacional rediseñó su estrategia electoral para 2027 mediante acuerdos con gobernadores y despliegue territorial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-13T09:30:16.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.ellitoral.com/politica/lalibertadavanza-javiermilei-santiagocaputo-reeleccion-bancocentral-reformaelectoral-rolandofigueroa-vacamuerta_0_RK3MrGmTs7.html",
+      "fuente": "El Litoral Política"
+    },
     {
       "titulo": "En Colonia San José, el Gobierno Provincial finalizó una obra clave para la provisión de agua potable",
       "resumen": "El ministro de Justicia y Seguridad lo afirmó durante el acto de egreso de 504 egresados que se incorporarán a la Policía de Santa Fe. “Sin seguridad no puede haber cultura, turismo, educación ni desarrollo económico”, subrayó.",
@@ -130,32 +196,6 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "El radicalismo armó un encuentro de acción política en Córdoba de cara a las elecciones de 2027",
-      "resumen": "",
-      "titulo_info": "El radicalismo realizó un encuentro de acción política en Córdoba de cara a las elecciones de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-12T23:58:56.431Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Lo que dejó el cierre de listas en Neuquén: un jefe de Gabinete llegaría al Senado, las once colectoras y un viejo conocido",
-      "resumen": "",
-      "titulo_info": "El cierre de listas en Neuquén dejó la postulación de un jefe de Gabinete al Senado, once colectoras y un viejo conocido",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-12T23:58:56.431Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
       "titulo": "El martes Diputados volverá a analizar en comisiones, el cuestionado proyecto del Gobierno para reformar el Código Procesal Laboral de la provincia",
       "resumen": "",
       "titulo_info": "El cuestionado proyecto del Gobierno para reformar el Código Procesal Laboral será analizado el martes por comisiones de Diputados",
@@ -169,9 +209,9 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Karina Milei lanzó la candidatura de Bornoroni en Córdoba: “Se define seguir teniendo trabajo o volver a la decadencia del kirchnerismo”",
+      "titulo": "El radicalismo armó un encuentro de acción política en Córdoba de cara a las elecciones de 2027",
       "resumen": "",
-      "titulo_info": "Karina Milei lanzó la candidatura de Bornoroni en Córdoba para definir si se sigue con trabajo o se vuelve al kirchnerismo",
+      "titulo_info": "El radicalismo realizó un encuentro de acción política en Córdoba de cara a las elecciones de 2027",
       "titulo_info_src": "llm",
       "fecha": "2026-12-12T23:58:56.431Z",
       "jurisdiccion": "nacional",
@@ -193,6 +233,32 @@
       ],
       "url": "/noticias/2026/12/11/482646-una-buena-y-una-mala-para-dos-imputados-en-la-causa-contratos-truchos-en-la-legislatura",
       "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Lo que dejó el cierre de listas en Neuquén: un jefe de Gabinete llegaría al Senado, las once colectoras y un viejo conocido",
+      "resumen": "",
+      "titulo_info": "El cierre de listas en Neuquén dejó la postulación de un jefe de Gabinete al Senado, once colectoras y un viejo conocido",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T23:58:56.431Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Karina Milei lanzó la candidatura de Bornoroni en Córdoba: “Se define seguir teniendo trabajo o volver a la decadencia del kirchnerismo”",
+      "resumen": "",
+      "titulo_info": "Karina Milei lanzó la candidatura de Bornoroni en Córdoba para definir si se sigue con trabajo o se vuelve al kirchnerismo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-12T23:58:56.431Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
     },
     {
       "titulo": "Martín Menem quiere asegurar la suspensión de las PASO y siguen las dudas sobre artículos clave de la Ley Malvinas",
@@ -1022,20 +1088,6 @@
       "fuente": "Análisis Digital"
     },
     {
-      "titulo": "ANÁLISIS El Senado aprobó el Presupuesto 2027, la reforma Electoral y las autorizaciones para el Agente Financiero",
-      "resumen": "",
-      "titulo_info": "El Senado aprobó el Presupuesto 2027, la reforma electoral y las autorizaciones para el agente financiero",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T23:58:57.566Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/10/el-senado-aprobo-el-presupuesto-2027-la-reforma-electoral-y-las-autorizaciones-para-el-agente-financiero",
-      "fuente": "Análisis Digital"
-    },
-    {
       "titulo": "El PJ rechazó en el Senado la suspensión de las PASO y modificaciones del sistema electoral entrerriano",
       "resumen": "",
       "titulo_info": "El PJ rechazó en el Senado la suspensión de las PASO y las modificaciones al sistema electoral entrerriano",
@@ -1428,59 +1480,6 @@
       ],
       "url": "/noticias/2026/12/09/482322-javier-milei-promulgo-la-reforma-del-banco-central-en-la-vieja-carta-organica-la-moneda-era-el-juguete-de-los-gobiernos",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Boleta Única: senadores proponen que la foto de la fórmula a gobernador y vice esté en su propio casillero",
-      "resumen": "",
-      "titulo_info": "Senadores presentaron un proyecto sobre la Boleta Única para que la foto de la fórmula a gobernador y vice esté en su propio casillero",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:13.522Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/09/boleta-unica-senadores-proponen-que-la-foto-de-la-formula-gobernador-y-vice-este-en-su-propio-casillero",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Dirigentes peronistas piden postergar las internas del PJ y cuestionaron el calendario electoral de Frigerio",
-      "resumen": "",
-      "titulo_info": "Dirigentes peronistas presentaron un pedido para postergar las internas del PJ y cuestionaron el calendario electoral provincial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:13.522Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/09/dirigentes-peronistas-piden-postergar-las-internas-del-pj-y-cuestionaron-el-calendario-electoral-de-frigerio",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Milei adelanta la campaña electoral y desembarca en la provincia de Buenos Aires",
-      "resumen": "Tras el encuentro de la juventud libertaria en Rosario, el Presidente participará del congreso provincial que organiza Sebastián Pareja. También se mostrará con empresarios en la ciudad balnearia.",
-      "titulo_info": "Milei desembarca en Buenos Aires para congreso libertario y encuentro con empresarios",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T16:25:46.121Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/07/milei-adelanta-la-campana-electoral-y-desembarca-en-la-provincia-de-buenos-aires/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Candelaria sufrió importantes daños por el temporal y continúa con problemas de luz y agua potable",
-      "resumen": "El intendente Carlos Flores aseguró que trabajaron durante toda la noche para despejar calles y asistir a las familias afectadas por la caída de árboles, postes y voladuras de techos. Gran parte de la localidad permanece sin energía eléctrica, situación que también afecta el suministro de agua potable y las comunicaciones.",
-      "titulo_info": "Temporal dejó a Candelaria con serios daños, sin luz ni agua potable tras caída de árboles y techos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-09T16:25:44.871Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/09/931983-candelaria-sufrio-importantes-danos-por-el-temporal-y-continua-con-problemas-de-luz-y-agua-potable",
-      "fuente": "Territorio Digital"
     }
   ]
 }

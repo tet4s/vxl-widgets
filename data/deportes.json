@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T00:02:26.591Z",
+  "actualizado": "2026-12-13T13:16:02.417Z",
   "ciudades": [
     {
       "id": "parana",
@@ -1841,26 +1841,26 @@
                   "pts": 17,
                   "pct": "70,0",
                   "ultimo": {
-                    "fecha": "2026-12-10T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "DEP. VIEDMA",
-                    "visitante": "CICLISTA (J)",
-                    "marcador_local": 73,
-                    "marcador_visitante": 65,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2173/114689",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1937/115445"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-13T11:30:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "VILLA MITRE (BB)",
                     "visitante": "CICLISTA (J)",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1937/115445"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-15T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "CICLISTA (J)",
+                    "visitante": "PROVINCIAL (R)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1937/115445"
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1937/115445",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1761/114897"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,
@@ -1974,11 +1974,48 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
                   "pos": 7,
+                  "equipo": "CENTRAL ENTRERRIANO",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1458/113317",
+                  "pj": 13,
+                  "g": 7,
+                  "p": 6,
+                  "gf": 1031,
+                  "gc": 1015,
+                  "pts": 20,
+                  "pct": "53,8",
+                  "ultimo": {
+                    "fecha": "2026-12-12T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "CENTRAL ENTRERRIANO",
+                    "visitante": "UNIÓN (MDP)",
+                    "marcador_local": 86,
+                    "marcador_visitante": 64,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1458/113317",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2378/115029"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-17T21:30:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "PICO FC",
+                    "visitante": "CENTRAL ENTRERRIANO",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1503/114919",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 8,
                   "equipo": "DEP. NORTE",
                   "logo": "https://www.laliganacional.com.ar/escudos/1640/114179",
                   "pj": 13,
@@ -2011,44 +2048,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
                   },
                   "cambio_fuente": null,
-                  "cambio": 2,
-                  "destacado": false
-                },
-                {
-                  "pos": 8,
-                  "equipo": "CENTRAL ENTRERRIANO",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1458/113317",
-                  "pj": 12,
-                  "g": 6,
-                  "p": 6,
-                  "gf": 945,
-                  "gc": 951,
-                  "pts": 18,
-                  "pct": "50,0",
-                  "ultimo": {
-                    "fecha": "2026-12-12T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "CENTRAL ENTRERRIANO",
-                    "visitante": "UNIÓN (MDP)",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1458/113317",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2378/115029"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-17T21:30:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "PICO FC",
-                    "visitante": "CENTRAL ENTRERRIANO",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1503/114919",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
@@ -2085,7 +2085,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1385/112972"
                   },
                   "cambio_fuente": null,
-                  "cambio": 3,
+                  "cambio": 0,
                   "destacado": true
                 },
                 {
@@ -2122,7 +2122,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1420/113925"
                   },
                   "cambio_fuente": null,
-                  "cambio": -4,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2137,26 +2137,26 @@
                   "pts": 12,
                   "pct": "50,0",
                   "ultimo": {
-                    "fecha": "2026-12-01T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "DEP. NORTE",
-                    "visitante": "VILLA MITRE (BB)",
-                    "marcador_local": 71,
-                    "marcador_visitante": 60,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1640/114179",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-13T11:30:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "VILLA MITRE (BB)",
                     "visitante": "CICLISTA (J)",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1937/115445"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-17T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "VILLA MITRE (BB)",
+                    "visitante": "REGATAS (SN)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1937/115445"
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2149/114733"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,
@@ -2196,7 +2196,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
                   },
                   "cambio_fuente": null,
-                  "cambio": -2,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2270,7 +2270,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2307,27 +2307,27 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1385/112972"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
                   "pos": 16,
                   "equipo": "UNIÓN (MDP)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2378/115029",
-                  "pj": 12,
+                  "pj": 13,
                   "g": 3,
-                  "p": 9,
-                  "gf": 906,
-                  "gc": 1010,
-                  "pts": 15,
-                  "pct": "25,0",
+                  "p": 10,
+                  "gf": 970,
+                  "gc": 1096,
+                  "pts": 16,
+                  "pct": "23,0",
                   "ultimo": {
                     "fecha": "2026-12-12T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "CENTRAL ENTRERRIANO",
                     "visitante": "UNIÓN (MDP)",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 86,
+                    "marcador_visitante": 64,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1458/113317",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2378/115029"
@@ -2488,43 +2488,6 @@
               "tabla": [
                 {
                   "pos": 1,
-                  "equipo": "SALTA BASKET",
-                  "logo": "https://www.laliganacional.com.ar/escudos/2641/112545",
-                  "pj": 9,
-                  "g": 8,
-                  "p": 1,
-                  "gf": 755,
-                  "gc": 639,
-                  "pts": 17,
-                  "pct": "88,8",
-                  "ultimo": {
-                    "fecha": "2026-12-12T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "COMUNICACIONES",
-                    "visitante": "SALTA BASKET",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1435/112548",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-14T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "MITRE (POSADAS)",
-                    "visitante": "SALTA BASKET",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 2,
                   "equipo": "SAN ISIDRO",
                   "logo": "https://www.laliganacional.com.ar/escudos/2043/114446",
                   "pj": 8,
@@ -2557,7 +2520,44 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1691/114985"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 2,
+                  "equipo": "SALTA BASKET",
+                  "logo": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                  "pj": 10,
+                  "g": 8,
+                  "p": 2,
+                  "gf": 830,
+                  "gc": 721,
+                  "pts": 18,
+                  "pct": "80,0",
+                  "ultimo": {
+                    "fecha": "2026-12-12T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "COMUNICACIONES",
+                    "visitante": "SALTA BASKET",
+                    "marcador_local": 82,
+                    "marcador_visitante": 75,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1435/112548",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-14T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "MITRE (POSADAS)",
+                    "visitante": "SALTA BASKET",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
@@ -2601,20 +2601,20 @@
                   "pos": 4,
                   "equipo": "UNION (SF)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1913/115314",
-                  "pj": 10,
-                  "g": 7,
+                  "pj": 11,
+                  "g": 8,
                   "p": 3,
-                  "gf": 907,
-                  "gc": 859,
-                  "pts": 17,
-                  "pct": "70,0",
+                  "gf": 994,
+                  "gc": 924,
+                  "pts": 19,
+                  "pct": "72,7",
                   "ultimo": {
                     "fecha": "2026-12-12T19:30:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "UNION (SF)",
                     "visitante": "INDEPENDIENTE (SDE)",
-                    "marcador_local": 85,
-                    "marcador_visitante": 61,
+                    "marcador_local": 87,
+                    "marcador_visitante": 65,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1913/115314",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1883/114369"
@@ -2636,6 +2636,43 @@
                 },
                 {
                   "pos": 5,
+                  "equipo": "COMUNICACIONES",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1435/112548",
+                  "pj": 11,
+                  "g": 7,
+                  "p": 4,
+                  "gf": 873,
+                  "gc": 850,
+                  "pts": 18,
+                  "pct": "63,6",
+                  "ultimo": {
+                    "fecha": "2026-12-12T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "COMUNICACIONES",
+                    "visitante": "SALTA BASKET",
+                    "marcador_local": 82,
+                    "marcador_visitante": 75,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1435/112548",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-15T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "COMUNICACIONES",
+                    "visitante": "BARRIO PARQUE",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1435/112548",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 6,
                   "equipo": "SP. SUARDI",
                   "logo": "https://www.laliganacional.com.ar/escudos/1654/112679",
                   "pj": 13,
@@ -2666,43 +2703,6 @@
                     "estado": "programado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1789/114045",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 2,
-                  "destacado": false
-                },
-                {
-                  "pos": 6,
-                  "equipo": "COMUNICACIONES",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1435/112548",
-                  "pj": 10,
-                  "g": 6,
-                  "p": 4,
-                  "gf": 791,
-                  "gc": 775,
-                  "pts": 16,
-                  "pct": "60,0",
-                  "ultimo": {
-                    "fecha": "2026-12-12T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "COMUNICACIONES",
-                    "visitante": "SALTA BASKET",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1435/112548",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-15T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "COMUNICACIONES",
-                    "visitante": "BARRIO PARQUE",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1435/112548",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
                   },
                   "cambio_fuente": null,
                   "cambio": -1,
@@ -2742,7 +2742,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2779,7 +2779,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2816,7 +2816,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1691/114985"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2853,64 +2853,27 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2039/114853"
                   },
                   "cambio_fuente": null,
-                  "cambio": -4,
-                  "destacado": false
-                },
-                {
-                  "pos": 11,
-                  "equipo": "HINDU (C)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1789/114045",
-                  "pj": 11,
-                  "g": 5,
-                  "p": 6,
-                  "gf": 914,
-                  "gc": 881,
-                  "pts": 16,
-                  "pct": "45,4",
-                  "ultimo": {
-                    "fecha": "2026-12-12T22:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "MITRE (POSADAS)",
-                    "visitante": "HINDU (C)",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-16T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "HINDU (C)",
-                    "visitante": "SP. SUARDI",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1789/114045",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
-                  },
-                  "cambio_fuente": null,
                   "cambio": 0,
                   "destacado": false
                 },
                 {
-                  "pos": 12,
+                  "pos": 11,
                   "equipo": "JUJUY BASQUET",
                   "logo": "https://www.laliganacional.com.ar/escudos/2729/112674",
-                  "pj": 10,
-                  "g": 4,
+                  "pj": 11,
+                  "g": 5,
                   "p": 6,
-                  "gf": 803,
-                  "gc": 816,
-                  "pts": 14,
-                  "pct": "40,0",
+                  "gf": 910,
+                  "gc": 904,
+                  "pts": 16,
+                  "pct": "45,4",
                   "ultimo": {
                     "fecha": "2026-12-12T21:30:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "RIACHUELO (LR)",
                     "visitante": "JUJUY BASQUET",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 88,
+                    "marcador_visitante": 107,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1903/115104",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2729/112674"
@@ -2927,27 +2890,27 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2039/114853"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
                   "destacado": false
                 },
                 {
-                  "pos": 13,
+                  "pos": 12,
                   "equipo": "MITRE (POSADAS)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1725/115054",
-                  "pj": 8,
-                  "g": 3,
+                  "pj": 9,
+                  "g": 4,
                   "p": 5,
-                  "gf": 577,
-                  "gc": 613,
-                  "pts": 11,
-                  "pct": "37,5",
+                  "gf": 656,
+                  "gc": 691,
+                  "pts": 13,
+                  "pct": "44,4",
                   "ultimo": {
                     "fecha": "2026-12-12T22:00:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "MITRE (POSADAS)",
                     "visitante": "HINDU (C)",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 79,
+                    "marcador_visitante": 78,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
@@ -2964,7 +2927,44 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 13,
+                  "equipo": "HINDU (C)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1789/114045",
+                  "pj": 12,
+                  "g": 5,
+                  "p": 7,
+                  "gf": 992,
+                  "gc": 960,
+                  "pts": 17,
+                  "pct": "41,6",
+                  "ultimo": {
+                    "fecha": "2026-12-12T22:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "MITRE (POSADAS)",
+                    "visitante": "HINDU (C)",
+                    "marcador_local": 79,
+                    "marcador_visitante": 78,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-16T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "HINDU (C)",
+                    "visitante": "SP. SUARDI",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1789/114045",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -2,
                   "destacado": false
                 },
                 {
@@ -3006,43 +3006,6 @@
                 },
                 {
                   "pos": 15,
-                  "equipo": "INDEPENDIENTE (SDE)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1883/114369",
-                  "pj": 10,
-                  "g": 2,
-                  "p": 8,
-                  "gf": 710,
-                  "gc": 806,
-                  "pts": 12,
-                  "pct": "20,0",
-                  "ultimo": {
-                    "fecha": "2026-12-12T19:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "UNION (SF)",
-                    "visitante": "INDEPENDIENTE (SDE)",
-                    "marcador_local": 85,
-                    "marcador_visitante": 61,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1913/115314",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1883/114369"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-17T22:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "INDEPENDIENTE (SDE)",
-                    "visitante": "SAN ISIDRO",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1883/114369",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 16,
                   "equipo": "BOCHAS (CC)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1672/113545",
                   "pj": 11,
@@ -3075,27 +3038,64 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1672/113545"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 16,
+                  "equipo": "INDEPENDIENTE (SDE)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1883/114369",
+                  "pj": 11,
+                  "g": 2,
+                  "p": 9,
+                  "gf": 775,
+                  "gc": 893,
+                  "pts": 13,
+                  "pct": "18,1",
+                  "ultimo": {
+                    "fecha": "2026-12-12T19:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "UNION (SF)",
+                    "visitante": "INDEPENDIENTE (SDE)",
+                    "marcador_local": 87,
+                    "marcador_visitante": 65,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1913/115314",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1883/114369"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-17T22:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "INDEPENDIENTE (SDE)",
+                    "visitante": "SAN ISIDRO",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1883/114369",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
                   "pos": 17,
                   "equipo": "RIACHUELO (LR)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1903/115104",
-                  "pj": 13,
+                  "pj": 14,
                   "g": 2,
-                  "p": 11,
-                  "gf": 969,
-                  "gc": 1135,
-                  "pts": 15,
-                  "pct": "15,3",
+                  "p": 12,
+                  "gf": 1057,
+                  "gc": 1242,
+                  "pts": 16,
+                  "pct": "14,2",
                   "ultimo": {
                     "fecha": "2026-12-12T21:30:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "RIACHUELO (LR)",
                     "visitante": "JUJUY BASQUET",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 88,
+                    "marcador_visitante": 107,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1903/115104",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2729/112674"
@@ -3121,8 +3121,8 @@
                 "contexto": "Conferencia Norte",
                 "local": "UNION (SF)",
                 "visitante": "INDEPENDIENTE (SDE)",
-                "marcador_local": 85,
-                "marcador_visitante": 61,
+                "marcador_local": 87,
+                "marcador_visitante": 65,
                 "estado": "finalizado",
                 "logo_local": "https://www.laliganacional.com.ar/escudos/1913/115314",
                 "logo_visitante": "https://www.laliganacional.com.ar/escudos/1883/114369"
@@ -3133,8 +3133,8 @@
                   "contexto": "Conferencia Norte",
                   "local": "UNION (SF)",
                   "visitante": "INDEPENDIENTE (SDE)",
-                  "marcador_local": 85,
-                  "marcador_visitante": 61,
+                  "marcador_local": 87,
+                  "marcador_visitante": 65,
                   "estado": "finalizado",
                   "logo_local": "https://www.laliganacional.com.ar/escudos/1913/115314",
                   "logo_visitante": "https://www.laliganacional.com.ar/escudos/1883/114369"
@@ -3373,8 +3373,251 @@
             "TILCARA"
           ],
           "metrica": "PTS",
-          "liga_default": "segunda",
+          "liga_default": "top10",
           "ligas": [
+            {
+              "id": "top10",
+              "nombre": "Top 10",
+              "prioridad": 1,
+              "division": null,
+              "zona": "Regional del Litoral",
+              "temporada": "2026",
+              "fuente": "Wikipedia",
+              "url": "https://es.wikipedia.org/wiki/Torneo_Regional_del_Litoral_2026",
+              "tabla": [
+                {
+                  "pos": 1,
+                  "equipo": "Duendes",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/duendes.webp",
+                  "pj": 18,
+                  "g": 13,
+                  "e": 0,
+                  "p": 5,
+                  "dg": 225,
+                  "pts": 65,
+                  "ultimo": {
+                    "fecha": "2026-11-14T21:00:00.000Z",
+                    "contexto": "Fase final",
+                    "local": "Duendes",
+                    "visitante": "Estudiantes de Paraná",
+                    "marcador_local": 23,
+                    "marcador_visitante": 20,
+                    "estado": "finalizado",
+                    "logo_local": "https://usr.org.ar/wp-content/uploads/2025/07/duendes.webp",
+                    "logo_visitante": "https://usr.org.ar/wp-content/uploads/2025/07/cae.webp"
+                  },
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 2,
+                  "destacado": false
+                },
+                {
+                  "pos": 2,
+                  "equipo": "Jockey Club (R)",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/jockeyrosario.webp",
+                  "pj": 18,
+                  "g": 12,
+                  "e": 1,
+                  "p": 5,
+                  "dg": 110,
+                  "pts": 62,
+                  "ultimo": {
+                    "fecha": "2026-11-14T21:00:00.000Z",
+                    "contexto": "Fase final",
+                    "local": "Jockey Club (R)",
+                    "visitante": "Santa Fe RC",
+                    "marcador_local": 21,
+                    "marcador_visitante": 31,
+                    "estado": "finalizado"
+                  },
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": false
+                },
+                {
+                  "pos": 3,
+                  "equipo": "Estudiantes de Paraná",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/cae.webp",
+                  "pj": 18,
+                  "g": 13,
+                  "e": 0,
+                  "p": 5,
+                  "dg": 82,
+                  "pts": 61,
+                  "ultimo": {
+                    "fecha": "2026-11-14T21:00:00.000Z",
+                    "contexto": "Fase final",
+                    "local": "Duendes",
+                    "visitante": "Estudiantes de Paraná",
+                    "marcador_local": 23,
+                    "marcador_visitante": 20,
+                    "estado": "finalizado",
+                    "logo_local": "https://usr.org.ar/wp-content/uploads/2025/07/duendes.webp",
+                    "logo_visitante": "https://usr.org.ar/wp-content/uploads/2025/07/cae.webp"
+                  },
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": true
+                },
+                {
+                  "pos": 4,
+                  "equipo": "Santa Fe RC",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2024/09/logosantafe.png",
+                  "pj": 18,
+                  "g": 10,
+                  "e": 1,
+                  "p": 7,
+                  "dg": 55,
+                  "pts": 58,
+                  "ultimo": {
+                    "fecha": "2026-11-14T21:00:00.000Z",
+                    "contexto": "Fase final",
+                    "local": "Jockey Club (R)",
+                    "visitante": "Santa Fe RC",
+                    "marcador_local": 21,
+                    "marcador_visitante": 31,
+                    "estado": "finalizado"
+                  },
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": false
+                },
+                {
+                  "pos": 5,
+                  "equipo": "CRAI",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2024/09/logocrai.png",
+                  "pj": 18,
+                  "g": 9,
+                  "e": 0,
+                  "p": 9,
+                  "dg": 21,
+                  "pts": 51,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": -3,
+                  "destacado": false
+                },
+                {
+                  "pos": 6,
+                  "equipo": "GER",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/ger.webp",
+                  "pj": 18,
+                  "g": 9,
+                  "e": 1,
+                  "p": 8,
+                  "dg": -81,
+                  "pts": 51,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": -2,
+                  "destacado": false
+                },
+                {
+                  "pos": 7,
+                  "equipo": "Paraná Rowing",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/rowing.webp",
+                  "pj": 18,
+                  "g": 9,
+                  "e": 1,
+                  "p": 8,
+                  "dg": -10,
+                  "pts": 49,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": true
+                },
+                {
+                  "pos": 8,
+                  "equipo": "Universitario (R)",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/uniros.webp",
+                  "pj": 18,
+                  "g": 7,
+                  "e": 0,
+                  "p": 11,
+                  "dg": -74,
+                  "pts": 39,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": false
+                },
+                {
+                  "pos": 9,
+                  "equipo": "Old Resian",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/old.webp",
+                  "pj": 18,
+                  "g": 5,
+                  "e": 0,
+                  "p": 13,
+                  "dg": -123,
+                  "pts": 33,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": -2,
+                  "destacado": false
+                },
+                {
+                  "pos": 10,
+                  "equipo": "Jockey Club (VT)",
+                  "logo": "https://usr.org.ar/wp-content/uploads/2025/07/jockeyvenado.webp",
+                  "pj": 18,
+                  "g": 2,
+                  "e": 0,
+                  "p": 16,
+                  "dg": -210,
+                  "pts": 18,
+                  "ultimo": null,
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 0,
+                  "destacado": false
+                }
+              ],
+              "partido": {
+                "fecha": "2026-11-14T21:00:00.000Z",
+                "contexto": "Fase final",
+                "local": "Duendes",
+                "visitante": "Estudiantes de Paraná",
+                "marcador_local": 23,
+                "marcador_visitante": 20,
+                "estado": "finalizado",
+                "logo_local": "https://usr.org.ar/wp-content/uploads/2025/07/duendes.webp",
+                "logo_visitante": "https://usr.org.ar/wp-content/uploads/2025/07/cae.webp"
+              },
+              "ultimos": [
+                {
+                  "fecha": "2026-11-14T21:00:00.000Z",
+                  "contexto": "Fase final",
+                  "local": "Duendes",
+                  "visitante": "Estudiantes de Paraná",
+                  "marcador_local": 23,
+                  "marcador_visitante": 20,
+                  "estado": "finalizado",
+                  "logo_local": "https://usr.org.ar/wp-content/uploads/2025/07/duendes.webp",
+                  "logo_visitante": "https://usr.org.ar/wp-content/uploads/2025/07/cae.webp"
+                },
+                {
+                  "fecha": "2026-11-07T21:00:00.000Z",
+                  "contexto": "Fase final",
+                  "local": "Jockey Club (R)",
+                  "visitante": "Estudiantes de Paraná",
+                  "marcador_local": 14,
+                  "marcador_visitante": 36,
+                  "estado": "finalizado",
+                  "logo_local": "https://usr.org.ar/wp-content/uploads/2025/07/jockeyrosario.webp",
+                  "logo_visitante": "https://usr.org.ar/wp-content/uploads/2025/07/cae.webp"
+                }
+              ]
+            },
             {
               "id": "segunda",
               "nombre": "Segunda",
