@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-13T13:15:12.560Z",
-  "timestamp_epoch": 1797167712,
-  "total_noticias": 108,
+  "last_updated": "2026-12-14T05:01:56.789Z",
+  "timestamp_epoch": 1797224516,
+  "total_noticias": 109,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 25
+      "total": 22
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 22
+      "total": 26
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 52
+      "total": 48
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 23
+      "total": 24
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 44
+      "total": 42
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 13
+      "total": 15
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 30
+      "total": 29
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 8
+      "total": 9
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 10
+      "total": 11
     },
     {
       "id": "chaco",
@@ -64,6 +64,149 @@
   ],
   "noticias": [
     {
+      "titulo": "Más obras viales: Provincia licitó la construcción la rotonda en el cruce de la A012 y la Ruta 9 vieja",
+      "resumen": "La nueva iniciativa de la gestión del gobernador Maximiliano Pullaro recibió 12 ofertas. La obra permitirá ordenar uno de los nodos viales más críticos del Gran Rosario, donde se cruzan el tránsito pesado del corredor portuario y la circulación diaria.",
+      "titulo_info": "La gestión del gobernador Maximiliano Pullaro licitó la construcción de una rotonda en el cruce de la A012 y la Ruta 9 vieja tras recibir doce ofertas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T05:00:56.195Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288183/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "El Gobernador recorrió las zonas afectadas en Sauce y supervisó el operativo de asistencia",
+      "resumen": "Juan Pablo Valdés supervisó el despliegue de los equipos provinciales y brindó asistencia inmediata para las familias damnificadas. Se trabaja en la recuperaci…",
+      "titulo_info": "El gobernador Juan Pablo Valdés supervisó el operativo de asistencia provincial y recorrió las zonas afectadas en Sauce",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T04:59:40.836Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.corrientes.gob.ar/noticias/gobernador/el-gobernador-recorrio-las-zonas-afectadas-en-sauce-y-superviso-el-operativo-de-asistencia",
+      "fuente": "Gobierno de Corrientes"
+    },
+    {
+      "titulo": "Entregaron 18 viviendas en Piedras Blancas y nuevas familias accedieron a su casa propia",
+      "resumen": "",
+      "titulo_info": "Dieciocho nuevas familias accedieron a su casa propia tras la entrega de viviendas en Piedras Blancas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T04:59:39.147Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/politica/entregaron-18-viviendas-en-piedras-blancas-htm.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Las lluvias provocaron desbordes, cortes de rutas y daños en viviendas en Alem y Andrade",
+      "resumen": "Se reportó la voladura de chapas del techo de una vivienda sin personas lesionadas. Además se registraron inundaciones e interrupciones del servicio eléctrico",
+      "titulo_info": "Las lluvias en Alem y Andrade provocaron desbordes, cortes de rutas, daños en viviendas y voladura de techos sin registrar personas lesionadas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T04:59:38.683Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/13/932989-las-lluvias-provocaron-desbordes-cortes-de-rutas-y-danos-en-viviendas-en-alem-y-andrade",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Este miércoles el Senado entrerriano analizará proyecto del PJ que propone cambios en la Boleta Única",
+      "resumen": "",
+      "titulo_info": "El Senado entrerriano analizará este miércoles un proyecto del PJ que propone cambios en el sistema de Boleta Única",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T04:59:37.798Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/13/482740-este-miercoles-el-senado-entrerriano-analizara-proyecto-del-pj-que-propone-cambios-en-la-boleta-unica",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "El gobernador de Chubut llamó por altavoz a Diego Santilli en medio de un evento para pedirle “acelerar el RIGI”",
+      "resumen": "",
+      "titulo_info": "El gobernador de Chubut llamó por altavoz a Diego Santilli durante un evento para reclamar que se acelere la implementación del RIGI",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T04:59:38.938Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Tras el acuerdo con las universidades, el Senado va por el Presupuesto 2027 y dos proyectos clave para el Gobierno",
+      "resumen": "",
+      "titulo_info": "Tras el acuerdo con las universidades, el Senado debatirá el Presupuesto 2027 y dos proyectos clave impulsados por el Gobierno",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T04:59:38.938Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "José Amado Elecciones 2027: “el desafío” de la oposición y “la ventaja” del oficialismo, el análisis del consultor Pagés",
+      "resumen": "",
+      "titulo_info": "El consultor Pagés analizó de cara a las elecciones de 2027 los desafíos que enfrenta la oposición frente a las ventajas del oficialismo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T04:59:37.571Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/13/elecciones-2027-el-desafio-de-la-oposicion-y-la-ventaja-del-oficialismo-el-analisis-del-consultor-pages",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Elecciones en Independiente: Luciano Nakis, el secanucas de Tapia, superó a Gastón Gaudio y es el nuevo presidente del Rojo",
+      "resumen": "",
+      "titulo_info": "Luciano Nakis superó a Gastón Gaudio en las elecciones y fue consagrado como el nuevo presidente del club Independiente",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T04:59:38.938Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Piedras Blancas: 18 familias recibieron las llaves de sus viviendas",
+      "resumen": "",
+      "titulo_info": "Entregan las llaves de 18 viviendas familiares en Piedras Blancas tras finalizar la construcción de las unidades",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T04:59:37.571Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/locales/2026/12/13/piedras-blancas-18-familias-recibieron-las-llaves-de-sus-viviendas",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
+      "resumen": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
+      "titulo_info": "El gobierno provincial oficializó el cronograma electoral y fijó las fechas en que se votará para gobernador en Santa Fe",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-13T15:00:00.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
+      "fuente": "La Nación Política"
+    },
+    {
       "titulo": "Misiones avanza con importantes obras de infraestructura en varios municipios",
       "resumen": "“Es impensable que una sociedad crezca, se desarrolle y avance hacia una mayor justicia, incluso social, sin infraestructura”, había planteado la semana pasada el gobernador Hugo Passalacqua en un encuentro con las cuatro principales cámaras constructoras de Misiones. En esa reunión, el mandatario provincial añadió: “Hoy podemos decir que, de cara a 2027, contamos con 287 millones de dólares de…",
       "titulo_info": "El gobernador Hugo Passalacqua anunció que Misiones avanza hacia 2027 con obras de infraestructura financiadas por 287 millones de dólares",
@@ -75,20 +218,6 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/13/932679-misiones-avanza-con-importantes-obras-de-infraestructura-en-varios-municipios",
       "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El Senado aprobó el Presupuesto 2027, la reforma del Código Electoral y las autorizaciones para el Agente Financiero",
-      "resumen": "",
-      "titulo_info": "El Senado aprobó los proyectos de Presupuesto 2027, la reforma del Código Electoral y las autorizaciones para el Agente Financiero",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T23:58:57.566Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/politica/el-senado-aprobo-el-presupuesto-2027-la-reforma-del-codigo-electoral-y.htm",
-      "fuente": "Elonce Política"
     },
     {
       "titulo": "La apuesta electoral de Javier Milei, los pronósticos fallidos y un nuevo enemigo",
@@ -379,9 +508,9 @@
       "fuente": "La Nación Política"
     },
     {
-      "titulo": "Elecciones 2027. Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de La Libertad Avanza en Córdoba",
+      "titulo": "Elecciones 2027: Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de La Libertad Avanza en Córdoba",
       "resumen": "La hermana del Presidente encabezó un acto partidario en esa provincia y postuló al diputado nacional para la gobernación",
-      "titulo_info": "Karina Milei lanzó al diputado nacional Gabriel Bornoroni como candidato a gobernador de La Libertad Avanza en Córdoba para 2027",
+      "titulo_info": "Karina Milei encabezó un acto en Córdoba y lanzó al diputado nacional Gabriel Bornoroni como candidato a gobernador por La Libertad Avanza",
       "titulo_info_src": "llm",
       "fecha": "2026-12-12T15:00:00.000Z",
       "jurisdiccion": "nacional",
@@ -1075,6 +1204,20 @@
       "fuente": "APF Digital"
     },
     {
+      "titulo": "El Senado aprobó el Presupuesto 2027, la reforma del Código Electoral y las autorizaciones para el Agente Financiero",
+      "resumen": "",
+      "titulo_info": "El Senado aprobó los proyectos de Presupuesto 2027, la reforma del Código Electoral y las autorizaciones para el Agente Financiero",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-10T23:58:57.566Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "/politica/el-senado-aprobo-el-presupuesto-2027-la-reforma-del-codigo-electoral-y.htm",
+      "fuente": "Elonce Política"
+    },
+    {
       "titulo": "Cortes de tránsito en Paraná por obras en el centro: calles y horarios",
       "resumen": "",
       "titulo_info": "Implementan cortes de tránsito en el centro de Paraná debido a la realización de distintas obras",
@@ -1347,139 +1490,6 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Frigerio repasó con su gabinete la agenda legislativa y las obras previstas para 2027",
-      "resumen": "",
-      "titulo_info": "Rogelio Frigerio repasó con su gabinete la agenda legislativa y las obras para 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:13.612Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/frigerio-repaso-con-su-gabinete-la-agenda-legislativa-y-las-obras-previstas-para-2027.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "En medio de frenéticas negociaciones, Patricia Bullrich busca convencer a las universidades y sacar dictamen del Presupuesto",
-      "resumen": "",
-      "titulo_info": "Patricia Bullrich negocia con las universidades para lograr dictamen para el Presupuesto",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:15.021Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El CIN rechazó negociar por fuera de la ley y exigió $11 billones para el presupuesto universitario 2027",
-      "resumen": "",
-      "titulo_info": "El CIN rechazó negociar y exigió once billones de pesos para el presupuesto universitario 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:13.612Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/09/482307-el-cin-rechazo-negociar-por-fuera-de-la-ley-y-exigio-11-billones-para-el-presupuesto-universitario-2027",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "La pelea por la Magistratura: Menem completó la designación de consejeros por un acuerdo entre el PRO y los gobernadores",
-      "resumen": "",
-      "titulo_info": "Martín Menem completó la designación de consejeros de la Magistratura tras un acuerdo político",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:15.021Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Elecciones 2027: Los senadores justicialistas proponen modificar la ubicación de las fotografías en la Boleta Única",
-      "resumen": "",
-      "titulo_info": "Senadores justicialistas presentaron el proyecto para modificar la Boleta Única de cara a 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:13.612Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/09/482289-elecciones-2027-los-senadores-justicialistas-proponen-modificar-la-ubicacion-de-las-fotografias-en-la-boleta-unica",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "“Hay que romper el cepo al voto”: un histórico intendente peronista presenta el proyecto que habilita las reelecciones indefinidas en la Provincia",
-      "resumen": "",
-      "titulo_info": "Un intendente peronista presentó el proyecto para habilitar las reelecciones indefinidas en la Provincia",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:15.021Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Allende destacó el convenio colectivo como garantía para el futuro de los trabajadores estatales",
-      "resumen": "",
-      "titulo_info": "El legislador Allende destacó la vigencia del convenio colectivo para los trabajadores estatales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:13.612Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/09/482280-allende-destaco-el-convenio-colectivo-como-garantia-para-el-futuro-de-los-trabajadores-estatales",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Presupuesto: el Gobierno les ofreció a las universidades $ 9,3 billones, pero los rectores lo rechazaron por considerarlo insuficiente",
-      "resumen": "",
-      "titulo_info": "El Gobierno ofreció nueve coma tres billones de pesos para las universidades pero los rectores lo rechazaron",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:15.021Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Suspensión de las PASO: Dirigentes piden al Consejo Provincial del PJ que inste a los legisladores del sector a plantear la reformulación del calendario electoral",
-      "resumen": "",
-      "titulo_info": "Dirigentes peronistas piden al Consejo Provincial del PJ que inste a los legisladores a reformular el calendario electoral",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:13.612Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/09/482274-suspension-de-las-paso-dirigentes-piden-al-consejo-provincial-del-pj-que-inste-a-los-legisladores-del-sector-a-plantear-la-reformulacion-del-calendario-electoral",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Javier Milei promulgó la reforma del Banco Central: “En la vieja carta orgánica, la moneda era el juguete de los gobiernos”",
-      "resumen": "",
-      "titulo_info": "El presidente Javier Milei promulgó la reforma de la Carta Orgánica del Banco Central",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:13.612Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/09/482322-javier-milei-promulgo-la-reforma-del-banco-central-en-la-vieja-carta-organica-la-moneda-era-el-juguete-de-los-gobiernos",
-      "fuente": "APF Digital"
     }
   ]
 }

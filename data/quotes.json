@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T13:12:54.536Z",
-  "timestamp_epoch": 1797167574,
+  "last_updated": "2026-12-14T04:59:26.825Z",
+  "timestamp_epoch": 1797224366,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -20,7 +20,7 @@
       "nombre": "Blue",
       "compra": 1660,
       "venta": 1680,
-      "fechaActualizacion": "2026-12-13T12:06:00.000Z",
+      "fechaActualizacion": "2026-12-14T03:36:00.000Z",
       "variacion": 0
     },
     {
@@ -29,7 +29,7 @@
       "nombre": "Bolsa",
       "compra": 1650.8,
       "venta": 1665.4,
-      "fechaActualizacion": "2026-12-13T12:06:00.000Z",
+      "fechaActualizacion": "2026-12-14T03:36:00.000Z",
       "variacion": 0
     },
     {
@@ -38,7 +38,7 @@
       "nombre": "Contado con liquidación",
       "compra": 1758.9,
       "venta": 1761.2,
-      "fechaActualizacion": "2026-12-13T12:06:00.000Z",
+      "fechaActualizacion": "2026-12-14T03:36:00.000Z",
       "variacion": 0
     },
     {
@@ -54,10 +54,10 @@
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1754.55,
-      "venta": 1758.33,
-      "fechaActualizacion": "2026-12-13T12:06:00.000Z",
-      "variacion": 0.16
+      "compra": 1753.12,
+      "venta": 1758.3,
+      "fechaActualizacion": "2026-12-14T03:36:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -70,24 +70,24 @@
     }
   ],
   "dolares_cierre": {
-    "fecha_ultimo": "2026-12-13",
+    "fecha_ultimo": "2026-12-14",
     "ultimo_del_dia": {
       "oficial": 1655,
       "blue": 1680,
       "bolsa": 1665.4,
       "contadoconliqui": 1761.2,
       "mayorista": 1629,
-      "cripto": 1758.33,
+      "cripto": 1758.3,
       "tarjeta": 2151.5
     },
-    "fecha_cierre": "2026-12-12",
+    "fecha_cierre": "2026-12-13",
     "cierre_anterior": {
       "oficial": 1655,
       "blue": 1680,
       "bolsa": 1665.4,
       "contadoconliqui": 1761.2,
       "mayorista": 1629,
-      "cripto": 1755.49,
+      "cripto": 1758.33,
       "tarjeta": 2151.5
     }
   },
