@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T04:59:26.825Z",
-  "timestamp_epoch": 1797224366,
+  "last_updated": "2026-12-14T22:20:54.609Z",
+  "timestamp_epoch": 1797286854,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -11,35 +11,35 @@
       "nombre": "Oficial",
       "compra": 1605,
       "venta": 1655,
-      "fechaActualizacion": "2026-12-11T18:55:00.000Z",
+      "fechaActualizacion": "2026-12-14T18:05:00.000Z",
       "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "blue",
       "nombre": "Blue",
-      "compra": 1660,
-      "venta": 1680,
-      "fechaActualizacion": "2026-12-14T03:36:00.000Z",
-      "variacion": 0
+      "compra": 1680,
+      "venta": 1700,
+      "fechaActualizacion": "2026-12-14T21:04:00.000Z",
+      "variacion": 1.19
     },
     {
       "moneda": "USD",
       "casa": "bolsa",
       "nombre": "Bolsa",
-      "compra": 1650.8,
-      "venta": 1665.4,
-      "fechaActualizacion": "2026-12-14T03:36:00.000Z",
-      "variacion": 0
+      "compra": 1658.9,
+      "venta": 1672,
+      "fechaActualizacion": "2026-12-14T21:04:00.000Z",
+      "variacion": 0.4
     },
     {
       "moneda": "USD",
       "casa": "contadoconliqui",
       "nombre": "Contado con liquidación",
-      "compra": 1758.9,
-      "venta": 1761.2,
-      "fechaActualizacion": "2026-12-14T03:36:00.000Z",
-      "variacion": 0
+      "compra": 1759.2,
+      "venta": 1764,
+      "fechaActualizacion": "2026-12-14T21:04:00.000Z",
+      "variacion": 0.16
     },
     {
       "moneda": "USD",
@@ -47,17 +47,17 @@
       "nombre": "Mayorista",
       "compra": 1620,
       "venta": 1629,
-      "fechaActualizacion": "2026-12-11T15:49:00.000Z",
+      "fechaActualizacion": "2026-12-14T16:27:00.000Z",
       "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1753.12,
-      "venta": 1758.3,
-      "fechaActualizacion": "2026-12-14T03:36:00.000Z",
-      "variacion": 0
+      "compra": 1751.09,
+      "venta": 1757.13,
+      "fechaActualizacion": "2026-12-14T21:04:00.000Z",
+      "variacion": -0.07
     },
     {
       "moneda": "USD",
@@ -65,7 +65,7 @@
       "nombre": "Tarjeta",
       "compra": 2086.5,
       "venta": 2151.5,
-      "fechaActualizacion": "2026-12-11T18:55:00.000Z",
+      "fechaActualizacion": "2026-12-14T18:05:00.000Z",
       "variacion": 0
     }
   ],
@@ -73,11 +73,11 @@
     "fecha_ultimo": "2026-12-14",
     "ultimo_del_dia": {
       "oficial": 1655,
-      "blue": 1680,
-      "bolsa": 1665.4,
-      "contadoconliqui": 1761.2,
+      "blue": 1700,
+      "bolsa": 1672,
+      "contadoconliqui": 1764,
       "mayorista": 1629,
-      "cripto": 1758.3,
+      "cripto": 1757.13,
       "tarjeta": 2151.5
     },
     "fecha_cierre": "2026-12-13",
@@ -94,39 +94,39 @@
   "bursatil": [
     {
       "label": "PAMPA ENERGÍA",
-      "val": "$4.450,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$4.597,50",
+      "var": "▲ +3,31%",
+      "class": "up"
     },
     {
       "label": "YPF",
-      "val": "$5.810,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$6.055,00",
+      "var": "▲ +4,22%",
+      "class": "up"
     },
     {
       "label": "GRP FIN GALICIA",
-      "val": "$4.932,50",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$4.980,00",
+      "var": "▲ +0,96%",
+      "class": "up"
     },
     {
       "label": "AL30 (BONO)",
-      "val": "$84.250,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$83.880,00",
+      "var": "▼ -0,43%",
+      "class": "down"
     },
     {
       "label": "CRESUD (AGRO)",
-      "val": "$1.457,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$1.491,00",
+      "var": "▲ +2,33%",
+      "class": "up"
     },
     {
       "label": "MOLINOS AGRO",
-      "val": "$2.010,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$2.085,00",
+      "var": "▲ +3,73%",
+      "class": "up"
     }
   ],
   "historial": {

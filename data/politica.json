@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-14T05:01:56.789Z",
-  "timestamp_epoch": 1797224516,
-  "total_noticias": 109,
+  "last_updated": "2026-12-14T22:23:36.784Z",
+  "timestamp_epoch": 1797287016,
+  "total_noticias": 105,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 22
+      "total": 24
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 26
+      "total": 24
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 48
+      "total": 46
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 24
+      "total": 21
     }
   ],
   "jurisdicciones": [
@@ -34,7 +34,7 @@
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 15
+      "total": 11
     },
     {
       "id": "entre_rios",
@@ -44,12 +44,12 @@
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 9
+      "total": 7
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 11
+      "total": 13
     },
     {
       "id": "chaco",
@@ -63,6 +63,214 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Alivio fiscal: en 2026 Santa Fe ya devolvió casi $ 9.500 millones a los contribuyentes de la provincia por saldos a favor de Ingresos Brutos",
+      "resumen": "El Gobierno Provincial amplió en noviembre el importe para que los contribuyentes puedan solicitar la devolución de saldos a favor de Ingresos Brutos a $ 15 millones mensuales.",
+      "titulo_info": "El Gobierno provincial ya devolvió casi 9.500 millones de pesos a los contribuyentes santafesinos por saldos a favor de Ingresos Brutos en el marco del alivio fiscal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:22:21.277Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288199/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "El temporal en Misiones ya dejó 493 personas evacuadas y 150 viviendas afectadas",
+      "resumen": "Posadas y Garupá fueron las localidades más afectadas, 79 viviendas afectadas y 319 personas evacuadas. El Gobierno de Misiones, mantiene un amplio despliegue de asistencia y prevención ante las consecuencias de las intensas precipitaciones que afectan a distintos puntos de la provincia.",
+      "titulo_info": "El temporal en Misiones dejó 493 personas evacuadas y 150 viviendas afectadas con asistencia del Gobierno provincial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:05.545Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/14/933286-el-temporal-en-misiones-ya-dejo-493-personas-evacuadas-y-150-viviendas-afectadas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Ley Pierri: cómo iniciar el trámite, cuánto demorará y qué diferencias tiene con la usucapión",
+      "resumen": "",
+      "titulo_info": "La Ley Pierri establece el régimen para iniciar el trámite de regularización dominial y sus diferencias con la usucapión",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:05.999Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/ley-pierri-en-entre-rios-tramites-plazos-y-como-acceder.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Desalojos exprés y trabas a las expropiaciones: el Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
+      "resumen": "La nueva norma abre la vía del juicio sumarísimo para acelerar los desalojos de inmuebles urbanos y rurales y limita el alcance de las expropiaciones a privados. También se consuma la gran derrota del Gobierno, que se vio obligado a reponer los límites en las venta de terrenos a extranjeros.",
+      "titulo_info": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada que acelera desalojos y limita expropiaciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:06.649Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/14/desalojos-expres-y-trabas-a-las-expropiaciones-el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Ley Pierri en Entre Ríos: unas 70.000 familias podrían acceder a la escritura de su casa",
+      "resumen": "",
+      "titulo_info": "Unas 70.000 familias de Entre Ríos podrían acceder a la escritura de su casa mediante la aplicación de la Ley Pierri",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:05.999Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/ley-pierri-en-entre-rios-requisitos-y-como-escriturar-una-casa.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "El desborde de arroyos afectó viviendas en Cerro Azul tras las intensas lluvias",
+      "resumen": "Las precipitaciones concentradas en períodos cortos provocaron la crecida de los cursos de agua y anegamientos en la zona céntrica. Hubo daños materiales en algunas casas, pero no se registraron personas heridas ni víctimas",
+      "titulo_info": "El desborde de arroyos afectó viviendas en Cerro Azul tras las intensas lluvias sin dejar personas heridas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:05.545Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/14/933241-el-desborde-de-arroyos-afecto-viviendas-en-cerro-azul-tras-las-intensas-lluvias",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada: los principales cambios",
+      "resumen": "",
+      "titulo_info": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada con modificaciones en desalojos y expropiaciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:05.953Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "ANÁLISIS Ética y Transparencia de la función pública: el Gobierno promulgó la ley en el Boletín Oficial",
+      "resumen": "",
+      "titulo_info": "El Gobierno promulgó en el Boletín Oficial la ley de Ética y Transparencia de la función pública",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:04.180Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/14/etica-y-transparencia-de-la-funcion-publica-el-gobierno-promulgo-la-ley-en-el-boletin-oficial",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Este martes el Concejo Deliberante de Paraná votará el proyecto de Presupuesto 2027",
+      "resumen": "",
+      "titulo_info": "El Concejo Deliberante de Paraná votará este martes el proyecto de Presupuesto 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:04.681Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/14/482887-este-martes-el-concejo-deliberante-de-parana-votara-el-proyecto-de-presupuesto-2027",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "La construcción de un frente opositor a Macri en la Ciudad agita las internas del PJ, la UCR y la Coalición Cívica",
+      "resumen": "Aún sin candidato, el peronismo se divide entre los simpatizantes y los críticos de Larreta, mientras que algunos sectores del radicalismo y aliados Carrió se mantienen cerca de Pro y La Libertad Avanza",
+      "titulo_info": "El peronismo, la UCR y la Coalición Cívica discuten la construcción de un frente opositor a Macri en la Ciudad",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:03.379Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/la-construccion-de-un-frente-opositor-a-macri-en-la-ciudad-agita-las-internas-del-pj-la-ucr-y-la-nid14122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Contra \"las conducciones que se abroquelan\", mujeres del PJ piden boleta única y gastos compartidos para la interna",
+      "resumen": "",
+      "titulo_info": "Mujeres del PJ piden boleta única y gastos compartidos para la interna contra las conducciones que se abroquelan",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:04.681Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/14/482863-contra-las-conducciones-que-se-abroquelan-mujeres-del-pj-piden-boleta-unica-y-gastos-compartidos-para-la-interna",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "El Gobierno convocó a estatales para tratar el nuevo Convenio Colectivo de Trabajo",
+      "resumen": "",
+      "titulo_info": "El Gobierno convocó a los gremios estatales para tratar el nuevo Convenio Colectivo de Trabajo en una reunión formal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T22:21:04.180Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/provinciales/2026/12/14/el-gobierno-convoco-estatales-para-tratar-el-nuevo-convenio-colectivo-de-trabajo",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Ninguna modificación\". El diputado que responsabilizó a Caputo por lo ocurrido en el PAMI de Santa Cruz quiere ser gobernador",
+      "resumen": "Se trata de Jairo Guzmán, quien tras la muerte de Maximiliano Kruger aseguró que su proyecto político sigue en pie; no quiere acuerdos con el gobernador Vidal",
+      "titulo_info": "El diputado santacruceño Jairo Guzmán ratificó sus aspiraciones a gobernador tras responsabilizar a Caputo por lo ocurrido en el PAMI",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-diputado-que-responsabilizo-a-santiago-caputo-por-lo-ocurrido-en-el-pami-de-santa-cruz-quiere-ser-nid14122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Elecciones porteñas. La construcción de un frente opositor a Macri agita las internas del PJ, la UCR y la CC",
+      "resumen": "Aún sin candidato, el peronismo se divide entre los simpatizantes y los críticos de Larreta, mientras que algunos sectores del radicalismo y aliados Carrió se mantienen cerca de Pro y La Libertad Avanza",
+      "titulo_info": "La construcción de un frente opositor en las elecciones porteñas agita las internas del PJ, la UCR y la CC según se debate en el sector",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/la-construccion-de-un-frente-opositor-a-macri-en-la-ciudad-agita-las-internas-del-pj-la-ucr-y-la-nid14122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Tras la renuncia de Curci. El Gobierno oficializó la designación de Fernando Subirats como interventor de los medios públicos",
+      "resumen": "El periodista y productor asumió la gestión de, entre otros, Canal 7, Encuentro, Radio Nacional y DeporTV; reemplazó a Carlos Curci González",
+      "titulo_info": "El Gobierno oficializó la designación de Fernando Subirats como interventor de los medios públicos tras la renuncia de Carlos Curci",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-oficializo-la-designacion-de-fernando-subirats-como-interventor-de-los-medios-publicos-nid14122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Boletín Oficial. El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
+      "resumen": "El Poder Ejecutivo oficializó la ley 27.831 en el Boletín Oficial, que establece mayores herramientas para avanzar con expropiaciones y desalojos tanto en las ciudades como en los sectores rurales",
+      "titulo_info": "El Poder Ejecutivo promulgó en el Boletín Oficial la Ley 27.831 de Inviolabilidad de la Propiedad Privada para desalojos y expropiaciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada-nid14122026/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "Más obras viales: Provincia licitó la construcción la rotonda en el cruce de la A012 y la Ruta 9 vieja",
       "resumen": "La nueva iniciativa de la gestión del gobernador Maximiliano Pullaro recibió 12 ofertas. La obra permitirá ordenar uno de los nodos viales más críticos del Gran Rosario, donde se cruzan el tránsito pesado del corredor portuario y la circulación diaria.",
@@ -103,6 +311,19 @@
       "fuente": "Elonce Política"
     },
     {
+      "titulo": "El gobernador de Chubut llamó por altavoz a Diego Santilli en medio de un evento para pedirle “acelerar el RIGI”",
+      "resumen": "",
+      "titulo_info": "El gobernador de Chubut llamó por altavoz a Diego Santilli durante un evento para reclamar que se acelere la implementación del RIGI",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-14T04:59:38.938Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
       "titulo": "Las lluvias provocaron desbordes, cortes de rutas y daños en viviendas en Alem y Andrade",
       "resumen": "Se reportó la voladura de chapas del techo de una vivienda sin personas lesionadas. Además se registraron inundaciones e interrupciones del servicio eléctrico",
       "titulo_info": "Las lluvias en Alem y Andrade provocaron desbordes, cortes de rutas, daños en viviendas y voladura de techos sin registrar personas lesionadas",
@@ -127,19 +348,6 @@
       ],
       "url": "/noticias/2026/12/13/482740-este-miercoles-el-senado-entrerriano-analizara-proyecto-del-pj-que-propone-cambios-en-la-boleta-unica",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "El gobernador de Chubut llamó por altavoz a Diego Santilli en medio de un evento para pedirle “acelerar el RIGI”",
-      "resumen": "",
-      "titulo_info": "El gobernador de Chubut llamó por altavoz a Diego Santilli durante un evento para reclamar que se acelere la implementación del RIGI",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T04:59:38.938Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
     },
     {
       "titulo": "Tras el acuerdo con las universidades, el Senado va por el Presupuesto 2027 y dos proyectos clave para el Gobierno",
@@ -1229,267 +1437,6 @@
       ],
       "url": "/locales/2026/12/10/cortes-de-transito-en-parana-por-obras-en-el-centro-calles-y-horarios",
       "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "El PJ rechazó en el Senado la suspensión de las PASO y modificaciones del sistema electoral entrerriano",
-      "resumen": "",
-      "titulo_info": "El PJ rechazó en el Senado la suspensión de las PASO y las modificaciones al sistema electoral entrerriano",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T23:58:57.566Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/10/el-pj-rechazo-en-el-senado-la-suspension-de-las-paso-y-modificaciones-del-sistema-electoral-entrerriano",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Sebastián Etchevehere no descartó una posible candidatura: “Me han vuelto a invitar para participar”",
-      "resumen": "",
-      "titulo_info": "Sebastián Etchevehere no descartó una posible candidatura tras recibir nuevas invitaciones para participar",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T23:58:57.566Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/10/sebastian-etchevehere-no-descarto-una-posible-candidatura-me-han-vuelto-invitar-para-participar",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Habilitan una nueva red de agua potable para unas 80 familias en la zona norte de Paraná",
-      "resumen": "",
-      "titulo_info": "Inauguraron una nueva red de agua potable destinada a unas 80 familias en la zona norte de Paraná",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T23:58:57.566Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/locales/2026/12/10/habilitan-una-nueva-red-de-agua-potable-para-unas-80-familias-en-la-zona-norte-de-parana",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "El senador nacional Adán Bahl consideró que “el mejor sistema electoral es tener una buena gestión”",
-      "resumen": "",
-      "titulo_info": "El senador nacional Adán Bahl sostuvo que el mejor sistema electoral consiste en tener una buena gestión",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T23:58:57.566Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/10/el-senador-nacional-adan-bahl-considero-que-el-mejor-sistema-electoral-es-tener-una-buena-gestion",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "El oficialismo encontró la fórmula para avanzar en el Presupuesto con fondos para las universidades",
-      "resumen": "El bloque libertario consiguió dictamen con una propuesta de $9,3 billones para las casas de altos estudios, mediante una reasignación de recursos del Tesoro que preserva el equilibrio fiscal. El texto establece garantías de distribución y límites para la negociación salarial. También hubo cambios sobre ARCA y el INTA.",
-      "titulo_info": "El bloque libertario consiguió dictamen para el Presupuesto con $9,3 billones destinados a las universidades mediante una reasignación de recursos del Tesoro",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T22:00:14.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/senado-presupuesto2027-universidadesnacionales-bullrich-equilibriofiscal-arca_0_pNcpWJyktx.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Telepase exclusivo en la autopista Santa Fe - Rosario: qué sucede con el personal de las cabinas",
-      "resumen": "Los tres accesos en los que el peaje, desde la semana pasada, se cobra de manera automática sólo cuentan con cámaras. Los trabajadores fueron reubicados en otras áreas, pero ya hubo varios retiros. Progresivamente, todo el corredor se sumará a esa dinámica.",
-      "titulo_info": "La empresa implementó el telepase exclusivo con cámaras en tres accesos de la autopista Santa Fe - Rosario y reubicó al personal de las cabinas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T20:33:10.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.ellitoral.com/politica/autopista-santa-fe-rosario-pablo-seghezzo-telepase-retiros-voluntarios-sauce-viejo-san-lorenzo-seguridad-vial_0_WRxNRv5X35.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Cambio sustancial\". El Gobierno logró dictaminar el presupuesto 2027 tras llegar a un acuerdo con las universidades",
-      "resumen": "",
-      "titulo_info": "Senadores libertarios y de la UCR firmaron el dictamen para modificar el presupuesto 2027 que llegará al recinto de la Cámara alta el 17 de diciembre",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/patricia-bullrich-convoco-a-los-rectores-antes-del-tratamiento-en-comision-del-presupuesto-nid10122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Senado. El oficialismo logró dictamen para la alianza estratégica con EE.UU., entre críticas del PJ y un reparo de Pro",
-      "resumen": "La iniciativa quedó en condiciones de ser debatida en el recinto del Senado; Jorge Taiana y Felipe Solá advirtieron sobre la pérdida de autonomía y un senador macrista cuestionó su impacto en una economía regional",
-      "titulo_info": "El Senado obtuvo dictamen para el proyecto de alianza estratégica con EE.UU. que quedó en condiciones de ser debatido en el recinto",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-oficialismo-logro-dictamen-para-la-alianza-estrategica-con-estados-unidos-entre-criticas-del-nid10122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Rumbo a 2027. Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”",
-      "resumen": "Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad",
-      "titulo_info": "Mauricio Macri afirmó que el acuerdo electoral entre el Pro y La Libertad Avanza rumbo a 2027 se encuentra actualmente en stand by",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/mauricio-macri-dijo-que-el-acuerdo-electoral-con-la-libertad-avanza-esta-en-stand-by-nid10122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Apoyo unánime. El Senado bonaerense aprobó la ley provincial contra la ludopatía",
-      "resumen": "La iniciativa consiguió apoyo unánime de los bloques; la oposición votó a favor en general y rechazó algunos artículos en la evaluación en particular",
-      "titulo_info": "El Senado bonaerense aprobó por unanimidad la ley provincial contra la ludopatía tras el respaldo de todos los bloques",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-senado-bonaerense-aprobo-la-ley-provincial-contra-la-ludopatia-nid10122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Mauricio Macri dijo que el acuerdo electoral con La Libertad Avanza está en “stand by”",
-      "resumen": "Destacó las “buenas conversaciones” entre Pro y el Gobierno, y adelantó que la definición llegará entre marzo y abril de 2027; anticipó que incluirán en la mesa de negociación las candidaturas para la ciudad",
-      "titulo_info": "Mauricio Macri afirmó que el acuerdo electoral entre el Pro y La Libertad Avanza se encuentra en suspenso y se definirá entre marzo y abril de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/mauricio-macri-dijo-que-el-acuerdo-electoral-con-la-libertad-avanza-esta-en-stand-by-nid10122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Salta. Rechazan apartar al juez Bavio de la causa por lavado que involucra a un exfuncionario del gobernador Sáenz",
-      "resumen": "La pesquisa tiene como protagonista al exsecretario de Hacienda, sospechado de protagonizar una trama de facturas truchas y blanqueo",
-      "titulo_info": "La justicia rechazó apartar al juez Bavio de la causa por lavado de dinero y facturas truchas que involucra a un exfuncionario del gobernador Sáenz",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/salta-la-camara-federal-rechazo-apartar-al-juez-bavio-de-la-causa-por-lavado-que-involucra-a-un-nid10122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Senado busca dictaminar el Presupuesto 2027 en medio de la negociación por los fondos universitarios",
-      "resumen": "Con el financiamiento educativo en el centro del debate, La Libertad Avanza dialoga con bloques aliados para asegurar los votos previos a la sesión general.",
-      "titulo_info": "La Libertad Avanza negocia votos con bloques aliados en el Senado para lograr el dictamen del Presupuesto 2027 y definir el financiamiento universitario",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T09:01:27.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/presupuesto2027-senadodelanacion-financiamientouniversitario-patriciabullrich-consejointeruniversitarionacional-lalibertadavanza-francobartolacci_0_kZqxkFlolp.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Tributaria 2027: Santa Fe profundiza la baja de impuestos, amplía los beneficios al sector productivo y suma alivio fiscal para las familias",
-      "resumen": "El Gobierno de Santa Fe presentó el proyecto de Ley Tributaria 2027, que mantiene la baja de impuestos, especialmente en Ingresos Brutos y sellos.",
-      "titulo_info": "El Gobierno de Santa Fe presentó el proyecto de Ley Tributaria 2027 que profundiza la baja de impuestos y amplía beneficios al sector productivo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:48:34.685Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288012/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Advierten por una colecta falsa que menciona al Hospital de Niños Dr. Orlando Alassia",
-      "resumen": "Se trata de una campaña fraudulenta en la que se piden más de 41 millones de pesos para un supuesto trasplante de médula ósea de una niña de cinco años. Los registros oficiales confirman que no existen datos de la paciente ni de la profesional citada.",
-      "titulo_info": "El Gobierno de Santa Fe presentó el proyecto de Ley Tributaria 2027 que mantiene la baja de impuestos en Ingresos Brutos y sellos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:48:34.685Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288155/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Presupuesto 2027: aprobado el proyecto se convirtió en Ley Provincial 6771",
-      "resumen": "",
-      "titulo_info": "Fue aprobado el proyecto de Presupuesto 2027 y se convirtió en la Ley Provincial 6771",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:20.475Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/SE_2_aprob_Presupuesto_x.jpg-768x768.jpeg",
-      "fuente": "Diputados Corrientes"
-    },
-    {
-      "titulo": "Salta avanza con la compra de pistolas Taser sin una ley que regule su uso",
-      "resumen": "El Ministerio de Seguridad lanzó cuatro licitaciones para incorporar equipamiento a la Policía, entre ellas, dispositivos de electrochoque. La apertura de ofertas será el 16 de diciembre. En octubre, el ministro Nicolás Avellaneda había anticipado que buscaba adquirir unas 100 pistolas, mientras la discusión sobre su regulación lleva seis años sin traducirse en una ley.",
-      "titulo_info": "El Ministerio de Seguridad de Salta lanzó licitaciones para la compra de pistolas Taser sin que el uso cuente con una ley que lo regule",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:15.813Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/10/salta-avanza-con-la-compra-de-pistolas-taser-sin-una-ley-que-regule-su-uso/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Allende destacó el convenio colectivo: “No vamos a depender de quién gane la Gobernación”",
-      "resumen": "",
-      "titulo_info": "Allende destacó el convenio colectivo y afirmó que no van a depender de quién gane la Gobernación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:15.071Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/allende-destaco-el-convenio-colectivo-no-vamos-a-depender-de-quien-gane-la-gobernacion.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Valdés anunció obras para mejorar la infraestructura de Itatí",
-      "resumen": "",
-      "titulo_info": "El gobernador Valdés anunció una obra de defensa hídrica en la zona baja de Itatí para mejorar la infraestructura",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:16.410Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.corrientes.gob.ar/noticias/gobernador/valdes-anuncio-obras-para-mejorar-la-infraestructura-de-itati",
-      "fuente": "Gobierno de Corrientes"
-    },
-    {
-      "titulo": "Una foto filtrada agita el cierre de listas en Neuquén: Nadia Márquez apareció anotada como candidata, pero ella lo desmintió y la Justicia Electoral tuvo que salir a …",
-      "resumen": "",
-      "titulo_info": "Una foto filtrada agita el cierre de listas en Neuquén por la postulación de Nadia Márquez y la intervención de la Justicia Electoral",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-10T06:47:15.021Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
     }
   ]
 }

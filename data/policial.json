@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T05:02:46.512Z",
-  "timestamp_epoch": 1797224566,
+  "last_updated": "2026-12-14T22:24:14.725Z",
+  "timestamp_epoch": 1797287054,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
@@ -17,25 +17,80 @@
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 14
+      "total": 16
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 7
+      "total": 4
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 18
+      "total": 19
     }
   ],
   "noticias": [
     {
-      "titulo": "Rescataron a dos personas tras caer con una camioneta a un zanjón en Crespo por una descompensación",
+      "titulo": "Atrapan a un conductor con más de 225 kilos de marihuana en una camioneta en la costa",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/llevaba-mas-de-225-kilos-de-marihuana-en-una-ford-f-100-y-fue-detenido-en-comuna-de-la-costa-del-parana.htm",
+      "fecha": "2026-12-14T22:23:37.464Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detienen a un hombre en Colón acusado de amenazar a su pareja con un arma",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-por-presuntas-amenazas-con-un-arma-de-fuego-en-el-ambito-de-pareja.htm",
+      "fecha": "2026-12-14T22:23:37.464Z",
+      "fuente": "Elonce",
+      "lugar": "Colón",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Dos menores hospitalizados por un choque en Concordia y un auto sin seguro",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/dos-menores-fueron-hospitalizados-tras-un-choque-entre-dos-vehiculos.htm",
+      "fecha": "2026-12-14T22:23:37.464Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Atrapan a dos hombres que escapaban al monte con tres ovejas faenadas",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/abigeato-en-feliciano-dos-detenidos-con-tres-ovejas-faenadas.htm",
+      "fecha": "2026-12-14T22:23:37.464Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Detienen a un hombre por robar unos 30 picaportes en las calles de Paraná",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-que-habia-robado-unos-30-picaportes-en-parana.htm",
+      "fecha": "2026-12-14T22:23:37.464Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Rescatan a dos personas tras caer con una camioneta a un zanjón en Crespo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-conductor-se-descompenso-y-cayo-con-su-camioneta-en-un-zanjon-rescataron-a-dos-personas-en-crespo.htm",
-      "fecha": "2026-12-14T05:01:57.839Z",
+      "fecha": "2026-12-14T22:23:37.464Z",
       "fuente": "Elonce",
       "lugar": "Crespo",
       "categorias": [
@@ -43,10 +98,10 @@
       ]
     },
     {
-      "titulo": "Encontraron con vida a Marcia Caraballo tras escuchar un grito y ya evalúan su estado de salud",
+      "titulo": "Encuentran a Marcia Caraballo tras escuchar un grito en medio de la búsqueda",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/hallazgo-de-marcia-caraballo-el-grito-que-permitio-encontrarla-como-fue-el-rescate-y-su-estado-de-salud.htm",
-      "fecha": "2026-12-14T05:01:57.839Z",
+      "fecha": "2026-12-14T22:23:37.464Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,10 +109,10 @@
       ]
     },
     {
-      "titulo": "Néstor Pavón apeló su prisión preventiva y pidió que le otorguen el arresto domiciliario",
+      "titulo": "Néstor Pavón apeló la prisión preventiva para cumplir arresto domiciliario",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/nestor-pavon-apelo-prision-preventiva-pidio-arresto-domiciliario-htm.htm",
-      "fecha": "2026-12-14T05:01:57.839Z",
+      "fecha": "2026-12-14T22:23:37.464Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -65,10 +120,10 @@
       ]
     },
     {
-      "titulo": "Un hombre quedó herido al ser atropellado por un motociclista que escapó del lugar",
+      "titulo": "Un hombre quedó herido al ser atropellado por un motociclista que escapó",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-motociclista-embistio-a-un-peaton-y-se-dio-a-la-fuga.htm",
-      "fecha": "2026-12-14T05:01:57.839Z",
+      "fecha": "2026-12-14T22:23:37.464Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,14 +131,58 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un hombre acusado de romper la vidriera de un negocio usando una silla",
+      "titulo": "Atrapan a un hombre que rompió la vidriera de un local con una silla",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detenido-por-romper-la-vidriera-de-un-comercio-con-una-silla.htm",
-      "fecha": "2026-12-14T05:01:57.839Z",
+      "fecha": "2026-12-14T22:23:37.464Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "detenciones"
+      ]
+    },
+    {
+      "titulo": "Detienen a un hombre de 42 años tras un robo esclarecido por la PDI en Santa Fe",
+      "descripcion": "La Policía de Investigaciones de la Provincia de Santa Fe detuvo a un hombre de 42 años en Cisneros al 5400.",
+      "url": "https://www.ellitoral.com/sucesos/pdi-sistemalince-inteligenciaartificial-chevroletprisma-gobiernodesantafe-robo-policiadeinvestigaciones_0_qJhWzRDpq7.html",
+      "fecha": "2026-12-14T21:58:10.000Z",
+      "fuente": "El Litoral",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Absuelven a la fiscal Cristina Ferraro y a un policía en la causa Oldani",
+      "descripcion": "El Tribunal Oral Federal local también desligó al policía retirado Julián Nizzo, luego de que el fiscal general Martín Suárez Faisal se abstuviera de acusarlos. La fiscalía alegó que no se probó que la funcionaria conociera la existencia de una financiera clandestina en la agenc…",
+      "url": "https://www.ellitoral.com/sucesos/absolvieron-fiscal-cristina-ferraro-juicio-dinero-desaparecio-crimen-oldani-justicia-federal-santafe_0_ATi0RTZMpP.html",
+      "fecha": "2026-12-14T16:34:22.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Asaltan a un matrimonio en una casa de campo de Bigand y roban su camioneta",
+      "descripcion": "El hecho ocurrió en una casa de campo ubicada en ese distrito del departamento Caseros. Los ladrones sustrajeron dinero en efectivo y distintas pertenencias. Horas más tarde, el rodado fue hallado abandonado en un camino rural.",
+      "url": "https://www.ellitoral.com/sucesos/bigand-entradera-toyotahilux-robocalificado-delincuentes-policiadeinvestigaciones-matrimonio-armasdefuego-privacionilegitimadelalibertad_0_bdRQm9JXnf.html",
+      "fecha": "2026-12-14T15:09:18.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Desarticulan una banda de contrabando de cigarrillos con allanamientos en Santa Fe",
+      "descripcion": "Prefectura Naval Argentina desarticuló a una banda dedicada a la fabricación y comercialización ilegal de cigarrillos. Se realizaron 13 allanamientos simultáneos en San Luis y Santa Fe, en el marco de una investigación del Juzgado Federal de Gualeguaychú. Se secuestraron maquina…",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/14/prefectura-naval-desarticulo-una-estructura-dedicada-la-fabricacion-y-comercializacion-ilegal-de-cigarrillos",
+      "fecha": "2026-12-14T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "hechos"
       ]
     },
     {
@@ -153,7 +252,7 @@
       ]
     },
     {
-      "titulo": "Apareció con vida la mujer que era buscada desde hacía cinco días en Paraná",
+      "titulo": "Hallan con vida en Paraná a la mujer que era buscada desde hacía cinco días",
       "descripcion": "Padece un trastorno neurocognitivo. Se había ausentado el miércoles 9 de diciembre por la mañana.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/13/encontraron-con-vida-la-mujer-que-estaba-desaparecida-hace-cinco-dias-en-parana",
       "fecha": "2026-12-13T15:00:00.000Z",
@@ -248,7 +347,7 @@
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "detenciones"
+        "hechos"
       ]
     },
     {
@@ -268,7 +367,7 @@
       "url": "https://www.ellitoral.com/sucesos/policia-santa-fe-luis-maldonado-seguridad-adicionales-policiales-homicidios-pullaro-prevencion-delito_0_ZBsE4bj6K8.html",
       "fecha": "2026-12-13T09:38:16.000Z",
       "fuente": "El Litoral",
-      "lugar": "Santa Fe",
+      "lugar": "",
       "categorias": [
         "hechos"
       ]
@@ -307,7 +406,7 @@
       ]
     },
     {
-      "titulo": "Cayó un búnker narco en Concordia con tres detenidos y plata secuestrada",
+      "titulo": "Detienen a tres personas y desarticulan un punto de venta de drogas en Concordia",
       "descripcion": "La Unidad Fiscal ordenó profundizar las pesquisas mediante tareas de campo, análisis informativos y puestos de vigilancia con el uso de un dron.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/12/la-policia-federal-desarticulo-un-bunker-de-drogas-y-detuvo-tres-personas-en-concordia-secuestraron-dinero",
       "fecha": "2026-12-12T15:00:00.000Z",
@@ -318,7 +417,7 @@
       ]
     },
     {
-      "titulo": "Investigan a tres bandas de narcos uruguayos que tiran cocaína con avionetas",
+      "titulo": "Investigan a grupos narco uruguayos por arrojar cocaína desde avionetas en el país",
       "descripcion": "Los investigadores detectaron al menos 3 grupos que operan en el país. Manejan cocaína boliviana que triangulan vía Paraguay.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/12/los-narcos-uruguayos-ya-pisan-fuerte-en-argentina-cientos-de-kilos-de-cocaina-tiradas-desde-avionetas",
       "fecha": "2026-12-12T15:00:00.000Z",
@@ -340,7 +439,7 @@
       ]
     },
     {
-      "titulo": "Intensifican en Paraná la búsqueda de Marcia Caraballo con drones y rastrillajes",
+      "titulo": "Buscan en Paraná a Marcia Caraballo, una mujer de 63 años con demencia",
       "descripcion": "Un amplio operativo policial, con participación de bomberos voluntarios y la propia familia, continúa desplegado en distintos sectores de Paraná para localizar a Marcia Caraballo, una mujer de 63 años que presenta un cuadro de demencia senil y cuyo paradero se desconoce sin que …",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/12/intensifican-la-busqueda-de-marcia-caraballo-rastrillajes-con-drones-y-revision-de-camaras",
       "fecha": "2026-12-12T15:00:00.000Z",
@@ -351,6 +450,17 @@
       ]
     },
     {
+      "titulo": "Dictan prisión preventiva al hombre acusado de matar a su esposa",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/12/482719-dictaron-90-dias-de-prision-preventiva-para-el-hombre-que-mato-a-su-esposa-durante-una-pelea-familiar",
+      "fecha": "2026-12-12T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
       "titulo": "Imputaron a un abogado y a dos mujeres por una causa de mesa de dinero",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/12/mesa-de-dinero-fiscalia-imputo-un-abogado-y-amplio-las-sospechas-dos-mujeres",
@@ -358,18 +468,7 @@
       "fuente": "Análisis Digital",
       "lugar": "",
       "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "La Justicia Federal tarda nueve años en instruir causas de corrupción",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/12/justicia-federal-solo-1-de-cada-5-causas-de-corrupcion-llega-juicio-oral-y-la-instruccion-tarda-casi-9-anos",
-      "fecha": "2026-12-12T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Federal",
-      "categorias": [
-        "causas"
+        "detenciones"
       ]
     },
     {
@@ -381,17 +480,6 @@
       "lugar": "Concordia",
       "categorias": [
         "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Dictaron prisión preventiva al hombre que mató a su esposa en una pelea",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/12/482719-dictaron-90-dias-de-prision-preventiva-para-el-hombre-que-mato-a-su-esposa-durante-una-pelea-familiar",
-      "fecha": "2026-12-12T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
       ]
     },
     {
@@ -538,6 +626,17 @@
       ]
     },
     {
+      "titulo": "Siguen los rastrillajes y testimonios para dar con Marcia Caraballo",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/11/482520-continua-la-busqueda-de-marcia-caraballo-hubo-rastrillajes-y-nuevos-testimonios",
+      "fecha": "2026-12-11T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
       "titulo": "El STJ ratificó a los querellantes y definió el tribunal en el caso FEERSA",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/11/caso-feersa-el-stj-rechazo-que-se-excluyan-los-querellantes-y-quedo-definido-el-nuevo-tribunal-de-juicio",
@@ -590,105 +689,6 @@
       "lugar": "Concordia",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Demoraron a una mujer por robar plata y joyas en una casa de San José",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/demoraron-a-una-mujer-por-el-robo-de-una-casa-en-san-jose.htm",
-      "fecha": "2026-12-11T00:02:02.798Z",
-      "fuente": "Elonce",
-      "lugar": "San José",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Secuestraron cocaína compactada y envoltorios en un operativo en Concordia",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-un-ladrillo-de-cocaina-y-26-envoltorios-en-concordia.htm",
-      "fecha": "2026-12-11T00:02:02.798Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a dos personas que quisieron retirar una moto con papeles truchos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/concordia-detenidos-motocicleta-documentacion-falsa.htm",
-      "fecha": "2026-12-11T00:02:02.798Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Secuestraron droga y plata en allanamientos realizados en barrio Mosconi",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/allanamiento-barrio-mosconi-parana-resultados-droga-detenidos.htm",
-      "fecha": "2026-12-11T00:02:02.798Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Ordenan detener a un condenado por abusar de su sobrina en el sur provincial",
-      "descripcion": "La medida cautelar fue dispuesta el pasado viernes, luego de que la Cámara confirmara la responsabilidad penal del hombre y redujera a siete años y nueve meses la pena de prisión efectiva. El ataque ocurrió en octubre de 2019, el día que la víctima cumplía 18 años. El juicio ora…",
-      "url": "https://www.ellitoral.com/sucesos/detuvieron-condenado-abusar-sobrina-campo-sur-provincial-clason-tribunales-santafe_0_8Ex1caCnco.html",
-      "fecha": "2026-12-10T16:24:46.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Un joven quedó grave tras un choque en Victoria y lo trasladaron a Paraná",
-      "descripcion": "Un joven de 21 años resultó con lesiones de gravedad tras protagonizar un fuerte siniestro vial en la intersección de calles Catamarca y Vélez Sarsfield, en Victoria.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/10/un-joven-sufrio-fractura-de-craneo-en-un-choque-en-victoria-y-fue-trasladado-parana",
-      "fecha": "2026-12-10T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Victoria",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Bomberos apagaron un incendio en una pollería de Paraná tras un foco en el horno",
-      "descripcion": "Según se supo mano de Bomberos Voluntarios, el fuego se originó en un horno y se propagó, pero fue rápidamente sofocado por los brigadistas",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/10/bomberos-apagaron-un-incendio-en-una-polleria-de-la-ciudad-de-parana",
-      "fecha": "2026-12-10T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Paraná",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Hay unos 800 policías entrerrianos investigados por faltas y delitos",
-      "descripcion": "La Policía de Entre Ríos tiene más de 10.000 mujeres y hombres distribuidos en toda la provincia, en múltiples funciones. Por hechos cometidos tanto dentro como fuera de sus ámbitos laborales, hay unos 800 que están bajo la lupa ante eventuales sanciones, días de arresto, el ret…",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/10/investigaciones-internas-unos-800-policias-bajo-la-lupa-por-faltas-y-delitos",
-      "fecha": "2026-12-10T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Un abogado condenado enfrenta nuevas denuncias por cuatro estafas",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/10/el-abogado-condenado-por-asociacion-ilicita-fiscal-ahora-enfrenta-denuncias-por-cuatro-estafas-millonarias",
-      "fecha": "2026-12-10T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
       ]
     }
   ]
