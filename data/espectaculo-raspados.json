@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-14T17:10:07.881Z",
-  "cantidad": 19,
+  "generado": "2026-12-15T05:10:08.565Z",
+  "cantidad": 20,
   "ventana_dias": 30,
   "fuentes": [
     {
@@ -11,7 +11,7 @@
     {
       "nombre": "Eventbrite",
       "ok": true,
-      "nota": "40 registros leídos, 6 con fecha y ciudad válida"
+      "nota": "40 registros leídos, 7 con fecha y ciudad válida"
     },
     {
       "nombre": "parana",
@@ -149,22 +149,6 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/gulala-feria/"
     },
     {
-      "id": "sf-activaciones-en-disena-santa-fe-crea-tu-abanico",
-      "titulo": "Activaciones en Diseña Santa Fe | ¡Creá tu abanico!",
-      "descripcion": "",
-      "fecha": "2026-12-14",
-      "hora": "19:00",
-      "fin": "2026-12-14T19:45",
-      "lugar": "Estación Belgrano",
-      "ciudad": "Santa Fe",
-      "categoria": "muestras",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/activaciones-en-disena-santa-fe-crea-tu-abanico/"
-    },
-    {
       "id": "sf-memorabilia-los-rostros-de-nuestra-ciudad",
       "titulo": "Memorabilia: los rostros de nuestra ciudad",
       "descripcion": "",
@@ -245,12 +229,28 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/museo-de-la-ciudad-temporada-navidena/"
     },
     {
-      "id": "sf-activaciones-en-disena-santa-fe-antotipia-botanica",
-      "titulo": "Activaciones en Diseña Santa Fe | Antotipia botánica",
+      "id": "sf-detectives-de-lo-invisible",
+      "titulo": "Detectives de lo invisible",
       "descripcion": "",
       "fecha": "2026-12-17",
       "hora": "18:00",
-      "fin": "2026-12-17T18:45",
+      "fin": "2026-12-17T19:00",
+      "lugar": "Centro Experimental del Color",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/detectives-de-lo-invisible/"
+    },
+    {
+      "id": "sf-activaciones-en-disena-santa-fe-saborea-el-momento-picaditas",
+      "titulo": "Activaciones en Diseña Santa Fe | Saboreá el momento. Picaditas con onda",
+      "descripcion": "",
+      "fecha": "2026-12-17",
+      "hora": "19:00",
+      "fin": "2026-12-17T19:45",
       "lugar": "Estación Belgrano",
       "ciudad": "Santa Fe",
       "categoria": "muestras",
@@ -258,7 +258,7 @@
       "precio": "",
       "link": "",
       "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/activaciones-en-disena-santa-fe-antotipia-botanica/"
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/activaciones-en-disena-santa-fe-saborea-el-momento-picaditas-con-onda/"
     },
     {
       "id": "eb-standards-originals-tickets-2006489072830",
@@ -323,6 +323,22 @@
       "link": "",
       "fuente": "Agenda Santa Fe Ciudad",
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/feria-de-emprendedores-en-centro-friulano-edicion-navidena-2/"
+    },
+    {
+      "id": "eb-inteligencia-artificial-2027-la-era-de-los-agentes-tickets-2",
+      "titulo": "Inteligencia Artificial 2027 La era de los Agentes",
+      "descripcion": "Descubre cómo los agentes de IA están transformando el futuro en un encuentro presencial lleno de ideas y conexiones.",
+      "fecha": "2027-01-07",
+      "hora": "",
+      "fin": "2027-01-07T23:59",
+      "lugar": "Monte Caseros 266",
+      "ciudad": "Paraná",
+      "categoria": "charlas",
+      "gratis": false,
+      "precio": "",
+      "link": "",
+      "fuente": "Eventbrite",
+      "fuente_url": "https://www.eventbrite.com.ar/e/inteligencia-artificial-2027-la-era-de-los-agentes-tickets-2006762926935"
     }
   ]
 }
