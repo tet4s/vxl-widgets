@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T22:24:14.913Z",
+  "actualizado": "2026-12-15T16:46:05.377Z",
   "ciudades": [
     {
       "id": "parana",
@@ -1907,20 +1907,20 @@
                   "pos": 5,
                   "equipo": "CENTENARIO (VT)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1926/112888",
-                  "pj": 12,
-                  "g": 7,
+                  "pj": 13,
+                  "g": 8,
                   "p": 5,
-                  "gf": 918,
-                  "gc": 876,
-                  "pts": 19,
-                  "pct": "58,3",
+                  "gf": 999,
+                  "gc": 955,
+                  "pts": 21,
+                  "pct": "61,5",
                   "ultimo": {
                     "fecha": "2026-12-14T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "PERGAMINO BASQUET",
                     "visitante": "CENTENARIO (VT)",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 79,
+                    "marcador_visitante": 81,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2254/114918",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1926/112888"
@@ -2351,20 +2351,20 @@
                   "pos": 17,
                   "equipo": "PERGAMINO BASQUET",
                   "logo": "https://www.laliganacional.com.ar/escudos/2254/114918",
-                  "pj": 9,
+                  "pj": 10,
                   "g": 1,
-                  "p": 8,
-                  "gf": 718,
-                  "gc": 776,
-                  "pts": 10,
-                  "pct": "11,1",
+                  "p": 9,
+                  "gf": 797,
+                  "gc": 857,
+                  "pts": 11,
+                  "pct": "10,0",
                   "ultimo": {
                     "fecha": "2026-12-14T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "PERGAMINO BASQUET",
                     "visitante": "CENTENARIO (VT)",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 79,
+                    "marcador_visitante": 81,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2254/114918",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1926/112888"
@@ -2488,6 +2488,43 @@
               "tabla": [
                 {
                   "pos": 1,
+                  "equipo": "SALTA BASKET",
+                  "logo": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                  "pj": 11,
+                  "g": 9,
+                  "p": 2,
+                  "gf": 919,
+                  "gc": 802,
+                  "pts": 20,
+                  "pct": "81,8",
+                  "ultimo": {
+                    "fecha": "2026-12-14T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "MITRE (POSADAS)",
+                    "visitante": "SALTA BASKET",
+                    "marcador_local": 81,
+                    "marcador_visitante": 89,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-19T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SALTA BASKET",
+                    "visitante": "EL CEIBO (SF)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2039/114853"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 2,
                   "equipo": "BARRIO PARQUE",
                   "logo": "https://www.laliganacional.com.ar/escudos/1670/113655",
                   "pj": 10,
@@ -2520,44 +2557,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
                   },
                   "cambio_fuente": null,
-                  "cambio": 2,
-                  "destacado": false
-                },
-                {
-                  "pos": 2,
-                  "equipo": "SALTA BASKET",
-                  "logo": "https://www.laliganacional.com.ar/escudos/2641/112545",
-                  "pj": 10,
-                  "g": 8,
-                  "p": 2,
-                  "gf": 830,
-                  "gc": 721,
-                  "pts": 18,
-                  "pct": "80,0",
-                  "ultimo": {
-                    "fecha": "2026-12-12T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "COMUNICACIONES",
-                    "visitante": "SALTA BASKET",
-                    "marcador_local": 82,
-                    "marcador_visitante": 75,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1435/112548",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-14T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "MITRE (POSADAS)",
-                    "visitante": "SALTA BASKET",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
@@ -2594,7 +2594,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
                   },
                   "cambio_fuente": null,
-                  "cambio": -2,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2742,7 +2742,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
                   },
                   "cambio_fuente": null,
-                  "cambio": 2,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2816,7 +2816,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
                   },
                   "cambio_fuente": null,
-                  "cambio": -2,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2895,43 +2895,6 @@
                 },
                 {
                   "pos": 12,
-                  "equipo": "MITRE (POSADAS)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1725/115054",
-                  "pj": 9,
-                  "g": 4,
-                  "p": 5,
-                  "gf": 656,
-                  "gc": 691,
-                  "pts": 13,
-                  "pct": "44,4",
-                  "ultimo": {
-                    "fecha": "2026-12-12T22:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "MITRE (POSADAS)",
-                    "visitante": "HINDU (C)",
-                    "marcador_local": 79,
-                    "marcador_visitante": 78,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1789/114045"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-14T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "MITRE (POSADAS)",
-                    "visitante": "SALTA BASKET",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 13,
                   "equipo": "HINDU (C)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1789/114045",
                   "pj": 12,
@@ -2964,7 +2927,44 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 13,
+                  "equipo": "MITRE (POSADAS)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1725/115054",
+                  "pj": 10,
+                  "g": 4,
+                  "p": 6,
+                  "gf": 737,
+                  "gc": 780,
+                  "pts": 14,
+                  "pct": "40,0",
+                  "ultimo": {
+                    "fecha": "2026-12-14T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "MITRE (POSADAS)",
+                    "visitante": "SALTA BASKET",
+                    "marcador_local": 81,
+                    "marcador_visitante": 89,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-17T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "MITRE (POSADAS)",
+                    "visitante": "BARRIO PARQUE",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
