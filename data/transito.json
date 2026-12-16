@@ -1,9 +1,65 @@
 {
-  "timestamp": "2026-12-16T08:06:15.932Z",
-  "timestamp_epoch": 1797408375,
+  "timestamp": "2026-12-16T18:59:06.704Z",
+  "timestamp_epoch": 1797447546,
   "source": "vxl-transito-ar",
-  "cantidad": 9,
+  "cantidad": 11,
   "items": [
+    {
+      "id": "elonce:Habrá cambios en los recorridos de colectivos por…",
+      "titulo": "Habrá cambios en los recorridos de colectivos por el evento Viví Paseo 25 de Mayo",
+      "categoria": "cortes",
+      "tipo": "corte_total",
+      "fecha": "2026-12-16T00:00:00-03:00",
+      "fecha_raw": "2026-12-16T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "San Martín"
+      ],
+      "resumen": "San Martín",
+      "descripcion": "San Martín",
+      "enlace": "https://www.elonce.com/parana/vivi-paseo-25-de-mayo-cambios-en-los-recorridos-de-colectivos.htm",
+      "lat": -31.724940305005646,
+      "lon": -60.52720993296288,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle San",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-20T02:59:00.000Z",
+        "tipo": "explicita",
+        "detalle": "hasta el 20/12 02:59"
+      },
+      "vigente_hasta": "2026-12-20T02:59:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.724940305005646,
+              -60.52720993296288
+            ]
+          ],
+          "calle": "San Martín",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Además, habrá alrededor de 40 puntos gastronómicos y diferentes actividades que se extenderán hasta calle San Martín.",
+          "entre": "",
+          "texto": "San Martín"
+        }
+      ],
+      "puntos": [
+        [
+          -31.724940305005646,
+          -60.52720993296288
+        ]
+      ]
+    },
     {
       "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
@@ -32,7 +88,7 @@
       "vigencia": {
         "hasta": "2027-01-15T03:00:00.000Z",
         "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
+        "detalle": "estimado: obra (30 días) (sin plazo en la nota)"
       },
       "vigente_hasta": "2027-01-15T03:00:00.000Z",
       "fuente_tipo": "noticia",
@@ -49,7 +105,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "miércoles 16 de diciembre de 2026 18.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "miércoles 16 de diciembre de 2026 30.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -65,7 +121,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "miércoles 16 de diciembre de 2026 18.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "miércoles 16 de diciembre de 2026 30.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -104,7 +160,7 @@
       "vigencia": {
         "hasta": "2027-01-15T03:00:00.000Z",
         "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
+        "detalle": "estimado: obra (30 días) (sin plazo en la nota)"
       },
       "vigente_hasta": "2027-01-15T03:00:00.000Z",
       "fuente_tipo": "noticia",
@@ -161,7 +217,7 @@
       "vigencia": {
         "hasta": "2027-01-15T03:00:00.000Z",
         "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
+        "detalle": "estimado: obra (30 días) (sin plazo en la nota)"
       },
       "vigente_hasta": "2027-01-15T03:00:00.000Z",
       "fuente_tipo": "noticia",
@@ -423,7 +479,7 @@
       "fecha": "2026-12-10T00:00:00-03:00",
       "fecha_raw": "2026-12-10T00:00:00-03:00",
       "horario": null,
-      "motivo": "",
+      "motivo": "Obra en la vía pública",
       "franja": "",
       "calles": [
         "Larramendi"
@@ -457,7 +513,7 @@
           "calle": "Larramendi",
           "desde": null,
           "hasta": null,
-          "motivo": "",
+          "motivo": "Obra en la vía pública",
           "franja": "",
           "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
           "vence": "2026-12-24T02:59:00.000Z",
@@ -674,6 +730,38 @@
           -60.463126230388326
         ]
       ]
+    },
+    {
+      "id": "ellitoral:Rosario:",
+      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+      "categoria": "cortes",
+      "tipo": "reduccion",
+      "fecha": "",
+      "fecha_raw": "",
+      "horario": null,
+      "motivo": "",
+      "franja": "",
+      "calles": [],
+      "resumen": "",
+      "descripcion": "",
+      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-rutas-autopistas-areametropolitana-accesos-provinciadesantafe_0_byenaPmmPS.html",
+      "lat": null,
+      "lon": null,
+      "sin_ubicacion": true,
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "via": "RN 174 · Autopista Rosario",
+      "km_desde": "00",
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-17T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "boletín del día"
+      },
+      "vigente_hasta": "2026-12-17T02:59:00.000Z",
+      "fuente_tipo": "estado",
+      "segmentos": [],
+      "puntos": null
     }
   ]
 }

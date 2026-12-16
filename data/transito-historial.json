@@ -1,6 +1,68 @@
 {
-  "actualizado": "2026-12-16T08:06:15.923Z",
+  "actualizado": "2026-12-16T18:59:06.702Z",
   "items": {
+    "parana|san martin|obra en la via publica": {
+      "item": {
+        "id": "elonce:Habrá cambios en los recorridos de colectivos por…",
+        "titulo": "Habrá cambios en los recorridos de colectivos por el evento Viví Paseo 25 de Mayo",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-16T00:00:00-03:00",
+        "fecha_raw": "2026-12-16T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "San Martín"
+        ],
+        "resumen": "San Martín",
+        "descripcion": "San Martín",
+        "enlace": "https://www.elonce.com/parana/vivi-paseo-25-de-mayo-cambios-en-los-recorridos-de-colectivos.htm",
+        "lat": -31.724940305005646,
+        "lon": -60.52720993296288,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle San",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-20T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 20/12 02:59"
+        },
+        "vigente_hasta": "2026-12-20T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.724940305005646,
+                -60.52720993296288
+              ]
+            ],
+            "calle": "San Martín",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Además, habrá alrededor de 40 puntos gastronómicos y diferentes actividades que se extenderán hasta calle San Martín.",
+            "entre": "",
+            "texto": "San Martín"
+          }
+        ],
+        "puntos": [
+          [
+            -31.724940305005646,
+            -60.52720993296288
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-16T18:59:06.702Z",
+      "ultima_vez_vista": "2026-12-16T18:59:06.702Z",
+      "recuperada": false
+    },
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
         "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
@@ -30,7 +92,7 @@
         "vigencia": {
           "hasta": "2027-01-15T03:00:00.000Z",
           "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
+          "detalle": "estimado: obra (30 días) (sin plazo en la nota)"
         },
         "vigente_hasta": "2027-01-15T03:00:00.000Z",
         "fuente_tipo": "noticia",
@@ -47,7 +109,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "miércoles 16 de diciembre de 2026 18.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "miércoles 16 de diciembre de 2026 30.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -63,7 +125,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "miércoles 16 de diciembre de 2026 18.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "miércoles 16 de diciembre de 2026 30.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -108,7 +170,7 @@
         "vigencia": {
           "hasta": "2027-01-15T03:00:00.000Z",
           "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
+          "detalle": "estimado: obra (30 días) (sin plazo en la nota)"
         },
         "vigente_hasta": "2027-01-15T03:00:00.000Z",
         "fuente_tipo": "noticia",
@@ -171,7 +233,7 @@
         "vigencia": {
           "hasta": "2027-01-15T03:00:00.000Z",
           "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
+          "detalle": "estimado: obra (30 días) (sin plazo en la nota)"
         },
         "vigente_hasta": "2027-01-15T03:00:00.000Z",
         "fuente_tipo": "noticia",
@@ -231,6 +293,108 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-10-28T00:00:00-03:00",
       "ultima_vez_vista": "2026-11-09T21:18:10.563Z",
+      "recuperada": false
+    },
+    "parana|larramendi|obra en la via publica": {
+      "item": {
+        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
+        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-10T00:00:00-03:00",
+        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Larramendi"
+        ],
+        "resumen": "Larramendi",
+        "descripcion": "Larramendi",
+        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
+        "lat": -31.71204004163131,
+        "lon": -60.55855622038711,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Larramendi",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-24T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 24/12 02:59"
+        },
+        "vigente_hasta": "2026-12-24T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.71204004163131,
+                -60.55855622038711
+              ]
+            ],
+            "calle": "Larramendi",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
+            "vence": "2026-12-24T02:59:00.000Z",
+            "vigencia": "explicita",
+            "entre": "",
+            "texto": "Larramendi"
+          }
+        ],
+        "puntos": [
+          [
+            -31.71204004163131,
+            -60.55855622038711
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-11T00:05:24.212Z",
+      "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
+      "recuperada": false
+    },
+    "rosario||": {
+      "item": {
+        "id": "ellitoral:Rosario:",
+        "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+        "categoria": "cortes",
+        "tipo": "reduccion",
+        "fecha": "",
+        "fecha_raw": "",
+        "horario": null,
+        "motivo": "",
+        "franja": "",
+        "calles": [],
+        "resumen": "",
+        "descripcion": "",
+        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-rutas-autopistas-areametropolitana-accesos-provinciadesantafe_0_byenaPmmPS.html",
+        "lat": null,
+        "lon": null,
+        "sin_ubicacion": true,
+        "localidad": "Rosario",
+        "provincia": "Santa Fe",
+        "via": "RN 174 · Autopista Rosario",
+        "km_desde": "00",
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-17T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "boletín del día"
+        },
+        "vigente_hasta": "2026-12-17T02:59:00.000Z",
+        "fuente_tipo": "estado",
+        "segmentos": [],
+        "puntos": null
+      },
+      "fuente_tipo": "estado",
+      "primera_vez": "2026-12-16T18:59:06.702Z",
+      "ultima_vez_vista": "2026-12-16T18:59:06.702Z",
       "recuperada": false
     },
     "parana|larramendi|": {
@@ -295,7 +459,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-11T15:01:26.467Z",
       "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|corrientes~urquiza|obra en la via publica": {
       "item": {
@@ -709,70 +873,6 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-11-20T01:44:05.549Z",
       "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
-      "recuperada": true
-    },
-    "parana|larramendi|obra en la via publica": {
-      "item": {
-        "id": "elonce:El Club de Pescadores rehabilitó su ingreso por la…",
-        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-        "categoria": "cortes",
-        "tipo": "reduccion",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Larramendi"
-        ],
-        "resumen": "Larramendi",
-        "descripcion": "Larramendi",
-        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
-        "lat": -31.71204004163131,
-        "lon": -60.55855622038711,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Larramendi",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-17T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 17/12 02:59"
-        },
-        "vigente_hasta": "2026-12-17T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.71204004163131,
-                -60.55855622038711
-              ]
-            ],
-            "calle": "Larramendi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
-            "vence": "2026-12-17T02:59:00.000Z",
-            "vigencia": "explicita",
-            "entre": "",
-            "texto": "Larramendi"
-          }
-        ],
-        "puntos": [
-          [
-            -31.71204004163131,
-            -60.55855622038711
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-11T00:05:24.212Z",
-      "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
       "recuperada": true
     },
     "parana|la paz|obra en la via publica": {
