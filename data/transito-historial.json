@@ -1,84 +1,14 @@
 {
-  "actualizado": "2026-12-15T16:51:18.976Z",
+  "actualizado": "2026-12-16T08:06:15.923Z",
   "items": {
-    "parana|cordoba entre garay y malvinas|obra en la via publica": {
-      "item": {
-        "id": "elonce:Inspectora de Tránsito cayó de una moto oficial: a…",
-        "titulo": "Inspectora de Tránsito cayó de una moto oficial: adujo que perdió el control al atravesar un pozo",
-        "categoria": "accidentes",
-        "tipo": "choque",
-        "fecha": "2026-12-15T00:00:00-03:00",
-        "fecha_raw": "2026-12-15T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Córdoba entre Garay y Malvinas"
-        ],
-        "resumen": "Córdoba entre Garay y Malvinas",
-        "descripcion": "Córdoba entre Garay y Malvinas",
-        "enlace": "https://www.elonce.com/parana/una-inspectora-de-transito-cayo-de-su-moto-tras-pasar-por-un-pozo.htm",
-        "lat": -31.7239034,
-        "lon": -60.5310987,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Córdoba",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-16T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
-        },
-        "vigente_hasta": "2026-12-16T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.7239034,
-                -60.5310987
-              ],
-              [
-                -31.7226412,
-                -60.5306144
-              ]
-            ],
-            "calle": "Córdoba",
-            "desde": "Garay",
-            "hasta": "Malvinas",
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "El accidente ocurrió sobre calle Córdoba, entre Garay y Malvinas, donde un hundimiento en el asfalto habría provocado que perdiera la estabilidad del vehículo, registró Elonce.",
-            "entre": "Garay y Malvinas",
-            "texto": "Córdoba entre Garay y Malvinas"
-          }
-        ],
-        "puntos": [
-          [
-            -31.7239034,
-            -60.5310987
-          ],
-          [
-            -31.7226412,
-            -60.5306144
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-15T16:51:18.976Z",
-      "ultima_vez_vista": "2026-12-15T16:51:18.976Z",
-      "recuperada": false
-    },
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
         "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
         "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-15T00:00:00-03:00",
-        "fecha_raw": "2026-12-15T00:00:00-03:00",
+        "fecha": "2026-12-16T00:00:00-03:00",
+        "fecha_raw": "2026-12-16T00:00:00-03:00",
         "horario": null,
         "motivo": "Obra en la vía pública",
         "franja": "",
@@ -98,11 +28,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-14T03:00:00.000Z",
+          "hasta": "2027-01-15T03:00:00.000Z",
           "tipo": "estimada",
           "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2027-01-14T03:00:00.000Z",
+        "vigente_hasta": "2027-01-15T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -117,7 +47,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "martes 15 de diciembre de 2026 28.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "miércoles 16 de diciembre de 2026 18.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -133,7 +63,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "martes 15 de diciembre de 2026 28.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "miércoles 16 de diciembre de 2026 18.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -156,8 +86,8 @@
         "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
         "categoria": "obras",
         "tipo": "obra",
-        "fecha": "2026-12-15T00:00:00-03:00",
-        "fecha_raw": "2026-12-15T00:00:00-03:00",
+        "fecha": "2026-12-16T00:00:00-03:00",
+        "fecha_raw": "2026-12-16T00:00:00-03:00",
         "horario": null,
         "motivo": "Mantenimiento de red cloacal",
         "franja": "",
@@ -176,11 +106,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-14T03:00:00.000Z",
+          "hasta": "2027-01-15T03:00:00.000Z",
           "tipo": "estimada",
           "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2027-01-14T03:00:00.000Z",
+        "vigente_hasta": "2027-01-15T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -218,8 +148,8 @@
         "titulo": "El Municipio de Paraná realiza trabajos de mantenimiento y reparación en las redes de agua y cloaca",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-15T00:00:00-03:00",
-        "fecha_raw": "2026-12-15T00:00:00-03:00",
+        "fecha": "2026-12-16T00:00:00-03:00",
+        "fecha_raw": "2026-12-16T00:00:00-03:00",
         "horario": null,
         "motivo": "Mantenimiento de red de agua",
         "franja": "",
@@ -239,11 +169,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-14T03:00:00.000Z",
+          "hasta": "2027-01-15T03:00:00.000Z",
           "tipo": "estimada",
           "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2027-01-14T03:00:00.000Z",
+        "vigente_hasta": "2027-01-15T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -307,8 +237,8 @@
       "item": {
         "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
         "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-        "categoria": "accidentes",
-        "tipo": "choque",
+        "categoria": "cortes",
+        "tipo": "corte_total",
         "fecha": "2026-12-10T00:00:00-03:00",
         "fecha_raw": "2026-12-10T00:00:00-03:00",
         "horario": null,
@@ -329,11 +259,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2026-12-17T02:59:00.000Z",
+          "hasta": "2026-12-24T02:59:00.000Z",
           "tipo": "explicita",
-          "detalle": "hasta el 17/12 02:59"
+          "detalle": "hasta el 24/12 02:59"
         },
-        "vigente_hasta": "2026-12-17T02:59:00.000Z",
+        "vigente_hasta": "2026-12-24T02:59:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -349,7 +279,7 @@
             "motivo": "",
             "franja": "",
             "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
-            "vence": "2026-12-17T02:59:00.000Z",
+            "vence": "2026-12-24T02:59:00.000Z",
             "vigencia": "explicita",
             "entre": "",
             "texto": "Larramendi"

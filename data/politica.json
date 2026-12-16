@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-15T16:45:09.316Z",
-  "timestamp_epoch": 1797353109,
-  "total_noticias": 104,
+  "last_updated": "2026-12-16T08:03:02.692Z",
+  "timestamp_epoch": 1797408182,
+  "total_noticias": 97,
   "window_days": 7,
   "categorias": [
     {
@@ -12,29 +12,29 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 25
+      "total": 20
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 41
+      "total": 36
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 24
+      "total": 26
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 41
+      "total": 42
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 11
+      "total": 8
     },
     {
       "id": "entre_rios",
@@ -44,12 +44,12 @@
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 6
+      "total": 5
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 16
+      "total": 12
     },
     {
       "id": "chaco",
@@ -63,6 +63,175 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Diputados. Con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y la ley de biocombustibles",
+      "resumen": "La Cámara baja sesionará desde las 12; el oficialismo espera capitalizar el acuerdo con los gobernadores aliados, aunque persisten resistencias a varios artículos del proyecto de defensa de la soberanía nacional",
+      "titulo_info": "Con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y la ley de biocombustibles en Diputados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/diputados-con-dudas-sobre-malvinas-el-gobierno-busca-sancionar-la-suspension-de-las-paso-y-la-ley-de-nid16122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Tras la muerte del niño de 12 años. Se promulgó la ley Joaquín para la seguridad en instituciones deportivas",
+      "resumen": "Así lo dispuso el Poder Ejecutivo en el Boletín Oficial; la norma establece medidas de seguridad obligatorias para la instalación y el mantenimiento de equipamiento deportivo y recreativo en espacios públicos y privados",
+      "titulo_info": "El Poder Ejecutivo promulgó la ley Joaquín para la seguridad en instituciones deportivas publicada en el Boletín Oficial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-ley-joaquin-para-la-seguridad-en-instituciones-deportivas-nid16122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "En el Boletín Oficial. El Gobierno promulgó la nueva ley de Discapacidad",
+      "resumen": "El Poder Ejecutivo puso en marcha la Ley 27829, que establece nuevos requisitos para acceder a las pensiones no contributivas y garantiza su compatibilidad con el empleo formal bajo determinadas condiciones",
+      "titulo_info": "El Poder Ejecutivo promulgó la nueva ley de Discapacidad que fija requisitos para pensiones y su compatibilidad con el empleo formal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-nueva-ley-de-discapacidad-nid16122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "DIVERSOS SECTORES PARTICIPARON DE UNA REUNIÓN CONVOCADA POR ECOLOGÍA PARA TRABAJAR SOBRE LA REGLAMENTACIÓN DE LEYES DE BOSQUES NATIVOS",
+      "resumen": "El Ministerio de Ecología y Recursos Naturales Renovables de Misiones, a cargo del ministro A Martín Recamán, realizó este una reunión de trabajo para analizar los alcances y avanzar en...",
+      "titulo_info": "El Ministerio de Ecología de Misiones realizó una reunión de trabajo para avanzar en la reglamentación de leyes de bosques nativos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T07:59:26.107Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://misiones.gob.ar/diversos-sectores-participaron-de-una-reunion-convocada-por-ecologia-para-trabajar-sobre-la-reglamentacion-de-leyes-de-bosques-nativos/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "Convenio Colectivo de Trabajo: buscan unificar la jornada laboral y ampliar las licencias de los estatales",
+      "resumen": "",
+      "titulo_info": "Buscan unificar la jornada laboral y ampliar licencias de estatales mediante un nuevo Convenio Colectivo de Trabajo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T07:59:26.284Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/avanzo-la-discusion-del-convenio-colectivo-de-trabajo-para-estatales-entrerrianos-que-cambios-contempla.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "El Gobernador anunció en Mirador Tec, nuevas inversiones privadas en innovación y tecnología",
+      "resumen": "",
+      "titulo_info": "El Gobernador anunció nuevas inversiones privadas en innovación y tecnología durante el evento Mirador Tec",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T07:59:26.284Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/anuncio-nuevas-inversiones-un-laboratorio-farmaceutico-y-proyectos-para-2027.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "El Gobierno va por la media sanción del proyecto de “Soberanía”, con los cambios que exigió Trump",
+      "resumen": "El texto llega al recinto tras sumar las modificaciones impuestas por Estados Unidos, especialmente para limitar sanciones a empresas vinculadas con el saqueo del petróleo de las Islas Malvinas. En el recinto se jugará también la interna libertaria.",
+      "titulo_info": "El Gobierno busca la media sanción del proyecto de Soberanía con los cambios exigidos por Estados Unidos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T07:59:26.599Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/16/el-gobierno-va-por-la-media-sancion-del-proyecto-de-soberania-con-los-cambios-que-exigio-trump/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "En consonancia con la media nacional, Entre Ríos tiene un 20% de afiliados en su padrón electoral",
+      "resumen": "",
+      "titulo_info": "Entre Ríos registra un veinte por ciento de afiliados en su padrón electoral en consonancia con la media nacional",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T07:59:25.217Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/15/483103-en-consonancia-con-la-media-nacional-entre-rios-tiene-un-20por_ciento-de-afiliados-en-su-padron-electoral",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Suspensión de las PASO: El Gobierno se juega su quimera electoral en Diputados",
+      "resumen": "Los Milei ponen a prueba su tesis de que la reforma política las allana el camino para 2027. Mientras, el peronismo enfrenta divisiones internas y busca alternativas para definir candidaturas.",
+      "titulo_info": "El Gobierno impulsa en Diputados el proyecto de suspensión de las PASO de cara a los comicios",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T07:59:26.599Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/16/suspension-de-las-paso-el-gobierno-se-juega-su-quimera-electoral-en-diputados/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "El Gobierno presentó en paritarias el proyecto del primer convenio colectivo para la Administración Pública",
+      "resumen": "",
+      "titulo_info": "El Gobierno presentó en paritarias el proyecto del primer convenio colectivo para la Administración Pública y está en debate",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T07:59:25.217Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/15/483091-el-gobierno-presento-en-paritarias-el-proyecto-del-primer-convenio-colectivo-para-la-administracion-publica",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Fuerza Suma cuestiona el acuerdo con Estados Unidos y pide un debate pleno en el Senado",
+      "resumen": "La organización advierte que el entendimiento podría limitar la autonomía comercial y regulatoria argentina, afectar competencias provinciales y debilitar la integración regional.",
+      "titulo_info": "Fuerza Suma presentó un reclamo para cuestionar el acuerdo con Estados Unidos y exige un debate pleno en el Senado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T07:59:26.599Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/15/fuerza-suma-cuestiona-el-acuerdo-con-estados-unidos-y-pide-un-debate-pleno-en-el-senado/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Quedaron promulgadas la Ley de Discapacidad y la Ley Joaquín: los principales cambios",
+      "resumen": "",
+      "titulo_info": "Quedaron promulgadas oficialmente la nueva Ley de Discapacidad y la Ley Joaquín tras su aprobación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T07:59:26.262Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El tour del primer ministro armenio en el megahotel de Donald Trump",
+      "resumen": "Nikol Pashinián recorrió las instalaciones de Mar-a-Lago, en Florida, donde se lleva a cabo una cumbre del G20.",
+      "titulo_info": "El primer ministro armenio Nikol Pashinián recorrió las instalaciones del megahotel Mar-a-Lago en Florida durante una cumbre del G20",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T07:59:26.262Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.clarin.com/videos/tour-primer-ministro-armenio-megahotel-donald-trump_3_Fax1xDfi1t.html",
+      "fuente": "Clarín Política"
+    },
     {
       "titulo": "Presupuesto 2027: aprobado el proyecto se convirtió en Ley Provincial 6771",
       "resumen": "",
@@ -118,6 +287,19 @@
       "fuente": "Clarín Política"
     },
     {
+      "titulo": "La Justicia allanó el hospital de PAMI que La Cámpora inauguró dos veces pero que nunca se terminó",
+      "resumen": "",
+      "titulo_info": "Justicia allana hospital de PAMI inaugurado dos veces por La Cámpora y sin terminar",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-15T16:42:05.105Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
       "titulo": "HACIENDA: AVANZAN LAS GESTIONES PARA CONSTRUIR EL NUEVO PUENTE SOBRE EL ARROYO PIRAY MINÍ Y RENOVAR LA RUTA PROVINCIAL 17",
       "resumen": "Días atrás, en la sede de la Dirección Provincial de Vialidad (DPV), el gobernador Hugo Passalacqua encabezó el acto de apertura de sobres correspondiente a la Licitación Pública Internacional Nº...",
       "titulo_info": "Gobernador Passalacqua impulsa licitación para nuevo puente sobre Arroyo Piray Miní y renovación de Ruta 17",
@@ -141,45 +323,6 @@
         "elecciones"
       ],
       "url": "/politica/cuatro-concejales-analizaron-la-gestion-municipal-y-plantearon-sus-desafios-para-2027.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "La Justicia allanó el hospital de PAMI que La Cámpora inauguró dos veces pero que nunca se terminó",
-      "resumen": "",
-      "titulo_info": "Justicia allana hospital de PAMI inaugurado dos veces por La Cámpora y sin terminar",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-15T16:42:05.105Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "obras"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Se habilitó el Puente Pasarella en Ruiz de Montoya",
-      "resumen": "Luego de bajar el caudal del arroyo Cuña Pirú, se volvió a habilitar este martes el viaducto, pero se solicita a los automovilistas circular con precaución. El puente sobre el Tabay permanece cerrado",
-      "titulo_info": "Habilitan Puente Pasarella en Ruiz de Montoya tras bajante del arroyo Cuña Pirú, puente sobre el Tabay sigue cerrado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-15T16:42:05.478Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/15/933421-se-habilito-el-puente-pasarella-en-ruiz-de-montoya",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Gustavo Bastian sobre el peronismo y las elecciones: “No hay margen para una unidad a los empujones”",
-      "resumen": "",
-      "titulo_info": "Bastian sobre peronismo y elecciones: No hay margen para una unidad a los empujones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-15T16:42:05.307Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/politica/gustavo-bastian-sobre-el-peronismo-y-las-elecciones-no-hay-margen-para-una-unidad-a-los-empujones.htm",
       "fuente": "Elonce Política"
     },
     {
@@ -209,6 +352,19 @@
       "fuente": "Territorio Digital"
     },
     {
+      "titulo": "Gustavo Bastian sobre el peronismo y las elecciones: “No hay margen para una unidad a los empujones”",
+      "resumen": "",
+      "titulo_info": "Bastian sobre peronismo y elecciones: No hay margen para una unidad a los empujones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-15T16:42:05.307Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/politica/gustavo-bastian-sobre-el-peronismo-y-las-elecciones-no-hay-margen-para-una-unidad-a-los-empujones.htm",
+      "fuente": "Elonce Política"
+    },
+    {
       "titulo": "La UATRE resiste la intervención y el oficialismo ganó las elecciones con el 98% de los votos",
       "resumen": "",
       "titulo_info": "El gremio UATRE resiste la intervención dispuesta mientras el oficialismo ganó las internas con el 98 por ciento de los votos",
@@ -220,6 +376,19 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Se habilitó el Puente Pasarella en Ruiz de Montoya",
+      "resumen": "Luego de bajar el caudal del arroyo Cuña Pirú, se volvió a habilitar este martes el viaducto, pero se solicita a los automovilistas circular con precaución. El puente sobre el Tabay permanece cerrado",
+      "titulo_info": "Habilitan Puente Pasarella en Ruiz de Montoya tras bajante del arroyo Cuña Pirú, puente sobre el Tabay sigue cerrado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-15T16:42:05.478Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/15/933421-se-habilito-el-puente-pasarella-en-ruiz-de-montoya",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "El Gobierno convocó a paritaria para tratar el nuevo Convenio Colectivo de Trabajo",
@@ -235,19 +404,6 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Proponen ampliar por ley el destino del Fondo Minero para fortalecer el entramado industrial entrerriano",
-      "resumen": "",
-      "titulo_info": "Proponen ampliar por ley el destino del Fondo Minero para fortalecer el entramado industrial entrerriano y el proyecto fue presentado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-15T16:42:04.565Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/15/483007-proponen-ampliar-por-ley-el-destino-del-fondo-minero-para-fortalecer-el-entramado-industrial-entrerriano",
-      "fuente": "APF Digital"
-    },
-    {
       "titulo": "El diputado que responsabilizó a Santiago Caputo por lo ocurrido en el PAMI de Santa Cruz quiere ser gobernador",
       "resumen": "Se trata de Jairo Guzmán, quien tras la muerte de Maximiliano Kruger aseguró que su proyecto político sigue en pie; no quiere acuerdos con el gobernador Vidal",
       "titulo_info": "El diputado santacruceño Jairo Guzmán, que responsabilizó a Santiago Caputo por el caso PAMI, aspira a ser gobernador y su proyecto está en pie",
@@ -261,16 +417,16 @@
       "fuente": "La Nación Política"
     },
     {
-      "titulo": "El Gobierno convoca a paritaria para tratar el nuevo Convenio Colectivo de Trabajo",
+      "titulo": "Proponen ampliar por ley el destino del Fondo Minero para fortalecer el entramado industrial entrerriano",
       "resumen": "",
-      "titulo_info": "El Gobierno provincial convoca a paritaria para tratar el nuevo Convenio Colectivo de Trabajo y la medida fue presentada",
+      "titulo_info": "Proponen ampliar por ley el destino del Fondo Minero para fortalecer el entramado industrial entrerriano y el proyecto fue presentado",
       "titulo_info_src": "llm",
       "fecha": "2026-12-15T16:42:04.565Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
-        "gobierno"
+        "leyes"
       ],
-      "url": "/noticias/2026/12/14/482875-el-gobierno-convoca-a-paritaria-para-tratar-el-nuevo-convenio-colectivo-de-trabajo",
+      "url": "/noticias/2026/12/15/483007-proponen-ampliar-por-ley-el-destino-del-fondo-minero-para-fortalecer-el-entramado-industrial-entrerriano",
       "fuente": "APF Digital"
     },
     {
@@ -284,6 +440,19 @@
         "leyes"
       ],
       "url": "/noticias/2026/12/15/483022-gremios-docentes-nacionales-rechazaron-el-dnu-que-busca-eludir-al-congreso-y-reformar-la-ley-de-educacion",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "El Gobierno convoca a paritaria para tratar el nuevo Convenio Colectivo de Trabajo",
+      "resumen": "",
+      "titulo_info": "El Gobierno provincial convoca a paritaria para tratar el nuevo Convenio Colectivo de Trabajo y la medida fue presentada",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-15T16:42:04.565Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/14/482875-el-gobierno-convoca-a-paritaria-para-tratar-el-nuevo-convenio-colectivo-de-trabajo",
       "fuente": "APF Digital"
     },
     {
@@ -992,16 +1161,16 @@
       "fuente": "El Litoral Política"
     },
     {
-      "titulo": "OBTUVO DICTAMEN LA EMERGENCIA PRODUCTIVA DE LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS",
+      "titulo": "SE REUNIÓ LA COMISIÓN DE LEGISLACIÓN GENERAL Y ANALIZÓ UN AMPLIO TEMARIO DE PROYECTOS DE LEY",
       "resumen": "",
-      "titulo_info": "Obtuvo dictamen el proyecto de emergencia productiva para las micro, pequeñas y medianas empresas",
+      "titulo_info": "La Comisión de Legislación General se reunió y analizó un amplio temario de proyectos de ley",
       "titulo_info_src": "llm",
       "fecha": "2026-12-12T07:38:44.548Z",
       "jurisdiccion": "nacional",
       "categorias": [
         "leyes"
       ],
-      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/apymes171126.jpeg",
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/aleggeneral191126.jpeg",
       "fuente": "Diputados Nación"
     },
     {
@@ -1057,16 +1226,16 @@
       "fuente": "Gobierno de Misiones"
     },
     {
-      "titulo": "SE REUNIÓ LA COMISIÓN DE LEGISLACIÓN GENERAL Y ANALIZÓ UN AMPLIO TEMARIO DE PROYECTOS DE LEY",
+      "titulo": "OBTUVO DICTAMEN LA EMERGENCIA PRODUCTIVA DE LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS",
       "resumen": "",
-      "titulo_info": "La Comisión de Legislación General se reunió y analizó un amplio temario de proyectos de ley",
+      "titulo_info": "Obtuvo dictamen el proyecto de emergencia productiva para las micro, pequeñas y medianas empresas",
       "titulo_info_src": "llm",
       "fecha": "2026-12-12T07:38:44.548Z",
       "jurisdiccion": "nacional",
       "categorias": [
         "leyes"
       ],
-      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/aleggeneral191126.jpeg",
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/apymes171126.jpeg",
       "fuente": "Diputados Nación"
     },
     {
@@ -1162,267 +1331,6 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/11/932757-a-43-anos-del-regreso-de-la-democracia-puerto-rico-inauguro-la-plazoleta-presidente-raul-alfonsin",
       "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Insólita elección en un pueblo de Chubut: tiene que votar dos veces intendente con diferencia de 90 días y si uno de los cuatro candidatos reelige, no podrá volver a g…",
-      "resumen": "",
-      "titulo_info": "Un pueblo de Chubut deberá votar intendente dos veces con una diferencia de 90 días según lo establecido por el sistema electoral local",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-12T07:38:34.308Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Puerto Esperanza firmó convenio con la UNaM y tendrá siete carreras universitarias gratuitas a partir de 2027",
-      "resumen": "El acuerdo permitirá incorporar a la localidad al programa Económicas en Territorio de la UNaM. La oferta incluirá cuatro carreras de grado y tres tecnicaturas, con cursado gratuito y modalidad híbrida desde el ciclo lectivo 2027, a través de un Polo Educativo municipal",
-      "titulo_info": "Puerto Esperanza firmó un convenio con la UNaM para dictar siete carreras universitarias gratuitas desde 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-12T07:38:33.944Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/11/932769-puerto-esperanza-firmo-convenio-con-la-unam-y-tendra-siete-carreras-universitarias-gratuitas-a-partir-de-2027",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Javier Milei inauguró un Centro de Formación de Capital Humano en Mar del Plata y anunció vouchers de oficios para el todo el país",
-      "resumen": "",
-      "titulo_info": "El presidente Javier Milei inauguró un Centro de Formación de Capital Humano en Mar del Plata y anunció vouchers de oficios para todo el país",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-12T07:38:33.031Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/noticias/2026/12/11/482616-javier-milei-inauguro-un-centro-de-formacion-de-capital-humano-en-mar-del-plata-y-anuncio-vouchers-de-oficios-para-el-todo-el-pais",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Invitan a celebrar las fiestas sin estruendos y recuerdan vigencia de la ordenanza que prohíbe la pirotecnia sonora en Posadas",
-      "resumen": "La normativa alcanza la comercialización y el uso de artículos de alto impacto sonoro en todo el municipio. Solo están permitidos los productos con efectos lumínicos o fumígenos que no generen estruendos",
-      "titulo_info": "Recuerdan la vigencia de la ordenanza que prohíbe la pirotecnia sonora en Posadas para prohibir su comercialización y uso en todo el municipio",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-12T07:38:33.944Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/11/932601-invitan-a-celebrar-las-fiestas-sin-estruendos-y-recuerdan-vigencia-de-la-ordenanza-que-prohibe-la-pirotecnia-sonora-en-posadas",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El Gobierno logró dictaminar el presupuesto en el Senado tras llegar a un acuerdo con las universidades",
-      "resumen": "Con 10 firmas de senadores libertarios y de la UCR el Gobierno se aseguró un despacho que modifica la media sanción en Diputados para llevar el Presupuesto a la Cámara alta el próximo jueves 17 de diciembre",
-      "titulo_info": "El Gobierno logró dictamen de mayoría en el Senado para el Presupuesto tras acordar con las universidades, de cara a la sesión prevista para el jueves 17 de diciembre",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-12T07:38:32.277Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/patricia-bullrich-convoco-a-los-rectores-antes-del-tratamiento-en-comision-del-presupuesto-nid10122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Salud pública santafesina: el Hospital Iturraspe realizó una cirugía inédita en el centro-norte para tratar a una paciente con cáncer",
-      "resumen": "El ministro de Justicia y Seguridad lo afirmó durante el acto de egreso de 504 egresados que se incorporarán a la Policía de Santa Fe. “Sin seguridad no puede haber cultura, turismo, educación ni desarrollo económico”, subrayó.",
-      "titulo_info": "El ministro de Justicia y Seguridad afirmó durante el acto de egreso de 504 nuevos agentes que se incorporarán a la Policía de Santa Fe que sin seguridad no hay desarrollo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-12T00:00:15.631Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288190/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Ludopatia y apuestas online: piden que Santa fe adhiera a la ley votada en el Congreso",
-      "resumen": "El bloque Socialistas de la Cámara de Diputadas y Diputados presentó un proyecto para incorporar a la provincia a la normativa nacional, que establece restricciones a la publicidad, mecanismos de control de acceso y medidas de prevención. Gisel Mahmud fundamentó la iniciativa y advirtió sobre el avance de las apuestas entre adolescentes.",
-      "titulo_info": "El bloque socialista de la Cámara de Diputados de Santa Fe presentó un proyecto para que la provincia adhiera a la ley nacional contra la ludopatía",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T15:13:17.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.ellitoral.com/politica/santafe-apuestasenlinea-giselmahmud-ludopatia-senadodelanacion-adolescentes-sedronar-apuestas-controlesbiometricos_0_Exkpn6HRYR.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Juan Pablo Valdés anunció obras viales para impulsar el crecimiento de Santa Ana",
-      "resumen": "En el acto junto a la intendente Silvana Almirón, el Gobernador destacó la reactivación de la autovía de la Ruta 12 y anunció que avanza el proyecto ejecutivo…",
-      "titulo_info": "El gobernador Juan Pablo Valdés anunció obras viales y la reactivación de la autovía de la Ruta 12 para Santa Ana",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:22.939Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.corrientes.gob.ar/noticias/gobernador/juan-pablo-valdes-anuncio-obras-viales-para-impulsar-el-crecimiento-de-santa-ana",
-      "fuente": "Gobierno de Corrientes"
-    },
-    {
-      "titulo": "“Desde las sombras del tiempo” se presenta en la Cámara de Diputados",
-      "resumen": "El trabajo es el resultado de una investigación de Jorge Meza sobre los crímenes del terrorismo de Estado cometidos en la zona centro de la provincia de Buenos Aires. La presentación del libro es impulsada por el diputado peronista Santiago Roberto.",
-      "titulo_info": "El diputado peronista Santiago Roberto impulsó la presentación del libro de Jorge Meza sobre crímenes de Estado en la Cámara de Diputados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:22.008Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/11/desde-las-sombras-del-tiempo-se-presenta-en-la-camara-de-diputados/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "El Senado debate este jueves el Presupuesto 2027 en medio del conflicto universitario",
-      "resumen": "",
-      "titulo_info": "El Senado debate este jueves el proyecto de Presupuesto 2027 en medio del conflicto universitario",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:21.812Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/presupuesto-2027-senado-debate-financiamiento-universitario.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "El Senado dictaminó el Presupuesto 2027 tras un principio de acuerdo por los fondos universitarios",
-      "resumen": "El oficialismo consiguió el respaldo de aliados para avanzar con el proyecto, que contempla elevar de $7,3 billones a $9,3 billones las partidas destinadas a las universidades. La iniciativa será debatida en el recinto el próximo jueves 17 y podría regresar a Diputados.",
-      "titulo_info": "El Senado emitió dictamen favorable al proyecto de Presupuesto 2027 tras un acuerdo por los fondos universitarios",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:21.455Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/11/932529-el-senado-dictamino-el-presupuesto-2027-tras-un-principio-de-acuerdo-por-los-fondos-universitarios",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Alivio fiscal, cuentas equilibradas y plan de inversión pública",
-      "resumen": "El Concejo Municipal aprobó el presupuesto municipal para el ejercicio 2027",
-      "titulo_info": "El Concejo Municipal aprobó el presupuesto municipal para el ejercicio 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:22.008Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/11/alivio-fiscal-cuentas-equilibradas-y-plan-de-inversion-publica/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "El Senado sancionó la fusión del Banco de Entre Ríos",
-      "resumen": "",
-      "titulo_info": "El Senado sancionó la ley de fusión del Banco de Entre Ríos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:20.494Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/11/482532-el-senado-sanciono-la-fusion-del-banco-de-entre-rios",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "CON EL ACOMPAÑAMIENTO DEL GOBERNADOR, SE PUSO EN MARCHA “LA TERCERA OLA”, UNA INICIATIVA PARA PROMOVER LA RECREACIÓN Y EL BIENESTAR DE LOS ADULTOS MAYORES EN VACACIONES",
-      "resumen": "El gobernador participó de la presentación de “La Tercera Ola, Movimiento que nos une”, una propuesta impulsada por el Ministerio de Desarrollo Social que promueve la recreación, la actividad física...",
-      "titulo_info": "El gobernador participó del lanzamiento de La Tercera Ola, una iniciativa del Ministerio de Desarrollo Social para adultos mayores que ya está en marcha",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:21.407Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://misiones.gob.ar/con-el-acompanamiento-del-gobernador-se-puso-en-marcha-la-tercera-ola-una-iniciativa-para-promover-la-recreacion-y-el-bienestar-de-los-adultos-mayores-en-vacaciones/",
-      "fuente": "Gobierno de Misiones"
-    },
-    {
-      "titulo": "Volcó un camión en la autopista Illia y hay corte total sentido a provincia",
-      "resumen": "El conductor fue rescatado por bomberos y trasladado con politraumatismos, aunque se encuentra fuera de peligro. Personal de AUSA trabaja para contener un derrame de combustible y retirar la mercadería del acoplado para liberar la circulación.",
-      "titulo_info": "Bomberos rescataron al conductor de un camión que volcó en la autopista Illia y hay corte total sentido a provincia por un derrame de combustible",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:21.730Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.clarin.com/videos/volco-camion-autopista-illia-corte-total-sentido-provincia_3_98dQy4GW0c.html",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "La Legislatura provincial acompaña las políticas destinadas a garantizar derechos de niños y adolescentes",
-      "resumen": "",
-      "titulo_info": "La Legislatura provincial ratificó el acompañamiento a las políticas destinadas a garantizar derechos de niños y adolescentes",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:20.494Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/11/482511-la-legislatura-provincial-acompana-las-politicas-destinadas-a-garantizar-derechos-de-ninos-y-adolescentes",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "CARAGUATAY AVANZA JUNTO AL GOBIERNO DE MISIONES EN OBRAS VIALES, SOLUCIONES HABITACIONALES E INFRAESTRUCTURA DEPORTIVA",
-      "resumen": "La Municipalidad de Caraguatay articula con el Gobierno de Misiones respuestas a las demandas de infraestructura vial, viviendas y asistencia habitacional. A través del Plan Techo y el acompañamiento del...",
-      "titulo_info": "La Municipalidad de Caraguatay y el Gobierno de Misiones avanzan en obras viales y habitacionales que están en ejecución",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:21.407Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://misiones.gob.ar/caraguatay-avanza-junto-al-gobierno-de-misiones-en-obras-viales-soluciones-habitacionales-e-infraestructura-deportiva/",
-      "fuente": "Gobierno de Misiones"
-    },
-    {
-      "titulo": "Con la modificación de las partidas universitarias, el Senado nacional firmó el dictamen del Presupuesto 2027",
-      "resumen": "",
-      "titulo_info": "El Senado nacional firmó el dictamen del Presupuesto 2027 tras la modificación de las partidas universitarias",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:20.494Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/11/482514-con-la-modificacion-de-las-partidas-universitarias-el-senado-nacional-firmo-el-dictamen-del-presupuesto-2027",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Blanzaco sobre el sistema de salud: “Hay desafíos de gestión y dificultades, pero las vamos sobrellevando” El ministro de Salud de Entre Ríos, Daniel Blanzaco, se refi…",
-      "resumen": "El ministro de Salud de Entre Ríos, Daniel Blanzaco, se refirió a los diversos reclamos que vienen sosteniendo los trabajadores y enfermeros de hospitales y centros de salud y puntualizó las respuestas brindadas. Habló del trabajo en relación a salud mental, obras de infraestructura y programas nacionales, entre otras temáticas.",
-      "titulo_info": "El ministro de Salud de Entre Ríos, Daniel Blanzaco, respondió a los reclamos de trabajadores y aseguró que superan las dificultades de gestión",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T14:55:20.258Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/provinciales/2026/12/11/blanzaco-sobre-el-sistema-de-salud-hay-desafios-de-gestion-y-dificultades-pero-las-vamos-sobrellevando",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Certificación pública de Santa Fe en una ley de trazabilidad agropecuaria",
-      "resumen": "La Cámara de Senadores de Santa Fe dio media sanción a una norma que busca \"acompañar a los productores\" con \"adhesiones voluntarias y gratuitas\". El objetivo es tener la documentación que demuestre buenas prácticas ambientales ante el mercado de granos y carnes.",
-      "titulo_info": "El Senado de Santa Fe dio media sanción a una ley de trazabilidad agropecuaria que establece la certificación pública voluntaria y gratuita para productores",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-11T13:15:07.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.ellitoral.com/politica/santafe-felipemichlig-trazasantafe-trazabilidadagropecuaria-maximilianopullaro-gustavopuccini-santafeproducesustentable-sancristobal-legislaturadesantafe-comunidadeconomicaeuropea_0_GxHbbUcXT8.html",
-      "fuente": "El Litoral Política"
     }
   ]
 }

@@ -1,41 +1,52 @@
 {
-  "last_updated": "2026-12-15T16:46:05.188Z",
-  "timestamp_epoch": 1797353165,
+  "last_updated": "2026-12-16T08:03:43.948Z",
+  "timestamp_epoch": 1797408223,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 10
+      "total": 11
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 13
+      "total": 14
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 16
+      "total": 13
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 2
+      "total": 1
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 19
+      "total": 21
     }
   ],
   "noticias": [
     {
-      "titulo": "Trajeron al país a un prófugo peruano buscado desde 2018",
+      "titulo": "Un auto volcó sobre uno de sus laterales en Paraná",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/accidente.htm",
+      "fecha": "2026-12-16T08:03:03.251Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Extraditaron a un prófugo peruano buscado desde 2018",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/extraditaron-a-el-loco-joe-un-profugo-acusado-de-homicidio.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
+      "fecha": "2026-12-16T08:03:03.251Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -43,11 +54,132 @@
       ]
     },
     {
-      "titulo": "Se prendió fuego la cabina de un camión y el chofer zafó",
+      "titulo": "Se incendió la cabina de un camión y el chofer salió ileso",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-camion-se-incendio-en-la-autovia-14-y-el-chofer-resulto-ileso.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
+      "fecha": "2026-12-16T08:03:03.251Z",
       "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Hallaron cocaína en allanamientos por el robo de una moto",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/investigaban-el-robo-de-una-moto-y-hallaron-cocaina-durante-los-allanamientos.htm",
+      "fecha": "2026-12-16T08:03:03.251Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Un auto chocó contra las defensas en el Acceso Norte",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/accidente-en-el-acceso-norte-de-parana-un-auto-choco-contra-las-defensas-tras-ser-rozado-por-un-camion.htm",
+      "fecha": "2026-12-16T08:03:03.251Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Una mujer herida tras un choque de tres autos en Crespo",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/crespo-choque-entre-tres-vehiculos-en-la-ruta-12-dejo-a-una-mujer-herida.htm",
+      "fecha": "2026-12-16T08:03:03.251Z",
+      "fuente": "Elonce",
+      "lugar": "Crespo",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Autorizan salidas a Caudana, condenado por narcotráfico",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/autorizaron-las-salidas-transitorias-de-elbio-caudana-condenado-a-12-anos-por-narcotrafico.htm",
+      "fecha": "2026-12-16T08:03:03.251Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detenido con más de 225 kilos de marihuana en la costa",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/llevaba-mas-de-225-kilos-de-marihuana-en-una-ford-f-100-y-fue-detenido-en-comuna-de-la-costa-del-parana.htm",
+      "fecha": "2026-12-16T08:03:03.251Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un hombre por amenazar a su pareja en Colón",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-por-presuntas-amenazas-con-un-arma-de-fuego-en-el-ambito-de-pareja.htm",
+      "fecha": "2026-12-16T08:03:03.251Z",
+      "fuente": "Elonce",
+      "lugar": "Colón",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Dos menores hospitalizados tras un choque en Concordia",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/dos-menores-fueron-hospitalizados-tras-un-choque-entre-dos-vehiculos.htm",
+      "fecha": "2026-12-16T08:03:03.251Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Un camión chocó contra un puente, volcó, un taxi lo embistió y trasladaron a una mujer en helicóptero",
+      "descripcion": "El grave siniestro reavivó los reclamos por el estado del cruce ferroviario donde ya se registraron varios hechos viales similares.",
+      "url": "https://www.ellitoral.com/sucesos/puentelavirginia-rutanacional33-heca-helicopterosanitario-hospitaldeemergenciasclementealvarez-rosario-perez_0_ND8lJp28XL.html",
+      "fecha": "2026-12-15T20:58:26.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Un incendio destruyó una casa precaria y provocó el derrumbe de su estructura en el barrio San José",
+      "descripcion": "El incidente ocurrió este martes por la siesta. Las llamas consumieron la totalidad del mobiliario y provocaron el derrumbe de la estructura.",
+      "url": "https://www.ellitoral.com/sucesos/incendio-destruyo-completo-vivienda-precaria-barrio-sanjose_0_mMZY9AhdrL.html",
+      "fecha": "2026-12-15T19:39:39.000Z",
+      "fuente": "El Litoral",
+      "lugar": "San José",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un choque frontal entre vehículos generó demoras en el tránsito del Puente Carretero",
+      "descripcion": "Las cámaras de El Litoral captaron el momento del impacto cerca de uno de los accesos. La circulación quedó habilitada tras el retiro de los vehículos.",
+      "url": "https://www.ellitoral.com/sucesos/choques-puente-carretero-puente-carretero-santa-fe-santo-tome-demoras-transito-choque-frontal_0_0KTtuNeUfE.html",
+      "fecha": "2026-12-15T17:59:02.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Absolvieron a un policía en la causa Oldani y aseguró que el proceso judicial le arruinó la vida",
+      "descripcion": "Julián Nizzo habló con El Litoral tras el fallo que lo absolvió en el proceso derivado del crimen de Hugo Oldani, como el retiro de dinero y la desaparición de evidencias de la escena. Dijo que atravesó casi siete años de depresión y asistencia psicológica y psiquiátrica, denunc…",
+      "url": "https://www.ellitoral.com/sucesos/arruinaron-carrera-vida-hace-anos-declaro-policia-enjuiciado-causa-oldani-julian-nizzo_0_ItqCxqY7WF.html",
+      "fecha": "2026-12-15T17:02:34.000Z",
+      "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
         "hechos"
@@ -65,100 +197,12 @@
       ]
     },
     {
-      "titulo": "Un auto chocó en el Acceso Norte de Paraná tras ser rozado",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/accidente-en-el-acceso-norte-de-parana-un-auto-choco-contra-las-defensas-tras-ser-rozado-por-un-camion.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Una mujer herida tras un choque entre tres vehículos en Crespo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/crespo-choque-entre-tres-vehiculos-en-la-ruta-12-dejo-a-una-mujer-herida.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
-      "fuente": "Elonce",
-      "lugar": "Crespo",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Dan salidas transitorias a Caudana, condenado por narco",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/autorizaron-las-salidas-transitorias-de-elbio-caudana-condenado-a-12-anos-por-narcotrafico.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Atrapan a un hombre con más de 225 kilos de marihuana en la costa",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/llevaba-mas-de-225-kilos-de-marihuana-en-una-ford-f-100-y-fue-detenido-en-comuna-de-la-costa-del-parana.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Detienen a un hombre en Colón por amenazar a su pareja con un arma",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-por-presuntas-amenazas-con-un-arma-de-fuego-en-el-ambito-de-pareja.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
-      "fuente": "Elonce",
-      "lugar": "Colón",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Dos menores hospitalizados por un choque en Concordia",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/dos-menores-fueron-hospitalizados-tras-un-choque-entre-dos-vehiculos.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Atrapan a dos hombres que escaparon al monte con tres ovejas",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/abigeato-en-feliciano-dos-detenidos-con-tres-ovejas-faenadas.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
       "titulo": "Detienen a un tipo por robar 30 picaportes en Paraná",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-que-habia-robado-unos-30-picaportes-en-parana.htm",
       "fecha": "2026-12-15T16:45:09.866Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Se descompuso al volante y cayó con la camioneta en un zanjón en Crespo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-conductor-se-descompenso-y-cayo-con-su-camioneta-en-un-zanjon-rescataron-a-dos-personas-en-crespo.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
-      "fuente": "Elonce",
-      "lugar": "Crespo",
       "categorias": [
         "hechos"
       ]
@@ -186,21 +230,21 @@
       ]
     },
     {
-      "titulo": "Atraparon al último prófugo de la Comisaría Séptima en Santa Fe",
-      "descripcion": "Alexis Pedro Andrés Acosta, de 24 años, fue interceptado cuando circulaba en una Mountain Bike sustraída en el centro de Santa Fe. Había dado una identidad falsa, pero sus huellas dactilares revelaron que tenía pedido de captura por la fuga del 4 de diciembre.",
-      "url": "https://www.ellitoral.com/sucesos/evasion-bicicleta-robada-identidad-falsa-atraparon-ultimo-profugo-comisaria-septima-santafe_0_JuMT6NkFbH.html",
-      "fecha": "2026-12-15T14:58:07.000Z",
+      "titulo": "Dos policías terminaron heridos tras un control en la costanera de Cayastá",
+      "descripcion": "El sospechoso escapó de un control, se resistió a la detención y agredió a los uniformados, que necesitaron asistencia médica. En otro procedimiento, realizado en Saladero Cabal, recuperaron mercadería robada de un comercio y secuestraron nueve plantas de cannabis.",
+      "url": "https://www.ellitoral.com/sucesos/departamento-garay-policiales-control-costanera-cayasta-termino-agentes-heridos-detenido_0_Wb92YkX0bc.html",
+      "fecha": "2026-12-15T15:22:52.000Z",
       "fuente": "El Litoral",
-      "lugar": "Santa Fe",
+      "lugar": "",
       "categorias": [
-        "detenciones"
+        "hechos"
       ]
     },
     {
-      "titulo": "Detienen a jóvenes por picadas y a otro con un arma en Santa Fe",
-      "descripcion": "Los episodios ocurrieron el domingo por la tarde y durante la madrugada de este lunes en distintos sectores de la ciudad de Santa Fe. Secuestraron tres automóviles, una pistola calibre .380 y cinco municiones.",
-      "url": "https://www.ellitoral.com/sucesos/santafe-policiales-zona-norte-jovenes-detenidos-correr-picadas-hombre-cayo-arma-fuego_0_SiTtGLzcij.html",
-      "fecha": "2026-12-15T14:08:20.000Z",
+      "titulo": "Atraparon en Santa Fe al último prófugo de la Comisaría Séptima que circulaba en bicicleta",
+      "descripcion": "Alexis Pedro Andrés Acosta, de 24 años, fue interceptado cuando circulaba en una Mountain Bike sustraída en el centro de Santa Fe. Había dado una identidad falsa, pero sus huellas dactilares revelaron que tenía pedido de captura por la fuga del 4 de diciembre.",
+      "url": "https://www.ellitoral.com/sucesos/evasion-bicicleta-robada-identidad-falsa-atraparon-ultimo-profugo-comisaria-septima-santafe_0_JuMT6NkFbH.html",
+      "fecha": "2026-12-15T14:58:07.000Z",
       "fuente": "El Litoral",
       "lugar": "Santa Fe",
       "categorias": [
@@ -216,39 +260,6 @@
       "lugar": "Santa Fe",
       "categorias": [
         "hechos"
-      ]
-    },
-    {
-      "titulo": "Murió nene de 10 años baleado en la cabeza en San Fernando",
-      "descripcion": "El chico permanecía internado en estado crítico en el Hospital Petrona V. de Cordero. Su fallecimiento fue confirmado este martes. Por el ataque hay tres sospechosos identificados, dos de ellos menores de edad, que permanecen prófugos.",
-      "url": "https://www.ellitoral.com/sucesos/ramirojosuesosa-sanfernando-virreyes-tiroteo-barriosanjorge-comisariacuartadevirreyes-justicia-profugos_0_kNNnIPTHX6.html",
-      "fecha": "2026-12-15T11:25:36.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Un camionero chileno cruzó de carril y casi choca en la ruta",
-      "descripcion": "Las imágenes registraron dos episodios de conducción imprudente sobre el corredor internacional. Uno de los automovilistas involucrados acudió a Gendarmería para formalizar la denuncia.",
-      "url": "https://www.ellitoral.com/sucesos/rutanacional7-camionerochileno-doblelineaamarilla-uspallata-gendarmerianacional-mendoza-video_0_ULoBMWGuog.html",
-      "fecha": "2026-12-15T10:32:59.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Un meteorólogo cayó con su auto en una zona inundada en Corrientes",
-      "descripcion": "El periodista Sergio Jalfin viajaba para cubrir el temporal cuando perdió el control del vehículo. Cuatro jóvenes lo auxiliaron y logró salir sin lesiones de gravedad.",
-      "url": "https://www.ellitoral.com/sucesos/sergiojalfin-corrientes-rutanacional118-meteorologo-accidente-tormentas-rescate_0_1L46ADyMaW.html",
-      "fecha": "2026-12-15T10:18:32.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
       ]
     },
     {
@@ -274,18 +285,7 @@
       ]
     },
     {
-      "titulo": "Absuelven a la fiscal Cristina Ferraro y a un policía en la causa Oldani",
-      "descripcion": "El Tribunal Oral Federal local también desligó al policía retirado Julián Nizzo, luego de que el fiscal general Martín Suárez Faisal se abstuviera de acusarlos. La fiscalía alegó que no se probó que la funcionaria conociera la existencia de una financiera clandestina en la agenc…",
-      "url": "https://www.ellitoral.com/sucesos/absolvieron-fiscal-cristina-ferraro-juicio-dinero-desaparecio-crimen-oldani-justicia-federal-santafe_0_ATi0RTZMpP.html",
-      "fecha": "2026-12-14T16:34:22.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Un preso fugado cayó al intentar robar una moto junto a una mujer en Paraná",
+      "titulo": "Detuvieron en Paraná a un preso que no volvió a la cárcel tras una salida transitoria",
       "descripcion": "Una pareja fue detenida en Paraná luego de ser retenida por vecinos cuando intentaba sustraer una motocicleta. Al identificar a los sospechosos, la Policía constató que el hombre contaba con un pedido de captura vigente por no haber regresado a la Unidad Penal N° 1 tras una sali…",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/14/tenia-salida-transitoria-no-volvio-la-carcel-y-cayo-intentando-robar-una-moto-en-parana",
       "fecha": "2026-12-14T15:00:00.000Z",
@@ -296,7 +296,7 @@
       ]
     },
     {
-      "titulo": "Desarticulan una banda que fabricaba y vendía cigarrillos truchos en Santa Fe",
+      "titulo": "Desarticularon una banda que fabricaba y vendía cigarrillos de manera ilegal en Santa Fe y San Luis",
       "descripcion": "Prefectura Naval Argentina desarticuló a una banda dedicada a la fabricación y comercialización ilegal de cigarrillos. Se realizaron 13 allanamientos simultáneos en San Luis y Santa Fe, en el marco de una investigación del Juzgado Federal de Gualeguaychú. Se secuestraron maquina…",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/14/prefectura-naval-desarticulo-una-estructura-dedicada-la-fabricacion-y-comercializacion-ilegal-de-cigarrillos",
       "fecha": "2026-12-14T15:00:00.000Z",
@@ -373,7 +373,7 @@
       ]
     },
     {
-      "titulo": "Encontraron con vida a la mujer buscada desde hacía cinco días en Paraná",
+      "titulo": "Apareció sana y salva en Paraná la mujer que era buscada desde hacía cinco días",
       "descripcion": "Padece un trastorno neurocognitivo. Se había ausentado el miércoles 9 de diciembre por la mañana.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/13/encontraron-con-vida-la-mujer-que-estaba-desaparecida-hace-cinco-dias-en-parana",
       "fecha": "2026-12-13T15:00:00.000Z",
@@ -527,7 +527,7 @@
       ]
     },
     {
-      "titulo": "Tres detenidos y un búnker de drogas desarticulado en Concordia",
+      "titulo": "Detuvieron a tres personas y desarticularon un búnker narco en Concordia",
       "descripcion": "La Unidad Fiscal ordenó profundizar las pesquisas mediante tareas de campo, análisis informativos y puestos de vigilancia con el uso de un dron.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/12/la-policia-federal-desarticulo-un-bunker-de-drogas-y-detuvo-tres-personas-en-concordia-secuestraron-dinero",
       "fecha": "2026-12-12T15:00:00.000Z",
@@ -535,6 +535,17 @@
       "lugar": "Concordia",
       "categorias": [
         "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Dictaron prisión preventiva por noventa días al hombre que mató a su esposa",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/12/482719-dictaron-90-dias-de-prision-preventiva-para-el-hombre-que-mato-a-su-esposa-durante-una-pelea-familiar",
+      "fecha": "2026-12-12T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
       ]
     },
     {
@@ -546,17 +557,6 @@
       "lugar": "",
       "categorias": [
         "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Dictan prisión preventiva para el acusado de matar a su esposa en una pelea",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/12/482719-dictaron-90-dias-de-prision-preventiva-para-el-hombre-que-mato-a-su-esposa-durante-una-pelea-familiar",
-      "fecha": "2026-12-12T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
       ]
     },
     {
