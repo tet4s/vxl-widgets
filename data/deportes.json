@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T00:56:48.536Z",
+  "actualizado": "2026-12-17T07:12:37.970Z",
   "ciudades": [
     {
       "id": "parana",
@@ -1974,7 +1974,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2149/114733"
                   },
                   "cambio_fuente": null,
-                  "cambio": 5,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2011,7 +2011,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2048,27 +2048,27 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
                   "pos": 9,
                   "equipo": "DEP. NORTE",
                   "logo": "https://www.laliganacional.com.ar/escudos/1640/114179",
-                  "pj": 13,
+                  "pj": 14,
                   "g": 7,
-                  "p": 6,
-                  "gf": 919,
-                  "gc": 923,
-                  "pts": 20,
-                  "pct": "53,8",
+                  "p": 7,
+                  "gf": 980,
+                  "gc": 997,
+                  "pts": 21,
+                  "pct": "50,0",
                   "ultimo": {
                     "fecha": "2026-12-16T21:30:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "DEP. NORTE",
                     "visitante": "RACING (A)",
-                    "marcador_local": 12,
-                    "marcador_visitante": 23,
+                    "marcador_local": 61,
+                    "marcador_visitante": 74,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1640/114179",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
@@ -2085,48 +2085,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1640/114179"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
                   "pos": 10,
-                  "equipo": "ROCAMORA",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1385/112972",
-                  "pj": 10,
-                  "g": 5,
-                  "p": 5,
-                  "gf": 759,
-                  "gc": 770,
-                  "pts": 15,
-                  "pct": "50,0",
-                  "ultimo": {
-                    "fecha": "2026-12-16T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "LA UNIÓN (C)",
-                    "visitante": "ROCAMORA",
-                    "marcador_local": 49,
-                    "marcador_visitante": 32,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1420/113925",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1385/112972"
-                  },
-                  "proximo": {
-                    "fecha": "2027-01-12T00:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "ROCAMORA",
-                    "visitante": "CENTENARIO (VT)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1926/112888"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": -1,
-                  "destacado": true
-                },
-                {
-                  "pos": 11,
                   "equipo": "RIVER",
                   "logo": "https://www.laliganacional.com.ar/escudos/85/114766",
                   "pj": 10,
@@ -2159,11 +2122,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1420/113925"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 1,
                   "destacado": false
                 },
                 {
-                  "pos": 12,
+                  "pos": 11,
                   "equipo": "QUILMES (MDP)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2377/112559",
                   "pj": 11,
@@ -2196,8 +2159,45 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
                   "destacado": false
+                },
+                {
+                  "pos": 12,
+                  "equipo": "ROCAMORA",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1385/112972",
+                  "pj": 11,
+                  "g": 5,
+                  "p": 6,
+                  "gf": 810,
+                  "gc": 874,
+                  "pts": 16,
+                  "pct": "45,4",
+                  "ultimo": {
+                    "fecha": "2026-12-16T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "LA UNIÓN (C)",
+                    "visitante": "ROCAMORA",
+                    "marcador_local": 104,
+                    "marcador_visitante": 51,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1420/113925",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1385/112972"
+                  },
+                  "proximo": {
+                    "fecha": "2027-01-12T00:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "ROCAMORA",
+                    "visitante": "CENTENARIO (VT)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1385/112972",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1926/112888"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -2,
+                  "destacado": true
                 },
                 {
                   "pos": 13,
@@ -2240,20 +2240,20 @@
                   "pos": 14,
                   "equipo": "RACING (A)",
                   "logo": "https://www.laliganacional.com.ar/escudos/83/113741",
-                  "pj": 11,
-                  "g": 4,
+                  "pj": 12,
+                  "g": 5,
                   "p": 7,
-                  "gf": 912,
-                  "gc": 917,
-                  "pts": 15,
-                  "pct": "36,3",
+                  "gf": 986,
+                  "gc": 978,
+                  "pts": 17,
+                  "pct": "41,6",
                   "ultimo": {
                     "fecha": "2026-12-16T21:30:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "DEP. NORTE",
                     "visitante": "RACING (A)",
-                    "marcador_local": 12,
-                    "marcador_visitante": 23,
+                    "marcador_local": 61,
+                    "marcador_visitante": 74,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1640/114179",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/83/113741"
@@ -2277,20 +2277,20 @@
                   "pos": 15,
                   "equipo": "LA UNIÓN (C)",
                   "logo": "https://www.laliganacional.com.ar/escudos/1420/113925",
-                  "pj": 12,
-                  "g": 4,
+                  "pj": 13,
+                  "g": 5,
                   "p": 8,
-                  "gf": 948,
-                  "gc": 952,
-                  "pts": 16,
-                  "pct": "33,3",
+                  "gf": 1052,
+                  "gc": 1003,
+                  "pts": 18,
+                  "pct": "38,4",
                   "ultimo": {
                     "fecha": "2026-12-16T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "LA UNIÓN (C)",
                     "visitante": "ROCAMORA",
-                    "marcador_local": 49,
-                    "marcador_visitante": 32,
+                    "marcador_local": 104,
+                    "marcador_visitante": 51,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1420/113925",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1385/112972"
@@ -2390,8 +2390,8 @@
                 "contexto": "Conferencia Sur",
                 "local": "LA UNIÓN (C)",
                 "visitante": "ROCAMORA",
-                "marcador_local": 49,
-                "marcador_visitante": 32,
+                "marcador_local": 104,
+                "marcador_visitante": 51,
                 "estado": "finalizado",
                 "logo_local": "https://www.laliganacional.com.ar/escudos/1420/113925",
                 "logo_visitante": "https://www.laliganacional.com.ar/escudos/1385/112972"
@@ -2402,8 +2402,8 @@
                   "contexto": "Conferencia Sur",
                   "local": "LA UNIÓN (C)",
                   "visitante": "ROCAMORA",
-                  "marcador_local": 49,
-                  "marcador_visitante": 32,
+                  "marcador_local": 104,
+                  "marcador_visitante": 51,
                   "estado": "finalizado",
                   "logo_local": "https://www.laliganacional.com.ar/escudos/1420/113925",
                   "logo_visitante": "https://www.laliganacional.com.ar/escudos/1385/112972"
@@ -2557,7 +2557,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
                   },
                   "cambio_fuente": null,
-                  "cambio": 1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2594,7 +2594,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1670/113655"
                   },
                   "cambio_fuente": null,
-                  "cambio": -1,
+                  "cambio": 0,
                   "destacado": false
                 },
                 {
@@ -2673,22 +2673,49 @@
                 },
                 {
                   "pos": 6,
-                  "equipo": "SP. SUARDI",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1654/112679",
+                  "equipo": "SANTA PAULA (G)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1691/114985",
                   "pj": 13,
                   "g": 8,
                   "p": 5,
-                  "gf": 1034,
-                  "gc": 1000,
+                  "gf": 1152,
+                  "gc": 1122,
                   "pts": 21,
                   "pct": "61,5",
                   "ultimo": {
                     "fecha": "2026-12-16T21:30:00-03:00",
                     "contexto": "Conferencia Norte",
+                    "local": "SANTA PAULA (G)",
+                    "visitante": "BARRIO JARDIN (T)",
+                    "marcador_local": 110,
+                    "marcador_visitante": 98,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1691/114985",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
+                  },
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 7,
+                  "equipo": "SP. SUARDI",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1654/112679",
+                  "pj": 14,
+                  "g": 8,
+                  "p": 6,
+                  "gf": 1111,
+                  "gc": 1090,
+                  "pts": 22,
+                  "pct": "57,1",
+                  "ultimo": {
+                    "fecha": "2026-12-16T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
                     "local": "HINDU (C)",
                     "visitante": "SP. SUARDI",
-                    "marcador_local": 37,
-                    "marcador_visitante": 25,
+                    "marcador_local": 90,
+                    "marcador_visitante": 77,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1789/114045",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
@@ -2705,75 +2732,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1913/115314"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 7,
-                  "equipo": "SANTA PAULA (G)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1691/114985",
-                  "pj": 12,
-                  "g": 7,
-                  "p": 5,
-                  "gf": 1042,
-                  "gc": 1024,
-                  "pts": 19,
-                  "pct": "58,3",
-                  "ultimo": {
-                    "fecha": "2026-12-16T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "SANTA PAULA (G)",
-                    "visitante": "BARRIO JARDIN (T)",
-                    "marcador_local": 35,
-                    "marcador_visitante": 38,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1691/114985",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
-                  },
-                  "proximo": null,
-                  "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {
                   "pos": 8,
-                  "equipo": "BARRIO JARDIN (T)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/2501/114142",
-                  "pj": 11,
-                  "g": 6,
-                  "p": 5,
-                  "gf": 898,
-                  "gc": 886,
-                  "pts": 17,
-                  "pct": "54,5",
-                  "ultimo": {
-                    "fecha": "2026-12-16T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "SANTA PAULA (G)",
-                    "visitante": "BARRIO JARDIN (T)",
-                    "marcador_local": 35,
-                    "marcador_visitante": 38,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1691/114985",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
-                  },
-                  "proximo": {
-                    "fecha": "2026-12-17T21:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "UNION (SF)",
-                    "visitante": "BARRIO JARDIN (T)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1913/115314",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
-                  },
-                  "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 9,
                   "equipo": "AMANCAY (LR)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2168/112811",
                   "pj": 11,
@@ -2806,11 +2769,11 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
                   "destacado": false
                 },
                 {
-                  "pos": 10,
+                  "pos": 9,
                   "equipo": "EL CEIBO (SF)",
                   "logo": "https://www.laliganacional.com.ar/escudos/2039/114853",
                   "pj": 11,
@@ -2843,11 +2806,75 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2039/114853"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 10,
+                  "equipo": "BARRIO JARDIN (T)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/2501/114142",
+                  "pj": 12,
+                  "g": 6,
+                  "p": 6,
+                  "gf": 996,
+                  "gc": 996,
+                  "pts": 18,
+                  "pct": "50,0",
+                  "ultimo": {
+                    "fecha": "2026-12-16T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SANTA PAULA (G)",
+                    "visitante": "BARRIO JARDIN (T)",
+                    "marcador_local": 110,
+                    "marcador_visitante": 98,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1691/114985",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-17T21:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "UNION (SF)",
+                    "visitante": "BARRIO JARDIN (T)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1913/115314",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
+                  },
+                  "cambio_fuente": null,
+                  "cambio": -2,
                   "destacado": false
                 },
                 {
                   "pos": 11,
+                  "equipo": "HINDU (C)",
+                  "logo": "https://www.laliganacional.com.ar/escudos/1789/114045",
+                  "pj": 13,
+                  "g": 6,
+                  "p": 7,
+                  "gf": 1082,
+                  "gc": 1037,
+                  "pts": 19,
+                  "pct": "46,1",
+                  "ultimo": {
+                    "fecha": "2026-12-16T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "HINDU (C)",
+                    "visitante": "SP. SUARDI",
+                    "marcador_local": 90,
+                    "marcador_visitante": 77,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1789/114045",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
+                  },
+                  "proximo": null,
+                  "cambio_fuente": null,
+                  "cambio": 1,
+                  "destacado": false
+                },
+                {
+                  "pos": 12,
                   "equipo": "JUJUY BASQUET",
                   "logo": "https://www.laliganacional.com.ar/escudos/2729/112674",
                   "pj": 11,
@@ -2880,34 +2907,7 @@
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2039/114853"
                   },
                   "cambio_fuente": null,
-                  "cambio": 0,
-                  "destacado": false
-                },
-                {
-                  "pos": 12,
-                  "equipo": "HINDU (C)",
-                  "logo": "https://www.laliganacional.com.ar/escudos/1789/114045",
-                  "pj": 12,
-                  "g": 5,
-                  "p": 7,
-                  "gf": 992,
-                  "gc": 960,
-                  "pts": 17,
-                  "pct": "41,6",
-                  "ultimo": {
-                    "fecha": "2026-12-16T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "HINDU (C)",
-                    "visitante": "SP. SUARDI",
-                    "marcador_local": 37,
-                    "marcador_visitante": 25,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1789/114045",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1654/112679"
-                  },
-                  "proximo": null,
-                  "cambio_fuente": null,
-                  "cambio": 0,
+                  "cambio": -1,
                   "destacado": false
                 },
                 {

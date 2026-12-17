@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-17T00:55:58.591Z",
-  "timestamp_epoch": 1797468958,
-  "total_noticias": 96,
+  "last_updated": "2026-12-17T07:11:44.815Z",
+  "timestamp_epoch": 1797491504,
+  "total_noticias": 95,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 34
+      "total": 39
     },
     {
       "id": "obras",
@@ -17,7 +17,7 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 29
+      "total": 26
     },
     {
       "id": "elecciones",
@@ -29,7 +29,7 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 35
+      "total": 36
     },
     {
       "id": "santa_fe",
@@ -39,7 +39,7 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 31
+      "total": 29
     },
     {
       "id": "corrientes",
@@ -63,6 +63,178 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Chau a la veda electoral\". Bullrich celebró los triunfos legislativos del Gobierno en el Congreso: ¡Son ley!",
+      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "titulo_info": "Patricia Bullrich celebró la aprobación de los proyectos del Gobierno en el Congreso tras la sanción de las nuevas normas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Nuevas reglas para 2027. Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candidatos",
+      "resumen": "El proyecto del Gobierno fue avalado por 139 votos a favor, 113 en contra y una abstención; la iniciativa contempla el casillero de lista completa en la boleta única de papel; flexibiliza las restricciones de campaña y reduce el financiamiento público electoral",
+      "titulo_info": "Diputados aprobó la reforma electoral que suspende las PASO e implementa la Ficha Limpia para las elecciones de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Es para la criminal Thatcher\". Así fue el momento en el que un diputado rompió una bandera británica en el debate por la ley Malvinas",
+      "resumen": "“Ese gesto es en defensa de nuestra soberanía”, vitoreó el legislador chaqueño de Unión por la Patria (UxP); el momento",
+      "titulo_info": "Un diputado de Unión por la Patria rompió una bandera británica durante el debate legislativo sobre la cuestión Malvinas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-diputado-aldo-leiva-rompio-una-bandera-britanica-en-el-debate-por-la-ley-malvinas-es-para-la-nid17122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Con cambios. Diputados le dio media sanción a la ley Malvinas, que penaliza la explotación ilegal de recursos en las islas",
+      "resumen": "Fue avalada por 138 apoyos y será girada al Senado; también reforma el sistema de defensa nacional e introduce nuevas figuras penales vinculadas con la injerencia extranjera; la influencia de Santiago Caputo",
+      "titulo_info": "Diputados aprobó con media sanción la ley Malvinas que penaliza la explotación ilegal de recursos en las islas y será girada al Senado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-se-encamina-a-darle-media-sancion-a-la-ley-malvinas-en-diputados-nid16122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "OBTUVO DICTAMEN DE MAYORÍA EL PROYECTO QUE REGULA LOS BIOCOMBUSTIBLES",
+      "resumen": "",
+      "titulo_info": "Obtuvo dictamen de mayoría el proyecto de ley que regula los biocombustibles en el ámbito nacional",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T07:09:03.929Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/abiocombustibles021226.jpeg",
+      "fuente": "Diputados Nación"
+    },
+    {
+      "titulo": "Sesión 19: Es Ley la Declaración de Emergencia Climática e Hídrica en la provincia",
+      "resumen": "",
+      "titulo_info": "Es ley la declaración de emergencia climática e hídrica en la provincia tras ser aprobada en la sesión 19",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T07:08:58.562Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/01-768x512.jpeg",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "Un niño de 9 años murió atropellado en Candelaria cuando habría intentado cruzar la ruta nacional 12",
+      "resumen": "La víctima de un siniestro vial ocurrido este miércoles en Candelaria fue un niño de 9 años. El menor habría intentado atravesar la ruta nacional 12, a la altura del kilómetro 1361, cuando fue embestido por un Peugeot 307.",
+      "titulo_info": "Un niño de nueve años murió atropellado este miércoles tras intentar cruzar la ruta nacional 12 a la altura de Candelaria",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T07:08:53.059Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933928-un-nino-de-9-anos-murio-atropellado-en-candelaria-cuando-habria-intentado-cruzar-la-ruta-nacional-12",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Renovaron autoridades en el Hospital Palma y en el área de Salud para Personas Mayores",
+      "resumen": "",
+      "titulo_info": "Designaron nuevas autoridades en el Hospital Palma y en el área de Salud para Personas Mayores",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T07:08:53.800Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/politica/renovaron-autoridades-en-el-hospital-palma-y-en-el-area-de-salud-para-personas-mayores.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Panambí pudo reparar su toma de agua y se normaliza el suministro de agua potable",
+      "resumen": "La Municipalidad de Panambí pudo reparar los daños en la planta de potabilización de agua provocados por la crecida del arroyo Chafariz y se empieza a normalizar el servicio en los distintos parajes.",
+      "titulo_info": "La Municipalidad de Panambí reparó la toma de agua y normalizó el suministro potable",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T07:08:53.059Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/17/933946-panambi-pudo-reparar-su-toma-de-agua-y-se-normaliza-el-suministro-de-agua-potable",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "ANÁLISIS Mauricio Colello: “El gobernador tiene tiempo hasta fines de febrero para unificar o desdoblar las elecciones”",
+      "resumen": "",
+      "titulo_info": "El funcionario Mauricio Colello advirtió que el gobernador tiene tiempo hasta fines de febrero para definir el calendario electoral",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T07:08:52.117Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/17/mauricio-colello-el-gobernador-tiene-tiempo-hasta-fines-de-febrero-para-unificar-o-desdoblar-las-elecciones",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "ANÁLISIS Vitor trabaja en la reglamentación de Ficha Limpia: adelantó que “se aplicaría en las elecciones de 2027”",
+      "resumen": "",
+      "titulo_info": "El diputado Vitor trabaja en la reglamentación de la Ficha Limpia para aplicarla en las elecciones provinciales de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T07:08:52.117Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/16/vitor-trabaja-en-la-reglamentacion-de-ficha-limpia-adelanto-que-se-aplicaria-en-las-elecciones-de-2027",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "La reforma del Código Electoral de Entre Ríos obtuvo dictamen de mayoría en comisión",
+      "resumen": "",
+      "titulo_info": "La comisión obtuvo dictamen de mayoría para la reforma del Código Electoral de Entre Ríos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T07:08:52.018Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/16/483232-la-reforma-del-codigo-electoral-de-entre-rios-obtuvo-dictamen-de-mayoria-en-comision",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Fondos para universidades: Bullrich y los rectores ratificaron el acuerdo antes de la sesión del jueves por el Presupuesto",
+      "resumen": "",
+      "titulo_info": "Bullrich y los rectores ratificaron el acuerdo por los fondos para universidades antes de la sesión",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T07:08:53.711Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
     {
       "titulo": "Pullaro destacó el trabajo en conjunto con el sector privado en la inauguración de un Parque Solar Fotovoltaico",
       "resumen": "La nueva infraestructura pertenece a Agricultores Federados Argentinos (AFA) y está ubicada en San Martín de las Escobas. Con una inversión cercana al millón de dólares y una potencia de generación de 1 MW, es el mayor prosumidor de la provincia.",
@@ -90,19 +262,6 @@
       "fuente": "Gobierno de Santa Fe"
     },
     {
-      "titulo": "En un emotivo acto encabezado por el Gobernador Insfrán y el Vicegobernador Solís, 21 empleados y empleadas legislativas celebraron la finalización del secundario",
-      "resumen": "",
-      "titulo_info": "El gobernador Insfrán y el vicegobernador Solís encabezaron un acto en el que 21 empleados legislativos celebraron la finalización del secundario",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:08.665Z",
-      "jurisdiccion": "formosa",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/285/en-un-emotivo-acto-encabezado-por-el-gobernador-insfrn-y-el-vicegobernador-sols-21-empleados-y-empleadas-legislativas-celebraron-la-finalizacin-del-secundario",
-      "fuente": "Legislatura Formosa"
-    },
-    {
       "titulo": "Con el pedido de un fondo de 150 mil millones sobre la mesa, la Legislatura busca tratar el Presupuesto 2027",
       "resumen": "La expectativa es poder sesionar este jueves en las dos cámaras, pero las conversaciones continuaron a lo largo de la jornada previa. Conversaciones por las re-re en marcha.",
       "titulo_info": "La Legislatura busca tratar el Presupuesto 2027 con un pedido de un fondo de 150 mil millones sobre la mesa",
@@ -116,16 +275,16 @@
       "fuente": "Página/12 El País"
     },
     {
-      "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
+      "titulo": "En un emotivo acto encabezado por el Gobernador Insfrán y el Vicegobernador Solís, 21 empleados y empleadas legislativas celebraron la finalización del secundario",
       "resumen": "",
-      "titulo_info": "El vicegobernador Eber Solís recibió a estudiantes de Laguna Blanca en la última visita institucional del año",
+      "titulo_info": "El gobernador Insfrán y el vicegobernador Solís encabezaron un acto en el que 21 empleados legislativos celebraron la finalización del secundario",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T00:53:08.665Z",
       "jurisdiccion": "formosa",
       "categorias": [
         "gobierno"
       ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/284/el-vicegobernador-el-dr-eber-sols-recibi-a-estudiantes-de-laguna-blanca-en-la-ltima-visita-del-ao",
+      "url": "https://www.legislaturaformosa.gob.ar/notas/285/en-un-emotivo-acto-encabezado-por-el-gobernador-insfrn-y-el-vicegobernador-sols-21-empleados-y-empleadas-legislativas-celebraron-la-finalizacin-del-secundario",
       "fuente": "Legislatura Formosa"
     },
     {
@@ -142,16 +301,16 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Un menor murió tras ser embestido en la ruta nacional 12 en Candelaria",
-      "resumen": "El siniestro ocurrió a la altura del kilómetro 1361. La víctima habría intentado cruzar la calzada.",
-      "titulo_info": "Un menor murió tras ser embestido en la Ruta Nacional 12 a la altura del kilómetro 1361 en Candelaria",
+      "titulo": "Avanza el conflicto por el tratamiento del presupuesto 2027 en el municipio de Iguazú",
+      "resumen": "El concejal Alejandro Verón tenía planeado hacer pública la reunión de plenario de comisiones en la que estuvieron presentes el secretario de Hacienda y el contador municipal, pero estos se negaron.",
+      "titulo_info": "El concejal Alejandro Verón denunció que funcionarios de Hacienda se negaron a hacer público un plenario sobre el presupuesto 2027 en el municipio de Iguazú",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T00:53:07.909Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "obras"
+        "gobierno"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933928-un-menor-murio-tras-ser-embestido-en-la-ruta-nacional-12-en-candelaria",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933808-avanza-el-conflicto-por-el-tratamiento-del-presupuesto-2027-en-el-municipio-de-iguazu",
       "fuente": "Territorio Digital"
     },
     {
@@ -168,43 +327,17 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Día Histórico: se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial",
+      "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
       "resumen": "",
-      "titulo_info": "Se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial en una jornada histórica",
+      "titulo_info": "El vicegobernador Eber Solís recibió a estudiantes de Laguna Blanca en la última visita institucional del año",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T00:53:08.665Z",
       "jurisdiccion": "formosa",
       "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/279/da-histrico-se-sancion-la-ley-que-declara-la-necesidad-de-reforma-de-la-constitucin-provincial",
-      "fuente": "Legislatura Formosa"
-    },
-    {
-      "titulo": "Avanza el conflicto por el tratamiento del presupuesto 2027 en el municipio de Iguazú",
-      "resumen": "El concejal Alejandro Verón tenía planeado hacer pública la reunión de plenario de comisiones en la que estuvieron presentes el secretario de Hacienda y el contador municipal, pero estos se negaron.",
-      "titulo_info": "El concejal Alejandro Verón denunció que funcionarios de Hacienda se negaron a hacer público un plenario sobre el presupuesto 2027 en el municipio de Iguazú",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:07.909Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
         "gobierno"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933808-avanza-el-conflicto-por-el-tratamiento-del-presupuesto-2027-en-el-municipio-de-iguazu",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Qué diputados votaron a favor y cuáles en contra de la reforma electoral que suspende las PASO en 2027",
-      "resumen": "",
-      "titulo_info": "Detalle de los votos de los diputados a favor y en contra de la reforma electoral que suspende las PASO en 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:08.390Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
+      "url": "https://www.legislaturaformosa.gob.ar/notas/284/el-vicegobernador-el-dr-eber-sols-recibi-a-estudiantes-de-laguna-blanca-en-la-ltima-visita-del-ao",
+      "fuente": "Legislatura Formosa"
     },
     {
       "titulo": "Promulgaron la Ley Joaquín, que establece medidas de seguridad en clubes y plazas",
@@ -232,6 +365,32 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/16/933724-freno-judicial-a-la-ordenanza-de-reforma-electoral-de-posadas",
       "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Qué diputados votaron a favor y cuáles en contra de la reforma electoral que suspende las PASO en 2027",
+      "resumen": "",
+      "titulo_info": "Detalle de los votos de los diputados a favor y en contra de la reforma electoral que suspende las PASO en 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T00:53:08.390Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Día Histórico: se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial",
+      "resumen": "",
+      "titulo_info": "Se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial en una jornada histórica",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T00:53:08.665Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/279/da-histrico-se-sancion-la-ley-que-declara-la-necesidad-de-reforma-de-la-constitucin-provincial",
+      "fuente": "Legislatura Formosa"
     },
     {
       "titulo": "El voto de los diputados entrerrianos en la Reforma Electoral que suspende las PASO 2027",
@@ -271,6 +430,19 @@
       ],
       "url": "/noticias/2026/12/16/483253-renovaron-autoridades-en-el-hospital-palma-y-en-la-unidad-ministerial-de-programas-y-politicas-de-salud-para-las-personas-mayores",
       "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Un menor murió tras ser embestido en la ruta nacional 12 en Candelaria",
+      "resumen": "El siniestro ocurrió a la altura del kilómetro 1361. La víctima habría intentado cruzar la calzada.",
+      "titulo_info": "Un menor murió tras ser embestido en la Ruta Nacional 12 a la altura del kilómetro 1361 en Candelaria",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T00:53:07.909Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933928-un-menor-murio-tras-ser-embestido-en-la-ruta-nacional-12-en-candelaria",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Se promulgó de hecho la nueva ley nacional de discapacidad: qué cambia en las pensiones y prestaciones",
@@ -547,21 +719,21 @@
       "fuente": "Análisis Digital"
     },
     {
-      "titulo": "Tras varias concesiones. El Gobierno se encamina a darle media sanción a la ley Malvinas en Diputados",
-      "resumen": "El proyecto penaliza la explotación ilegal de recursos en las islas; también reforma el sistema de defensa nacional e introduce nuevas figuras penales vinculadas con la injerencia extranjera, un punto que genera resistencias; la influencia de Santiago Caputo",
-      "titulo_info": "El Gobierno se encamina a darle media sanción en Diputados al proyecto de ley Malvinas que penaliza la explotación ilegal de recursos en las islas",
+      "titulo": "Pullaro inauguró en San Martín de las Escobas el mayor parque solar prosumidor de Santa Fe",
+      "resumen": "La cooperativa invirtió un millón de dólares en una planta que abastece a su molino harinero, en una clara apuesta por la sustentabilidad y el empleo local.",
+      "titulo_info": "El gobernador Pullaro inauguró en San Martín de las Escobas el mayor parque solar prosumidor de Santa Fe",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-16T15:00:00.000Z",
-      "jurisdiccion": "nacional",
+      "fecha": "2026-12-16T17:59:28.000Z",
+      "jurisdiccion": "santa_fe",
       "categorias": [
-        "leyes"
+        "obras"
       ],
-      "url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-se-encamina-a-darle-media-sancion-a-la-ley-malvinas-en-diputados-nid16122026/",
-      "fuente": "La Nación Política"
+      "url": "https://www.ellitoral.com/politica/maximilianopullaro-afa-sanmartindelasescobas-parquesolar-agricultoresfederadosargentinos-santafe_0_lDtfyJNZfA.html",
+      "fuente": "El Litoral Política"
     },
     {
       "titulo": "El lobby de los bingueros. Fuerte presión a Kicillof de hospitales, bomberos y entidades para cambiar la ley de ludopatía",
-      "resumen": "Están asociados por ley a empresas para operar las salas de la provincia y dicen que, si no se bajan los impuestos que acaban de ser aprobados por ley la semana pasada, deberán cerrar",
+      "resumen": "",
       "titulo_info": "Hospitales, bomberos y entidades presionan a Kicillof para cambiar la ley de ludopatía tras la suba de impuestos aprobada",
       "titulo_info_src": "llm",
       "fecha": "2026-12-16T15:00:00.000Z",
@@ -573,8 +745,21 @@
       "fuente": "La Nación Política"
     },
     {
+      "titulo": "Gran jornada!\". Festejos en el Gobierno y críticas de la oposición tras la aprobación de la ley que suspende las PASO",
+      "resumen": "",
+      "titulo_info": "El Gobierno festejó y la oposición criticó tras la aprobación legislativa de la ley que suspende las PASO",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/las-repercusiones-del-arco-politico-tras-la-aprobacion-de-la-ley-que-suspende-las-paso-nid16122026/",
+      "fuente": "La Nación Política"
+    },
+    {
       "titulo": "Protesta en La Plata. El sindicato del juego marchó contra la ley de ludopatía y advirtió que generará despidos",
-      "resumen": "El gremio Aleara protestó por el incremento impositivo que incluye la norma contra las apuestas que aprobó la Legislatura provincial; el titular de Loterías y Casinos recibió a una comitiva",
+      "resumen": "",
       "titulo_info": "El sindicato Aleara protestó en La Plata contra la ley de ludopatía aprobada por la Legislatura bonaerense que aumenta impuestos al juego",
       "titulo_info_src": "llm",
       "fecha": "2026-12-16T15:00:00.000Z",
@@ -587,7 +772,7 @@
     },
     {
       "titulo": "La confirmación del embajador de EE.UU. \"Dimos un swap para apoyar a este gobierno, para que no haya complicaciones en el año de elecciones”",
-      "resumen": "El embajador de Estados Unidos en la Argentina habló de la renovación del acuerdo por intercambio de divisas y de la visita de Scott Bessent al país en el comienzo del año electoral",
+      "resumen": "",
       "titulo_info": "El embajador de Estados Unidos confirmó la renovación del acuerdo de intercambio de divisas para apoyar al Gobierno argentino",
       "titulo_info_src": "llm",
       "fecha": "2026-12-16T15:00:00.000Z",
@@ -596,6 +781,32 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/peter-lamelas-dimos-un-swap-para-apoyar-a-este-gobierno-argentino-para-que-no-haya-complicaciones-en-nid16122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Senado. El oficialismo buscará aprobar el Presupuesto y el súper RIGI, pero debió postergar el acuerdo comercial con EE.UU",
+      "resumen": "",
+      "titulo_info": "El oficialismo en el Senado buscará aprobar el Presupuesto y el súper RIGI tras postergar el acuerdo con EE.UU",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/senado-el-oficialismo-buscara-aprobar-el-presupuesto-y-el-super-rigi-pero-debio-postergar-el-acuerdo-nid16122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Tras varias concesiones. El Gobierno se encamina a darle media sanción a la ley Malvinas en Diputados",
+      "resumen": "El proyecto penaliza la explotación ilegal de recursos en las islas; también reforma el sistema de defensa nacional e introduce nuevas figuras penales vinculadas con la injerencia extranjera, un punto que genera resistencias; la influencia de Santiago Caputo",
+      "titulo_info": "El Gobierno se encamina a darle media sanción en Diputados al proyecto de ley Malvinas que penaliza la explotación ilegal de recursos en las islas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-16T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-se-encamina-a-darle-media-sancion-a-la-ley-malvinas-en-diputados-nid16122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -1093,227 +1304,6 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Ley Pierri en Entre Ríos: unas 70.000 familias podrían acceder a la escritura de su casa",
-      "resumen": "",
-      "titulo_info": "Unas 70.000 familias de Entre Ríos podrían acceder a la escritura de su casa mediante la aplicación de la Ley Pierri",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T22:21:05.999Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/ley-pierri-en-entre-rios-requisitos-y-como-escriturar-una-casa.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "El desborde de arroyos afectó viviendas en Cerro Azul tras las intensas lluvias",
-      "resumen": "Las precipitaciones concentradas en períodos cortos provocaron la crecida de los cursos de agua y anegamientos en la zona céntrica. Hubo daños materiales en algunas casas, pero no se registraron personas heridas ni víctimas",
-      "titulo_info": "El desborde de arroyos afectó viviendas en Cerro Azul tras las intensas lluvias sin dejar personas heridas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T22:21:05.545Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/14/933241-el-desborde-de-arroyos-afecto-viviendas-en-cerro-azul-tras-las-intensas-lluvias",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Ética y Transparencia de la función pública: el Gobierno promulgó la ley en el Boletín Oficial",
-      "resumen": "",
-      "titulo_info": "El Gobierno promulgó en el Boletín Oficial la ley de Ética y Transparencia de la función pública",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T22:21:04.180Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/provinciales/2026/12/14/etica-y-transparencia-de-la-funcion-publica-el-gobierno-promulgo-la-ley-en-el-boletin-oficial",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Este martes el Concejo Deliberante de Paraná votará el proyecto de Presupuesto 2027",
-      "resumen": "",
-      "titulo_info": "El Concejo Deliberante de Paraná votará este martes el proyecto de Presupuesto 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T22:21:04.681Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/14/482887-este-martes-el-concejo-deliberante-de-parana-votara-el-proyecto-de-presupuesto-2027",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "La construcción de un frente opositor a Macri en la Ciudad agita las internas del PJ, la UCR y la Coalición Cívica",
-      "resumen": "Aún sin candidato, el peronismo se divide entre los simpatizantes y los críticos de Larreta, mientras que algunos sectores del radicalismo y aliados Carrió se mantienen cerca de Pro y La Libertad Avanza",
-      "titulo_info": "El peronismo, la UCR y la Coalición Cívica discuten la construcción de un frente opositor a Macri en la Ciudad",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T22:21:03.379Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/la-construccion-de-un-frente-opositor-a-macri-en-la-ciudad-agita-las-internas-del-pj-la-ucr-y-la-nid14122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Contra \"las conducciones que se abroquelan\", mujeres del PJ piden boleta única y gastos compartidos para la interna",
-      "resumen": "",
-      "titulo_info": "Mujeres del PJ piden boleta única y gastos compartidos para la interna contra las conducciones que se abroquelan",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T22:21:04.681Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/14/482863-contra-las-conducciones-que-se-abroquelan-mujeres-del-pj-piden-boleta-unica-y-gastos-compartidos-para-la-interna",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "El Gobierno convocó a estatales para tratar el nuevo Convenio Colectivo de Trabajo",
-      "resumen": "",
-      "titulo_info": "El Gobierno convocó a los gremios estatales para tratar el nuevo Convenio Colectivo de Trabajo en una reunión formal",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T22:21:04.180Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/provinciales/2026/12/14/el-gobierno-convoco-estatales-para-tratar-el-nuevo-convenio-colectivo-de-trabajo",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Ninguna modificación\". El diputado que responsabilizó a Caputo por lo ocurrido en el PAMI de Santa Cruz quiere ser gobernador",
-      "resumen": "Se trata de Jairo Guzmán, quien tras la muerte de Maximiliano Kruger aseguró que su proyecto político sigue en pie; no quiere acuerdos con el gobernador Vidal",
-      "titulo_info": "El diputado santacruceño Jairo Guzmán ratificó sus aspiraciones a gobernador tras responsabilizar a Caputo por lo ocurrido en el PAMI",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-diputado-que-responsabilizo-a-santiago-caputo-por-lo-ocurrido-en-el-pami-de-santa-cruz-quiere-ser-nid14122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Elecciones porteñas. La construcción de un frente opositor a Macri agita las internas del PJ, la UCR y la CC",
-      "resumen": "Aún sin candidato, el peronismo se divide entre los simpatizantes y los críticos de Larreta, mientras que algunos sectores del radicalismo y aliados Carrió se mantienen cerca de Pro y La Libertad Avanza",
-      "titulo_info": "La construcción de un frente opositor en las elecciones porteñas agita las internas del PJ, la UCR y la CC según se debate en el sector",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/la-construccion-de-un-frente-opositor-a-macri-en-la-ciudad-agita-las-internas-del-pj-la-ucr-y-la-nid14122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Tras la renuncia de Curci. El Gobierno oficializó la designación de Fernando Subirats como interventor de los medios públicos",
-      "resumen": "El periodista y productor asumió la gestión de, entre otros, Canal 7, Encuentro, Radio Nacional y DeporTV; reemplazó a Carlos Curci González",
-      "titulo_info": "El Gobierno oficializó la designación de Fernando Subirats como interventor de los medios públicos tras la renuncia de Carlos Curci",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-oficializo-la-designacion-de-fernando-subirats-como-interventor-de-los-medios-publicos-nid14122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Boletín Oficial. El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
-      "resumen": "El Poder Ejecutivo oficializó la ley 27.831 en el Boletín Oficial, que establece mayores herramientas para avanzar con expropiaciones y desalojos tanto en las ciudades como en los sectores rurales",
-      "titulo_info": "El Poder Ejecutivo promulgó en el Boletín Oficial la Ley 27.831 de Inviolabilidad de la Propiedad Privada para desalojos y expropiaciones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada-nid14122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Más obras viales: Provincia licitó la construcción la rotonda en el cruce de la A012 y la Ruta 9 vieja",
-      "resumen": "La nueva iniciativa de la gestión del gobernador Maximiliano Pullaro recibió 12 ofertas. La obra permitirá ordenar uno de los nodos viales más críticos del Gran Rosario, donde se cruzan el tránsito pesado del corredor portuario y la circulación diaria.",
-      "titulo_info": "La gestión del gobernador Maximiliano Pullaro licitó la construcción de una rotonda en el cruce de la A012 y la Ruta 9 vieja tras recibir doce ofertas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T05:00:56.195Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288183/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "El Gobernador recorrió las zonas afectadas en Sauce y supervisó el operativo de asistencia",
-      "resumen": "Juan Pablo Valdés supervisó el despliegue de los equipos provinciales y brindó asistencia inmediata para las familias damnificadas. Se trabaja en la recuperaci…",
-      "titulo_info": "El gobernador Juan Pablo Valdés supervisó el operativo de asistencia provincial y recorrió las zonas afectadas en Sauce",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T04:59:40.836Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.corrientes.gob.ar/noticias/gobernador/el-gobernador-recorrio-las-zonas-afectadas-en-sauce-y-superviso-el-operativo-de-asistencia",
-      "fuente": "Gobierno de Corrientes"
-    },
-    {
-      "titulo": "Entregaron 18 viviendas en Piedras Blancas y nuevas familias accedieron a su casa propia",
-      "resumen": "",
-      "titulo_info": "Dieciocho nuevas familias accedieron a su casa propia tras la entrega de viviendas en Piedras Blancas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T04:59:39.147Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/politica/entregaron-18-viviendas-en-piedras-blancas-htm.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "El gobernador de Chubut llamó por altavoz a Diego Santilli en medio de un evento para pedirle “acelerar el RIGI”",
-      "resumen": "",
-      "titulo_info": "El gobernador de Chubut llamó por altavoz a Diego Santilli durante un evento para reclamar que se acelere la implementación del RIGI",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T04:59:38.938Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Las lluvias provocaron desbordes, cortes de rutas y daños en viviendas en Alem y Andrade",
-      "resumen": "Se reportó la voladura de chapas del techo de una vivienda sin personas lesionadas. Además se registraron inundaciones e interrupciones del servicio eléctrico",
-      "titulo_info": "Las lluvias en Alem y Andrade provocaron desbordes, cortes de rutas, daños en viviendas y voladura de techos sin registrar personas lesionadas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T04:59:38.683Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/13/932989-las-lluvias-provocaron-desbordes-cortes-de-rutas-y-danos-en-viviendas-en-alem-y-andrade",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Este miércoles el Senado entrerriano analizará proyecto del PJ que propone cambios en la Boleta Única",
-      "resumen": "",
-      "titulo_info": "El Senado entrerriano analizará este miércoles un proyecto del PJ que propone cambios en el sistema de Boleta Única",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-14T04:59:37.798Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/13/482740-este-miercoles-el-senado-entrerriano-analizara-proyecto-del-pj-que-propone-cambios-en-la-boleta-unica",
-      "fuente": "APF Digital"
     }
   ]
 }

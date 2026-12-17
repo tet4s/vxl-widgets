@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T00:52:57.618Z",
-  "timestamp_epoch": 1797468777,
+  "last_updated": "2026-12-17T07:08:41.107Z",
+  "timestamp_epoch": 1797491321,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -11,8 +11,8 @@
       "nombre": "Oficial",
       "compra": 1595,
       "venta": 1645,
-      "fechaActualizacion": "2026-12-16T18:05:00.000Z",
-      "variacion": -0.6
+      "fechaActualizacion": "2026-12-16T18:55:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -20,8 +20,8 @@
       "nombre": "Blue",
       "compra": 1680,
       "venta": 1700,
-      "fechaActualizacion": "2026-12-16T21:05:00.000Z",
-      "variacion": -0.29
+      "fechaActualizacion": "2026-12-17T01:45:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -29,8 +29,8 @@
       "nombre": "Bolsa",
       "compra": 1648.5,
       "venta": 1653.6,
-      "fechaActualizacion": "2026-12-16T21:05:00.000Z",
-      "variacion": -0.69
+      "fechaActualizacion": "2026-12-17T01:45:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -38,8 +38,8 @@
       "nombre": "Contado con liquidación",
       "compra": 1743.8,
       "venta": 1746.3,
-      "fechaActualizacion": "2026-12-16T21:05:00.000Z",
-      "variacion": -0.94
+      "fechaActualizacion": "2026-12-17T01:45:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -48,16 +48,16 @@
       "compra": 1609,
       "venta": 1618,
       "fechaActualizacion": "2026-12-16T15:36:00.000Z",
-      "variacion": -0.8
+      "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1741.63,
-      "venta": 1744.59,
-      "fechaActualizacion": "2026-12-16T21:05:00.000Z",
-      "variacion": -0.96
+      "compra": 1740.74,
+      "venta": 1747.65,
+      "fechaActualizacion": "2026-12-17T01:45:00.000Z",
+      "variacion": 0.18
     },
     {
       "moneda": "USD",
@@ -65,13 +65,23 @@
       "nombre": "Tarjeta",
       "compra": 2073.5,
       "venta": 2138.5,
-      "fechaActualizacion": "2026-12-16T18:05:00.000Z",
-      "variacion": -0.6
+      "fechaActualizacion": "2026-12-16T18:55:00.000Z",
+      "variacion": 0
     }
   ],
   "dolares_cierre": {
-    "fecha_ultimo": "2026-12-16",
+    "fecha_ultimo": "2026-12-17",
     "ultimo_del_dia": {
+      "oficial": 1645,
+      "blue": 1700,
+      "bolsa": 1653.6,
+      "contadoconliqui": 1746.3,
+      "mayorista": 1618,
+      "cripto": 1747.65,
+      "tarjeta": 2138.5
+    },
+    "fecha_cierre": "2026-12-16",
+    "cierre_anterior": {
       "oficial": 1645,
       "blue": 1700,
       "bolsa": 1653.6,
@@ -79,16 +89,6 @@
       "mayorista": 1618,
       "cripto": 1744.59,
       "tarjeta": 2138.5
-    },
-    "fecha_cierre": "2026-12-15",
-    "cierre_anterior": {
-      "oficial": 1655,
-      "blue": 1705,
-      "bolsa": 1665.1,
-      "contadoconliqui": 1762.8,
-      "mayorista": 1631,
-      "cripto": 1761.58,
-      "tarjeta": 2151.5
     }
   },
   "bursatil": [
@@ -131,7 +131,6 @@
   ],
   "historial": {
     "PAMPA ENERGÍA": [
-      4235,
       4205,
       4377.5,
       4102.5,
@@ -153,10 +152,10 @@
       4457.5,
       4450,
       4597.5,
-      4692.5
+      4692.5,
+      4610
     ],
     "YPF": [
-      6215,
       6230,
       6340,
       6005,
@@ -178,10 +177,10 @@
       5870,
       5810,
       6055,
-      6000
+      6000,
+      5910
     ],
     "GRP FIN GALICIA": [
-      4977.5,
       4855,
       5005,
       4742.5,
@@ -203,7 +202,8 @@
       4887.5,
       4932.5,
       4980,
-      5255
+      5255,
+      5185
     ],
     "AL30 (BONO)": [
       85250,
@@ -232,7 +232,6 @@
       85350
     ],
     "CRESUD (AGRO)": [
-      1515,
       1502,
       1631,
       1538,
@@ -254,10 +253,10 @@
       1441,
       1457,
       1491,
-      1473
+      1473,
+      1447
     ],
     "MOLINOS AGRO": [
-      2015,
       1985,
       2060,
       2045,
@@ -279,7 +278,8 @@
       2015,
       2010,
       2085,
-      2140
+      2140,
+      2425
     ]
   }
 }
