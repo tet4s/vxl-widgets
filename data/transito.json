@@ -1,9 +1,67 @@
 {
-  "timestamp": "2026-12-17T07:14:51.926Z",
-  "timestamp_epoch": 1797491691,
+  "timestamp": "2026-12-17T15:07:39.578Z",
+  "timestamp_epoch": 1797520059,
   "source": "vxl-transito-ar",
   "cantidad": 11,
   "items": [
+    {
+      "id": "elonce:Desde la noche de este jueves se modifican recorri…",
+      "titulo": "Desde la noche de este jueves se modifican recorridos de colectivos en el centro de Paraná",
+      "categoria": "cortes",
+      "tipo": "reduccion",
+      "fecha": "2026-12-17T00:00:00-03:00",
+      "fecha_raw": "2026-12-17T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "San Martín"
+      ],
+      "resumen": "San Martín",
+      "descripcion": "San Martín",
+      "enlace": "https://www.elonce.com/parana/se-modifican-recorridos-de-colectivos-en-el-centro-de-parana.htm",
+      "lat": -31.724940305005646,
+      "lon": -60.52720993296288,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle San",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-19T09:00:00.000Z",
+        "tipo": "explicita",
+        "detalle": "hasta el 19/12 09:00"
+      },
+      "vigente_hasta": "2026-12-19T09:00:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.724940305005646,
+              -60.52720993296288
+            ]
+          ],
+          "calle": "San Martín",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Además, habrá alrededor de 40 puntos gastronómicos y diferentes actividades que se extenderán hasta calle San Martín.",
+          "vence": "2026-12-18T02:59:00.000Z",
+          "vigencia": "diaria",
+          "entre": "",
+          "texto": "San Martín"
+        }
+      ],
+      "puntos": [
+        [
+          -31.724940305005646,
+          -60.52720993296288
+        ]
+      ]
+    },
     {
       "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
@@ -30,11 +88,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-16T03:00:00.000Z",
+        "hasta": "2026-12-18T03:00:00.000Z",
         "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
+        "detalle": "estimado: ruta (24 h)"
       },
-      "vigente_hasta": "2027-01-16T03:00:00.000Z",
+      "vigente_hasta": "2026-12-18T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -49,7 +107,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "jueves 17 de diciembre de 2026 22.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "jueves 17 de diciembre de 2026 28.4ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -65,7 +123,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "jueves 17 de diciembre de 2026 22.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "jueves 17 de diciembre de 2026 28.4ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -98,7 +156,7 @@
       "sin_ubicacion": false,
       "localidad": "Paraná",
       "provincia": "Entre Ríos",
-      "via": "",
+      "via": "ruta 39",
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
@@ -161,11 +219,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-16T03:00:00.000Z",
+        "hasta": "2026-12-18T03:00:00.000Z",
         "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
+        "detalle": "estimado: ruta (24 h)"
       },
-      "vigente_hasta": "2027-01-16T03:00:00.000Z",
+      "vigente_hasta": "2026-12-18T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -217,62 +275,6 @@
         [
           -31.7278727,
           -60.5264172
-        ]
-      ]
-    },
-    {
-      "id": "elonce:Habrá cambios en los recorridos de colectivos por…",
-      "titulo": "Habrá cambios en los recorridos de colectivos por el evento Viví Paseo 25 de Mayo",
-      "categoria": "cortes",
-      "tipo": "corte_total",
-      "fecha": "2026-12-16T00:00:00-03:00",
-      "fecha_raw": "2026-12-16T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "",
-      "calles": [
-        "San Martín"
-      ],
-      "resumen": "San Martín",
-      "descripcion": "San Martín",
-      "enlace": "https://www.elonce.com/parana/vivi-paseo-25-de-mayo-cambios-en-los-recorridos-de-colectivos.htm",
-      "lat": -31.724940305005646,
-      "lon": -60.52720993296288,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "calle San",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-20T02:59:00.000Z",
-        "tipo": "explicita",
-        "detalle": "hasta el 20/12 02:59"
-      },
-      "vigente_hasta": "2026-12-20T02:59:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.724940305005646,
-              -60.52720993296288
-            ]
-          ],
-          "calle": "San Martín",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Además, habrá alrededor de 40 puntos gastronómicos y diferentes actividades que se extenderán hasta calle San Martín.",
-          "entre": "",
-          "texto": "San Martín"
-        }
-      ],
-      "puntos": [
-        [
-          -31.724940305005646,
-          -60.52720993296288
         ]
       ]
     },
@@ -477,11 +479,11 @@
       "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
       "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
       "categoria": "cortes",
-      "tipo": "corte_total",
+      "tipo": "reduccion",
       "fecha": "2026-12-10T00:00:00-03:00",
       "fecha_raw": "2026-12-10T00:00:00-03:00",
       "horario": null,
-      "motivo": "",
+      "motivo": "Obra en la vía pública",
       "franja": "",
       "calles": [
         "Larramendi"
@@ -515,7 +517,7 @@
           "calle": "Larramendi",
           "desde": null,
           "hasta": null,
-          "motivo": "",
+          "motivo": "Obra en la vía pública",
           "franja": "",
           "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
           "vence": "2026-12-24T02:59:00.000Z",
@@ -734,28 +736,26 @@
       ]
     },
     {
-      "id": "ellitoral:Santa Fe:",
+      "id": "ellitoral:Santa Fe:2026-12-17",
       "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "",
-      "fecha_raw": "",
-      "horario": null,
-      "motivo": "",
+      "fecha": "2026-12-17T09:49:00-03:00",
+      "fecha_raw": "2026-12-17T09:49:00-03:00",
+      "horario": "de 08:30 a 12:00",
+      "motivo": "Repavimentación",
       "franja": "",
-      "calles": [
-        "Candioti"
-      ],
-      "resumen": "Candioti",
-      "descripcion": "Candioti",
-      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-rutas-autopistas-areametropolitana-accesos-provinciadesantafe_0_byenaPmmPS.html",
-      "lat": -31.691358119231122,
-      "lon": -60.75930640751232,
-      "sin_ubicacion": false,
+      "calles": [],
+      "resumen": "",
+      "descripcion": "",
+      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-rutas-autopistas-areametropolitana-ciudaddesantafe-provinciadesantafe-accesos-region_0_HEdPNzuhC9.html",
+      "lat": null,
+      "lon": null,
+      "sin_ubicacion": true,
       "localidad": "Santa Fe",
       "provincia": "Santa Fe",
-      "via": "Autopista Rosario - Santa · Ruta 10-s · autopista desde RP91 hacia Santa · Autopista Santa",
-      "km_desde": "00",
+      "via": "Ruta 10-s · Ruta Nacional 9 · Autopista Santa Fe -Rosario · Ruta Provincial 25 · calle Can",
+      "km_desde": "756",
       "km_hasta": null,
       "vigencia": {
         "hasta": "2026-12-18T02:59:00.000Z",
@@ -764,30 +764,8 @@
       },
       "vigente_hasta": "2026-12-18T02:59:00.000Z",
       "fuente_tipo": "estado",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.691358119231122,
-              -60.75930640751232
-            ]
-          ],
-          "calle": "Candioti",
-          "desde": null,
-          "hasta": null,
-          "motivo": "",
-          "franja": "",
-          "ctx": "En Santo Tomé, quienes ingresan deben girar hacia calle Candioti.",
-          "entre": "",
-          "texto": "Candioti"
-        }
-      ],
-      "puntos": [
-        [
-          -31.691358119231122,
-          -60.75930640751232
-        ]
-      ]
+      "segmentos": [],
+      "puntos": null
     }
   ]
 }

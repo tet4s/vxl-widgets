@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T07:08:41.107Z",
-  "timestamp_epoch": 1797491321,
+  "last_updated": "2026-12-17T15:00:23.632Z",
+  "timestamp_epoch": 1797519623,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -11,35 +11,35 @@
       "nombre": "Oficial",
       "compra": 1595,
       "venta": 1645,
-      "fechaActualizacion": "2026-12-16T18:55:00.000Z",
+      "fechaActualizacion": "2026-12-17T11:05:00.000Z",
       "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "blue",
       "nombre": "Blue",
-      "compra": 1680,
-      "venta": 1700,
-      "fechaActualizacion": "2026-12-17T01:45:00.000Z",
-      "variacion": 0
+      "compra": 1675,
+      "venta": 1695,
+      "fechaActualizacion": "2026-12-17T14:05:00.000Z",
+      "variacion": -0.29
     },
     {
       "moneda": "USD",
       "casa": "bolsa",
       "nombre": "Bolsa",
-      "compra": 1648.5,
-      "venta": 1653.6,
-      "fechaActualizacion": "2026-12-17T01:45:00.000Z",
-      "variacion": 0
+      "compra": 1651.8,
+      "venta": 1651.8,
+      "fechaActualizacion": "2026-12-17T14:05:00.000Z",
+      "variacion": -0.11
     },
     {
       "moneda": "USD",
       "casa": "contadoconliqui",
       "nombre": "Contado con liquidación",
-      "compra": 1743.8,
-      "venta": 1746.3,
-      "fechaActualizacion": "2026-12-17T01:45:00.000Z",
-      "variacion": 0
+      "compra": 1744.9,
+      "venta": 1745.1,
+      "fechaActualizacion": "2026-12-17T14:05:00.000Z",
+      "variacion": -0.07
     },
     {
       "moneda": "USD",
@@ -47,17 +47,17 @@
       "nombre": "Mayorista",
       "compra": 1609,
       "venta": 1618,
-      "fechaActualizacion": "2026-12-16T15:36:00.000Z",
+      "fechaActualizacion": "2026-12-17T10:13:00.000Z",
       "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1740.74,
-      "venta": 1747.65,
-      "fechaActualizacion": "2026-12-17T01:45:00.000Z",
-      "variacion": 0.18
+      "compra": 1742.07,
+      "venta": 1745.68,
+      "fechaActualizacion": "2026-12-17T14:05:00.000Z",
+      "variacion": 0.06
     },
     {
       "moneda": "USD",
@@ -65,7 +65,7 @@
       "nombre": "Tarjeta",
       "compra": 2073.5,
       "venta": 2138.5,
-      "fechaActualizacion": "2026-12-16T18:55:00.000Z",
+      "fechaActualizacion": "2026-12-17T11:05:00.000Z",
       "variacion": 0
     }
   ],
@@ -73,11 +73,11 @@
     "fecha_ultimo": "2026-12-17",
     "ultimo_del_dia": {
       "oficial": 1645,
-      "blue": 1700,
-      "bolsa": 1653.6,
-      "contadoconliqui": 1746.3,
+      "blue": 1695,
+      "bolsa": 1651.8,
+      "contadoconliqui": 1745.1,
       "mayorista": 1618,
-      "cripto": 1747.65,
+      "cripto": 1745.68,
       "tarjeta": 2138.5
     },
     "fecha_cierre": "2026-12-16",
@@ -94,39 +94,39 @@
   "bursatil": [
     {
       "label": "PAMPA ENERGÍA",
-      "val": "$4.610,00",
-      "var": "▼ -1,76%",
-      "class": "down"
+      "val": "$4.705,00",
+      "var": "▲ +2,06%",
+      "class": "up"
     },
     {
       "label": "YPF",
-      "val": "$5.910,00",
-      "var": "▼ -1,50%",
-      "class": "down"
+      "val": "$6.085,00",
+      "var": "▲ +2,96%",
+      "class": "up"
     },
     {
       "label": "GRP FIN GALICIA",
-      "val": "$5.185,00",
-      "var": "▼ -1,33%",
-      "class": "down"
+      "val": "$5.320,00",
+      "var": "▲ +2,60%",
+      "class": "up"
     },
     {
       "label": "AL30 (BONO)",
-      "val": "$85.130,00",
-      "var": "▲ +0,42%",
+      "val": "$85.350,00",
+      "var": "▲ +0,25%",
       "class": "up"
     },
     {
       "label": "CRESUD (AGRO)",
-      "val": "$1.447,00",
-      "var": "▼ -1,77%",
-      "class": "down"
+      "val": "$1.464,00",
+      "var": "▲ +1,17%",
+      "class": "up"
     },
     {
       "label": "MOLINOS AGRO",
-      "val": "$2.425,00",
-      "var": "▲ +13,32%",
-      "class": "up"
+      "val": "$2.290,00",
+      "var": "▼ -5,56%",
+      "class": "down"
     }
   ],
   "historial": {
