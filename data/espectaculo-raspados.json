@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-17T11:10:09.926Z",
-  "cantidad": 23,
+  "generado": "2026-12-17T17:10:07.820Z",
+  "cantidad": 27,
   "ventana_dias": 30,
   "fuentes": [
     {
       "nombre": "Agenda Santa Fe Ciudad",
       "ok": true,
-      "nota": "40 registros leídos, 20 con fecha y ciudad válida"
+      "nota": "48 registros leídos, 24 con fecha y ciudad válida"
     },
     {
       "nombre": "Eventbrite",
@@ -197,6 +197,22 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/activaciones-en-disena-santa-fe-saborea-el-momento-picaditas-con-onda/"
     },
     {
+      "id": "sf-habitar-patagonias-muestra",
+      "titulo": "Habitar patagonia(s)",
+      "descripcion": "",
+      "fecha": "2026-12-18",
+      "hora": "",
+      "fin": "2027-02-18T23:59",
+      "lugar": "Museo Municipal de Artes Visuales «Sor Josefa Díaz y Clucellas» | MMAV",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/habitar-patagonias-muestra/"
+    },
+    {
       "id": "eb-standards-originals-tickets-2006489072830",
       "titulo": "Standards & Originals",
       "descripcion": "Una noche de jazz en formato cuarteto, con un repertorio que combina standards y composiciones originales.",
@@ -211,6 +227,38 @@
       "link": "",
       "fuente": "Eventbrite",
       "fuente_url": "https://www.eventbrite.com.ar/e/standards-originals-tickets-2006489072830"
+    },
+    {
+      "id": "sf-feria-de-artesanos-igualdad-casa-norte-15",
+      "titulo": "Feria de Artesanos Igualdad Casa Norte",
+      "descripcion": "",
+      "fecha": "2026-12-18",
+      "hora": "09:00",
+      "fin": "2026-12-18T13:00",
+      "lugar": "Igualdad Casa Norte",
+      "ciudad": "Santa Fe",
+      "categoria": "ferias",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/feria-de-artesanos-igualdad-casa-norte-15/"
+    },
+    {
+      "id": "sf-feria-mujeres-emprendedoras-camees-16",
+      "titulo": "Feria Mujeres Emprendedoras CAMEES",
+      "descripcion": "",
+      "fecha": "2026-12-18",
+      "hora": "10:00",
+      "fin": "2026-12-18T20:00",
+      "lugar": "Plazoleta Fragata Sarmiento",
+      "ciudad": "Santa Fe",
+      "categoria": "ferias",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/feria-mujeres-emprendedoras-camees-16/"
     },
     {
       "id": "sf-feria-del-sol-y-la-luna-edicion-navidena",
@@ -277,38 +325,6 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/fotear-la-calle/"
     },
     {
-      "id": "sf-talleres-culturales-barriales",
-      "titulo": "Talleres culturales barriales",
-      "descripcion": "",
-      "fecha": "2026-12-18",
-      "hora": "18:00",
-      "fin": "2026-12-18T23:59",
-      "lugar": "Mercado Progreso",
-      "ciudad": "Santa Fe",
-      "categoria": "talleres",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/talleres-culturales-barriales/"
-    },
-    {
-      "id": "sf-activaciones-en-disena-santa-fe-individual-y-creativo",
-      "titulo": "Activaciones en Diseña Santa Fe | Individual y creativo",
-      "descripcion": "",
-      "fecha": "2026-12-18",
-      "hora": "19:00",
-      "fin": "2026-12-18T19:45",
-      "lugar": "Estación Belgrano",
-      "ciudad": "Santa Fe",
-      "categoria": "muestras",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/activaciones-en-disena-santa-fe-individual-y-creativo/"
-    },
-    {
       "id": "eb-el-tango-club-tickets-2006489145046",
       "titulo": "El Tango Club",
       "descripcion": "Una noche de tango en vivo",
@@ -323,6 +339,54 @@
       "link": "",
       "fuente": "Eventbrite",
       "fuente_url": "https://www.eventbrite.com.ar/e/el-tango-club-tickets-2006489145046"
+    },
+    {
+      "id": "sf-feria-igualdad-casa-norte",
+      "titulo": "Feria Igualdad Casa Norte",
+      "descripcion": "",
+      "fecha": "2026-12-19",
+      "hora": "09:00",
+      "fin": "2026-12-19T13:00",
+      "lugar": "Igualdad Casa Norte",
+      "ciudad": "Santa Fe",
+      "categoria": "ferias",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/feria-igualdad-casa-norte/"
+    },
+    {
+      "id": "sf-feria-mujeres-emprendedoras-camees-17",
+      "titulo": "Feria Mujeres Emprendedoras CAMEES",
+      "descripcion": "",
+      "fecha": "2026-12-19",
+      "hora": "10:00",
+      "fin": "2026-12-19T20:00",
+      "lugar": "Plazoleta Fragata Sarmiento",
+      "ciudad": "Santa Fe",
+      "categoria": "ferias",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/feria-mujeres-emprendedoras-camees-17/"
+    },
+    {
+      "id": "sf-feria-de-artesanos-paseo-constituyentes-11",
+      "titulo": "Feria de Artesanos Paseo Constituyentes",
+      "descripcion": "",
+      "fecha": "2026-12-19",
+      "hora": "16:00",
+      "fin": "2026-12-19T21:00",
+      "lugar": "Plaza Constituyentes",
+      "ciudad": "Santa Fe",
+      "categoria": "ferias",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/feria-de-artesanos-paseo-constituyentes-11/"
     },
     {
       "id": "sf-feria-de-artesanos-y-emprendedores-murat-2",
