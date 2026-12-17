@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T18:56:30.500Z",
-  "timestamp_epoch": 1797447390,
+  "last_updated": "2026-12-17T00:56:48.292Z",
+  "timestamp_epoch": 1797469008,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
@@ -12,12 +12,12 @@
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 10
+      "total": 11
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 14
+      "total": 15
     },
     {
       "id": "causas",
@@ -27,15 +27,26 @@
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 20
+      "total": 18
     }
   ],
   "noticias": [
     {
-      "titulo": "Secuestraron 150 kilos de pescado y 50 de carne de carpincho en Primero de Mayo",
+      "titulo": "Asaltaron a un cuidador en una quinta del norte entrerriano",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/encapuchados-sorprendieron-al-cuidador-de-una-quinta-en-el-norte-entrerriano-y-robaron-dinero-en-efectivo.htm",
+      "fecha": "2026-12-17T00:55:59.119Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Decomisaron 150 kilos de pescado y 50 de carne de carpincho",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/decomisaron-150-kilos-de-pescado-y-50-kilos-de-carne-de-carpincho-en-primero-de-mayo.htm",
-      "fecha": "2026-12-16T18:55:44.942Z",
+      "fecha": "2026-12-17T00:55:59.119Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -43,10 +54,10 @@
       ]
     },
     {
-      "titulo": "Dieron a conocer los fundamentos de la condena a Néstor Pavón por el femicidio de Micaela García",
+      "titulo": "Dieron a conocer los fundamentos de la condena a Néstor Pavón",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/femicidio-de-micaela-garcia-revelaron-los-fundamentos-de-la-condena-a-nestor-pavon.htm",
-      "fecha": "2026-12-16T18:55:44.942Z",
+      "fecha": "2026-12-17T00:55:59.119Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,10 +65,10 @@
       ]
     },
     {
-      "titulo": "Volcó una camioneta con cuatro mujeres y dos menores cerca de El Palenque",
+      "titulo": "Una camioneta volcó con cuatro mujeres y dos menores a bordo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/volco-una-camioneta-con-cuatro-mujeres-y-dos-menores-en-el-palenque.htm",
-      "fecha": "2026-12-16T18:55:44.942Z",
+      "fecha": "2026-12-17T00:55:59.119Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -65,14 +76,146 @@
       ]
     },
     {
-      "titulo": "El acusado del crimen y descuartizamiento de Lucas Caraballo podría recibir 20 años",
+      "titulo": "Podrían pedir 20 años para el acusado por el crimen de Lucas",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/crimen-de-lucas-caraballo-pacheco-recibiria-20-anos-de-prision.htm",
-      "fecha": "2026-12-16T18:55:44.942Z",
+      "fecha": "2026-12-17T00:55:59.119Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "hechos"
+      ]
+    },
+    {
+      "titulo": "Un camionero resultó lesionado tras volcar con ripio en la Ruta 31",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/volco-camion-con-ripio-en-ruta-31-y-su-conductor-resulto-herido.htm",
+      "fecha": "2026-12-17T00:55:59.119Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Cinco personas heridas tras el vuelco de un auto en la Ruta 14",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/vuelco-en-la-ruta-14-un-auto-cayo-debajo-de-un-terraplen-y-cinco-personas-resultaron-heridas.htm",
+      "fecha": "2026-12-17T00:55:59.119Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Detuvieron en Paraná a un hombre acusado de balear a otro",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-acusado-de-dispararle-a-otro.htm",
+      "fecha": "2026-12-17T00:55:59.119Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Huyó de un control, se metió debajo de una cama y tenía droga",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/huyo-de-un-control-se-escondio-debajo-de-una-cama-y-fue-detenido-con-cocaina.htm",
+      "fecha": "2026-12-17T00:55:59.119Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Un auto volcó sobre uno de sus laterales en Paraná",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/accidente.htm",
+      "fecha": "2026-12-17T00:55:59.119Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Trajeron al país a un prófugo peruano buscado desde 2018",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/extraditaron-a-el-loco-joe-un-profugo-acusado-de-homicidio.htm",
+      "fecha": "2026-12-17T00:55:59.119Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Se prendió fuego la cabina de un camión y el chofer se salvó",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/un-camion-se-incendio-en-la-autovia-14-y-el-chofer-resulto-ileso.htm",
+      "fecha": "2026-12-17T00:55:59.119Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Buscaban una moto robada y encontraron cocaína en allanamientos",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/investigaban-el-robo-de-una-moto-y-hallaron-cocaina-durante-los-allanamientos.htm",
+      "fecha": "2026-12-17T00:55:59.119Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a otro de los menores que se habían evadido en Pablo Nogués",
+      "descripcion": "Se trata de Laureano Salvador Viera. Resta detener a otros siete prófugos. Durante el operativo de búsqueda, los agentes lograron recapturar a tres de los fugados, dos de 16 años y otro de 17, identificado como Tomás Iturre.",
+      "url": "https://www.ellitoral.com/sucesos/pablonogues-laureanosalvadorviera-institutodemenores-policiabonaerense-malvinasargentinas-grupotacticooperativo-wilde-tomasiturre-motin-tomaderehenes_0_BXYo6s4Bee.html",
+      "fecha": "2026-12-16T21:51:58.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Cinco detenidos y drogas secuestradas en allanamientos por microtráfico",
+      "descripcion": "El operativo fue realizado por la Policía de Investigaciones. Varios domicilios de calle Ayacucho al 3700 fueron allanados de manera simultánea. Además de los estupefacientes, fueron incautados diez celulares, dinero en efectivo y dos motos.",
+      "url": "https://www.ellitoral.com/sucesos/detenidos-400-dosis-cocaina-marihuana-secuestradas-allanamientos-microtrafico-drogas_0_XqNUYz3BfM.html",
+      "fecha": "2026-12-16T21:29:14.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Un vecino apagó con una manguera un incendio en su patio",
+      "descripcion": "El fuego se desató este mediodía en una casa de calle Llerena al 1600 y consumió por completo una cucha de perro. Bomberos prestaron colaboración y no hubo personas heridas.",
+      "url": "https://www.ellitoral.com/sucesos/hombre-sofoco-manguera-incendio-patio-vivienda-bomberos_0_CKoQBwn1oL.html",
+      "fecha": "2026-12-16T20:16:24.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un hombre de 29 años acusado de amenazar a una familia",
+      "descripcion": "El sospechoso tiene 29 años y tenía armas en su domicilio. El operativo fue desplegado por la Policía de Investigaciones luego de que las víctimas denunciaran el acoso que padecían.",
+      "url": "https://www.ellitoral.com/sucesos/detuvieron-hombre-acusado-amenazar-familia-robarle-casa_0_pDeBWPgIm0.html",
+      "fecha": "2026-12-16T19:31:07.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
       ]
     },
     {
@@ -82,72 +225,6 @@
       "fecha": "2026-12-16T18:55:44.942Z",
       "fuente": "Elonce",
       "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Cinco personas terminaron heridas tras el vuelco de un auto en la Ruta 14",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/vuelco-en-la-ruta-14-un-auto-cayo-debajo-de-un-terraplen-y-cinco-personas-resultaron-heridas.htm",
-      "fecha": "2026-12-16T18:55:44.942Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Capturaron en Paraná a un hombre acusado de balear a otro y darse a la fuga",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-acusado-de-dispararle-a-otro.htm",
-      "fecha": "2026-12-16T18:55:44.942Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Evadió un control, se metió debajo de una cama y le hallaron cocaína en la moto",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/huyo-de-un-control-se-escondio-debajo-de-una-cama-y-fue-detenido-con-cocaina.htm",
-      "fecha": "2026-12-16T18:55:44.942Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Un auto volcó sobre uno de sus laterales en un choque en Paraná",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/accidente.htm",
-      "fecha": "2026-12-16T18:55:44.942Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Trajeron al país a un prófugo peruano buscado internacionalmente desde 2018",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/extraditaron-a-el-loco-joe-un-profugo-acusado-de-homicidio.htm",
-      "fecha": "2026-12-16T18:55:44.942Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Un auto chocó contra las defensas en el Acceso Norte tras rozar con un camión",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/accidente-en-el-acceso-norte-de-parana-un-auto-choco-contra-las-defensas-tras-ser-rozado-por-un-camion.htm",
-      "fecha": "2026-12-16T18:55:44.942Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
       "categorias": [
         "accidentes"
       ]
@@ -164,6 +241,17 @@
       ]
     },
     {
+      "titulo": "Una camioneta volcó en el acceso a El Palenque sin heridos graves",
+      "descripcion": "Una camioneta volcó n la ruta de acceso a El Palenque. En el vehículo viajaban tresmujeres mayores y dos niños. No hubo lesionados de gravedad.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/16/una-camioneta-con-seis-ocupantes-volco-en-el-acceso-el-palenque",
+      "fecha": "2026-12-16T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
       "titulo": "Piden llevar a juicio la causa por la muerte de Ariel Goyeneche",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/16/fiscalia-solicito-la-remision-juicio-de-la-causa-que-investiga-la-muerte-de-ariel-goyeneche",
@@ -175,7 +263,7 @@
       ]
     },
     {
-      "titulo": "Le extendieron por 90 días la prisión preventiva a Lasota",
+      "titulo": "Siguen 90 días más en prisión preventiva para Lasota",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/16/prorrogaron-por-otros-90-dias-la-prision-preventiva-de-lasota",
       "fecha": "2026-12-16T15:00:00.000Z",
@@ -186,7 +274,7 @@
       ]
     },
     {
-      "titulo": "Más de 1.200 represores condenados tras 20 años de juicios por la dictadura",
+      "titulo": "Hay más de 1200 represores condenados tras 20 años de juicios",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/16/hay-mas-de-1200-represores-condenados-tras-20-anos-de-juicios-responsables-de-la-dictadura",
       "fecha": "2026-12-16T15:00:00.000Z",
@@ -197,7 +285,7 @@
       ]
     },
     {
-      "titulo": "Un motociclista murió en un choque múltiple sobre la Ruta 1 en Cayastá",
+      "titulo": "Un motociclista murió en un choque en la Ruta 1 en Cayastá",
       "descripcion": "El siniestro ocurrió durante la madrugada del miércoles en la intersección de la Ruta Provincial 1 y calle Conde de Tessieres. La víctima fue identificada como Marco Antonio Gómez, quien conducía una Honda CG 125. En el episodio también participaron un Renault Clío y otra motoci…",
       "url": "https://www.ellitoral.com/sucesos/cayasta-motociclista-murio-choque-multiple-ruta-1_0_Y2RIwqJJxg.html",
       "fecha": "2026-12-16T13:33:07.000Z",
@@ -208,7 +296,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un hombre por el fememicidio de su pareja en Rosario",
+      "titulo": "Detuvieron a un hombre por el femicidio de su pareja en Rosario",
       "descripcion": "El hecho ocurrió en la tarde del martes 15 en una vivienda de la zona norte. La víctima falleció antes de la medianoche en el hospital de emergencias Clemente Álvarez.",
       "url": "https://www.ellitoral.com/sucesos/rosario-femicidio-institutomedicolegal-crimen-disparo-cabeza-muerte-joven-rosario_0_btgH8EFnvv.html",
       "fecha": "2026-12-16T12:26:17.000Z",
@@ -329,17 +417,6 @@
       ]
     },
     {
-      "titulo": "Buscaban una moto robada y encontraron cocaína en allanamientos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/investigaban-el-robo-de-una-moto-y-hallaron-cocaina-durante-los-allanamientos.htm",
-      "fecha": "2026-12-15T16:45:09.866Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
       "titulo": "Detienen a un tipo por robar 30 picaportes en Paraná",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-que-habia-robado-unos-30-picaportes-en-parana.htm",
@@ -450,23 +527,12 @@
       ]
     },
     {
-      "titulo": "Detuvieron en Paraná a un prófugo que intentó robar una moto tras no volver a la cárcel",
+      "titulo": "Buscado por no volver a la cárcel, cayó robando una moto en Paraná",
       "descripcion": "Una pareja fue detenida en Paraná luego de ser retenida por vecinos cuando intentaba sustraer una motocicleta. Al identificar a los sospechosos, la Policía constató que el hombre contaba con un pedido de captura vigente por no haber regresado a la Unidad Penal N° 1 tras una sali…",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/14/tenia-salida-transitoria-no-volvio-la-carcel-y-cayo-intentando-robar-una-moto-en-parana",
       "fecha": "2026-12-14T15:00:00.000Z",
       "fuente": "Análisis Digital",
       "lugar": "Paraná",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Desarticulan banda de cigarrillos ilegibles con allanamientos en San Luis y Santa Fe",
-      "descripcion": "Prefectura Naval Argentina desarticuló a una banda dedicada a la fabricación y comercialización ilegal de cigarrillos. Se realizaron 13 allanamientos simultáneos en San Luis y Santa Fe, en el marco de una investigación del Juzgado Federal de Gualeguaychú. Se secuestraron maquina…",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/14/prefectura-naval-desarticulo-una-estructura-dedicada-la-fabricacion-y-comercializacion-ilegal-de-cigarrillos",
-      "fecha": "2026-12-14T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Santa Fe",
       "categorias": [
         "hechos"
       ]
@@ -538,22 +604,11 @@
       ]
     },
     {
-      "titulo": "Apareció con vida la mujer buscada desde hacía cinco días en Paraná",
+      "titulo": "Hallaron con vida a la mujer buscada desde hacía cinco días en Paraná",
       "descripcion": "Padece un trastorno neurocognitivo. Se había ausentado el miércoles 9 de diciembre por la mañana.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/13/encontraron-con-vida-la-mujer-que-estaba-desaparecida-hace-cinco-dias-en-parana",
       "fecha": "2026-12-13T15:00:00.000Z",
       "fuente": "Análisis Digital",
-      "lugar": "Paraná",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Hallaron con vida a Marcia Caraballo tras cinco días de búsqueda en Paraná",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/13/482743-hallaron-con-vida-a-marcia-caraballo-tras-cinco-jornadas-de-intensa-busqueda-en-parana",
-      "fecha": "2026-12-13T15:00:00.000Z",
-      "fuente": "APF Digital",
       "lugar": "Paraná",
       "categorias": [
         "hechos"
@@ -634,61 +689,6 @@
       "lugar": "Concordia",
       "categorias": [
         "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Detienen en barrio Punta Norte a un joven de 19 años acusado de abuso sexual",
-      "descripcion": "El procedimiento fue realizado en barrio Punta Norte por la Policía de Investigaciones. Tiene 19 años y la fiscalía calificó el delito como “reiterado” y “gravemente ultrajante”.",
-      "url": "https://www.ellitoral.com/sucesos/detuvieron-joven-acusado-abusar-sexualmente-menor-edad-gravemente-ultrajante-abuso-reiterado_0_4SuBsqSWga.html",
-      "fecha": "2026-12-13T13:08:55.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Atrapan a un ladrón cuando robaba televisores y herramientas en calle Malvinas",
-      "descripcion": "Ocurrió durante la noche de este sábado, en la cuadra de calle Malvinas al 6400, en la zona noroeste de la capital provincial. Al ladrón también se le secuestraron las herramientas con las que vulneró aberturas.",
-      "url": "https://www.ellitoral.com/sucesos/ataparon-trataba-robarse-televisores-sierra-pava-electrica-comando-santafe_0_p9aD6G3EM0.html",
-      "fecha": "2026-12-13T11:34:43.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "El jefe policial destacó la baja de homicidios y anunció mejoras en los adicionales",
-      "descripcion": "Luis Maldonado hizo un balance de la gestión durante 2026, habló de la prevención del delito, el bienestar policial y las nuevas herramientas tecnológicas. También confirmó que los cupos para el adicional operativo de calle pasarán de 2.500 a 6.000.",
-      "url": "https://www.ellitoral.com/sucesos/policia-santa-fe-luis-maldonado-seguridad-adicionales-policiales-homicidios-pullaro-prevencion-delito_0_ZBsE4bj6K8.html",
-      "fecha": "2026-12-13T09:38:16.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Atacaron a un hombre en Paraná, lo dejaron inconsciente y hay dos detenidos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/atacaron-a-un-hombre-en-parana-lo-dejaron-inconsciente-y-detuvieron-a-dos-sospechosos.htm",
-      "fecha": "2026-12-13T00:01:37.429Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Un camionero volcó en la Ruta 39 para evitar chocar contra un auto",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-camion-volco-en-la-ruta-39-tras-intentar-evitar-un-choque.htm",
-      "fecha": "2026-12-13T00:01:37.429Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
       ]
     }
   ]
