@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T15:05:03.666Z",
-  "timestamp_epoch": 1797519903,
+  "last_updated": "2026-12-17T19:44:43.939Z",
+  "timestamp_epoch": 1797536683,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
@@ -12,12 +12,12 @@
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 9
+      "total": 8
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 12
+      "total": 13
     },
     {
       "id": "causas",
@@ -32,10 +32,32 @@
   ],
   "noticias": [
     {
-      "titulo": "Defensor niega responsabilidad penal de un policía en el caso Goyeneche",
+      "titulo": "Detienen a dos personas y secuestran cocaína en Concordia y Federal",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/dos-detenidos-y-mas-de-420-gramos-de-cocaina-secuestrados-tras-allanamientos-en-concordia-y-federal.htm",
+      "fecha": "2026-12-17T19:43:55.021Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Imputan a un joven y a tres menores por golpear a un adolescente en Santa Fe",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/imputaron-a-un-joven-y-a-tres-menores-por-golpear-a-un-adolescente-en-santa-fe.htm",
+      "fecha": "2026-12-17T19:43:55.021Z",
+      "fuente": "Elonce",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Caso Goyeneche: el defensor asegura que el policía no tiene responsabilidad",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/caso-goyeneche-la-defensa-rechazo-la-acusacion-de-homicidio-simple.htm",
-      "fecha": "2026-12-17T15:04:02.266Z",
+      "fecha": "2026-12-17T19:43:55.021Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -43,10 +65,10 @@
       ]
     },
     {
-      "titulo": "Dos muertos y siete heridos en Brasil por un choque de un micro argentino",
+      "titulo": "Dos muertos y siete heridos al chocar un micro con turistas argentinos en Brasil",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-muertos-y-siete-heridos-tras-un-choque-de-un-micro-con-turistas-argentinos-en-brasil.htm",
-      "fecha": "2026-12-17T15:04:02.266Z",
+      "fecha": "2026-12-17T19:43:55.021Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,10 +76,10 @@
       ]
     },
     {
-      "titulo": "Un camionero se durmió y volcó en la Ruta 14 a la altura de Gualeguaychú",
+      "titulo": "Un camionero se habría dormido y volcó sobre la Ruta 14 en Gualeguaychú",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-camionero-habria-quedado-dormido-al-volante-y-volco-en-la-ruta-14.htm",
-      "fecha": "2026-12-17T15:04:02.266Z",
+      "fecha": "2026-12-17T19:43:55.021Z",
       "fuente": "Elonce",
       "lugar": "Gualeguaychú",
       "categorias": [
@@ -65,10 +87,10 @@
       ]
     },
     {
-      "titulo": "Un hombre se tiró del techo de su casa en Paraná y terminó herido",
+      "titulo": "Se incendió una casa en Paraná y el ocupante se tiró del techo para escapar",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/incendio-en-parana-sufrio-quemaduras-y-se-arrojo-desde-el-techo.htm",
-      "fecha": "2026-12-17T15:04:02.266Z",
+      "fecha": "2026-12-17T19:43:55.021Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -76,10 +98,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron en Chajarí al acusado de matar a puñaladas al yerno",
+      "titulo": "Atrapan al acusado de matar a puñaladas a la pareja de su hija en Chajarí",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-al-presunto-autor-del-crimen-de-un-hombre-tras-un-operativo-policial.htm",
-      "fecha": "2026-12-17T15:04:02.266Z",
+      "fecha": "2026-12-17T19:43:55.021Z",
       "fuente": "Elonce",
       "lugar": "Chajarí",
       "categorias": [
@@ -87,10 +109,10 @@
       ]
     },
     {
-      "titulo": "Robaron plata a un cuidador de una quinta tras sorprenderlo encapuchados",
+      "titulo": "Controlaron un principio de incendio en un tendido eléctrico de San Salvador",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/encapuchados-sorprendieron-al-cuidador-de-una-quinta-en-el-norte-entrerriano-y-robaron-dinero-en-efectivo.htm",
-      "fecha": "2026-12-17T15:04:02.266Z",
+      "url": "https://www.elonce.com/policiales/san-salvador-controlaron-principio-de-incendio-en-un-tendido-electrico.htm",
+      "fecha": "2026-12-17T19:43:55.021Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,10 +120,54 @@
       ]
     },
     {
-      "titulo": "Secuestraron 150 kilos de pescado y 50 de carne de carpincho en Primero de Mayo",
+      "titulo": "Un joven murió tras recibir una puñalada en el cuello y buscan al autor en Chajarí",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/asesinato-chajari-joven-apunalada-cuello-barrio-sacachispas.htm",
+      "fecha": "2026-12-17T19:43:55.021Z",
+      "fuente": "Elonce",
+      "lugar": "Chajarí",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Designan nuevas autoridades en las jefaturas y direcciones de la Policía",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/relevos-en-la-policia-de-entre-rios-quienes-ocuparan-las-jefaturas-departamentales-y-direcciones.htm",
+      "fecha": "2026-12-17T19:43:55.021Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "El fiscal detalló la acusación y los pasos que siguen en la causa por la muerte de Goyeneche",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/caso-goyeneche-el-fiscal-explico-los-fundamentos-de-la-acusacion-y-como-seguira-la-causa.htm",
+      "fecha": "2026-12-17T19:43:55.021Z",
+      "fuente": "Elonce",
+      "lugar": "Seguí",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Robaron plata a un cuidador tras sorprenderlo encapuchados en una quinta del norte entrerriano",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/encapuchados-sorprendieron-al-cuidador-de-una-quinta-en-el-norte-entrerriano-y-robaron-dinero-en-efectivo.htm",
+      "fecha": "2026-12-17T19:43:55.021Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Secuestraron 150 kilos de pescado y 50 de carne de carpincho en la zona de Primero de Mayo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/decomisaron-150-kilos-de-pescado-y-50-kilos-de-carne-de-carpincho-en-primero-de-mayo.htm",
-      "fecha": "2026-12-17T15:04:02.266Z",
+      "fecha": "2026-12-17T19:43:55.021Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -109,10 +175,10 @@
       ]
     },
     {
-      "titulo": "Dieron a conocer los fundamentos de la condena a Néstor Pavón por el crimen de Micaela García",
+      "titulo": "Dieron a conocer los fundamentos de la condena a Néstor Pavón por el femicidio de Micaela García",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/femicidio-de-micaela-garcia-revelaron-los-fundamentos-de-la-condena-a-nestor-pavon.htm",
-      "fecha": "2026-12-17T15:04:02.266Z",
+      "fecha": "2026-12-17T19:43:55.021Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -120,10 +186,10 @@
       ]
     },
     {
-      "titulo": "Una camioneta con cuatro mujeres y dos menores volcó cerca de El Palenque",
+      "titulo": "Seis personas, entre ellas dos menores, volparon con su camioneta cerca de El Palenque",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/volco-una-camioneta-con-cuatro-mujeres-y-dos-menores-en-el-palenque.htm",
-      "fecha": "2026-12-17T15:04:02.266Z",
+      "fecha": "2026-12-17T19:43:55.021Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -131,14 +197,36 @@
       ]
     },
     {
-      "titulo": "El acusado del crimen y descuartizamiento de Lucas Caraballo podría recibir 20 años de cárcel",
+      "titulo": "El acusado del crimen y descuartizamiento de Lucas Caraballo enfrenta una pena de 20 años",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/crimen-de-lucas-caraballo-pacheco-recibiria-20-anos-de-prision.htm",
-      "fecha": "2026-12-17T15:04:02.266Z",
+      "fecha": "2026-12-17T19:43:55.021Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "hechos"
+      ]
+    },
+    {
+      "titulo": "Atraparon en Paraná a un hombre acusado de balear a otro y darse a la fuga",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-acusado-de-dispararle-a-otro.htm",
+      "fecha": "2026-12-17T19:43:55.021Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Dieron salidas transitorias en Paraná a un narco vinculado al clan Paz",
+      "descripcion": "La Justicia Federal de Paraná autorizó a Elbio Gonzalo Caudana a salir de prisión ocho horas cada quince días. El condenado mantuvo relaciones comerciales con integrantes del clan de Luis Alberto Paz, también condenado por narcotráfico en Santa Fe.",
+      "url": "https://www.ellitoral.com/sucesos/salidas-transitorias-narco-entrerriano-vinculado-capo-santafesino-justicia-federal-parana_0_SiXTM89GUj.html",
+      "fecha": "2026-12-17T15:33:45.000Z",
+      "fuente": "El Litoral",
+      "lugar": "Paraná",
+      "categorias": [
+        "allanamientos"
       ]
     },
     {
@@ -153,7 +241,62 @@
       ]
     },
     {
-      "titulo": "Destruyeron casi mil armas y más de 21 kilos de droga en 2026",
+      "titulo": "Detuvieron a dos ladrones que intentaron robar el auto de la Corte Suprema",
+      "descripcion": "Dos sospechosos fueron detenidos cuando intentaban abrir un vehículo asignado al titular del máximo tribunal; ocurrió lo mismo hace dos años.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/intentaron-robar-el-auto-oficial-del-presidente-de-la-corte-suprema-en-la-puerta-del-palacio-de-justicia",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Volvieron a robar alimentos y electrodomésticos en un jardín de Paraná",
+      "descripcion": "Se llevaron toda la carne de los freezer y otros alimentos, pavas eléctricas, una tablets, ollas. La angustia e indignación de docentes y la Asociación del Personal Superior (APS) de la Municipalidad de Paraná.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/volvieron-robar-en-el-jardin-maternal-tortuguitas",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Paraná",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Asaltaron a un cuidador en una quinta de Colonia Flores en Federación",
+      "descripcion": "Un hombre de 63 años fue sorprendido por dos delincuentes encapuchados cuando se encontraba pescando en un arroyo lindero a una quinta de Colonia Flores, en el Departamento Federación. Uno de los asaltantes lo habría amenazado con un elemento que aparentaba ser un arma de fuego …",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/dos-encapuchados-asaltaron-una-quinta-del-departamento-federacion-y-amenazaron-al-cuidador",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Federación",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Hallaron muerto a un hombre en la calle en Chajarí y hay un detenido",
+      "descripcion": "Un hombre de 49 años fue encontrado sin vida en la noche de este miércoles en la vía pública, en la ciudad de Chajarí, departamento Federación. La víctima presentaba lesiones de consideración en el rostro y otras partes del cuerpo. La Policía estableció que momentos antes habría…",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/homicidio-en-chajari-un-hombre-de-49-anos-fue-encontrado-muerto-en-la-calle-y-detuvieron-un-sospechoso",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Chajarí",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Confirman el procesamiento al hombre que trasladó a una menor desde Uruguay",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/17/confirman-procesamiento-por-trata-contra-el-hombre-que-traslado-una-adolescente-desde-uruguay",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "El Poder Judicial destruyó mil armas y drogas en el transcurso de 2026",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/17/en-2026-el-poder-judicial-destruyo-casi-1000-armas-de-fuego-municiones-y-mas-de-21-kilos-de-droga",
       "fecha": "2026-12-17T15:00:00.000Z",
@@ -164,7 +307,7 @@
       ]
     },
     {
-      "titulo": "Murió en el hospital Cullen el femicida condenado por el crimen de Rosalía Jara",
+      "titulo": "Murió en el hospital Cullen el femicida Juan Valdez que cumplía perpetua",
       "descripcion": "El hombre de 46 años falleció luego de sufrir un accidente cerebrovascular que agravó progresivamente su estado de salud. Estaba internado en el hospital José María Cullen de Santa Fe y cumplía prisión perpetua en la cárcel de Coronda por el asesinato de la joven de Fortín Olmos…",
       "url": "https://www.ellitoral.com/sucesos/murio-hospital-cullen-juan-valdez-femicida-condenado-crimen-rosalia-jara_0_uMHgWvZaPH.html",
       "fecha": "2026-12-17T14:49:18.000Z",
@@ -175,18 +318,7 @@
       ]
     },
     {
-      "titulo": "Se prendió fuego una camioneta estacionada en barrio Sur y sufrió daños totales",
-      "descripcion": "Una Ford EcoSport resultó seriamente afectada por un incendio registrado durante la mañana del jueves en Gral López y Freyre. Bomberos Zapadores acudieron al lugar y lograron sofocar las llamas, aunque encontraron daños totales en el habitáculo y el compartimiento del motor. Has…",
-      "url": "https://www.ellitoral.com/sucesos/incendio-danos-camioneta-estacionada-barrio-sur_0_uIed71m1xD.html",
-      "fecha": "2026-12-17T14:08:33.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Mataron a puñaladas a un entrenador de fútbol en San Martín y detuvieron a un sospechoso",
+      "titulo": "Mataron a puñaladas a un entrenador de Chacarita en San Martín y detuvieron al sospechoso",
       "descripcion": "El hecho ocurrió en el partido bonaerense de San Martín y quedó registrado por cámaras de seguridad. La investigación permitió identificar al presunto agresor, quien fue localizado en una estación ferroviaria.",
       "url": "https://www.ellitoral.com/sucesos/chacarita-jhersonericksonavalosramirez-homicidiocalificadoporalevosia-sanmartin-video_0_nYQe4eab3h.html",
       "fecha": "2026-12-17T13:14:32.000Z",
@@ -197,7 +329,7 @@
       ]
     },
     {
-      "titulo": "Robaron medidores y más de 100 metros de cables de agua potable en Ángel Gallardo",
+      "titulo": "Robaron medidores de agua y cables en Ángel Gallardo y preocupa la falta de servicio",
       "descripcion": "Una sucesión de hechos delictivos mantiene en alerta a los responsables del servicio de agua potable de Praderas. Durante diciembre, desconocidos sustrajeron cinco medidores y más de 100 metros de cableado de las instalaciones, provocando daños materiales y comprometiendo el nor…",
       "url": "https://www.ellitoral.com/sucesos/angel-gallardo-robaron-medidores-metros-cable-red-agua-potable_0_wNl0535lbb.html",
       "fecha": "2026-12-17T12:46:03.000Z",
@@ -208,7 +340,7 @@
       ]
     },
     {
-      "titulo": "Prohíben ingresar al mar en Comodoro Rivadavia tras una explosión petrolera",
+      "titulo": "Prohíben ingresar al mar en Comodoro Rivadavia tras una explosión en una planta petrolera",
       "descripcion": "La medida se tomó luego de detectarse niveles de hidrocarburos y grasas superiores a los parámetros permitidos, mientras la empresa deberá informar el alcance del impacto ambiental y afrontar una pericia independiente.",
       "url": "https://www.ellitoral.com/sucesos/radatilly-chubut-pecom-amparoambiental-contaminacion-comodororivadavia-hidrocarburos-marielperalta_0_amYOLDmhaF.html",
       "fecha": "2026-12-17T12:39:35.000Z",
@@ -219,7 +351,7 @@
       ]
     },
     {
-      "titulo": "Policías rescataron a un joven con autismo que caminaba por la ruta 1",
+      "titulo": "Policías rescataron a un joven con autismo que caminaba desorientado por la ruta 1",
       "descripcion": "Agentes de la 6ta. Zona de Inspección intervinieron en un momento de extrema tensión luego de que una madre pidiera ayuda porque su hijo se había soltado de su mano y corrido hacia la ruta. Los efectivos lo encontraron desorientado en medio de la calzada, alertaron a los automov…",
       "url": "https://www.ellitoral.com/sucesos/policias-rescataron-joven-autismo-caminaba-vehiculos-ruta-1_0_u0Q0zFwfoA.html",
       "fecha": "2026-12-17T12:00:22.000Z",
@@ -238,28 +370,6 @@
       "lugar": "",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Apagaron un principio de incendio en cables de luz en San Salvador",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/san-salvador-controlaron-principio-de-incendio-en-un-tendido-electrico.htm",
-      "fecha": "2026-12-17T07:11:45.552Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Designaron a las nuevas autoridades de las jefaturas y direcciones policiales",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/relevos-en-la-policia-de-entre-rios-quienes-ocuparan-las-jefaturas-departamentales-y-direcciones.htm",
-      "fecha": "2026-12-17T07:11:45.552Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
       ]
     },
     {
@@ -348,17 +458,6 @@
       "lugar": "Crespo",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Piden llevar a juicio la causa por la muerte de Ariel Goyeneche",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/16/fiscalia-solicito-la-remision-juicio-de-la-causa-que-investiga-la-muerte-de-ariel-goyeneche",
-      "fecha": "2026-12-16T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
       ]
     },
     {
@@ -549,7 +648,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron en la ruta 12 a un hombre buscado por abuso sexual y privación de libertad",
+      "titulo": "Detuvieron en el norte entrerriano a un hombre buscado por abuso sexual y privación ilegítima",
       "descripcion": "Un hombre con pedido de captura vigente por una causa de abuso sexual agravado y privación ilegítima de la libertad fue detenido en el puesto de control vial Paso Telégrafo, ubicado en el kilómetro 646 de la ruta nacional 12, en el norte entrerriano.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/15/detuvieron-en-el-norte-entrerriano-un-hombre-buscado-por-abuso-sexual",
       "fecha": "2026-12-15T15:00:00.000Z",
@@ -590,105 +689,6 @@
       "lugar": "",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Detienen a un hombre de 42 años tras un robo esclarecido por la PDI en Santa Fe",
-      "descripcion": "La Policía de Investigaciones de la Provincia de Santa Fe detuvo a un hombre de 42 años en Cisneros al 5400.",
-      "url": "https://www.ellitoral.com/sucesos/pdi-sistemalince-inteligenciaartificial-chevroletprisma-gobiernodesantafe-robo-policiadeinvestigaciones_0_qJhWzRDpq7.html",
-      "fecha": "2026-12-14T21:58:10.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Santa Fe",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Sigue preso el imputado por intento de femicidio en Villa del Rosario y se supo cómo se salvó la víctima",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/intento-de-femicidio-el-imputado-seguira-en-prision-preventiva.htm",
-      "fecha": "2026-12-14T05:01:57.839Z",
-      "fuente": "Elonce",
-      "lugar": "Rosario",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Secuestraron drogas, medio millón de pesos y un auto durante un operativo antidrogas en Ubajay",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/dos-detenidos-tras-allanamientos-por-narcomenudeo-en-ubajay.htm",
-      "fecha": "2026-12-14T05:01:57.839Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Secuestran cocaína y plata en un allanamiento en la ciudad de Santa Elena",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/santa-elena-secuestraron-74-envoltorios-de-cocaina-y-casi-1-6-millones-en-un-allanamiento.htm",
-      "fecha": "2026-12-14T05:01:57.839Z",
-      "fuente": "Elonce",
-      "lugar": "Santa Elena",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Condenaron por tentativa de homicidio a dos acusados por la muerte de un hombre",
-      "descripcion": "En un juicio oral y público fueron hallados culpables Jairo Exequiel Godoy (de 22 años) y Jonatan Andrés Rey (de 36). El hecho investigado ocurrió en febrero de 2024 y la víctima se llamaba Abel Eduardo Castillo. Murió en octubre del año siguiente.",
-      "url": "https://www.ellitoral.com/sucesos/acusaban-homicidio-condenaron-tentativa-juicio-oral-marchi_0_keTE0AGD7t.html",
-      "fecha": "2026-12-13T21:43:21.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Atrapan a un ladrón tras asaltar a golpes a un matrimonio en barrio Candioti",
-      "descripcion": "Las víctimas fueron golpeadas en la cabeza por el ladrón con la culata de su arma de fuego. La policía respondió rápidamente ante un pedido de auxilio y atrapó al delincuente cuando trataba de escapar con su botín.",
-      "url": "https://www.ellitoral.com/sucesos/violento-asalto-casa-matrimonio-barrio-candioti-policia-patrullero-cordoba-casa-matrimonio_0_58Bh4R4uqR.html",
-      "fecha": "2026-12-13T15:58:38.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Rechazan el pedido de traslado a otro penal presentado por un narco en Concordia",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/13/rechazan-un-habeas-corpus-presentado-por-un-narco-que-exigia-su-traslado-del-penal-de-concordia",
-      "fecha": "2026-12-13T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Concordia",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a una mujer tras apuñalar a su pareja en Conscripto Bernardi",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/-un-hombre-termino-internado-con-dos-heridas-de-arma-blanca-en-conscripto-bernardi-detuvieron-a-su-pareja.htm",
-      "fecha": "2026-12-13T13:15:13.404Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Disturbios con la policía e hinchas varados en la final del torneo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/caos-en-la-final-del-torneo-clausura-incidentes-con-la-policia-e-hinchas-de-river-varados.htm",
-      "fecha": "2026-12-13T13:15:13.404Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
       ]
     }
   ]

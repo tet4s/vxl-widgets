@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-17T15:03:59.502Z",
-  "timestamp_epoch": 1797519839,
-  "total_noticias": 96,
+  "last_updated": "2026-12-17T19:43:54.506Z",
+  "timestamp_epoch": 1797536634,
+  "total_noticias": 103,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 42
+      "total": 47
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 12
+      "total": 15
     },
     {
       "id": "gobierno",
@@ -22,34 +22,34 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 24
+      "total": 26
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 40
+      "total": 42
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 11
+      "total": 12
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 25
+      "total": 27
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 2
+      "total": 3
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 15
+      "total": 16
     },
     {
       "id": "chaco",
@@ -64,43 +64,135 @@
   ],
   "noticias": [
     {
-      "titulo": "Tercer carril de la Autopista Rosario-Santa Fe: Provincia avanza con los trabajos desde el desvío hacia los puertos de Timbúes",
-      "resumen": "Tras un mes de trabajo, la segunda etapa avanza en un tramo de 2,5 kilómetros. El ministro de Economía de Santa Fe, Pablo Olivares, recorrió la obra junto al administrador de la Dirección Provincial de Vialidad (DPV), Pablo Seghezzo, e integrantes de CAF.",
-      "titulo_info": "La Provincia avanza con las obras del tercer carril de la Autopista Rosario-Santa Fe en un tramo de 2,5 kilómetros tras un mes de trabajo",
+      "titulo": "Presupuesto 2027: aprobado el proyecto se convirtió en Ley Provincial 6771",
+      "resumen": "",
+      "titulo_info": "El proyecto del Presupuesto 2027 fue aprobado y se convirtió en la Ley Provincial 6771",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:02:06.862Z",
-      "jurisdiccion": "santa_fe",
+      "fecha": "2026-12-17T19:41:30.904Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/SE_2_aprob_Presupuesto_x.jpg-768x768.jpeg",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "Entre Ríos financiará obras viales en tres localidades con un crédito internacional",
+      "resumen": "",
+      "titulo_info": "Entre Ríos financiará obras viales en tres localidades a través de un crédito internacional",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T19:41:25.700Z",
+      "jurisdiccion": "entre_rios",
       "categorias": [
         "obras"
       ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288234/",
-      "fuente": "Gobierno de Santa Fe"
+      "url": "/politica/entre-rios-financiara-obras-viales-en-tres-localidades-con-un-credito-internacional.htm",
+      "fuente": "Elonce Política"
     },
     {
-      "titulo": "Tensión política en Misiones: la Justicia frenó la eliminación de la Ley de Lemas en Posadas",
-      "resumen": "",
-      "titulo_info": "La Justicia frenó la eliminación de la Ley de Lemas en Posadas tras una presentación en medio de la tensión política en Misiones",
+      "titulo": "Taxistas mantienen la amenaza de corte en el puente Posadas-Encarnación y pidieron reunión con Gendarmería",
+      "resumen": "Un grupo de trabajadores al volante presentó una nota para reunirse con el jefe de la Región VI, César Luis Fuglistaler. Reclaman que se les permita volver a utilizar el carril diferenciado para ómnibus, luego de que el miércoles debieran hacer fila junto con los vehículos particulares y se demoraran los traslados.",
+      "titulo_info": "Taxistas presentaron una nota para reunirse con Gendarmería y mantienen la amenaza de corte en el puente Posadas-Encarnación",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:43.994Z",
+      "fecha": "2026-12-17T19:41:25.112Z",
       "jurisdiccion": "misiones",
       "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/17/934036-taxistas-mantienen-la-amenaza-de-corte-en-el-puente-posadas-encarnacion-y-pidieron-reunion-con-gendarmeria",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El Senado inició el debate del Presupuesto 2027 y el proyecto del Súper RIGI",
+      "resumen": "",
+      "titulo_info": "El Senado inició el debate del proyecto del Presupuesto 2027 y del Súper RIGI",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T19:41:25.700Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/el-senado-inicio-el-debate-del-presupuesto-2027-y-el-proyecto-del-super-rigi.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Aldo Leiva rompió una bandera británica en el debate por la “ley Malvinas”",
+      "resumen": "El diputado y excombatiente aseguró que el proyecto impulsado por el oficialismo es “un engendro” que “tiene un título pomposo y trata de cosas que poco tienen que ver con la soberanía y menos con la cuestión Malvinas”.",
+      "titulo_info": "El diputado Aldo Leiva criticó y rompió una bandera británica durante el debate del proyecto de ley Malvinas impulsado por el oficialismo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T19:41:26.376Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
         "leyes"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/17/aldo-leiva-rompio-una-bandera-britanica-en-el-debate-por-la-ley-malvinas/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "El Senado aprobó nuevos pliegos judiciales y el Gobierno completa casilleros claves en la Justicia Electoral",
+      "resumen": "",
+      "titulo_info": "El Senado aprobó nuevos pliegos judiciales para completar casilleros en la Justicia Electoral",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T19:41:25.634Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
       ],
       "url": "",
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
-      "resumen": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
-      "titulo_info": "El gobierno provincial anunció el calendario de los comicios y definió cuándo se vota para gobernador en Santa Fe 2027",
+      "titulo": "Senadores sesionan este jueves y buscarán aprobar el Presupuesto 2027",
+      "resumen": "",
+      "titulo_info": "Los senadores sesionan este jueves para buscar la aprobación del Presupuesto 2027",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "santa_fe",
+      "fecha": "2026-12-17T19:41:25.700Z",
+      "jurisdiccion": "entre_rios",
       "categorias": [
         "gobierno"
       ],
-      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
-      "fuente": "La Nación Política"
+      "url": "/politica/senadores-seionan-este-jueves-y-buscaran-aprobar-el-presupuesto-2027.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Destacan la aprobación de la Ley de Transformación Digital",
+      "resumen": "",
+      "titulo_info": "Destacan la aprobación de la Ley de Transformación Digital en un proceso que ya fue convalidado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T19:41:24.004Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/17/483352-destacan-la-aprobacion-de-la-ley-de-transformacion-digital",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Más de 5.000 personas se capacitaron sobre la Boleta Única de Papel en toda la provincia",
+      "resumen": "",
+      "titulo_info": "Más de 5000 personas se capacitaron sobre la implementación de la Boleta Única de Papel en toda la provincia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T19:41:24.004Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/17/483388-mas-de-5000-personas-se-capacitaron-sobre-la-boleta-unica-de-papel-en-toda-la-provincia",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Avanzan las obras del tercer carril en la Autopista Rosario-Santa Fe: cómo se ejecuta",
+      "resumen": "Las cuadrillas ejecutan nuevas capas de pavimento en un tramo clave de la conexión vial, mientras se monta una planta asfáltica para acelerar las tareas.",
+      "titulo_info": "Avanzan las obras de pavimentación del tercer carril en un tramo clave de la Autopista Rosario-Santa Fe",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:19:16.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.ellitoral.com/politica/autopistarosario-santafe-tercercarril-caf-pabloseghezzo-lisandroenrico-vialidad_0_L6Rsi6utiT.html",
+      "fuente": "El Litoral Política"
     },
     {
       "titulo": "SE REUNIÓ LA COMISIÓN DE LEGISLACIÓN GENERAL Y ANALIZÓ UN AMPLIO TEMARIO DE PROYECTOS DE LEY",
@@ -129,31 +221,30 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Se suma una nueva medida judicial que frena la ordenanza de reforma electoral de Posadas",
-      "resumen": "El Juzgado de Instrucción N° 3 dictó una medida de no innovar que suspende en forma total y provisoria la Ordenanza XI N° 180. Es la segunda cautelar contra la norma en dos días y esta vez fue notificada al Concejo Deliberante.",
-      "titulo_info": "Justicia frena reforma electoral de Posadas con medida de no innovar del Juzgado N° 3",
+      "titulo": "Tensión política en Misiones: la Justicia frenó la eliminación de la Ley de Lemas en Posadas",
+      "resumen": "",
+      "titulo_info": "La Justicia frenó la eliminación de la Ley de Lemas en Posadas tras una presentación en medio de la tensión política en Misiones",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:43.470Z",
+      "fecha": "2026-12-17T15:00:43.994Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "leyes",
-        "elecciones"
+        "leyes"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/17/934015-se-suma-una-nueva-medida-judicial-que-frena-la-ordenanza-de-reforma-electoral-de-posadas",
-      "fuente": "Territorio Digital"
+      "url": "",
+      "fuente": "Clarín Política"
     },
     {
-      "titulo": "Sin PASO, así quedó el cronograma electoral rumbo a las presidenciales de 2027",
-      "resumen": "La reforma electoral sancionada por el Congreso deja una sola instancia nacional: las generales del 24 de octubre, con un eventual balotaje el 21 de noviembre. Mientras tanto, una decena de provincias ya fijó fecha para votar por separado.",
-      "titulo_info": "Sin PASO, elecciones presidenciales 2027 con generales el 24 de octubre y balotaje el 21 de noviembre",
+      "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
+      "resumen": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
+      "titulo_info": "El gobierno provincial anunció el calendario de los comicios y definió cuándo se vota para gobernador en Santa Fe 2027",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:43.470Z",
-      "jurisdiccion": "misiones",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "santa_fe",
       "categorias": [
-        "elecciones"
+        "gobierno"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/17/934003-sin-paso-asi-quedo-el-cronograma-electoral-rumbo-a-las-presidenciales-de-2027",
-      "fuente": "Territorio Digital"
+      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "El Senado debate el Presupuesto 2027, con los fondos para las universidades",
@@ -182,9 +273,9 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Diputados aprobó la reforma política y no habrá PASO en las elecciones presidenciales de 2027",
-      "resumen": "La iniciativa obtuvo 139 votos a favor, 113 en contra y 1 abstenciones. También se incorporará la Ficha Limpia, habrá cambios en la Boleta Única, recortes en la publicidad gratuita de los partidos y solo habrá debate presidencial antes de la segunda vuelta. Karina Milei estuvo presente en el palco junto a Diego Santilli y Lule Menem",
-      "titulo_info": "Diputados aprobaron reforma política: sin PASO en 2027, Ficha Limpia y Boleta Única",
+      "titulo": "Se suma una nueva medida judicial que frena la ordenanza de reforma electoral de Posadas",
+      "resumen": "El Juzgado de Instrucción N° 3 dictó una medida de no innovar que suspende en forma total y provisoria la Ordenanza XI N° 180. Es la segunda cautelar contra la norma en dos días y esta vez fue notificada al Concejo Deliberante.",
+      "titulo_info": "Justicia frena reforma electoral de Posadas con medida de no innovar del Juzgado N° 3",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T15:00:43.470Z",
       "jurisdiccion": "misiones",
@@ -192,7 +283,7 @@
         "leyes",
         "elecciones"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933760-diputados-aprobo-la-reforma-politica-y-no-habra-paso-en-las-elecciones-presidenciales-de-2027",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/17/934015-se-suma-una-nueva-medida-judicial-que-frena-la-ordenanza-de-reforma-electoral-de-posadas",
       "fuente": "Territorio Digital"
     },
     {
@@ -209,6 +300,33 @@
       "fuente": "Página/12 El País"
     },
     {
+      "titulo": "ANÁLISIS Elecciones 2027: “Vamos a ser la única opción de gobierno en la provincia de Entre Ríos”, afirmó Damasco",
+      "resumen": "",
+      "titulo_info": "El dirigente Damasco afirmó que su espacio será la única opción de gobierno en Entre Ríos de cara a las elecciones de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:42.984Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/17/elecciones-2027-vamos-ser-la-unica-opcion-de-gobierno-en-la-provincia-de-entre-rios-afirmo-damasco",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Diputados aprobó la reforma política y no habrá PASO en las elecciones presidenciales de 2027",
+      "resumen": "La iniciativa obtuvo 139 votos a favor, 113 en contra y 1 abstenciones. También se incorporará la Ficha Limpia, habrá cambios en la Boleta Única, recortes en la publicidad gratuita de los partidos y solo habrá debate presidencial antes de la segunda vuelta. Karina Milei estuvo presente en el palco junto a Diego Santilli y Lule Menem",
+      "titulo_info": "Diputados aprobaron reforma política: sin PASO en 2027, Ficha Limpia y Boleta Única",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:43.470Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933760-diputados-aprobo-la-reforma-politica-y-no-habra-paso-en-las-elecciones-presidenciales-de-2027",
+      "fuente": "Territorio Digital"
+    },
+    {
       "titulo": "Ley Malvinas: así fue el momento en que un diputado K rompió una bandera británica en medio de la sesión",
       "resumen": "",
       "titulo_info": "Un diputado kirchnerista rompió una bandera británica en plena sesión durante el debate de la Ley Malvinas",
@@ -222,17 +340,30 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "ANÁLISIS Elecciones 2027: “Vamos a ser la única opción de gobierno en la provincia de Entre Ríos”, afirmó Damasco",
+      "titulo": "Parricidio en Gobernador Mansilla: un joven apuñaló y mató a su padre tras una discusión",
       "resumen": "",
-      "titulo_info": "El dirigente Damasco afirmó que su espacio será la única opción de gobierno en Entre Ríos de cara a las elecciones de 2027",
+      "titulo_info": "Un joven de Gobernador Mansilla fue detenido tras apuñalar y matar a su padre en el marco de una discusión",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:42.984Z",
+      "fecha": "2026-12-17T15:00:42.559Z",
       "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/17/483265-parricidio-en-gobernador-mansilla-un-joven-apunalo-y-mato-a-su-padre-tras-una-discusion",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Sin PASO, así quedó el cronograma electoral rumbo a las presidenciales de 2027",
+      "resumen": "La reforma electoral sancionada por el Congreso deja una sola instancia nacional: las generales del 24 de octubre, con un eventual balotaje el 21 de noviembre. Mientras tanto, una decena de provincias ya fijó fecha para votar por separado.",
+      "titulo_info": "Sin PASO, elecciones presidenciales 2027 con generales el 24 de octubre y balotaje el 21 de noviembre",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:43.470Z",
+      "jurisdiccion": "misiones",
       "categorias": [
         "elecciones"
       ],
-      "url": "/provinciales/2026/12/17/elecciones-2027-vamos-ser-la-unica-opcion-de-gobierno-en-la-provincia-de-entre-rios-afirmo-damasco",
-      "fuente": "Análisis Digital"
+      "url": "https://www.territoriodigital.com/noticias/2026/12/17/934003-sin-paso-asi-quedo-el-cronograma-electoral-rumbo-a-las-presidenciales-de-2027",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Ley Malvinas: con numerosos cambios, el oficialismo logró la media sanción en Diputados",
@@ -258,19 +389,6 @@
         "gobierno"
       ],
       "url": "/noticias/2026/12/17/483295-un-joven-de-18-anos-fue-detenido-por-apunalar-y-matar-a-su-padre-en-gobernador-mansilla",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Parricidio en Gobernador Mansilla: un joven apuñaló y mató a su padre tras una discusión",
-      "resumen": "",
-      "titulo_info": "Un joven de Gobernador Mansilla fue detenido tras apuñalar y matar a su padre en el marco de una discusión",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:42.559Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/17/483265-parricidio-en-gobernador-mansilla-un-joven-apunalo-y-mato-a-su-padre-tras-una-discusion",
       "fuente": "APF Digital"
     },
     {
@@ -313,16 +431,57 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Senado. Arrancó la sesión en la que el Gobierno buscará aprobar el presupuesto 2027 y el Súper RIGI",
-      "resumen": "Tal como se preveía, el oficialismo logró el quorum para iniciar el debate; la ley de leyes volvería a Diputados tras el acuerdo con las universidades; la gestión de Milei debió postergar el tratamiento del pacto con EE.UU.",
-      "titulo_info": "El Senado arrancó sesión para aprobar el presupuesto 2027 y el Súper RIGI, con acuerdo por universidades y postergación de pacto con EE.UU",
+      "titulo": "Megasesión en el Senado. El Gobierno busca aprobar el presupuesto 2027, el Súper RIGI y la Ley de Hojarasca",
+      "resumen": "La Cámara alta debate la ley de leyes, que volvería a Diputados tras el acuerdo con las universidades; la gestión de Milei debió postergar el tratamiento del pacto con EE.UU.",
+      "titulo_info": "El Senado debate el presupuesto 2027, el Súper RIGI y la Ley de Hojarasca impulsados por el Gobierno nacional",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T15:00:00.000Z",
       "jurisdiccion": "nacional",
       "categorias": [
+        "leyes",
         "gobierno"
       ],
       "url": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Ficha Limpia. Los dirigentes y exfuncionarios que no podrán ser candidatos en 2027 tras la sanción de la reforma electoral",
+      "resumen": "La nueva normativa impide que se presenten postulantes que estén condenados en al menos dos instancias judiciales; Guillermo Moreno, un exgobernador y un extitular de la AFIP no podrán competir",
+      "titulo_info": "La nueva ley de reforma electoral de Ficha Limpia impide ser candidatos en 2027 a dirigentes y exfuncionarios con condena en dos instancias",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/ficha-limpia-los-dirigentes-y-exfuncionarios-que-no-podran-ser-candidatos-en-2027-tras-la-sancion-de-nid17122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Ley Malvinas. Sin menciones al Reino Unido, con retoques que todavía generan resistencia y la sombra de Santiago Caputo",
+      "resumen": "El Gobierno excluyó al periodismo y la diplomacia de eventuales sanciones por “injerencia” en procesos electorales y modera sanciones a empresas; críticas de la oposición",
+      "titulo_info": "El Gobierno excluyó al periodismo y la diplomacia de sanciones por injerencia en la ley de reforma sobre Malvinas que genera resistencia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/ley-malvinas-sin-menciones-al-reino-unido-con-retoques-que-todavia-generan-resistencia-y-la-sombra-nid17122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Jugada en espejo. Tras la sanción de la ley provincial, La Cámpora impulsa un proyecto contra la ludopatía en la Capital",
+      "resumen": "La iniciativa prevé la prohibición de la publicidad de las apuestas y establece el aporte de empresas del juego al financiamiento de clubes de barrio",
+      "titulo_info": "La Cámpora presentó un proyecto contra la ludopatía en la Capital para prohibir la publicidad de apuestas y financiar clubes de barrio",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/tras-la-sancion-de-la-ley-en-buenos-aires-la-campora-impulsa-un-proyecto-contra-la-ludopatia-en-la-nid17122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -353,6 +512,19 @@
       "fuente": "La Nación Política"
     },
     {
+      "titulo": "Senado. Arrancó la sesión en la que el Gobierno buscará aprobar el presupuesto 2027 y el Súper RIGI",
+      "resumen": "Tal como se preveía, el oficialismo logró el quorum para iniciar el debate; la ley de leyes volvería a Diputados tras el acuerdo con las universidades; la gestión de Milei debió postergar el tratamiento del pacto con EE.UU.",
+      "titulo_info": "El Senado arrancó sesión para aprobar el presupuesto 2027 y el Súper RIGI, con acuerdo por universidades y postergación de pacto con EE.UU",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
+      "fuente": "La Nación Política"
+    },
+    {
       "titulo": "Nuevas reglas para 2027. Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candidatos",
       "resumen": "El proyecto del Gobierno fue avalado por 139 votos a favor, 113 en contra y una abstención; la iniciativa contempla el casillero de lista completa en la boleta única de papel; flexibiliza las restricciones de campaña y reduce el financiamiento público electoral",
       "titulo_info": "Diputados aprobó la reforma electoral que suspende las PASO e implementa la Ficha Limpia para las elecciones de 2027",
@@ -379,17 +551,17 @@
       "fuente": "La Nación Política"
     },
     {
-      "titulo": "Con cambios. Diputados le dio media sanción a la ley Malvinas, que penaliza la explotación ilegal de recursos en las islas",
-      "resumen": "Fue avalada por 138 apoyos y será girada al Senado; también reforma el sistema de defensa nacional e introduce nuevas figuras penales vinculadas con la injerencia extranjera; la influencia de Santiago Caputo",
-      "titulo_info": "Diputados aprobó con media sanción la ley Malvinas que penaliza la explotación ilegal de recursos en las islas y será girada al Senado",
+      "titulo": "Tercer carril de la Autopista Rosario-Santa Fe: Provincia avanza con los trabajos desde el desvío hacia los puertos de Timbúes",
+      "resumen": "Tras un mes de trabajo, la segunda etapa avanza en un tramo de 2,5 kilómetros. El ministro de Economía de Santa Fe, Pablo Olivares, recorrió la obra junto al administrador de la Dirección Provincial de Vialidad (DPV), Pablo Seghezzo, e integrantes de CAF.",
+      "titulo_info": "La Provincia avanza con las obras del tercer carril de la Autopista Rosario-Santa Fe en un tramo de 2,5 kilómetros tras un mes de trabajo",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
+      "fecha": "2026-12-17T14:42:41.370Z",
+      "jurisdiccion": "santa_fe",
       "categorias": [
-        "leyes"
+        "obras"
       ],
-      "url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-se-encamina-a-darle-media-sancion-a-la-ley-malvinas-en-diputados-nid16122026/",
-      "fuente": "La Nación Política"
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288234/",
+      "fuente": "Gobierno de Santa Fe"
     },
     {
       "titulo": "Elecciones 2027: los cambios que introduce la reforma electoral aprobada por el Congreso",
@@ -1239,84 +1411,6 @@
       ],
       "url": "https://www.pagina12.com.ar/2026/12/16/suspension-de-las-paso-el-gobierno-se-juega-su-quimera-electoral-en-diputados/",
       "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "El Gobernador anunció en Mirador Tec, nuevas inversiones privadas en innovación y tecnología",
-      "resumen": "",
-      "titulo_info": "El Gobernador anunció nuevas inversiones privadas en innovación y tecnología durante el evento Mirador Tec",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T07:59:26.284Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/anuncio-nuevas-inversiones-un-laboratorio-farmaceutico-y-proyectos-para-2027.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Fuerza Suma cuestiona el acuerdo con Estados Unidos y pide un debate pleno en el Senado",
-      "resumen": "La organización advierte que el entendimiento podría limitar la autonomía comercial y regulatoria argentina, afectar competencias provinciales y debilitar la integración regional.",
-      "titulo_info": "Fuerza Suma presentó un reclamo para cuestionar el acuerdo con Estados Unidos y exige un debate pleno en el Senado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T07:59:26.599Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/15/fuerza-suma-cuestiona-el-acuerdo-con-estados-unidos-y-pide-un-debate-pleno-en-el-senado/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "En consonancia con la media nacional, Entre Ríos tiene un 20% de afiliados en su padrón electoral",
-      "resumen": "",
-      "titulo_info": "Entre Ríos registra un veinte por ciento de afiliados en su padrón electoral en consonancia con la media nacional",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T07:59:25.217Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/15/483103-en-consonancia-con-la-media-nacional-entre-rios-tiene-un-20por_ciento-de-afiliados-en-su-padron-electoral",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Quedaron promulgadas la Ley de Discapacidad y la Ley Joaquín: los principales cambios",
-      "resumen": "",
-      "titulo_info": "Quedaron promulgadas oficialmente la nueva Ley de Discapacidad y la Ley Joaquín tras su aprobación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T07:59:26.262Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El Gobierno presentó en paritarias el proyecto del primer convenio colectivo para la Administración Pública",
-      "resumen": "",
-      "titulo_info": "El Gobierno presentó en paritarias el proyecto del primer convenio colectivo para la Administración Pública y está en debate",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T07:59:25.217Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/15/483091-el-gobierno-presento-en-paritarias-el-proyecto-del-primer-convenio-colectivo-para-la-administracion-publica",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "El tour del primer ministro armenio en el megahotel de Donald Trump",
-      "resumen": "Nikol Pashinián recorrió las instalaciones de Mar-a-Lago, en Florida, donde se lleva a cabo una cumbre del G20.",
-      "titulo_info": "El primer ministro armenio Nikol Pashinián recorrió las instalaciones del megahotel Mar-a-Lago en Florida durante una cumbre del G20",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T07:59:26.262Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.clarin.com/videos/tour-primer-ministro-armenio-megahotel-donald-trump_3_Fax1xDfi1t.html",
-      "fuente": "Clarín Política"
     }
   ]
 }

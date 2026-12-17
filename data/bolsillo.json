@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T15:00:41.525Z",
-  "timestamp_epoch": 1797519641,
+  "last_updated": "2026-12-17T19:41:22.667Z",
+  "timestamp_epoch": 1797536482,
   "total_noticias": 15,
   "window_days": 7,
   "categorias": [
@@ -9,26 +9,26 @@
       "nombre": "PODER ADQUISITIVO",
       "noticias": [
         {
-          "titulo": "El efecto de la inflación sobre las jubilaciones: de cuánto serán los aumentos en el arranque de 2027",
+          "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T15:00:28.856Z",
+          "fecha": "2026-12-17T19:41:19.104Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
         {
-          "titulo": "El riesgo país cayó hasta los 947 puntos ayudado por la expectativa de acuerdos con EE.UU. y la baja de la inflación",
+          "titulo": "Los salarios crecieron 1,6% en octubre pero volvieron a perder contra la inflación",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T15:00:28.856Z",
+          "fecha": "2026-12-17T19:41:19.102Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
         {
-          "titulo": "La inflación aflojó en noviembre, pero terminaría el año igual que en 2025",
+          "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T15:00:28.856Z",
+          "fecha": "2026-12-17T19:41:19.098Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         }
@@ -42,7 +42,7 @@
           "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T15:00:28.851Z",
+          "fecha": "2026-12-17T19:41:19.101Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -50,7 +50,7 @@
           "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar l…",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T15:00:28.851Z",
+          "fecha": "2026-12-17T19:41:19.101Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -59,7 +59,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-17T15:00:28.850Z",
-          "fechaFormateada": "Ahora",
+          "fechaFormateada": "Hace 4 hs",
           "fuente": "Clarín"
         },
         {
@@ -88,7 +88,7 @@
           "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T15:00:28.855Z",
+          "fecha": "2026-12-17T19:41:19.104Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -97,7 +97,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-16T18:52:26.460Z",
-          "fechaFormateada": "Hace 20 hs",
+          "fechaFormateada": "Hace 1 día",
           "fuente": "Clarín"
         },
         {
@@ -137,7 +137,29 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-15T16:41:55.111Z",
-          "fechaFormateada": "Hace 1 día",
+          "fechaFormateada": "Hace 2 días",
+          "fuente": "Clarín"
+        }
+      ]
+    },
+    {
+      "id": "gobierno",
+      "nombre": "GOBIERNO",
+      "noticias": [
+        {
+          "titulo": "El riesgo país bajó con fuerza y cerró en 877 puntos por el guiño del FMI, el respaldo de Bessent y la eliminación de las PASO",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-17T19:41:19.104Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-17T19:41:19.104Z",
+          "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         }
       ]
@@ -145,35 +167,13 @@
   ],
   "noticias": [
     {
-      "titulo": "El efecto de la inflación sobre las jubilaciones: de cuánto serán los aumentos en el arranque de 2027",
+      "titulo": "El riesgo país bajó con fuerza y cerró en 877 puntos por el guiño del FMI, el respaldo de Bessent y la eliminación de las PASO",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T15:00:28.856Z",
+      "fecha": "2026-12-17T19:41:19.104Z",
       "fuente": "Clarín",
       "categorias": [
-        "poder_adquisitivo"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "El riesgo país cayó hasta los 947 puntos ayudado por la expectativa de acuerdos con EE.UU. y la baja de la inflación",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T15:00:28.856Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "poder_adquisitivo"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "La inflación aflojó en noviembre, pero terminaría el año igual que en 2025",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T15:00:28.856Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "poder_adquisitivo"
+        "gobierno"
       ],
       "titulo_src": "llm"
     },
@@ -181,10 +181,23 @@
       "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T15:00:28.855Z",
+      "fecha": "2026-12-17T19:41:19.104Z",
       "fuente": "Clarín",
       "categorias": [
-        "consumo_masivo"
+        "poder_adquisitivo",
+        "consumo_masivo",
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Los salarios crecieron 1,6% en octubre pero volvieron a perder contra la inflación",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-17T19:41:19.102Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo"
       ],
       "titulo_src": "llm"
     },
@@ -192,7 +205,7 @@
       "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T15:00:28.851Z",
+      "fecha": "2026-12-17T19:41:19.101Z",
       "fuente": "Clarín",
       "categorias": [
         "servicios_hogar"
@@ -203,10 +216,21 @@
       "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar l…",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T15:00:28.851Z",
+      "fecha": "2026-12-17T19:41:19.101Z",
       "fuente": "Clarín",
       "categorias": [
         "servicios_hogar"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-17T19:41:19.098Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo"
       ],
       "titulo_src": "llm"
     },
@@ -312,7 +336,7 @@
   ],
   "alertas": [
     {
-      "titulo": "El efecto de la inflación sobre las jubilaciones: de cuánto serán los aumentos en el arranque de 2027",
+      "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
       "impacto": "PODER ADQUISITIVO",
       "tiempo": "Ahora",
       "fuente": "Clarín"
@@ -326,6 +350,12 @@
     {
       "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
       "impacto": "CONSUMO MASIVO",
+      "tiempo": "Ahora",
+      "fuente": "Clarín"
+    },
+    {
+      "titulo": "El riesgo país bajó con fuerza y cerró en 877 puntos por el guiño del FMI, el respaldo de Bessent y la eliminación de las PASO",
+      "impacto": "GOBIERNO",
       "tiempo": "Ahora",
       "fuente": "Clarín"
     }

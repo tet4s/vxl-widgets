@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T15:00:23.632Z",
-  "timestamp_epoch": 1797519623,
+  "last_updated": "2026-12-17T19:41:12.837Z",
+  "timestamp_epoch": 1797536472,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -11,7 +11,7 @@
       "nombre": "Oficial",
       "compra": 1595,
       "venta": 1645,
-      "fechaActualizacion": "2026-12-17T11:05:00.000Z",
+      "fechaActualizacion": "2026-12-17T16:05:00.000Z",
       "variacion": 0
     },
     {
@@ -20,44 +20,44 @@
       "nombre": "Blue",
       "compra": 1675,
       "venta": 1695,
-      "fechaActualizacion": "2026-12-17T14:05:00.000Z",
+      "fechaActualizacion": "2026-12-17T19:05:00.000Z",
       "variacion": -0.29
     },
     {
       "moneda": "USD",
       "casa": "bolsa",
       "nombre": "Bolsa",
-      "compra": 1651.8,
+      "compra": 1650.3,
       "venta": 1651.8,
-      "fechaActualizacion": "2026-12-17T14:05:00.000Z",
+      "fechaActualizacion": "2026-12-17T19:05:00.000Z",
       "variacion": -0.11
     },
     {
       "moneda": "USD",
       "casa": "contadoconliqui",
       "nombre": "Contado con liquidación",
-      "compra": 1744.9,
-      "venta": 1745.1,
-      "fechaActualizacion": "2026-12-17T14:05:00.000Z",
-      "variacion": -0.07
+      "compra": 1744.4,
+      "venta": 1744.8,
+      "fechaActualizacion": "2026-12-17T19:05:00.000Z",
+      "variacion": -0.09
     },
     {
       "moneda": "USD",
       "casa": "mayorista",
       "nombre": "Mayorista",
-      "compra": 1609,
-      "venta": 1618,
-      "fechaActualizacion": "2026-12-17T10:13:00.000Z",
-      "variacion": 0
+      "compra": 1610,
+      "venta": 1619,
+      "fechaActualizacion": "2026-12-17T15:29:00.000Z",
+      "variacion": 0.06
     },
     {
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1742.07,
-      "venta": 1745.68,
-      "fechaActualizacion": "2026-12-17T14:05:00.000Z",
-      "variacion": 0.06
+      "compra": 1739.96,
+      "venta": 1742.93,
+      "fechaActualizacion": "2026-12-17T19:05:00.000Z",
+      "variacion": -0.1
     },
     {
       "moneda": "USD",
@@ -65,7 +65,7 @@
       "nombre": "Tarjeta",
       "compra": 2073.5,
       "venta": 2138.5,
-      "fechaActualizacion": "2026-12-17T11:05:00.000Z",
+      "fechaActualizacion": "2026-12-17T16:05:00.000Z",
       "variacion": 0
     }
   ],
@@ -75,9 +75,9 @@
       "oficial": 1645,
       "blue": 1695,
       "bolsa": 1651.8,
-      "contadoconliqui": 1745.1,
-      "mayorista": 1618,
-      "cripto": 1745.68,
+      "contadoconliqui": 1744.8,
+      "mayorista": 1619,
+      "cripto": 1742.93,
       "tarjeta": 2138.5
     },
     "fecha_cierre": "2026-12-16",
@@ -94,38 +94,38 @@
   "bursatil": [
     {
       "label": "PAMPA ENERGÍA",
-      "val": "$4.705,00",
-      "var": "▲ +2,06%",
+      "val": "$4.820,00",
+      "var": "▲ +4,55%",
       "class": "up"
     },
     {
       "label": "YPF",
-      "val": "$6.085,00",
-      "var": "▲ +2,96%",
+      "val": "$6.340,00",
+      "var": "▲ +7,27%",
       "class": "up"
     },
     {
       "label": "GRP FIN GALICIA",
-      "val": "$5.320,00",
-      "var": "▲ +2,60%",
+      "val": "$5.525,00",
+      "var": "▲ +6,55%",
       "class": "up"
     },
     {
       "label": "AL30 (BONO)",
-      "val": "$85.350,00",
-      "var": "▲ +0,25%",
+      "val": "$86.660,00",
+      "var": "▲ +1,79%",
       "class": "up"
     },
     {
       "label": "CRESUD (AGRO)",
-      "val": "$1.464,00",
-      "var": "▲ +1,17%",
+      "val": "$1.482,00",
+      "var": "▲ +2,41%",
       "class": "up"
     },
     {
       "label": "MOLINOS AGRO",
-      "val": "$2.290,00",
-      "var": "▼ -5,56%",
+      "val": "$2.400,00",
+      "var": "▼ -1,03%",
       "class": "down"
     }
   ],
