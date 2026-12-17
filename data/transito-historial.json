@@ -1,15 +1,15 @@
 {
-  "actualizado": "2026-12-17T19:47:04.857Z",
+  "actualizado": "2026-12-17T23:39:17.680Z",
   "items": {
     "parana|san martin|": {
       "item": {
         "id": "elonce:Desde la noche de este jueves se modifican recorri…",
         "titulo": "Desde la noche de este jueves se modifican recorridos de colectivos en el centro de Paraná",
         "categoria": "cortes",
-        "tipo": "reduccion",
+        "tipo": "corte_total",
         "fecha": "2026-12-17T00:00:00-03:00",
         "fecha_raw": "2026-12-17T00:00:00-03:00",
-        "horario": null,
+        "horario": "hasta 100",
         "motivo": "",
         "franja": "",
         "calles": [
@@ -92,11 +92,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2026-12-18T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: ruta (24 h)"
+          "hasta": "2026-12-18T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
         },
-        "vigente_hasta": "2026-12-18T03:00:00.000Z",
+        "vigente_hasta": "2026-12-18T02:59:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -111,7 +111,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "jueves 17 de diciembre de 2026 32.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "jueves 17 de diciembre de 2026 29.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -127,7 +127,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "jueves 17 de diciembre de 2026 32.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "jueves 17 de diciembre de 2026 29.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -235,11 +235,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-16T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
+          "hasta": "2026-12-18T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
         },
-        "vigente_hasta": "2027-01-16T03:00:00.000Z",
+        "vigente_hasta": "2026-12-18T02:59:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -307,7 +307,7 @@
         "tipo": "corte_total",
         "fecha": "2026-12-10T00:00:00-03:00",
         "fecha_raw": "2026-12-10T00:00:00-03:00",
-        "horario": null,
+        "horario": "hasta 100",
         "motivo": "",
         "franja": "",
         "calles": [
@@ -363,16 +363,16 @@
       "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
       "recuperada": false
     },
-    "santa fe||": {
+    "santa fe||desvio de transito": {
       "item": {
         "id": "ellitoral:Santa Fe:2026-12-17",
         "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-17T12:47:00-03:00",
-        "fecha_raw": "2026-12-17T12:47:00-03:00",
+        "fecha": "2026-12-17T13:19:00-03:00",
+        "fecha_raw": "2026-12-17T13:19:00-03:00",
         "horario": "de 08:30 a 12:00",
-        "motivo": "",
+        "motivo": "Desvío de tránsito",
         "franja": "",
         "calles": [],
         "resumen": "",
@@ -397,8 +397,8 @@
         "puntos": null
       },
       "fuente_tipo": "estado",
-      "primera_vez": "2026-12-17T19:47:04.857Z",
-      "ultima_vez_vista": "2026-12-17T19:47:04.857Z",
+      "primera_vez": "2026-12-17T23:39:17.680Z",
+      "ultima_vez_vista": "2026-12-17T23:39:17.680Z",
       "recuperada": false
     },
     "parana|san martin|obra en la via publica": {

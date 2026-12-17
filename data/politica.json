@@ -1,40 +1,40 @@
 {
-  "last_updated": "2026-12-17T19:43:54.506Z",
-  "timestamp_epoch": 1797536634,
-  "total_noticias": 103,
+  "last_updated": "2026-12-17T23:35:58.754Z",
+  "timestamp_epoch": 1797550558,
+  "total_noticias": 104,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 47
+      "total": 43
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 15
+      "total": 21
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 25
+      "total": 26
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 26
+      "total": 28
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 42
+      "total": 40
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 12
+      "total": 13
     },
     {
       "id": "entre_rios",
@@ -44,7 +44,7 @@
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 3
+      "total": 5
     },
     {
       "id": "misiones",
@@ -64,6 +64,138 @@
   ],
   "noticias": [
     {
+      "titulo": "Pullaro sobre la nueva Ley de Biocombustibles: “Es más empleo, industria y crecimiento económico para Santa Fe y el país”",
+      "resumen": "“Es un triunfo inmenso para nuestra provincia”, afirmó el gobernador a través de un video publicado en sus redes sociales.",
+      "titulo_info": "El gobernador Pullaro celebró la nueva Ley de Biocombustibles por su impacto en la industria y el empleo de Santa Fe",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T23:34:45.069Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288235/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "DIPUTADOS DEBATE EL PRESUPUESTO 2027 Y SANCIONÓ LA REFORMA DEL BANCO CENTRAL",
+      "resumen": "",
+      "titulo_info": "Diputados debate el Presupuesto 2027 y aprobó la reforma del Banco Central",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T23:33:39.428Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/aasesionespecial261126.jpeg",
+      "fuente": "Diputados Nación"
+    },
+    {
+      "titulo": "Corrientes modernizará los controles de traslado de ganado mediante un convenio entre Rentas y la Policía",
+      "resumen": "El acuerdo permitirá al personal policial consultar y verificar guías de traslado, marcas y señales a través de una plataforma digital. La Jefatura de Policía…",
+      "titulo_info": "Corrientes modernizará los controles de traslado de ganado mediante un convenio firmado entre Rentas y la Policía",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T23:33:32.224Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.corrientes.gob.ar/noticias/seguridad/corrientes-modernizara-los-controles-de-traslado-de-ganado-mediante-un-convenio-entre-rentas-y-la-policia",
+      "fuente": "Gobierno de Corrientes"
+    },
+    {
+      "titulo": "Jardín América: La obra sobre el arroyo Tabay en la ruta 7 entra en etapa de licitación",
+      "resumen": "La ciudad de Jardín América contará próximamente con la obra en el arroyo Tabay sobre la ruta provincial 7. Un anhelo que se postergó durante bastante tiempo y que finalmente podría concretarse en los próximos meses",
+      "titulo_info": "La obra sobre el arroyo Tabay en la ruta 7 en Jardín América ingresó en su etapa de licitación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T23:33:30.069Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/17/934147-jardin-america-la-obra-sobre-el-arroyo-tabay-en-la-ruta-7-entra-en-etapa-de-licitacion",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "En Santa Catalina se inauguró el mayor parque solar de la provincia",
+      "resumen": "El gobernador de Corrientes, junto al presidente del Grupo Corven y al CEO de Coral Energía inauguraron la planta solar fotovoltaica que demandó una millonaria…",
+      "titulo_info": "El gobernador inauguró en Santa Catalina el mayor parque solar fotovoltaico de la provincia de Corrientes",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T23:33:32.224Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.corrientes.gob.ar/noticias/gobernador/en-santa-catalina-se-inauguro-el-mayor-parque-solar-de-la-provincia",
+      "fuente": "Gobierno de Corrientes"
+    },
+    {
+      "titulo": "Arrancó la “obra pública” de la era Milei: inauguraron el nuevo cartel del Banco Central",
+      "resumen": "Santiago Bausili se sacó una foto junto con sus funcionarios bajo el cartel que reemplaza al que sacó Milei. Burlas en las redes.",
+      "titulo_info": "Inauguraron el nuevo cartel del Banco Central en el marco de la obra pública de la era Milei con una foto de Santiago Bausili junto a sus funcionarios",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T23:33:31.518Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/17/arranco-la-obra-publica-de-la-era-milei-inauguraron-el-nuevo-cartel-del-banco-central/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "San Juan eliminó eliminó la Ley de Lemas y aprobó la Boleta Única de Papel para las elecciones de 2027",
+      "resumen": "",
+      "titulo_info": "La provincia de San Juan eliminó la Ley de Lemas y aprobó la Boleta Única de Papel para las elecciones de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T23:33:30.373Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "La provincia avanza con obras viales para fortalecer el desarrollo del sector apícola",
+      "resumen": "",
+      "titulo_info": "La provincia avanza con obras viales destinadas a fortalecer el desarrollo del sector apícola en la región",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T23:33:29.130Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/17/483412-la-provincia-avanza-con-obras-viales-para-fortalecer-el-desarrollo-del-sector-apicola",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "El Banco Central inauguró el cartel de su nueva Carta Orgánica: “Es misión primaria y fundamental preservar el valor de la moneda”",
+      "resumen": "",
+      "titulo_info": "El Banco Central inauguró el cartel de su nueva Carta Orgánica",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T23:33:29.130Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/17/483415-el-banco-central-inauguro-el-cartel-de-su-nueva-carta-organica-es-mision-primaria-y-fundamental-preservar-el-valor-de-la-moneda",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Ruta 13: Provincia rescinde el contrato de la repavimentación del tramo Virginia-Capivara y volverá a licitar la obra",
+      "resumen": "Tras un mes de trabajo, la segunda etapa avanza en un tramo de 2,5 kilómetros. El ministro de Economía de Santa Fe, Pablo Olivares, recorrió la obra junto al administrador de la Dirección Provincial de Vialidad (DPV), Pablo Seghezzo, e integrantes de CAF.",
+      "titulo_info": "El gobierno provincial rescindió el contrato de repavimentación del tramo Virginia-Capivara en la Ruta 13 y volverá a licitar la obra",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T22:34:45.069Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288238/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
       "titulo": "Presupuesto 2027: aprobado el proyecto se convirtió en Ley Provincial 6771",
       "resumen": "",
       "titulo_info": "El proyecto del Presupuesto 2027 fue aprobado y se convirtió en la Ley Provincial 6771",
@@ -76,6 +208,19 @@
       ],
       "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/SE_2_aprob_Presupuesto_x.jpg-768x768.jpeg",
       "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "Aldo Leiva rompió una bandera británica en el debate por la “ley Malvinas”",
+      "resumen": "El diputado y excombatiente aseguró que el proyecto impulsado por el oficialismo es “un engendro” que “tiene un título pomposo y trata de cosas que poco tienen que ver con la soberanía y menos con la cuestión Malvinas”.",
+      "titulo_info": "El diputado Aldo Leiva criticó y rompió una bandera británica durante el debate del proyecto de ley Malvinas impulsado por el oficialismo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T19:41:26.376Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/17/aldo-leiva-rompio-una-bandera-britanica-en-el-debate-por-la-ley-malvinas/",
+      "fuente": "Página/12 El País"
     },
     {
       "titulo": "Entre Ríos financiará obras viales en tres localidades con un crédito internacional",
@@ -104,32 +249,6 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "El Senado inició el debate del Presupuesto 2027 y el proyecto del Súper RIGI",
-      "resumen": "",
-      "titulo_info": "El Senado inició el debate del proyecto del Presupuesto 2027 y del Súper RIGI",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T19:41:25.700Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/el-senado-inicio-el-debate-del-presupuesto-2027-y-el-proyecto-del-super-rigi.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Aldo Leiva rompió una bandera británica en el debate por la “ley Malvinas”",
-      "resumen": "El diputado y excombatiente aseguró que el proyecto impulsado por el oficialismo es “un engendro” que “tiene un título pomposo y trata de cosas que poco tienen que ver con la soberanía y menos con la cuestión Malvinas”.",
-      "titulo_info": "El diputado Aldo Leiva criticó y rompió una bandera británica durante el debate del proyecto de ley Malvinas impulsado por el oficialismo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T19:41:26.376Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/17/aldo-leiva-rompio-una-bandera-britanica-en-el-debate-por-la-ley-malvinas/",
-      "fuente": "Página/12 El País"
-    },
-    {
       "titulo": "El Senado aprobó nuevos pliegos judiciales y el Gobierno completa casilleros claves en la Justicia Electoral",
       "resumen": "",
       "titulo_info": "El Senado aprobó nuevos pliegos judiciales para completar casilleros en la Justicia Electoral",
@@ -141,6 +260,19 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El Senado inició el debate del Presupuesto 2027 y el proyecto del Súper RIGI",
+      "resumen": "",
+      "titulo_info": "El Senado inició el debate del proyecto del Presupuesto 2027 y del Súper RIGI",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T19:41:25.700Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/el-senado-inicio-el-debate-del-presupuesto-2027-y-el-proyecto-del-super-rigi.htm",
+      "fuente": "Elonce Política"
     },
     {
       "titulo": "Senadores sesionan este jueves y buscarán aprobar el Presupuesto 2027",
@@ -273,9 +405,9 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Se suma una nueva medida judicial que frena la ordenanza de reforma electoral de Posadas",
-      "resumen": "El Juzgado de Instrucción N° 3 dictó una medida de no innovar que suspende en forma total y provisoria la Ordenanza XI N° 180. Es la segunda cautelar contra la norma en dos días y esta vez fue notificada al Concejo Deliberante.",
-      "titulo_info": "Justicia frena reforma electoral de Posadas con medida de no innovar del Juzgado N° 3",
+      "titulo": "Diputados aprobó la reforma política y no habrá PASO en las elecciones presidenciales de 2027",
+      "resumen": "La iniciativa obtuvo 139 votos a favor, 113 en contra y 1 abstenciones. También se incorporará la Ficha Limpia, habrá cambios en la Boleta Única, recortes en la publicidad gratuita de los partidos y solo habrá debate presidencial antes de la segunda vuelta. Karina Milei estuvo presente en el palco junto a Diego Santilli y Lule Menem",
+      "titulo_info": "Diputados aprobaron reforma política: sin PASO en 2027, Ficha Limpia y Boleta Única",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T15:00:43.470Z",
       "jurisdiccion": "misiones",
@@ -283,7 +415,7 @@
         "leyes",
         "elecciones"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/17/934015-se-suma-una-nueva-medida-judicial-que-frena-la-ordenanza-de-reforma-electoral-de-posadas",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933760-diputados-aprobo-la-reforma-politica-y-no-habra-paso-en-las-elecciones-presidenciales-de-2027",
       "fuente": "Territorio Digital"
     },
     {
@@ -313,9 +445,9 @@
       "fuente": "Análisis Digital"
     },
     {
-      "titulo": "Diputados aprobó la reforma política y no habrá PASO en las elecciones presidenciales de 2027",
-      "resumen": "La iniciativa obtuvo 139 votos a favor, 113 en contra y 1 abstenciones. También se incorporará la Ficha Limpia, habrá cambios en la Boleta Única, recortes en la publicidad gratuita de los partidos y solo habrá debate presidencial antes de la segunda vuelta. Karina Milei estuvo presente en el palco junto a Diego Santilli y Lule Menem",
-      "titulo_info": "Diputados aprobaron reforma política: sin PASO en 2027, Ficha Limpia y Boleta Única",
+      "titulo": "Se suma una nueva medida judicial que frena la ordenanza de reforma electoral de Posadas",
+      "resumen": "El Juzgado de Instrucción N° 3 dictó una medida de no innovar que suspende en forma total y provisoria la Ordenanza XI N° 180. Es la segunda cautelar contra la norma en dos días y esta vez fue notificada al Concejo Deliberante.",
+      "titulo_info": "Justicia frena reforma electoral de Posadas con medida de no innovar del Juzgado N° 3",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T15:00:43.470Z",
       "jurisdiccion": "misiones",
@@ -323,7 +455,7 @@
         "leyes",
         "elecciones"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933760-diputados-aprobo-la-reforma-politica-y-no-habra-paso-en-las-elecciones-presidenciales-de-2027",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/17/934015-se-suma-una-nueva-medida-judicial-que-frena-la-ordenanza-de-reforma-electoral-de-posadas",
       "fuente": "Territorio Digital"
     },
     {
@@ -442,6 +574,34 @@
         "gobierno"
       ],
       "url": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Vamos a pelear por esto\". Juan Grabois se lanzó como candidato a gobernador bonaerense",
+      "resumen": "“Por nuestra familia; por barrios dignos y paz”, resumió su propuesta el dirigente social; habló de la consigna de ‘Tierra, Techo y Trabajo’",
+      "titulo_info": "El dirigente social Juan Grabois se lanzó como candidato a gobernador bonaerense con una propuesta centrada en tierra, techo y trabajo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/juan-grabois-se-lanzo-como-candidato-a-gobernador-bonaerense-y-llamo-a-que-la-inhumanidad-sea-un-mal-nid17122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "De China a Jujuy. Gerardo Morales volvió, retomó el control de la UCR y desafía con ser candidato a gobernador",
+      "resumen": "Regresó de China para recuperar el control de la Convención de la UCR, que prohibió acuerdos electorales con La Libertad Avanza y el PJ; Sadir, su sucesor, explora un acuerdo con Milei",
+      "titulo_info": "El gobernador jujeño Gerardo Morales regresó de China y retomó el control de la Convención de la UCR para prohibir acuerdos electorales con La Libertad Avanza y el PJ",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/gerardo-morales-volvio-a-jujuy-y-desafia-con-ser-candidato-a-gobernador-nid17122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -1268,149 +1428,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/peter-lamelas-dimos-un-swap-para-apoyar-a-este-gobierno-argentino-para-que-no-haya-complicaciones-en-nid16122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Senado. El oficialismo buscará aprobar el Presupuesto y el súper RIGI, pero debió postergar el acuerdo comercial con EE.UU",
-      "resumen": "",
-      "titulo_info": "El oficialismo en el Senado buscará aprobar el Presupuesto y el súper RIGI tras postergar el acuerdo con EE.UU",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/senado-el-oficialismo-buscara-aprobar-el-presupuesto-y-el-super-rigi-pero-debio-postergar-el-acuerdo-nid16122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Tras varias concesiones. El Gobierno se encamina a darle media sanción a la ley Malvinas en Diputados",
-      "resumen": "El proyecto penaliza la explotación ilegal de recursos en las islas; también reforma el sistema de defensa nacional e introduce nuevas figuras penales vinculadas con la injerencia extranjera, un punto que genera resistencias; la influencia de Santiago Caputo",
-      "titulo_info": "El Gobierno se encamina a darle media sanción en Diputados al proyecto de ley Malvinas que penaliza la explotación ilegal de recursos en las islas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-se-encamina-a-darle-media-sancion-a-la-ley-malvinas-en-diputados-nid16122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "La economía está parada\". Lacunza se rodeó con dirigentes de Pro que no quieren un acuerdo con Milei",
-      "resumen": "El economista hizo un balance del año junto a Vidal, Michetti, Goerling y Triaca; participaron exdiputados de la Coalición Cívica, Talerico y De la Torre, entre otros",
-      "titulo_info": "Hernán Lacunza se reunió con dirigentes del PRO que rechazan un acuerdo con Milei y advirtió que la economía está parada",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/en-medio-de-la-indefinicion-de-macri-hernan-lacunza-se-rodeo-con-dirigentes-de-pro-que-no-quieren-un-nid16122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Diputados. Con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y la ley de biocombustibles",
-      "resumen": "La Cámara baja sesionará desde las 12; el oficialismo espera capitalizar el acuerdo con los gobernadores aliados, aunque persisten resistencias a varios artículos del proyecto de defensa de la soberanía nacional",
-      "titulo_info": "Con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y la ley de biocombustibles en Diputados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/diputados-con-dudas-sobre-malvinas-el-gobierno-busca-sancionar-la-suspension-de-las-paso-y-la-ley-de-nid16122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Tras la muerte del niño de 12 años. Se promulgó la ley Joaquín para la seguridad en instituciones deportivas",
-      "resumen": "Así lo dispuso el Poder Ejecutivo en el Boletín Oficial; la norma establece medidas de seguridad obligatorias para la instalación y el mantenimiento de equipamiento deportivo y recreativo en espacios públicos y privados",
-      "titulo_info": "El Poder Ejecutivo promulgó la ley Joaquín para la seguridad en instituciones deportivas publicada en el Boletín Oficial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-ley-joaquin-para-la-seguridad-en-instituciones-deportivas-nid16122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "En el Boletín Oficial. El Gobierno promulgó la nueva ley de Discapacidad",
-      "resumen": "El Poder Ejecutivo puso en marcha la Ley 27829, que establece nuevos requisitos para acceder a las pensiones no contributivas y garantiza su compatibilidad con el empleo formal bajo determinadas condiciones",
-      "titulo_info": "El Poder Ejecutivo promulgó la nueva ley de Discapacidad que fija requisitos para pensiones y su compatibilidad con el empleo formal",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-nueva-ley-de-discapacidad-nid16122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Diputados debate la suspensión de las PASO y la ley Malvinas en una sesión clave",
-      "resumen": "La Libertad Avanza llega con respaldo para avanzar con la reforma electoral y el nuevo régimen de biocombustibles, pero enfrenta mayores dificultades para aprobar la iniciativa sobre soberanía nacional.",
-      "titulo_info": "Diputados debate en sesión clave la suspensión de las PASO y la reforma del régimen de biocombustibles en un proyecto impulsado por el oficialismo que sigue en trámite",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T13:37:07.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.ellitoral.com/politica/camaradediputados-paso-reformaelectoral-lalibertadavanza-leymalvinas-islasmalvinas-atlanticosur-javiermilei-biocombustibles-biodiesel-bioetanol-santafe-fichalimpia-boletaunicadepapel-parlasur_0_ALErnfPEra.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "El Gobierno va por la media sanción del proyecto de “Soberanía”, con los cambios que exigió Trump",
-      "resumen": "El texto llega al recinto tras sumar las modificaciones impuestas por Estados Unidos, especialmente para limitar sanciones a empresas vinculadas con el saqueo del petróleo de las Islas Malvinas. En el recinto se jugará también la interna libertaria.",
-      "titulo_info": "El Gobierno busca la media sanción del proyecto de Soberanía con los cambios exigidos por Estados Unidos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T07:59:26.599Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/16/el-gobierno-va-por-la-media-sancion-del-proyecto-de-soberania-con-los-cambios-que-exigio-trump/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Convenio Colectivo de Trabajo: buscan unificar la jornada laboral y ampliar las licencias de los estatales",
-      "resumen": "",
-      "titulo_info": "Buscan unificar la jornada laboral y ampliar licencias de estatales mediante un nuevo Convenio Colectivo de Trabajo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T07:59:26.284Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/avanzo-la-discusion-del-convenio-colectivo-de-trabajo-para-estatales-entrerrianos-que-cambios-contempla.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "DIVERSOS SECTORES PARTICIPARON DE UNA REUNIÓN CONVOCADA POR ECOLOGÍA PARA TRABAJAR SOBRE LA REGLAMENTACIÓN DE LEYES DE BOSQUES NATIVOS",
-      "resumen": "El Ministerio de Ecología y Recursos Naturales Renovables de Misiones, a cargo del ministro A Martín Recamán, realizó este una reunión de trabajo para analizar los alcances y avanzar en...",
-      "titulo_info": "El Ministerio de Ecología de Misiones realizó una reunión de trabajo para avanzar en la reglamentación de leyes de bosques nativos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T07:59:26.107Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://misiones.gob.ar/diversos-sectores-participaron-de-una-reunion-convocada-por-ecologia-para-trabajar-sobre-la-reglamentacion-de-leyes-de-bosques-nativos/",
-      "fuente": "Gobierno de Misiones"
-    },
-    {
-      "titulo": "Suspensión de las PASO: El Gobierno se juega su quimera electoral en Diputados",
-      "resumen": "Los Milei ponen a prueba su tesis de que la reforma política las allana el camino para 2027. Mientras, el peronismo enfrenta divisiones internas y busca alternativas para definir candidaturas.",
-      "titulo_info": "El Gobierno impulsa en Diputados el proyecto de suspensión de las PASO de cara a los comicios",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T07:59:26.599Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/16/suspension-de-las-paso-el-gobierno-se-juega-su-quimera-electoral-en-diputados/",
-      "fuente": "Página/12 El País"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-17T19:41:22.667Z",
-  "timestamp_epoch": 1797536482,
-  "total_noticias": 15,
+  "last_updated": "2026-12-17T23:33:28.254Z",
+  "timestamp_epoch": 1797550408,
+  "total_noticias": 17,
   "window_days": 7,
   "categorias": [
     {
@@ -9,18 +9,18 @@
       "nombre": "PODER ADQUISITIVO",
       "noticias": [
         {
-          "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
+          "titulo": "Luego de un paso fugaz por la Cámara baja, se aprobó la suspensión de las PASO de 2027 en Entre Ríos",
           "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T19:41:19.104Z",
+          "url": "https://www.elentrerios.com/",
+          "fecha": "2026-12-17T23:33:25.149Z",
           "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
+          "fuente": "El Entre Ríos"
         },
         {
           "titulo": "Los salarios crecieron 1,6% en octubre pero volvieron a perder contra la inflación",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T19:41:19.102Z",
+          "fecha": "2026-12-17T23:33:24.093Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -28,7 +28,15 @@
           "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T19:41:19.098Z",
+          "fecha": "2026-12-17T23:33:24.090Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Inflación mayorista",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-17T23:33:24.088Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         }
@@ -42,7 +50,7 @@
           "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T19:41:19.101Z",
+          "fecha": "2026-12-17T23:33:24.092Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -50,7 +58,7 @@
           "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar l…",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T19:41:19.101Z",
+          "fecha": "2026-12-17T23:33:24.092Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -59,7 +67,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-17T15:00:28.850Z",
-          "fechaFormateada": "Hace 4 hs",
+          "fechaFormateada": "Hace 8 hs",
           "fuente": "Clarín"
         },
         {
@@ -89,7 +97,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-17T19:41:19.104Z",
-          "fechaFormateada": "Ahora",
+          "fechaFormateada": "Hace 3 hs",
           "fuente": "Clarín"
         },
         {
@@ -150,15 +158,7 @@
           "titulo": "El riesgo país bajó con fuerza y cerró en 877 puntos por el guiño del FMI, el respaldo de Bessent y la eliminación de las PASO",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T19:41:19.104Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-17T19:41:19.104Z",
+          "fecha": "2026-12-17T23:33:24.094Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         }
@@ -167,25 +167,23 @@
   ],
   "noticias": [
     {
-      "titulo": "El riesgo país bajó con fuerza y cerró en 877 puntos por el guiño del FMI, el respaldo de Bessent y la eliminación de las PASO",
+      "titulo": "Luego de un paso fugaz por la Cámara baja, se aprobó la suspensión de las PASO de 2027 en Entre Ríos",
       "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T19:41:19.104Z",
-      "fuente": "Clarín",
+      "url": "https://www.elentrerios.com/",
+      "fecha": "2026-12-17T23:33:25.149Z",
+      "fuente": "El Entre Ríos",
       "categorias": [
-        "gobierno"
+        "poder_adquisitivo"
       ],
       "titulo_src": "llm"
     },
     {
-      "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
+      "titulo": "El riesgo país bajó con fuerza y cerró en 877 puntos por el guiño del FMI, el respaldo de Bessent y la eliminación de las PASO",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T19:41:19.104Z",
+      "fecha": "2026-12-17T23:33:24.094Z",
       "fuente": "Clarín",
       "categorias": [
-        "poder_adquisitivo",
-        "consumo_masivo",
         "gobierno"
       ],
       "titulo_src": "llm"
@@ -194,7 +192,7 @@
       "titulo": "Los salarios crecieron 1,6% en octubre pero volvieron a perder contra la inflación",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T19:41:19.102Z",
+      "fecha": "2026-12-17T23:33:24.093Z",
       "fuente": "Clarín",
       "categorias": [
         "poder_adquisitivo"
@@ -205,7 +203,7 @@
       "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T19:41:19.101Z",
+      "fecha": "2026-12-17T23:33:24.092Z",
       "fuente": "Clarín",
       "categorias": [
         "servicios_hogar"
@@ -216,7 +214,7 @@
       "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar l…",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T19:41:19.101Z",
+      "fecha": "2026-12-17T23:33:24.092Z",
       "fuente": "Clarín",
       "categorias": [
         "servicios_hogar"
@@ -227,10 +225,32 @@
       "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-17T19:41:19.098Z",
+      "fecha": "2026-12-17T23:33:24.090Z",
       "fuente": "Clarín",
       "categorias": [
         "poder_adquisitivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Inflación mayorista",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-17T23:33:24.088Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-17T19:41:19.104Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "consumo_masivo"
       ],
       "titulo_src": "llm"
     },
@@ -336,10 +356,10 @@
   ],
   "alertas": [
     {
-      "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
+      "titulo": "Luego de un paso fugaz por la Cámara baja, se aprobó la suspensión de las PASO de 2027 en Entre Ríos",
       "impacto": "PODER ADQUISITIVO",
       "tiempo": "Ahora",
-      "fuente": "Clarín"
+      "fuente": "El Entre Ríos"
     },
     {
       "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
@@ -350,7 +370,7 @@
     {
       "titulo": "El FMI pidió que el Gobierno use el swap solo en casos excepcionales e insistió en actualizar la canasta de inflación",
       "impacto": "CONSUMO MASIVO",
-      "tiempo": "Ahora",
+      "tiempo": "Hace 3 hs",
       "fuente": "Clarín"
     },
     {
