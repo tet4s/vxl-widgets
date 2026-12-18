@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-18T05:08:47.932Z",
-  "timestamp_epoch": 1797570527,
-  "total_noticias": 108,
+  "last_updated": "2026-12-18T11:16:29.041Z",
+  "timestamp_epoch": 1797592589,
+  "total_noticias": 109,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 44
+      "total": 47
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 21
+      "total": 20
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 35
+      "total": 39
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 27
+      "total": 26
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 45
+      "total": 46
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 12
+      "total": 13
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 26
+      "total": 27
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 17
+      "total": 15
     },
     {
       "id": "chaco",
@@ -64,6 +64,140 @@
   ],
   "noticias": [
     {
+      "titulo": "Megasesión. El Gobierno consiguió la aprobación en el Senado del Súper RIGI y de la ley de Hojarasca",
+      "resumen": "Las dos iniciativas ya contaban con media sanción en Diputados; el régimen de incentivo a las inversiones superiores deberá regresar a la cámara de origen para convalidar los cambios realizados en el recinto",
+      "titulo_info": "El Gobierno consiguió la aprobación en el Senado del Súper RIGI y de la Ley de Hojarasca y las iniciativas con media sanción volverán a Diputados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-oficialismo-consiguio-la-aprobacion-del-super-rigi-y-avanza-en-el-tratamiento-de-la-ley-de-nid18122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Vuelve a Diputados. El Gobierno aprobó el presupuesto en el Senado y Bullrich capitalizó el acuerdo con las universidades",
+      "resumen": "La ley de leyes fue sancionada en general y en particular; vuelve a Diputados por los cambios en la Cámara alta; la sesión sigue con el Súper RIGI y la Ley de Hojarasca",
+      "titulo_info": "El Senado aprobó la ley de Presupuesto en general y en particular y el proyecto vuelve a Diputados por los cambios introducidos en la Cámara alta",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "El Senado aprobó el Presupuesto 2027 y el proyecto volverá a Diputados para su sanción definitiva",
+      "resumen": "Tras casi diez horas de debate, el oficialismo consiguió 44 votos a favor y logró avanzar con una nueva propuesta de financiamiento universitario por $9,3 billones. La iniciativa incorporó modificaciones y deberá regresar a la Cámara baja el próximo 22 de diciembre.",
+      "titulo_info": "El Senado aprobó el proyecto de Presupuesto 2027 con financiamiento universitario y el texto con modificaciones volverá a Diputados el 22 de diciembre",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T11:14:10.085Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934249-el-senado-aprobo-el-presupuesto-2027-y-el-proyecto-volvera-a-diputados-para-su-sancion-definitiva",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Universidades: con la sanción del Presupuesto 2027, los salarios docentes deberán recomponerse un 34% en enero",
+      "resumen": "",
+      "titulo_info": "Los salarios docentes deberán recomponerse un 34 por ciento en enero tras la sanción del Presupuesto 2027 que incluye fondos para universidades",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T11:14:10.235Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Finalmente, el oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de normas obsoletas",
+      "resumen": "",
+      "titulo_info": "El oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de normas obsoletas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T11:14:10.235Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El Senado aprobó el Presupuesto 2027 con el aumento para las universidades",
+      "resumen": "",
+      "titulo_info": "El Senado aprobó el Presupuesto 2027 que incluye un aumento para las universidades",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T11:14:09.367Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/18/483442-el-senado-aprobo-el-presupuesto-2027-con-el-aumento-para-las-universidades",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "El Senado aprobó la Ley de Hojarasca, que busca eliminar normas obsoletas",
+      "resumen": "",
+      "titulo_info": "El Senado aprobó la Ley de Hojarasca para eliminar normas obsoletas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T11:14:09.367Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/18/483451-el-senado-aprobo-la-ley-de-hojarasca-que-busca-eliminar-normas-obsoletas",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "El oficialismo sancionó la reforma electoral que suspende las PASO en 2027 pese al rechazo del bloque del PJ La Cámara de Diputados de Entre Ríos sancionó este jueves,…",
+      "resumen": "La Cámara de Diputados de Entre Ríos sancionó este jueves, en sesión especial, la reforma del Código Electoral impulsada por el gobernador Rogelio Frigerio.",
+      "titulo_info": "La Cámara de Diputados de Entre Ríos sancionó la reforma del Código Electoral impulsada por el gobernador Rogelio Frigerio que suspende las PASO en 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T11:14:09.299Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/17/el-oficialismo-sanciono-la-reforma-electoral-que-suspende-las-paso-en-2027-pese-al-rechazo-del-bloque-del-pj",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Elecciones 2027: “Vamos a ser la única opción de gobierno en la provincia de Entre Ríos”, afirmó Damasco",
+      "resumen": "",
+      "titulo_info": "El dirigente Damasco afirmó que su espacio será la única opción de gobierno en la provincia de Entre Ríos en las elecciones 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T11:14:09.299Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/17/elecciones-2027-vamos-ser-la-unica-opcion-de-gobierno-en-la-provincia-de-entre-rios-afirmo-damasco",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Primera ley tras las reuniones entre la Corte, el Ejecutivo y la Legislatura",
+      "resumen": "Es una reforma a la norma sobre Procedimiento Laboral para transformar cargos de conciliadores en jueces. Unanimidad en ambas cámaras al mensaje del Ejecutivo.",
+      "titulo_info": "Ambas cámaras aprobaron por unanimidad la reforma a la ley de Procedimiento Laboral enviada por el Ejecutivo para transformar cargos de conciliadores en jueces",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T09:01:40.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/codigodeprocedimientolaboral-maximilianopullaro-danielerbetta-fuerolaboral-cortesupremadejusticia-poderejecutivo-legislatura-rosario-jueceslaborales-oralidadefectiva-ley13840_0_btis8Mz4lW.html",
+      "fuente": "El Litoral Política"
+    },
+    {
       "titulo": "Transporte urbano: renunció el presidente de SAETA",
       "resumen": "Lo reemplazaría una de las directoras de la Sociedad Anónima, designada en diciembre de 2025.",
       "titulo_info": "Renunció el presidente de la empresa de transporte urbano SAETA y sería reemplazado por una de las directoras de la sociedad anónima",
@@ -75,6 +209,19 @@
       ],
       "url": "https://www.pagina12.com.ar/2026/12/18/transporte-urbano-renuncio-el-presidente-de-saeta/",
       "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "El Senado aprobó en general el Presupuesto 2027 con más fondos para las universidades",
+      "resumen": "",
+      "titulo_info": "El Senado aprobó en general el proyecto de Presupuesto 2027 con más fondos para las universidades nacionales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T05:06:05.048Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/el-senado-aprobo-en-general-el-presupuesto-2027-con-mas-fondos-para-las-universidades.htm",
+      "fuente": "Elonce Política"
     },
     {
       "titulo": "La CACIM pidió información anticipada por posible cortes de la ruta nacional 12",
@@ -103,22 +250,51 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "El Senado aprobó en general el Presupuesto 2027 con más fondos para las universidades",
+      "titulo": "El bloque peronista rechazó la ley para suspender las PASO y adelantar las elecciones de 2027 que mandó Frigerio a la Legislatura",
       "resumen": "",
-      "titulo_info": "El Senado aprobó en general el proyecto de Presupuesto 2027 con más fondos para las universidades nacionales",
+      "titulo_info": "Bloque peronista rechazó ley de Frigerio para suspender PASO y adelantar elecciones de 2027 en la Legislatura",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:05.048Z",
+      "fecha": "2026-12-18T05:06:03.596Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
-        "gobierno"
+        "leyes",
+        "gobierno",
+        "elecciones"
       ],
-      "url": "/politica/el-senado-aprobo-en-general-el-presupuesto-2027-con-mas-fondos-para-las-universidades.htm",
-      "fuente": "Elonce Política"
+      "url": "/noticias/2026/12/17/483430-el-bloque-peronista-rechazo-la-ley-para-suspender-las-paso-y-adelantar-las-elecciones-de-2027-que-mando-frigerio-a-la-legislatura",
+      "fuente": "APF Digital"
     },
     {
       "titulo": "Tras el acuerdo con las universidades, el Senado aprobó el Presupuesto con cambios y volverá a Diputados",
       "resumen": "",
       "titulo_info": "El Senado aprobó el Presupuesto con cambios tras un acuerdo con las universidades y el proyecto volverá a Diputados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T05:06:05.027Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El bloque del PJ rechazó la ley para suspender las PASO y adelantar las elecciones de 2027",
+      "resumen": "",
+      "titulo_info": "Bloque del PJ rechazó ley para suspender las PASO y adelantar las elecciones de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T05:06:03.448Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/17/el-bloque-del-pj-rechazo-la-ley-para-suspender-las-paso-y-adelantar-las-elecciones-de-2027",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
+      "resumen": "",
+      "titulo_info": "Trascendió la historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
       "titulo_info_src": "llm",
       "fecha": "2026-12-18T05:06:05.027Z",
       "jurisdiccion": "nacional",
@@ -143,19 +319,6 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
-      "resumen": "",
-      "titulo_info": "Trascendió la historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:05.027Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
       "titulo": "Sin apoyos para tomar nueva deuda por US$1000 millones, Kicillof busca aprobar su último presupuesto y la ley impositiva",
       "resumen": "La discusión por la ley de financiamiento y fondos municipales pasó para el año que viene; Diputados y el Senado sesionarán en espejo este jueves",
       "titulo_info": "Kicillof busca aprobar presupuesto y ley impositiva sin nueva deuda por US$1000 millones, postergando fondos municipales",
@@ -168,21 +331,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/sin-apoyos-para-tomar-nueva-deuda-por-us1000-millones-kicillof-busca-aprobar-su-ultimo-presupuesto-y-nid16122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "El bloque peronista rechazó la ley para suspender las PASO y adelantar las elecciones de 2027 que mandó Frigerio a la Legislatura",
-      "resumen": "",
-      "titulo_info": "Bloque peronista rechazó ley de Frigerio para suspender PASO y adelantar elecciones de 2027 en la Legislatura",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:03.596Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/17/483430-el-bloque-peronista-rechazo-la-ley-para-suspender-las-paso-y-adelantar-las-elecciones-de-2027-que-mando-frigerio-a-la-legislatura",
-      "fuente": "APF Digital"
     },
     {
       "titulo": "Ley Malvinas: Diputados dio media sanción con cambios al proyecto que penaliza la explotación ilegal de recursos en las islas",
@@ -209,20 +357,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/el-diputado-aldo-leiva-rompio-una-bandera-britanica-en-el-debate-por-la-ley-malvinas-es-para-la-nid17122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "El bloque del PJ rechazó la ley para suspender las PASO y adelantar las elecciones de 2027",
-      "resumen": "",
-      "titulo_info": "Bloque del PJ rechazó ley para suspender las PASO y adelantar las elecciones de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:03.448Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/17/el-bloque-del-pj-rechazo-la-ley-para-suspender-las-paso-y-adelantar-las-elecciones-de-2027",
-      "fuente": "Análisis Digital"
     },
     {
       "titulo": "El Senado nacional aprobó en general el Presupuesto con el aumento para las universidades",
@@ -606,6 +740,19 @@
       "fuente": "Página/12 El País"
     },
     {
+      "titulo": "Parricidio en Gobernador Mansilla: un joven apuñaló y mató a su padre tras una discusión",
+      "resumen": "",
+      "titulo_info": "Un joven de Gobernador Mansilla fue detenido tras apuñalar y matar a su padre en el marco de una discusión",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-17T15:00:42.559Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/17/483265-parricidio-en-gobernador-mansilla-un-joven-apunalo-y-mato-a-su-padre-tras-una-discusion",
+      "fuente": "APF Digital"
+    },
+    {
       "titulo": "Se suma una nueva medida judicial que frena la ordenanza de reforma electoral de Posadas",
       "resumen": "El Juzgado de Instrucción N° 3 dictó una medida de no innovar que suspende en forma total y provisoria la Ordenanza XI N° 180. Es la segunda cautelar contra la norma en dos días y esta vez fue notificada al Concejo Deliberante.",
       "titulo_info": "Justicia frena reforma electoral de Posadas con medida de no innovar del Juzgado N° 3",
@@ -633,16 +780,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Parricidio en Gobernador Mansilla: un joven apuñaló y mató a su padre tras una discusión",
+      "titulo": "Un joven de 18 años fue detenido por apuñalar y matar a su padre en Gobernador Mansilla",
       "resumen": "",
-      "titulo_info": "Un joven de Gobernador Mansilla fue detenido tras apuñalar y matar a su padre en el marco de una discusión",
+      "titulo_info": "Un joven de 18 años fue detenido en Gobernador Mansilla tras ser acusado de apuñalar y matar a su padre",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T15:00:42.559Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
         "gobierno"
       ],
-      "url": "/noticias/2026/12/17/483265-parricidio-en-gobernador-mansilla-un-joven-apunalo-y-mato-a-su-padre-tras-una-discusion",
+      "url": "/noticias/2026/12/17/483295-un-joven-de-18-anos-fue-detenido-por-apunalar-y-matar-a-su-padre-en-gobernador-mansilla",
       "fuente": "APF Digital"
     },
     {
@@ -670,19 +817,6 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Un joven de 18 años fue detenido por apuñalar y matar a su padre en Gobernador Mansilla",
-      "resumen": "",
-      "titulo_info": "Un joven de 18 años fue detenido en Gobernador Mansilla tras ser acusado de apuñalar y matar a su padre",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:42.559Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/17/483295-un-joven-de-18-anos-fue-detenido-por-apunalar-y-matar-a-su-padre-en-gobernador-mansilla",
-      "fuente": "APF Digital"
     },
     {
       "titulo": "La intimidad de una cena con rosca política: el saludo entre Bullrich y Melconian, los enviados de Milei y charlas en tono electoral",
@@ -725,7 +859,7 @@
     },
     {
       "titulo": "Negociación contra reloj. Kicillof aceptó que el presupuesto bonaerense incluya un fondo a repartir entre los 135 municipios",
-      "resumen": "El Gobernador dio su aval para que ese rubro quede separado de la Ley de Financiamiento, que pasó para el año que viene; el pedido fue de intendentes y legisladores",
+      "resumen": "La Ley de Financiamiento se postergó y también el fondo municipal a repartir entre las 135 comunas bonaerenses",
       "titulo_info": "El gobernador Kicillof aceptó incluir un fondo para los 135 municipios en el presupuesto bonaerense tras un pedido de intendentes y legisladores",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T15:00:00.000Z",
@@ -1367,123 +1501,6 @@
         "leyes"
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/16/933625-la-nueva-ley-de-discapacidad-fija-un-piso-para-las-pensiones-del-70por_ciento-de-la-jubilacion-minima",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Hernán Lacunza afirma que aún no hay acuerdo electoral entre el PRO y La Libertad Avanza: “La garantía del cambio es que haya alguien preparado”",
-      "resumen": "",
-      "titulo_info": "Lacunza dice que no hay acuerdo electoral PRO-LLA y pide alguien preparado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:36.980Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Oficializaron la nueva ley de discapacidad: pensiones, requisitos y controles",
-      "resumen": "",
-      "titulo_info": "Oficializaron la nueva ley de discapacidad que modifica el régimen de pensiones, requisitos y controles vigentes",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:37.034Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/oficializaron-la-nueva-ley-de-discapacidad-pensiones-requisitos-y-controles.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Cuestionan el DNU educativo y reclaman un debate federal en el Congreso",
-      "resumen": "El presidente del bloque Argentina Federal Oscar Herrera Ahuad advirtió que la exposición pública de los resultados escolares podría profundizar las desigualdades entre las instituciones educativas.",
-      "titulo_info": "El diputado Oscar Herrera Ahuad cuestionó el DNU educativo y reclamó un debate federal en el Congreso para evitar profundizar desigualdades escolares",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:36.776Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933718-cuestionan-el-dnu-educativo-y-reclaman-un-debate-federal-en-el-congreso",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "“El número va a estar, pero está finito”: Ritondo anticipa una definición voto a voto para suspender las PASO en las elecciones 2027",
-      "resumen": "",
-      "titulo_info": "Ritondo anticipa voto a voto para suspender PASO 2027: El número va a estar, pero está finito",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:36.980Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Diputados debatirá la suspensión de las PASO, la Ley Malvinas y biocombustibles",
-      "resumen": "",
-      "titulo_info": "Diputados debate suspensión de PASO, Ley Malvinas y biocombustibles",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:37.034Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/diputados-debatira-la-suspension-de-las-paso-la-ley-malvinas-y-biocombustibles.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Firman convenio de colaboración para promover la biodiversidad",
-      "resumen": "La empresa telefónica aportará su expertise tecnológico y nuevas capacidades a las acciones de conservación de las especies silvestres y sus hábitats en la Argentina.",
-      "titulo_info": "Firmaron un convenio de colaboración entre una empresa de telefonía y organismos estatales para promover la biodiversidad en el país",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:36.776Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933712-firman-convenio-de-colaboracion-para-promover-la-biodiversidad",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El Gobierno busca convertir en ley la suspensión de las PASO y pretende darle media sanción a la ley Malvinas",
-      "resumen": "",
-      "titulo_info": "Gobierno busca ley para suspender PASO y dar media sanción a Ley Malvinas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:36.980Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Senado: El oficialismo dejó vacía la comisión que debía tratar la foto de la fórmula en la Boleta Única",
-      "resumen": "",
-      "titulo_info": "Oficialismo dejó vacía comisión del Senado que debía tratar foto en Boleta Única",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:35.654Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/16/483178-senado-el-oficialismo-dejo-vacia-la-comision-que-debia-tratar-la-foto-de-la-formula-en-la-boleta-unica",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Advierten riesgo de colapso de un puente y cortaron parcialmente la ruta provincial 225",
-      "resumen": "La restricción preventiva se aplica a la altura del kilómetro 8, en sentido Caá Yarí–Leandro N. Alem, debido a fallas estructurales detectadas en el puente sobre el arroyo Arreame.",
-      "titulo_info": "Cortaron parcialmente la ruta provincial 225 a la altura de Caá Yarí tras detectar riesgo de colapso en el puente sobre el arroyo Arreame",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:36.776Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933685-advierten-riesgo-de-colapso-de-un-puente-y-cortaron-parcialmente-la-ruta-provincial-225",
       "fuente": "Territorio Digital"
     }
   ]
