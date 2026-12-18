@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-18T17:42:17.415Z",
-  "timestamp_epoch": 1797615737,
+  "last_updated": "2026-12-18T21:54:34.284Z",
+  "timestamp_epoch": 1797630874,
   "total_noticias": 107,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 46
+      "total": 45
     },
     {
       "id": "obras",
@@ -22,7 +22,7 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 23
+      "total": 22
     }
   ],
   "jurisdicciones": [
@@ -34,7 +34,7 @@
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 11
+      "total": 9
     },
     {
       "id": "entre_rios",
@@ -44,12 +44,12 @@
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 4
+      "total": 5
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 15
+      "total": 16
     },
     {
       "id": "chaco",
@@ -64,6 +64,149 @@
   ],
   "noticias": [
     {
+      "titulo": "Presupuesto 2027: Reunión ampliada de Diputados con el Ministro de Hacienda",
+      "resumen": "",
+      "titulo_info": "Diputados realiza una reunión ampliada con el Ministro de Hacienda para debatir el Presupuesto 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:20.791Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/01-1-768x512.jfif",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
+      "resumen": "",
+      "titulo_info": "El vicegobernador Eber Solís recibió a estudiantes de Laguna Blanca en la última visita institucional del año",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:16.707Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/284/el-vicegobernador-el-dr-eber-sols-recibi-a-estudiantes-de-laguna-blanca-en-la-ltima-visita-del-ao",
+      "fuente": "Legislatura Formosa"
+    },
+    {
+      "titulo": "La creciente del Paraná mantiene el tránsito controlado en el puente Paranay",
+      "resumen": "La circulación sobre la ruta nacional 12 se realiza de a un vehículo por vez, con presencia de Gendarmería Nacional, Policía y personal de Camino Selva. El nivel del agua se controla cada tres horas y se establecieron parámetros técnicos para disponer un eventual cierre total del viaducto.",
+      "titulo_info": "La creciente del Paraná mantiene el tránsito controlado de a un vehículo por vez en el puente Paranay sobre la ruta nacional 12",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:15.194Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/11/934360-la-creciente-del-parana-mantiene-el-transito-controlado-en-el-puente-paranay",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Misiones ya le puso fecha a sus elecciones: serán en abril, separadas de las nacionales",
+      "resumen": "",
+      "titulo_info": "Misiones fijó sus elecciones provinciales para el mes de abril de manera desdoblada de las nacionales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:15.930Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El gobierno, UPCN y ATE firmaron el primer convenio colectivo de trabajo de los estatales",
+      "resumen": "",
+      "titulo_info": "El Gobierno, UPCN y ATE firmaron el primer convenio colectivo de trabajo para los estatales, que ya quedó formalizado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:14.277Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/provinciales/2026/12/18/el-gobierno-upcn-y-ate-firmaron-el-primer-convenio-colectivo-de-trabajo-de-los-estatales",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Corrientes: la creciente del Aguapey amenaza con cortar la Ruta Provincial 40 y aislar a Galarza",
+      "resumen": "El agua ya cubrió el paso en el bajo de San Benito y podría interrumpir durante esta jornada la circulación entre Santo Tomé y Colonia Carlos Pellegrini. En San Borja, el río Uruguay permanece en la línea de inundación, aunque con tendencia a descender.",
+      "titulo_info": "La creciente del arroyo Aguapey amenaza con cortar la Ruta Provincial 40 y aislar a Colonia Carlos Pellegrini en Corrientes",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:15.194Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934396-corrientes-la-creciente-del-aguapey-amenaza-con-cortar-la-ruta-provincial-40-y-aislar-a-galarza",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Esperan a Gendarmería para restringir el tránsito en el puente Paranay y fijaron criterios de corte",
+      "resumen": "El operativo prevé habilitar el cruce alternado, a una velocidad máxima de 20 kilómetros por hora, mientras se monitorea la creciente. También se establecieron los niveles de agua que obligarán a cerrar preventivamente los puentes sobre los arroyos Paranay, Piray Guazú y Cuña Pirú.",
+      "titulo_info": "Vialidad y Gendarmería fijaron criterios para restringir el tránsito y habilitar cruce alternado en el puente Paranay",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:15.194Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934321-esperan-a-gendarmeria-para-restringir-el-transito-en-el-puente-paranay-y-fijaron-criterios-de-corte",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El gobierno y los gremios estatales firmaron el primer convenio colectivo de trabajo de la administración pública",
+      "resumen": "",
+      "titulo_info": "El gobierno provincial y los gremios estatales firmaron el primer convenio colectivo de trabajo de la administración pública",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:14.233Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/el-gobierno-y-los-gremios-estatales-firmaron-el-primer-convenio-colectivo-de-trabajo-de-la-administracion-publica.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Convenio Colectivo de Trabajo para estatales entrerrianos: \"Es un día histórico\", resaltó UPCN",
+      "resumen": "",
+      "titulo_info": "El sindicato UPCN resaltó como un día histórico la firma del Convenio Colectivo de Trabajo para los estatales entrerrianos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:14.233Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/18/483595-convenio-colectivo-de-trabajo-para-estatales-entrerrianos-es-un-dia-historico-resalto-upcn",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Formosa inauguró la primera planta biosiderúrgica del país que transforma el vinal en insumo para fabricar acero",
+      "resumen": "La instalación de Fermosa Biosiderúrgica demandó una inversión superior a los 65 millones de dólares y tendrá capacidad para producir 144.000 toneladas anuales de arrabio verde. El proyecto prevé generar unos 3.000 puestos de trabajo directos e indirectos y aprovechar el vinal, una especie considerada plaga, para producir carbón vegetal.",
+      "titulo_info": "El gobierno de Formosa inauguró la primera planta biosiderúrgica del país para transformar vinal en insumo de acero",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:15.194Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934276-formosa-inauguro-la-primera-planta-biosiderurgica-del-pais-que-transforma-el-vinal-en-insumo-para-fabricar-acero",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Elecciones 2027: Misiones desdobla y confirmó la fecha de la elección provincial",
+      "resumen": "",
+      "titulo_info": "El gobierno de Misiones desdobló las elecciones provinciales y confirmó la fecha oficial de los comicios",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:14.233Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/18/483601-elecciones-2027-misiones-desdobla-y-confirmo-la-fecha-de-la-eleccion-provincial",
+      "fuente": "APF Digital"
+    },
+    {
       "titulo": "Actualizaron la normativa del servicio de transporte puerta a puerta en Entre Ríos",
       "resumen": "",
       "titulo_info": "El gobierno provincial actualizó la normativa del servicio de transporte puerta a puerta en Entre Ríos",
@@ -75,19 +218,6 @@
       ],
       "url": "/politica/actualizaron-la-normativa-del-servicio-de-transporte-puerta-a-puerta.htm",
       "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Por la creciente del arroyo Paranay, restringen la circulación sobre el puente de la ruta nacional 12",
-      "resumen": "Desde las 13.30 se circula por un solo carril, con paso alternado en ambos sentidos, en el kilómetro 1502 de la ruta nacional 12. La medida es preventiva y las autoridades controlarán la estructura cada dos horas, mientras que el puente Banana sigue habilitado.",
-      "titulo_info": "Restringen la circulación a un solo carril en el puente de la ruta nacional 12 sobre el arroyo Paranay debido a la crecida del caudal",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.207Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934321-por-la-creciente-del-arroyo-paranay-restringen-la-circulacion-sobre-el-puente-de-la-ruta-nacional-12",
-      "fuente": "Territorio Digital"
     },
     {
       "titulo": "“Lo veo a Mauricio Macri arreglando con LLA”: Bullrich tendió puentes para un acuerdo con el PRO y volvió a pedir la reactivación económica",
@@ -103,6 +233,19 @@
       "fuente": "Clarín Política"
     },
     {
+      "titulo": "Por la creciente del arroyo Paranay, restringen la circulación sobre el puente de la ruta nacional 12",
+      "resumen": "Desde las 13.30 se circula por un solo carril, con paso alternado en ambos sentidos, en el kilómetro 1502 de la ruta nacional 12. La medida es preventiva y las autoridades controlarán la estructura cada dos horas, mientras que el puente Banana sigue habilitado.",
+      "titulo_info": "Restringen la circulación a un solo carril en el puente de la ruta nacional 12 sobre el arroyo Paranay debido a la crecida del caudal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.207Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934321-por-la-creciente-del-arroyo-paranay-restringen-la-circulacion-sobre-el-puente-de-la-ruta-nacional-12",
+      "fuente": "Territorio Digital"
+    },
+    {
       "titulo": "Entre Ríos aprobó su ley de Transformación Digital: beneficios y cambios que establece la normativa",
       "resumen": "",
       "titulo_info": "La provincia de Entre Ríos aprobó su ley de Transformación Digital que establece nuevos beneficios y cambios",
@@ -114,6 +257,20 @@
       ],
       "url": "/politica/entre-rios-aprobo-su-ley-de-transformacion-digital.htm",
       "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "La oposición le dará los votos al Gobierno para que el Presupuesto se convierta en ley tras el acuerdo con las universidades",
+      "resumen": "",
+      "titulo_info": "La oposición acordó dar los votos al Gobierno para que el Presupuesto se convierta en ley tras el entendimiento con las universidades",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.898Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
     },
     {
       "titulo": "El puente sobre el arroyo Pindaytí se habilitaría a fines de enero de 2027",
@@ -155,20 +312,6 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "La oposición le dará los votos al Gobierno para que el Presupuesto se convierta en ley tras el acuerdo con las universidades",
-      "resumen": "",
-      "titulo_info": "La oposición acordó dar los votos al Gobierno para que el Presupuesto se convierta en ley tras el entendimiento con las universidades",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.898Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
       "titulo": "Diputados convirtió en ley el nuevo régimen de Biocombustibles: qué cambia",
       "resumen": "",
       "titulo_info": "Diputados convirtió en ley el nuevo régimen de Biocombustibles tras su aprobación",
@@ -182,19 +325,6 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "El congreso de EEUU anuló el veto de Donald Trump a la nueva ley sobre los archivos de Jeffrey Epstein",
-      "resumen": "",
-      "titulo_info": "El Congreso de EEUU anuló el veto de Trump a la ley de archivos de Jeffrey Epstein",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:30.826Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/18/483553-el-congreso-de-eeuu-anulo-el-veto-de-donald-trump-a-la-nueva-ley-sobre-los-archivos-de-jeffrey-epstein",
-      "fuente": "APF Digital"
-    },
-    {
       "titulo": "La CACIM pidió información anticipada por posibles cortes de la ruta nacional 12",
       "resumen": "Con el río Paraná registrando 21,85 metros en el hidrómetro de Eldorado, la autoridad marítima dispuso restricciones en los cruces fronterizos de la región. Mientras tanto, el sector comercial de Montecarlo reclamó reportes oficiales periódicos para evitar el aislamiento vivido en octubre y la viceintendenta a cargo del ejecutivo municipal, Kathia Jöerg, confirmó el monitoreo conjunto con Viali…",
       "titulo_info": "La CACIM pidió información por posibles cortes en la RN 12 ante la crecida del Paraná y restricciones en cruces fronterizos",
@@ -206,6 +336,19 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/18/934231-la-cacim-pidio-informacion-anticipada-por-posibles-cortes-de-la-ruta-nacional-12",
       "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El congreso de EEUU anuló el veto de Donald Trump a la nueva ley sobre los archivos de Jeffrey Epstein",
+      "resumen": "",
+      "titulo_info": "El Congreso de EEUU anuló el veto de Trump a la ley de archivos de Jeffrey Epstein",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:30.826Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/18/483553-el-congreso-de-eeuu-anulo-el-veto-de-donald-trump-a-la-nueva-ley-sobre-los-archivos-de-jeffrey-epstein",
+      "fuente": "APF Digital"
     },
     {
       "titulo": "El Paraná bajo una triple amenaza ambiental: celulosa, dragado y glifosato",
@@ -687,7 +830,7 @@
     },
     {
       "titulo": "Ruta 13: Provincia rescinde el contrato de la repavimentación del tramo Virginia-Capivara y volverá a licitar la obra",
-      "resumen": "“Es un triunfo inmenso para nuestra provincia”, afirmó el gobernador a través de un video publicado en sus redes sociales.",
+      "resumen": "La Dirección Provincial de Vialidad (DPV) terminó el contrato que tenía con la empresa Ponce Construcciones SA por la falta de transitabilidad, la señalización deficiente y el incumplimiento de metas de avance para la repavimentación.",
       "titulo_info": "El gobierno provincial rescindió el contrato de repavimentación del tramo Virginia-Capivara en la Ruta 13 y volverá a licitar la obra",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T22:34:45.069Z",
@@ -1330,151 +1473,6 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Un niño de 9 años murió atropellado en Candelaria cuando habría intentado cruzar la ruta nacional 12",
-      "resumen": "La víctima de un siniestro vial ocurrido este miércoles en Candelaria fue un niño de 9 años. El menor habría intentado atravesar la ruta nacional 12, a la altura del kilómetro 1361, cuando fue embestido por un Peugeot 307.",
-      "titulo_info": "Un niño de nueve años murió atropellado este miércoles tras intentar cruzar la ruta nacional 12 a la altura de Candelaria",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T07:08:53.059Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933928-un-nino-de-9-anos-murio-atropellado-en-candelaria-cuando-habria-intentado-cruzar-la-ruta-nacional-12",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Mauricio Colello: “El gobernador tiene tiempo hasta fines de febrero para unificar o desdoblar las elecciones”",
-      "resumen": "",
-      "titulo_info": "El funcionario Mauricio Colello advirtió que el gobernador tiene tiempo hasta fines de febrero para definir el calendario electoral",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T07:08:52.117Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/17/mauricio-colello-el-gobernador-tiene-tiempo-hasta-fines-de-febrero-para-unificar-o-desdoblar-las-elecciones",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Panambí pudo reparar su toma de agua y se normaliza el suministro de agua potable",
-      "resumen": "La Municipalidad de Panambí pudo reparar los daños en la planta de potabilización de agua provocados por la crecida del arroyo Chafariz y se empieza a normalizar el servicio en los distintos parajes.",
-      "titulo_info": "La Municipalidad de Panambí reparó la toma de agua y normalizó el suministro potable",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T07:08:53.059Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/17/933946-panambi-pudo-reparar-su-toma-de-agua-y-se-normaliza-el-suministro-de-agua-potable",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Vitor trabaja en la reglamentación de Ficha Limpia: adelantó que “se aplicaría en las elecciones de 2027”",
-      "resumen": "",
-      "titulo_info": "El diputado Vitor trabaja en la reglamentación de la Ficha Limpia para aplicarla en las elecciones provinciales de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T07:08:52.117Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/16/vitor-trabaja-en-la-reglamentacion-de-ficha-limpia-adelanto-que-se-aplicaria-en-las-elecciones-de-2027",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "La reforma del Código Electoral de Entre Ríos obtuvo dictamen de mayoría en comisión",
-      "resumen": "",
-      "titulo_info": "La comisión obtuvo dictamen de mayoría para la reforma del Código Electoral de Entre Ríos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T07:08:52.018Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/16/483232-la-reforma-del-codigo-electoral-de-entre-rios-obtuvo-dictamen-de-mayoria-en-comision",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Pullaro destacó el trabajo en conjunto con el sector privado en la inauguración de un Parque Solar Fotovoltaico",
-      "resumen": "La nueva infraestructura pertenece a Agricultores Federados Argentinos (AFA) y está ubicada en San Martín de las Escobas. Con una inversión cercana al millón de dólares y una potencia de generación de 1 MW, es el mayor prosumidor de la provincia.",
-      "titulo_info": "El gobernador Pullaro inauguró un Parque Solar Fotovoltaico en San Martín de las Escobas construido junto a Agricultores Federados Argentinos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:54:24.259Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288226/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Pullaro: “Estamos llevando adelante 5.300 obras en toda la provincia de Santa Fe”",
-      "resumen": "Lo señaló el gobernador al recorrer obras en ejecución en el Gran Rosario: la renovación del Parque España, la urbanización de Las Lomitas, el Hospital Regional Sur, la ampliación de planta potabilizadora de ASSA, y la recuperación general en la A012.",
-      "titulo_info": "El gobernador Pullaro recorrió obras en ejecución en el Gran Rosario que forman parte de las 5.300 proyectadas en toda la provincia de Santa Fe",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:54:24.259Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288204/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Con el pedido de un fondo de 150 mil millones sobre la mesa, la Legislatura busca tratar el Presupuesto 2027",
-      "resumen": "La expectativa es poder sesionar este jueves en las dos cámaras, pero las conversaciones continuaron a lo largo de la jornada previa. Conversaciones por las re-re en marcha.",
-      "titulo_info": "La Legislatura busca tratar el Presupuesto 2027 con un pedido de un fondo de 150 mil millones sobre la mesa",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:08.727Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/17/con-el-pedido-de-un-fondo-de-150-mil-millones-sobre-la-mesa-la-legislatura-busca-tratar-el-presupuesto-2027/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "En un emotivo acto encabezado por el Gobernador Insfrán y el Vicegobernador Solís, 21 empleados y empleadas legislativas celebraron la finalización del secundario",
-      "resumen": "",
-      "titulo_info": "El gobernador Insfrán y el vicegobernador Solís encabezaron un acto en el que 21 empleados legislativos celebraron la finalización del secundario",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:08.665Z",
-      "jurisdiccion": "formosa",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/285/en-un-emotivo-acto-encabezado-por-el-gobernador-insfrn-y-el-vicegobernador-sols-21-empleados-y-empleadas-legislativas-celebraron-la-finalizacin-del-secundario",
-      "fuente": "Legislatura Formosa"
-    },
-    {
-      "titulo": "Convenio colectivo de trabajo: “Tenemos la oportunidad de abrir un capítulo nuevo”, afirmaron desde UPCN",
-      "resumen": "",
-      "titulo_info": "UPCN afirmó que la firma del convenio colectivo de trabajo representa la oportunidad de abrir un capítulo nuevo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:08.428Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/convenio-colectivo-de-trabajo-tenemos-la-oportunidad-de-abrir-un-capitulo-nuevo-afirmaron-desde-upcn.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Avanza el conflicto por el tratamiento del presupuesto 2027 en el municipio de Iguazú",
-      "resumen": "",
-      "titulo_info": "El concejal Alejandro Verón denunció que funcionarios de Hacienda se negaron a hacer público un plenario sobre el presupuesto 2027 en el municipio de Iguazú",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:07.909Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933808-avanza-el-conflicto-por-el-tratamiento-del-presupuesto-2027-en-el-municipio-de-iguazu",
-      "fuente": "Territorio Digital"
     }
   ]
 }

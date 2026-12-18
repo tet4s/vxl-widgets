@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-18T17:39:29.520Z",
-  "timestamp_epoch": 1797615569,
-  "total_noticias": 23,
+  "last_updated": "2026-12-18T21:52:12.842Z",
+  "timestamp_epoch": 1797630732,
+  "total_noticias": 17,
   "window_days": 7,
   "categorias": [
     {
@@ -9,10 +9,18 @@
       "nombre": "PODER ADQUISITIVO",
       "noticias": [
         {
+          "titulo": "El gobierno aclaró que el sueldo y el SAC no se suman para definir quién paga el aporte extraordinario",
+          "descripcion": "",
+          "url": "https://www.elentrerios.com/",
+          "fecha": "2026-12-18T21:52:09.360Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "El Entre Ríos"
+        },
+        {
           "titulo": "Los salarios crecieron 1,6% en octubre pero volvieron a perder contra la inflación",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.493Z",
+          "fecha": "2026-12-18T21:52:08.720Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -20,7 +28,7 @@
           "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.490Z",
+          "fecha": "2026-12-18T21:52:08.717Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -29,7 +37,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-18T11:14:03.854Z",
-          "fechaFormateada": "Hace 6 hs",
+          "fechaFormateada": "Hace 10 hs",
           "fuente": "Clarín"
         },
         {
@@ -37,7 +45,7 @@
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-17T23:22:00.000Z",
-          "fechaFormateada": "Hace 18 hs",
+          "fechaFormateada": "Hace 22 hs",
           "fuente": "El Entre Ríos"
         }
       ]
@@ -47,18 +55,26 @@
       "nombre": "SERVICIOS Y HOGAR",
       "noticias": [
         {
-          "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
+          "titulo": "Provincia y los gremios estatales firmaron el acta del primer Convenio Colectivo de Trabajo",
           "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.492Z",
+          "url": "https://www.elentrerios.com/",
+          "fecha": "2026-12-18T21:52:09.359Z",
           "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
+          "fuente": "El Entre Ríos"
         },
         {
           "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar l…",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.492Z",
+          "fecha": "2026-12-18T21:52:08.720Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-18T21:52:08.719Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -68,22 +84,6 @@
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-17T15:00:28.850Z",
           "fechaFormateada": "Hace 1 día",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "El gobierno presentó a los gremios estatatales el proyecto del primer convenio colectivo para la Administración Pública",
-          "descripcion": "",
-          "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-16T07:59:22.255Z",
-          "fechaFormateada": "Hace 2 días",
-          "fuente": "El Entre Ríos"
-        },
-        {
-          "titulo": "Desalojos más rápidos y nuevas reglas para los alquileres: qué cambia para los inquilinos la ley que promulgó el Gobierno",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-16T07:59:21.097Z",
-          "fechaFormateada": "Hace 2 días",
           "fuente": "Clarín"
         }
       ]
@@ -97,7 +97,7 @@
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-18T13:55:29.000Z",
-          "fechaFormateada": "Hace 3 hs",
+          "fechaFormateada": "Hace 7 hs",
           "fuente": "El Entre Ríos"
         },
         {
@@ -105,7 +105,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-17T19:41:19.104Z",
-          "fechaFormateada": "Hace 21 hs",
+          "fechaFormateada": "Hace 1 día",
           "fuente": "Clarín"
         },
         {
@@ -113,7 +113,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-16T18:52:26.460Z",
-          "fechaFormateada": "Hace 1 día",
+          "fechaFormateada": "Hace 2 días",
           "fuente": "Clarín"
         },
         {
@@ -163,93 +163,35 @@
       "nombre": "GOBIERNO",
       "noticias": [
         {
-          "titulo": "“Aires de cambio”: El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
+          "titulo": "El gobierno aclaró que el sueldo y el SAC no se suman para definir quién paga el aporte extraordinario",
           "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.492Z",
+          "url": "https://www.elentrerios.com/",
+          "fecha": "2026-12-18T21:52:09.360Z",
           "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar l…",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.492Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "Caputo dijo que el swap con EE.UU. solo se usará para intervenir en el dólar y que negocia por separado una recompra de bonos",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.491Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "El Gobierno tuvo superávit en noviembre y quedó más cerca de cumplir la meta fiscal con el FMI",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.491Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "El gremio minero paralizó una planta de litio de una firma china: intervino el Gobierno de Catamarca",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.490Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "El dueño de Guapaleta y Abuela Goye lanzó un cacerolazo contra los impuestos abusivos",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.490Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "El Central suspendió a un banco investigado por la ruta del dólar blue y el Galicia se hará cargo de sus depósitos",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-18T17:39:27.489Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
+          "fuente": "El Entre Ríos"
         }
       ]
     }
   ],
   "noticias": [
     {
-      "titulo": "Los salarios crecieron 1,6% en octubre pero volvieron a perder contra la inflación",
+      "titulo": "El gobierno aclaró que el sueldo y el SAC no se suman para definir quién paga el aporte extraordinario",
       "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-18T17:39:27.493Z",
-      "fuente": "Clarín",
+      "url": "https://www.elentrerios.com/",
+      "fecha": "2026-12-18T21:52:09.360Z",
+      "fuente": "El Entre Ríos",
       "categorias": [
-        "poder_adquisitivo"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "“Aires de cambio”: El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-18T17:39:27.492Z",
-      "fuente": "Clarín",
-      "categorias": [
+        "poder_adquisitivo",
         "gobierno"
       ],
       "titulo_src": "llm"
     },
     {
-      "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
+      "titulo": "Provincia y los gremios estatales firmaron el acta del primer Convenio Colectivo de Trabajo",
       "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-18T17:39:27.492Z",
-      "fuente": "Clarín",
+      "url": "https://www.elentrerios.com/",
+      "fecha": "2026-12-18T21:52:09.359Z",
+      "fuente": "El Entre Ríos",
       "categorias": [
         "servicios_hogar"
       ],
@@ -259,63 +201,18 @@
       "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar l…",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-18T17:39:27.492Z",
+      "fecha": "2026-12-18T21:52:08.720Z",
       "fuente": "Clarín",
       "categorias": [
-        "servicios_hogar",
-        "gobierno"
+        "servicios_hogar"
       ],
       "titulo_src": "llm"
     },
     {
-      "titulo": "Caputo dijo que el swap con EE.UU. solo se usará para intervenir en el dólar y que negocia por separado una recompra de bonos",
+      "titulo": "Los salarios crecieron 1,6% en octubre pero volvieron a perder contra la inflación",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-18T17:39:27.491Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "El Gobierno tuvo superávit en noviembre y quedó más cerca de cumplir la meta fiscal con el FMI",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-18T17:39:27.491Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "El gremio minero paralizó una planta de litio de una firma china: intervino el Gobierno de Catamarca",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-18T17:39:27.490Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "El dueño de Guapaleta y Abuela Goye lanzó un cacerolazo contra los impuestos abusivos",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-18T17:39:27.490Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-18T17:39:27.490Z",
+      "fecha": "2026-12-18T21:52:08.720Z",
       "fuente": "Clarín",
       "categorias": [
         "poder_adquisitivo"
@@ -323,13 +220,24 @@
       "titulo_src": "llm"
     },
     {
-      "titulo": "El Central suspendió a un banco investigado por la ruta del dólar blue y el Galicia se hará cargo de sus depósitos",
+      "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-18T17:39:27.489Z",
+      "fecha": "2026-12-18T21:52:08.719Z",
       "fuente": "Clarín",
       "categorias": [
-        "gobierno"
+        "servicios_hogar"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-18T21:52:08.717Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo"
       ],
       "titulo_src": "llm"
     },
@@ -411,28 +319,6 @@
       "titulo_src": "llm"
     },
     {
-      "titulo": "El gobierno presentó a los gremios estatatales el proyecto del primer convenio colectivo para la Administración Pública",
-      "descripcion": "",
-      "url": "https://www.elentrerios.com/",
-      "fecha": "2026-12-16T07:59:22.255Z",
-      "fuente": "El Entre Ríos",
-      "categorias": [
-        "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "Desalojos más rápidos y nuevas reglas para los alquileres: qué cambia para los inquilinos la ley que promulgó el Gobierno",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-16T07:59:21.097Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
       "titulo": "Los supermercados mayoristas cambian su modelo de negocio: se reinventan con nuevos formatos y suman otros rubros",
       "descripcion": "",
       "url": "https://www.clarin.com/",
@@ -479,28 +365,28 @@
   ],
   "alertas": [
     {
-      "titulo": "Los salarios crecieron 1,6% en octubre pero volvieron a perder contra la inflación",
+      "titulo": "El gobierno aclaró que el sueldo y el SAC no se suman para definir quién paga el aporte extraordinario",
       "impacto": "PODER ADQUISITIVO",
       "tiempo": "Ahora",
-      "fuente": "Clarín"
+      "fuente": "El Entre Ríos"
     },
     {
-      "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
+      "titulo": "Provincia y los gremios estatales firmaron el acta del primer Convenio Colectivo de Trabajo",
       "impacto": "SERVICIOS Y HOGAR",
       "tiempo": "Ahora",
-      "fuente": "Clarín"
+      "fuente": "El Entre Ríos"
     },
     {
       "titulo": "A la hora de pensar en regalos para las fiestas, en Concordia convocan a elegir el “comercio local”",
       "impacto": "CONSUMO MASIVO",
-      "tiempo": "Hace 3 hs",
+      "tiempo": "Hace 7 hs",
       "fuente": "El Entre Ríos"
     },
     {
-      "titulo": "“Aires de cambio”: El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
+      "titulo": "El gobierno aclaró que el sueldo y el SAC no se suman para definir quién paga el aporte extraordinario",
       "impacto": "GOBIERNO",
       "tiempo": "Ahora",
-      "fuente": "Clarín"
+      "fuente": "El Entre Ríos"
     }
   ]
 }
