@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-18T11:16:29.041Z",
-  "timestamp_epoch": 1797592589,
-  "total_noticias": 109,
+  "last_updated": "2026-12-18T17:42:17.415Z",
+  "timestamp_epoch": 1797615737,
+  "total_noticias": 107,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 47
+      "total": 46
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 20
+      "total": 21
     },
     {
       "id": "gobierno",
@@ -22,7 +22,7 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 26
+      "total": 23
     }
   ],
   "jurisdicciones": [
@@ -34,17 +34,17 @@
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 13
+      "total": 11
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 27
+      "total": 30
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 5
+      "total": 4
     },
     {
       "id": "misiones",
@@ -59,10 +59,219 @@
     {
       "id": "formosa",
       "nombre": "FORMOSA",
-      "total": 3
+      "total": 1
     }
   ],
   "noticias": [
+    {
+      "titulo": "Actualizaron la normativa del servicio de transporte puerta a puerta en Entre Ríos",
+      "resumen": "",
+      "titulo_info": "El gobierno provincial actualizó la normativa del servicio de transporte puerta a puerta en Entre Ríos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.960Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/actualizaron-la-normativa-del-servicio-de-transporte-puerta-a-puerta.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Por la creciente del arroyo Paranay, restringen la circulación sobre el puente de la ruta nacional 12",
+      "resumen": "Desde las 13.30 se circula por un solo carril, con paso alternado en ambos sentidos, en el kilómetro 1502 de la ruta nacional 12. La medida es preventiva y las autoridades controlarán la estructura cada dos horas, mientras que el puente Banana sigue habilitado.",
+      "titulo_info": "Restringen la circulación a un solo carril en el puente de la ruta nacional 12 sobre el arroyo Paranay debido a la crecida del caudal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.207Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934321-por-la-creciente-del-arroyo-paranay-restringen-la-circulacion-sobre-el-puente-de-la-ruta-nacional-12",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "“Lo veo a Mauricio Macri arreglando con LLA”: Bullrich tendió puentes para un acuerdo con el PRO y volvió a pedir la reactivación económica",
+      "resumen": "",
+      "titulo_info": "Patricia Bullrich tendió puentes para un acuerdo político con el PRO y pidió la reactivación económica",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.898Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Entre Ríos aprobó su ley de Transformación Digital: beneficios y cambios que establece la normativa",
+      "resumen": "",
+      "titulo_info": "La provincia de Entre Ríos aprobó su ley de Transformación Digital que establece nuevos beneficios y cambios",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.960Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/entre-rios-aprobo-su-ley-de-transformacion-digital.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "El puente sobre el arroyo Pindaytí se habilitaría a fines de enero de 2027",
+      "resumen": "La Provincia asumió la finalización de la obra con recursos propios, luego de que se interrumpiera el financiamiento nacional en 2023. El viaducto sobre la ruta provincial 2 se encuentra en la etapa final y permitirá recuperar la conexión entre Colonia Aurora, Alba Posse y 25 de Mayo.",
+      "titulo_info": "La Provincia retomó con recursos propios la finalización de la obra del puente sobre el arroyo Pindaytí en la ruta provincial 2, que se encuentra en su etapa final y se habilitaría a fines de enero de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.207Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934297-el-puente-sobre-el-arroyo-pindayti-se-habilitaria-a-fines-de-enero-de-2027",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Sancionaron la Ley Hojarasca: qué normas se eliminarán y cuáles seguirán vigentes",
+      "resumen": "",
+      "titulo_info": "Sancionaron la Ley Hojarasca que elimina normas obsoletas y mantiene otras vigentes",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.960Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/sancionaron-la-ley-hojarasca-que-normas-se-eliminaran-y-cuales-seguiran-vigentes.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Puerto Esperanza aprobó por unanimidad la ordenanza de Alcoholemia Cero",
+      "resumen": "La iniciativa fue tratada sobre tablas en una sesión extraordinaria del Concejo Deliberante y establece la prohibición de conducir con cualquier cantidad de alcohol en sangre. La medida entrará en vigencia una vez promulgada por el intendente Horacio Zarza.",
+      "titulo_info": "El Concejo Deliberante de Puerto Esperanza aprobó por unanimidad la ordenanza de Alcoholemia Cero que aguarda promulgación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.207Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934279-puerto-esperanza-aprobo-por-unanimidad-la-ordenanza-de-alcoholemia-cero",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "La oposición le dará los votos al Gobierno para que el Presupuesto se convierta en ley tras el acuerdo con las universidades",
+      "resumen": "",
+      "titulo_info": "La oposición acordó dar los votos al Gobierno para que el Presupuesto se convierta en ley tras el entendimiento con las universidades",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.898Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Diputados convirtió en ley el nuevo régimen de Biocombustibles: qué cambia",
+      "resumen": "",
+      "titulo_info": "Diputados convirtió en ley el nuevo régimen de Biocombustibles tras su aprobación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.960Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/biocombustibles-aprobaron-la-nueva-ley-y-cambiaron-los-cortes.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "El congreso de EEUU anuló el veto de Donald Trump a la nueva ley sobre los archivos de Jeffrey Epstein",
+      "resumen": "",
+      "titulo_info": "El Congreso de EEUU anuló el veto de Trump a la ley de archivos de Jeffrey Epstein",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:30.826Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/18/483553-el-congreso-de-eeuu-anulo-el-veto-de-donald-trump-a-la-nueva-ley-sobre-los-archivos-de-jeffrey-epstein",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "La CACIM pidió información anticipada por posibles cortes de la ruta nacional 12",
+      "resumen": "Con el río Paraná registrando 21,85 metros en el hidrómetro de Eldorado, la autoridad marítima dispuso restricciones en los cruces fronterizos de la región. Mientras tanto, el sector comercial de Montecarlo reclamó reportes oficiales periódicos para evitar el aislamiento vivido en octubre y la viceintendenta a cargo del ejecutivo municipal, Kathia Jöerg, confirmó el monitoreo conjunto con Viali…",
+      "titulo_info": "La CACIM pidió información por posibles cortes en la RN 12 ante la crecida del Paraná y restricciones en cruces fronterizos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:32.207Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934231-la-cacim-pidio-informacion-anticipada-por-posibles-cortes-de-la-ruta-nacional-12",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El Paraná bajo una triple amenaza ambiental: celulosa, dragado y glifosato",
+      "resumen": "",
+      "titulo_info": "El Paraná sufre triple amenaza ambiental: celulosa, dragado y glifosato",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:30.826Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/18/483508-el-parana-bajo-una-triple-amenaza-ambiental-celulosa-dragado-y-glifosato",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "ANÁLISIS Elecciones 2027: “El consenso tiene que darse con representatividad genuina y real renovación”, afirmó Bastián",
+      "resumen": "",
+      "titulo_info": "Bastián afirmó que el consenso para 2027 debe ser con representatividad y renovación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:30.640Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/18/elecciones-2027-el-consenso-tiene-que-darse-con-representatividad-genuina-y-real-renovacion-afirmo-bastian",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "ANÁLISIS Lena: “En el radicalismo ya tenemos definido nuestro apoyo a la reelección del gobernador Frigerio”",
+      "resumen": "",
+      "titulo_info": "Lena confirmó el apoyo radical a la reelección del gobernador Frigerio",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:30.640Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/provinciales/2026/12/18/lena-en-el-radicalismo-ya-tenemos-definido-nuestro-apoyo-la-reeleccion-del-gobernador-frigerio",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Davico defendió la sanción a Madres de Plaza de Mayo por repintar los pañuelos: \"La ley hay que cumplirla",
+      "resumen": "",
+      "titulo_info": "Davico defendió la sanción a Madres de Plaza de Mayo por repintar pañuelos: La ley hay que cumplirla",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T17:39:30.640Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/locales/2026/12/18/davico-defendio-la-sancion-madres-de-plaza-de-mayo-por-repintar-los-panuelos-la-ley-hay-que-cumplirla",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Rumbo a 2027. Martín Llaryora apura una reforma electoral en Córdoba y genera el rechazo de la oposición",
+      "resumen": "El gobernador y referente del peronismo cordobés pretende ganar tiempo y acortar el plazo legal para hacer la convocatoria a los comicios; “No se pueden cambiar las reglas de juego a meses de votar”, dicen desde la UCR",
+      "titulo_info": "El gobernador de Córdoba Martín Llaryora impulsó una reforma electoral para acortar los plazos de los comicios que fue rechazada por la UCR y la oposición",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/martin-llaryora-apura-una-reforma-electoral-en-cordoba-y-genera-el-rechazo-de-la-oposicion-nid18122026/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "Megasesión. El Gobierno consiguió la aprobación en el Senado del Súper RIGI y de la ley de Hojarasca",
       "resumen": "Las dos iniciativas ya contaban con media sanción en Diputados; el régimen de incentivo a las inversiones superiores deberá regresar a la cámara de origen para convalidar los cambios realizados en el recinto",
@@ -90,20 +299,6 @@
       "fuente": "La Nación Política"
     },
     {
-      "titulo": "El Senado aprobó el Presupuesto 2027 y el proyecto volverá a Diputados para su sanción definitiva",
-      "resumen": "Tras casi diez horas de debate, el oficialismo consiguió 44 votos a favor y logró avanzar con una nueva propuesta de financiamiento universitario por $9,3 billones. La iniciativa incorporó modificaciones y deberá regresar a la Cámara baja el próximo 22 de diciembre.",
-      "titulo_info": "El Senado aprobó el proyecto de Presupuesto 2027 con financiamiento universitario y el texto con modificaciones volverá a Diputados el 22 de diciembre",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T11:14:10.085Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934249-el-senado-aprobo-el-presupuesto-2027-y-el-proyecto-volvera-a-diputados-para-su-sancion-definitiva",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "Universidades: con la sanción del Presupuesto 2027, los salarios docentes deberán recomponerse un 34% en enero",
       "resumen": "",
       "titulo_info": "Los salarios docentes deberán recomponerse un 34 por ciento en enero tras la sanción del Presupuesto 2027 que incluye fondos para universidades",
@@ -118,17 +313,18 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Finalmente, el oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de normas obsoletas",
-      "resumen": "",
-      "titulo_info": "El oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de normas obsoletas",
+      "titulo": "El Senado aprobó el Presupuesto 2027 y el proyecto volverá a Diputados para su sanción definitiva",
+      "resumen": "Tras casi diez horas de debate, el oficialismo consiguió 44 votos a favor y logró avanzar con una nueva propuesta de financiamiento universitario por $9,3 billones. La iniciativa incorporó modificaciones y deberá regresar a la Cámara baja el próximo 22 de diciembre.",
+      "titulo_info": "El Senado aprobó el proyecto de Presupuesto 2027 con financiamiento universitario y el texto con modificaciones volverá a Diputados el 22 de diciembre",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-18T11:14:10.235Z",
-      "jurisdiccion": "nacional",
+      "fecha": "2026-12-18T11:14:10.085Z",
+      "jurisdiccion": "misiones",
       "categorias": [
-        "leyes"
+        "leyes",
+        "gobierno"
       ],
-      "url": "",
-      "fuente": "Clarín Política"
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934249-el-senado-aprobo-el-presupuesto-2027-y-el-proyecto-volvera-a-diputados-para-su-sancion-definitiva",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "El Senado aprobó el Presupuesto 2027 con el aumento para las universidades",
@@ -144,6 +340,19 @@
       "fuente": "APF Digital"
     },
     {
+      "titulo": "Finalmente, el oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de normas obsoletas",
+      "resumen": "",
+      "titulo_info": "El oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de normas obsoletas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T11:14:10.235Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
       "titulo": "El Senado aprobó la Ley de Hojarasca, que busca eliminar normas obsoletas",
       "resumen": "",
       "titulo_info": "El Senado aprobó la Ley de Hojarasca para eliminar normas obsoletas",
@@ -155,20 +364,6 @@
       ],
       "url": "/noticias/2026/12/18/483451-el-senado-aprobo-la-ley-de-hojarasca-que-busca-eliminar-normas-obsoletas",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "El oficialismo sancionó la reforma electoral que suspende las PASO en 2027 pese al rechazo del bloque del PJ La Cámara de Diputados de Entre Ríos sancionó este jueves,…",
-      "resumen": "La Cámara de Diputados de Entre Ríos sancionó este jueves, en sesión especial, la reforma del Código Electoral impulsada por el gobernador Rogelio Frigerio.",
-      "titulo_info": "La Cámara de Diputados de Entre Ríos sancionó la reforma del Código Electoral impulsada por el gobernador Rogelio Frigerio que suspende las PASO en 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T11:14:09.299Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/17/el-oficialismo-sanciono-la-reforma-electoral-que-suspende-las-paso-en-2027-pese-al-rechazo-del-bloque-del-pj",
-      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Elecciones 2027: “Vamos a ser la única opción de gobierno en la provincia de Entre Ríos”, afirmó Damasco",
@@ -292,19 +487,6 @@
       "fuente": "Análisis Digital"
     },
     {
-      "titulo": "Historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
-      "resumen": "",
-      "titulo_info": "Trascendió la historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:05.027Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
       "titulo": "Grabois se lanzó como candidato a gobernador bonaerense y suma otro motivo de tensión entre Kicillof y el kirchnerismo",
       "resumen": "",
       "titulo_info": "Juan Grabois se lanzó como candidato a gobernador bonaerense y el proyecto político está presentado, sumando tensión entre Kicillof y el kirchnerismo",
@@ -314,6 +496,19 @@
       "categorias": [
         "gobierno",
         "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
+      "resumen": "",
+      "titulo_info": "Trascendió la historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T05:06:05.027Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
       ],
       "url": "",
       "fuente": "Clarín Política"
@@ -859,7 +1054,7 @@
     },
     {
       "titulo": "Negociación contra reloj. Kicillof aceptó que el presupuesto bonaerense incluya un fondo a repartir entre los 135 municipios",
-      "resumen": "La Ley de Financiamiento se postergó y también el fondo municipal a repartir entre las 135 comunas bonaerenses",
+      "resumen": "",
       "titulo_info": "El gobernador Kicillof aceptó incluir un fondo para los 135 municipios en el presupuesto bonaerense tras un pedido de intendentes y legisladores",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T15:00:00.000Z",
@@ -872,7 +1067,7 @@
     },
     {
       "titulo": "Vamos a pelear por esto\". Juan Grabois se lanzó como candidato a gobernador bonaerense",
-      "resumen": "“Por nuestra familia; por barrios dignos y paz”, resumió su propuesta el dirigente social; habló de la consigna de ‘Tierra, Techo y Trabajo’",
+      "resumen": "",
       "titulo_info": "El dirigente social Juan Grabois se lanzó como candidato a gobernador bonaerense con una propuesta centrada en tierra, techo y trabajo",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T15:00:00.000Z",
@@ -886,7 +1081,7 @@
     },
     {
       "titulo": "De China a Jujuy. Gerardo Morales volvió, retomó el control de la UCR y desafía con ser candidato a gobernador",
-      "resumen": "Regresó de China para recuperar el control de la Convención de la UCR, que prohibió acuerdos electorales con La Libertad Avanza y el PJ; Sadir, su sucesor, explora un acuerdo con Milei",
+      "resumen": "",
       "titulo_info": "El gobernador jujeño Gerardo Morales regresó de China y retomó el control de la Convención de la UCR para prohibir acuerdos electorales con La Libertad Avanza y el PJ",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T15:00:00.000Z",
@@ -1279,228 +1474,6 @@
         "gobierno"
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/16/933808-avanza-el-conflicto-por-el-tratamiento-del-presupuesto-2027-en-el-municipio-de-iguazu",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El FMI aprobó la tercera revisión del acuerdo con Argentina y desembolsará US$900 millones",
-      "resumen": "",
-      "titulo_info": "El FMI aprobó la tercera revisión del acuerdo con Argentina y confirmó que desembolsará US$900 millones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:08.428Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-argentina-y-desembolsara-us900-millones.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
-      "resumen": "",
-      "titulo_info": "El vicegobernador Eber Solís recibió a estudiantes de Laguna Blanca en la última visita institucional del año",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:08.665Z",
-      "jurisdiccion": "formosa",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/284/el-vicegobernador-el-dr-eber-sols-recibi-a-estudiantes-de-laguna-blanca-en-la-ltima-visita-del-ao",
-      "fuente": "Legislatura Formosa"
-    },
-    {
-      "titulo": "Promulgaron la Ley Joaquín, que establece medidas de seguridad en clubes y plazas",
-      "resumen": "",
-      "titulo_info": "Fue promulgada la Ley Joaquín, que establece medidas de seguridad en clubes y plazas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:08.428Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/promulgaron-la-ley-joaquin-que-establece-medidas-de-seguridad-en-clubes-y-plazas.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Freno judicial a la ordenanza de reforma electoral de Posadas",
-      "resumen": "Una jueza civil dio lugar a una medida de amparo preventivo, planteado por dos ciudadanos y con el patrocinio legal de una abogada de la ciudad. La resolución se conoció en horas del mediodía de este miércoles 16",
-      "titulo_info": "Una jueza civil dictó un freno judicial mediante un amparo preventivo a la ordenanza de reforma electoral de Posadas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:07.909Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933724-freno-judicial-a-la-ordenanza-de-reforma-electoral-de-posadas",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Qué diputados votaron a favor y cuáles en contra de la reforma electoral que suspende las PASO en 2027",
-      "resumen": "",
-      "titulo_info": "Detalle de los votos de los diputados a favor y en contra de la reforma electoral que suspende las PASO en 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:08.390Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Día Histórico: se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial",
-      "resumen": "",
-      "titulo_info": "Se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial en una jornada histórica",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:08.665Z",
-      "jurisdiccion": "formosa",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/279/da-histrico-se-sancion-la-ley-que-declara-la-necesidad-de-reforma-de-la-constitucin-provincial",
-      "fuente": "Legislatura Formosa"
-    },
-    {
-      "titulo": "El voto de los diputados entrerrianos en la Reforma Electoral que suspende las PASO 2027",
-      "resumen": "",
-      "titulo_info": "Diputados entrerrianos votaron la Reforma Electoral que suspende las PASO 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:07.053Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/16/483226-el-voto-de-los-diputados-entrerrianos-en-la-reforma-electoral-que-suspende-las-paso-2027",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Desde el Eprac afirmaron que trabajan para normalizar el suministro de agua potable en Oberá",
-      "resumen": "Recordaron que la Celo se encuentra operando con una sola toma, y reiteraron el pedido de usar responsablemente el vital líquido.",
-      "titulo_info": "El Eprac informó que trabaja para normalizar el suministro de agua potable en Oberá tras restricciones en la Celo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:07.909Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933721-desde-el-eprac-afirmaron-que-trabajan-para-normalizar-el-suministro-de-agua-potable-en-obera",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Renovaron autoridades en el Hospital Palma y en la Unidad Ministerial de Programas y Políticas de Salud para las Personas Mayores",
-      "resumen": "",
-      "titulo_info": "Renovaron las autoridades del Hospital Palma y de la Unidad Ministerial de Programas y Políticas de Salud para las Personas Mayores",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:07.053Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/noticias/2026/12/16/483253-renovaron-autoridades-en-el-hospital-palma-y-en-la-unidad-ministerial-de-programas-y-politicas-de-salud-para-las-personas-mayores",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Un menor murió tras ser embestido en la ruta nacional 12 en Candelaria",
-      "resumen": "El siniestro ocurrió a la altura del kilómetro 1361. La víctima habría intentado cruzar la calzada.",
-      "titulo_info": "Un menor murió tras ser embestido en la Ruta Nacional 12 a la altura del kilómetro 1361 en Candelaria",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:07.909Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933928-un-menor-murio-tras-ser-embestido-en-la-ruta-nacional-12-en-candelaria",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Se promulgó de hecho la nueva ley nacional de discapacidad: qué cambia en las pensiones y prestaciones",
-      "resumen": "",
-      "titulo_info": "Se promulgó de hecho la nueva ley nacional de discapacidad que modifica pensiones y prestaciones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T00:53:07.053Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/16/483214-se-promulgo-de-hecho-la-nueva-ley-nacional-de-discapacidad-que-cambia-en-las-pensiones-y-prestaciones",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Santa Fe licita la impresión de boletas únicas y padrones para las elecciones de 2027",
-      "resumen": "El Gobierno provincial publicó dos convocatorias con destino a la Secretaría Electoral. Las aperturas de ofertas se realizarán el 30 de diciembre de 2026 y el 7 de enero de 2027.",
-      "titulo_info": "El Gobierno de Santa Fe licitó la impresión de boletas únicas y padrones para las elecciones de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T23:23:43.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.ellitoral.com/politica/santafe-boletasunicas-padroneselectorales-elecciones2027-licitacionpublica-secretariaelectoral-boletinoficial-ministeriodegobiernoeinnovacionpublica_0_0BlhQ0gWSi.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
-      "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
-      "titulo_info": "Los municipios de Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches tras firmar convenios con la provincia",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:53:53.648Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Presupuesto 2027: Reunión ampliada de Diputados con el Ministro de Hacienda",
-      "resumen": "",
-      "titulo_info": "Diputados provinciales realizaron una reunión ampliada con el Ministro de Hacienda para debatir el Presupuesto 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:42.210Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/01-1-768x512.jfif",
-      "fuente": "Diputados Corrientes"
-    },
-    {
-      "titulo": "El apriete al CELS y Amnistía Internacional antes del debate de la Ley de Soberanía",
-      "resumen": "Los dos organismos se pronunciaron contra la legislación por el riesgo de que sirva para perseguir a organizaciones sociales críticas. Los carteles coinciden con los mensajes que en los últimos días lanzó el Gobierno en un intento por señalarlos como “agentes de Inglaterra”.",
-      "titulo_info": "El CELS y Amnistía Internacional cuestionaron la Ley de Soberanía ante el riesgo de persecución a organizaciones sociales antes de su debate legislativo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:38.249Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/16/el-apriete-al-cels-y-amnistia-internacional-antes-del-debate-de-la-ley-de-soberania/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Oficializaron por decreto el aumento salarial para docentes de Entre Ríos",
-      "resumen": "",
-      "titulo_info": "El gobierno provincial oficializó por decreto el aumento salarial destinado a los docentes de Entre Ríos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:37.034Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/oficializaron-por-decreto-el-aumento-salarial-para-docentes-de-entre-rios.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "La nueva ley de discapacidad fija un piso para las pensiones del 70% de la jubilación mínima",
-      "resumen": "",
-      "titulo_info": "Nueva ley de discapacidad fija piso de pensión en 70% de jubilación mínima y crea PNC",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-16T18:52:36.776Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933625-la-nueva-ley-de-discapacidad-fija-un-piso-para-las-pensiones-del-70por_ciento-de-la-jubilacion-minima",
       "fuente": "Territorio Digital"
     }
   ]

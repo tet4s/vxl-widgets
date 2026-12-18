@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-18T11:19:28.502Z",
-  "timestamp_epoch": 1797592768,
+  "timestamp": "2026-12-18T17:45:18.759Z",
+  "timestamp_epoch": 1797615918,
   "source": "vxl-transito-ar",
-  "cantidad": 10,
+  "cantidad": 9,
   "items": [
     {
       "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
@@ -49,7 +49,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "viernes 18 de diciembre de 2026 22.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "viernes 18 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -65,7 +65,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "viernes 18 de diciembre de 2026 22.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "viernes 18 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -476,12 +476,12 @@
     {
       "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
       "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-      "categoria": "cortes",
-      "tipo": "corte_total",
+      "categoria": "obras",
+      "tipo": "obra",
       "fecha": "2026-12-10T00:00:00-03:00",
       "fecha_raw": "2026-12-10T00:00:00-03:00",
       "horario": null,
-      "motivo": "",
+      "motivo": "Repavimentación",
       "franja": "",
       "calles": [
         "Larramendi"
@@ -515,7 +515,7 @@
           "calle": "Larramendi",
           "desde": null,
           "hasta": null,
-          "motivo": "",
+          "motivo": "Repavimentación",
           "franja": "",
           "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
           "vence": "2026-12-24T02:59:00.000Z",
@@ -657,79 +657,6 @@
         [
           -31.725549985907072,
           -60.525251049610766
-        ]
-      ]
-    },
-    {
-      "id": "municipio-parana:Calle a calle: el Municipio ejecuta obras de recup…",
-      "titulo": "Calle a calle: el Municipio ejecuta obras de recuperación vial en el Parque Industrial",
-      "categoria": "obras",
-      "tipo": "obra",
-      "fecha": "2026-11-18T15:00:00.000Z",
-      "fecha_raw": "2026-11-18T15:00:00.000Z",
-      "horario": null,
-      "motivo": "Mantenimiento de red de agua",
-      "franja": "",
-      "calles": [
-        "Hernandarias",
-        "Valentín Torra"
-      ],
-      "resumen": "Hernandarias · Valentín Torra",
-      "descripcion": "Hernandarias · Valentín Torra",
-      "enlace": "https://www.parana.gob.ar/noticias/calle-a-calle-el-municipio-ejecuta-obras-de-recuperacion-vial-en-el-parque-industrial",
-      "lat": -31.766317645259097,
-      "lon": -60.463126230388326,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "Calle a",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-18T15:00:00.000Z",
-        "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
-      },
-      "vigente_hasta": "2026-12-18T15:00:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.766317645259097,
-              -60.463126230388326
-            ]
-          ],
-          "calle": "Hernandarias",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Las intervenciones se concentran actualmente en las calles Hernandarias y Valentín Torra, que forman parte de los principales recorridos del tránsito pesado.",
-          "entre": "",
-          "texto": "Hernandarias"
-        },
-        {
-          "puntos": [
-            [
-              -31.7706884781603,
-              -60.451085612029786
-            ]
-          ],
-          "calle": "Valentín Torra",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Las intervenciones se concentran actualmente en las calles Hernandarias y Valentín Torra, que forman parte de los principales recorridos del tránsito pesado.",
-          "entre": "",
-          "texto": "Valentín Torra"
-        }
-      ],
-      "puntos": [
-        [
-          -31.766317645259097,
-          -60.463126230388326
         ]
       ]
     }

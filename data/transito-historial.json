@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T11:19:28.500Z",
+  "actualizado": "2026-12-18T17:45:18.757Z",
   "items": {
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
@@ -47,7 +47,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "viernes 18 de diciembre de 2026 22.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "viernes 18 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -63,7 +63,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "viernes 18 de diciembre de 2026 22.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "viernes 18 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -233,6 +233,70 @@
       "ultima_vez_vista": "2026-11-09T21:18:10.563Z",
       "recuperada": false
     },
+    "parana|larramendi|repavimentacion": {
+      "item": {
+        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
+        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-10T00:00:00-03:00",
+        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Repavimentación",
+        "franja": "",
+        "calles": [
+          "Larramendi"
+        ],
+        "resumen": "Larramendi",
+        "descripcion": "Larramendi",
+        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
+        "lat": -31.71204004163131,
+        "lon": -60.55855622038711,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Larramendi",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-24T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 24/12 02:59"
+        },
+        "vigente_hasta": "2026-12-24T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.71204004163131,
+                -60.55855622038711
+              ]
+            ],
+            "calle": "Larramendi",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Repavimentación",
+            "franja": "",
+            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
+            "vence": "2026-12-24T02:59:00.000Z",
+            "vigencia": "explicita",
+            "entre": "",
+            "texto": "Larramendi"
+          }
+        ],
+        "puntos": [
+          [
+            -31.71204004163131,
+            -60.55855622038711
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-18T17:45:18.757Z",
+      "ultima_vez_vista": "2026-12-18T17:45:18.757Z",
+      "recuperada": false
+    },
     "parana|larramendi|": {
       "item": {
         "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
@@ -295,7 +359,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-11T15:01:26.467Z",
       "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|san martin|": {
       "item": {
@@ -899,85 +963,6 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-11-20T01:44:05.549Z",
       "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
-      "recuperada": true
-    },
-    "parana|hernandarias~valentin torra|mantenimiento de red de agua": {
-      "item": {
-        "id": "municipio-parana:Calle a calle: el Municipio ejecuta obras de recup…",
-        "titulo": "Calle a calle: el Municipio ejecuta obras de recuperación vial en el Parque Industrial",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-11-18T15:00:00.000Z",
-        "fecha_raw": "2026-11-18T15:00:00.000Z",
-        "horario": null,
-        "motivo": "Mantenimiento de red de agua",
-        "franja": "",
-        "calles": [
-          "Hernandarias",
-          "Valentín Torra"
-        ],
-        "resumen": "Hernandarias · Valentín Torra",
-        "descripcion": "Hernandarias · Valentín Torra",
-        "enlace": "https://www.parana.gob.ar/noticias/calle-a-calle-el-municipio-ejecuta-obras-de-recuperacion-vial-en-el-parque-industrial",
-        "lat": -31.766317645259097,
-        "lon": -60.463126230388326,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "Calle a",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-18T15:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2026-12-18T15:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.766317645259097,
-                -60.463126230388326
-              ]
-            ],
-            "calle": "Hernandarias",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Las intervenciones se concentran actualmente en las calles Hernandarias y Valentín Torra, que forman parte de los principales recorridos del tránsito pesado.",
-            "entre": "",
-            "texto": "Hernandarias"
-          },
-          {
-            "puntos": [
-              [
-                -31.7706884781603,
-                -60.451085612029786
-              ]
-            ],
-            "calle": "Valentín Torra",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Las intervenciones se concentran actualmente en las calles Hernandarias y Valentín Torra, que forman parte de los principales recorridos del tránsito pesado.",
-            "entre": "",
-            "texto": "Valentín Torra"
-          }
-        ],
-        "puntos": [
-          [
-            -31.766317645259097,
-            -60.463126230388326
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-11-19T21:15:35.976Z",
-      "ultima_vez_vista": "2026-11-19T21:15:35.976Z",
       "recuperada": true
     }
   }
