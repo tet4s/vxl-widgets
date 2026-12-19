@@ -1,76 +1,14 @@
 {
-  "actualizado": "2026-12-19T01:17:11.069Z",
+  "actualizado": "2026-12-19T07:51:05.350Z",
   "items": {
-    "parana|lorenzo anselmi|obra en la via publica": {
-      "item": {
-        "id": "elonce:Vecinos reclaman mejoras en calle Lorenzo Anselmi…",
-        "titulo": "Vecinos reclaman mejoras en calle Lorenzo Anselmi y colocación de luminarias",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-18T00:00:00-03:00",
-        "fecha_raw": "2026-12-18T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Lorenzo Anselmi"
-        ],
-        "resumen": "Lorenzo Anselmi",
-        "descripcion": "Lorenzo Anselmi",
-        "enlace": "https://www.elonce.com/parana/vecinos-reclaman-mejoras-en-calle-lorenzo-anselmi-y-colocacion-de-luminarias.htm",
-        "lat": -31.720628463789026,
-        "lon": -60.557159739086096,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Lorenzo",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-01-17T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2027-01-17T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.720628463789026,
-                -60.557159739086096
-              ]
-            ],
-            "calle": "Lorenzo Anselmi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Vecinos de calle Lorenzo Anselmi, en la zona oeste de Paraná, reclamaron mejoras en la infraestructura urbana debido al mal estado de la calzada, la acumulación de barro y la falta de iluminación.",
-            "entre": "",
-            "texto": "Lorenzo Anselmi"
-          }
-        ],
-        "puntos": [
-          [
-            -31.720628463789026,
-            -60.557159739086096
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-19T01:17:11.069Z",
-      "ultima_vez_vista": "2026-12-19T01:17:11.069Z",
-      "recuperada": false
-    },
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
         "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
         "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-18T00:00:00-03:00",
-        "fecha_raw": "2026-12-18T00:00:00-03:00",
+        "fecha": "2026-12-19T00:00:00-03:00",
+        "fecha_raw": "2026-12-19T00:00:00-03:00",
         "horario": null,
         "motivo": "Obra en la vía pública",
         "franja": "",
@@ -109,7 +47,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "viernes 18 de diciembre de 2026 24ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "sábado 19 de diciembre de 2026 20.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -125,7 +63,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "viernes 18 de diciembre de 2026 24ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "sábado 19 de diciembre de 2026 20.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -148,8 +86,8 @@
         "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
         "categoria": "obras",
         "tipo": "obra",
-        "fecha": "2026-12-18T00:00:00-03:00",
-        "fecha_raw": "2026-12-18T00:00:00-03:00",
+        "fecha": "2026-12-19T00:00:00-03:00",
+        "fecha_raw": "2026-12-19T00:00:00-03:00",
         "horario": null,
         "motivo": "Mantenimiento de red cloacal",
         "franja": "",
@@ -210,8 +148,8 @@
         "titulo": "El Municipio de Paraná realiza trabajos de mantenimiento y reparación en las redes de agua y cloaca",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-18T00:00:00-03:00",
-        "fecha_raw": "2026-12-18T00:00:00-03:00",
+        "fecha": "2026-12-19T00:00:00-03:00",
+        "fecha_raw": "2026-12-19T00:00:00-03:00",
         "horario": null,
         "motivo": "Mantenimiento de red de agua",
         "franja": "",
@@ -299,8 +237,8 @@
       "item": {
         "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
         "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-        "categoria": "obras",
-        "tipo": "obra",
+        "categoria": "accidentes",
+        "tipo": "choque",
         "fecha": "2026-12-10T00:00:00-03:00",
         "fecha_raw": "2026-12-10T00:00:00-03:00",
         "horario": null,
@@ -358,6 +296,68 @@
       "primera_vez": "2026-12-11T00:05:24.212Z",
       "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
       "recuperada": false
+    },
+    "parana|lorenzo anselmi|obra en la via publica": {
+      "item": {
+        "id": "elonce:Vecinos reclaman mejoras en calle Lorenzo Anselmi…",
+        "titulo": "Vecinos reclaman mejoras en calle Lorenzo Anselmi y colocación de luminarias",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-18T00:00:00-03:00",
+        "fecha_raw": "2026-12-18T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Lorenzo Anselmi"
+        ],
+        "resumen": "Lorenzo Anselmi",
+        "descripcion": "Lorenzo Anselmi",
+        "enlace": "https://www.elonce.com/parana/vecinos-reclaman-mejoras-en-calle-lorenzo-anselmi-y-colocacion-de-luminarias.htm",
+        "lat": -31.720628463789026,
+        "lon": -60.557159739086096,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Lorenzo",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-17T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
+        },
+        "vigente_hasta": "2027-01-17T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.720628463789026,
+                -60.557159739086096
+              ]
+            ],
+            "calle": "Lorenzo Anselmi",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Vecinos de calle Lorenzo Anselmi, en la zona oeste de Paraná, reclamaron mejoras en la infraestructura urbana debido al mal estado de la calzada, la acumulación de barro y la falta de iluminación.",
+            "entre": "",
+            "texto": "Lorenzo Anselmi"
+          }
+        ],
+        "puntos": [
+          [
+            -31.720628463789026,
+            -60.557159739086096
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-19T01:17:11.069Z",
+      "ultima_vez_vista": "2026-12-19T01:17:11.069Z",
+      "recuperada": true
     },
     "parana|larramendi|repavimentacion": {
       "item": {
