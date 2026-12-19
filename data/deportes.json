@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T18:21:02.129Z",
+  "actualizado": "2026-12-19T22:04:25.400Z",
   "ciudades": [
     {
       "id": "parana",
@@ -1767,26 +1767,26 @@
                   "pts": 18,
                   "pct": "80,0",
                   "ultimo": {
-                    "fecha": "2026-12-10T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "DEP. VIEDMA",
-                    "visitante": "CICLISTA (J)",
-                    "marcador_local": 73,
-                    "marcador_visitante": 65,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2173/114689",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1937/115445"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-19T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "DEP. VIEDMA",
                     "visitante": "REGATAS (SN)",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2173/114689",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2149/114733"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-21T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "DEP. VIEDMA",
+                    "visitante": "CENTRAL ENTRERRIANO",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2173/114689",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2149/114733"
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,
@@ -1804,26 +1804,26 @@
                   "pts": 23,
                   "pct": "76,9",
                   "ultimo": {
-                    "fecha": "2026-12-17T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "VILLA MITRE (BB)",
-                    "visitante": "REGATAS (SN)",
-                    "marcador_local": 56,
-                    "marcador_visitante": 85,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2149/114733"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-19T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "DEP. VIEDMA",
                     "visitante": "REGATAS (SN)",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2173/114689",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2149/114733"
+                  },
+                  "proximo": {
+                    "fecha": "2027-01-16T00:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "REGATAS (SN)",
+                    "visitante": "UNIÓN (MDP)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2173/114689",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2149/114733"
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2149/114733",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2378/115029"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,
@@ -1952,25 +1952,25 @@
                   "pts": 21,
                   "pct": "50,0",
                   "ultimo": {
-                    "fecha": "2026-12-17T21:30:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "PICO FC",
-                    "visitante": "CENTRAL ENTRERRIANO",
-                    "marcador_local": 71,
-                    "marcador_visitante": 63,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1503/114919",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-19T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "VILLA MITRE (BB)",
                     "visitante": "CENTRAL ENTRERRIANO",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-21T21:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "DEP. VIEDMA",
+                    "visitante": "CENTRAL ENTRERRIANO",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2173/114689",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
                   },
                   "cambio_fuente": null,
@@ -2100,26 +2100,26 @@
                   "pts": 15,
                   "pct": "50,0",
                   "ultimo": {
-                    "fecha": "2026-12-17T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "VILLA MITRE (BB)",
-                    "visitante": "REGATAS (SN)",
-                    "marcador_local": 56,
-                    "marcador_visitante": 85,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2149/114733"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-19T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "VILLA MITRE (BB)",
                     "visitante": "CENTRAL ENTRERRIANO",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
+                  },
+                  "proximo": {
+                    "fecha": "2027-01-09T00:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "VILLA MITRE (BB)",
+                    "visitante": "DEP. VIEDMA",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2173/114689"
                   },
                   "cambio_fuente": null,
                   "cambio": -1,

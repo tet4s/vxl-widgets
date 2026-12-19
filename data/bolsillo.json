@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19T18:17:51.650Z",
-  "timestamp_epoch": 1797704271,
-  "total_noticias": 19,
+  "last_updated": "2026-12-19T22:01:26.473Z",
+  "timestamp_epoch": 1797717686,
+  "total_noticias": 23,
   "window_days": 7,
   "categorias": [
     {
@@ -12,7 +12,7 @@
           "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-19T18:17:48.706Z",
+          "fecha": "2026-12-19T22:01:22.792Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -21,7 +21,7 @@
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-19T14:01:49.342Z",
-          "fechaFormateada": "Hace 4 hs",
+          "fechaFormateada": "Hace 7 hs",
           "fuente": "El Entre Ríos"
         },
         {
@@ -29,7 +29,7 @@
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-19T07:46:25.139Z",
-          "fechaFormateada": "Hace 10 hs",
+          "fechaFormateada": "Hace 14 hs",
           "fuente": "El Entre Ríos"
         },
         {
@@ -37,7 +37,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-19T01:11:52.422Z",
-          "fechaFormateada": "Hace 17 hs",
+          "fechaFormateada": "Hace 20 hs",
           "fuente": "Clarín"
         },
         {
@@ -66,7 +66,7 @@
           "titulo": "Provincia y los gremios estatales firmaron el acta del primer Convenio Colectivo de Trabajo",
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-19T18:17:49.647Z",
+          "fecha": "2026-12-19T22:01:23.400Z",
           "fechaFormateada": "Ahora",
           "fuente": "El Entre Ríos"
         },
@@ -75,7 +75,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-19T18:17:48.709Z",
-          "fechaFormateada": "Ahora",
+          "fechaFormateada": "Hace 3 hs",
           "fuente": "Clarín"
         },
         {
@@ -83,7 +83,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-19T14:01:48.875Z",
-          "fechaFormateada": "Hace 4 hs",
+          "fechaFormateada": "Hace 7 hs",
           "fuente": "Clarín"
         },
         {
@@ -113,7 +113,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-17T19:41:19.104Z",
-          "fechaFormateada": "Hace 1 día",
+          "fechaFormateada": "Hace 2 días",
           "fuente": "Clarín"
         },
         {
@@ -121,7 +121,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-16T18:52:26.460Z",
-          "fechaFormateada": "Hace 2 días",
+          "fechaFormateada": "Hace 3 días",
           "fuente": "Clarín"
         },
         {
@@ -163,10 +163,18 @@
       "nombre": "GOBIERNO",
       "noticias": [
         {
+          "titulo": "El Gobierno tuvo superávit en noviembre y quedó más cerca de cumplir la meta fiscal con el FMI",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-19T22:01:22.793Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
           "titulo": "“Aires de cambio”: El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-19T18:17:48.708Z",
+          "fecha": "2026-12-19T22:01:22.793Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -174,7 +182,31 @@
           "titulo": "Caputo dijo que el swap con EE.UU. solo se usará para intervenir en el dólar y que negocia por separado una recompra de bonos",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-19T18:17:48.707Z",
+          "fecha": "2026-12-19T22:01:22.792Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "El gremio minero paralizó una planta de litio de una firma china: intervino el Gobierno de Catamarca",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-19T22:01:22.791Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "El dueño de Guapaleta y Abuela Goye lanzó un cacerolazo contra los impuestos abusivos",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-19T22:01:22.791Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "El Central suspendió a un banco investigado por la ruta del dólar blue y el Galicia se hará cargo de sus depósitos",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-19T22:01:22.790Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         }
@@ -186,10 +218,87 @@
       "titulo": "Provincia y los gremios estatales firmaron el acta del primer Convenio Colectivo de Trabajo",
       "descripcion": "",
       "url": "https://www.elentrerios.com/",
-      "fecha": "2026-12-19T18:17:49.647Z",
+      "fecha": "2026-12-19T22:01:23.400Z",
       "fuente": "El Entre Ríos",
       "categorias": [
         "servicios_hogar"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El Gobierno tuvo superávit en noviembre y quedó más cerca de cumplir la meta fiscal con el FMI",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T22:01:22.793Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "“Aires de cambio”: El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T22:01:22.793Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T22:01:22.792Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Caputo dijo que el swap con EE.UU. solo se usará para intervenir en el dólar y que negocia por separado una recompra de bonos",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T22:01:22.792Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El gremio minero paralizó una planta de litio de una firma china: intervino el Gobierno de Catamarca",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T22:01:22.791Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El dueño de Guapaleta y Abuela Goye lanzó un cacerolazo contra los impuestos abusivos",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T22:01:22.791Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El Central suspendió a un banco investigado por la ruta del dólar blue y el Galicia se hará cargo de sus depósitos",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T22:01:22.790Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
       ],
       "titulo_src": "llm"
     },
@@ -201,39 +310,6 @@
       "fuente": "Clarín",
       "categorias": [
         "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "“Aires de cambio”: El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-19T18:17:48.708Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "Caputo dijo que el swap con EE.UU. solo se usará para intervenir en el dólar y que negocia por separado una recompra de bonos",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-19T18:17:48.707Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-19T18:17:48.706Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "poder_adquisitivo"
       ],
       "titulo_src": "llm"
     },
@@ -412,7 +488,7 @@
       "fuente": "El Entre Ríos"
     },
     {
-      "titulo": "“Aires de cambio”: El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
+      "titulo": "El Gobierno tuvo superávit en noviembre y quedó más cerca de cumplir la meta fiscal con el FMI",
       "impacto": "GOBIERNO",
       "tiempo": "Ahora",
       "fuente": "Clarín"

@@ -1,35 +1,35 @@
 {
-  "last_updated": "2026-12-19T18:20:00.580Z",
-  "timestamp_epoch": 1797704400,
-  "total_noticias": 112,
+  "last_updated": "2026-12-19T22:03:35.292Z",
+  "timestamp_epoch": 1797717815,
+  "total_noticias": 113,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 41
+      "total": 39
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 24
+      "total": 25
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 44
+      "total": 43
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 23
+      "total": 21
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 43
+      "total": 42
     },
     {
       "id": "santa_fe",
@@ -44,12 +44,12 @@
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 4
+      "total": 5
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 21
+      "total": 22
     },
     {
       "id": "chaco",
@@ -63,6 +63,84 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Sesión 19: Es Ley la Declaración de Emergencia Climática e Hídrica en la provincia",
+      "resumen": "",
+      "titulo_info": "Es ley la declaración de emergencia climática e hídrica en la provincia tras su aprobación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T22:01:34.532Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/01-768x512.jpeg",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "Corrientes: corte total de la ruta provincial 40 por la creciente del Aguapey y Galarza quedó aislada",
+      "resumen": "La Dirección Provincial de Vialidad dispuso este sábado la interrupción total del tránsito entre los kilómetros 40 y 42, en zona de Santo Tomé, por agua sobre la calzada.",
+      "titulo_info": "La Dirección Provincial de Vialidad dispuso el corte total de la ruta provincial 40 por la creciente del Aguapey y Galarza quedó aislada",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T22:01:28.918Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/19/934573-corrientes-corte-total-de-la-ruta-provincial-40-por-la-creciente-del-aguapey-y-galarza-quedo-aislada",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Los efectos del modelo libertario que descubre el presupuesto bonaerense 2027",
+      "resumen": "El proyecto de gastos de Axel Kicillof destina el 62,7 por ciento de los recursos a servicios sociales y prevé fuertes incrementos en educación, asistencia alimentaria e infraestructura. El impacto del ajuste de Milei en el empleo, la industria y el consumo.",
+      "titulo_info": "El proyecto de presupuesto bonaerense 2027 presentado por Axel Kicillof destina el 62,7 por ciento de los recursos a servicios sociales frente al ajuste nacional",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T22:01:30.282Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/19/los-efectos-del-modelo-libertario-que-descubre-el-presupuesto-bonaerense-2027/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "En el arranque del año electoral, Javier Milei autoriza cambios en la gestión y en la política del Gobierno",
+      "resumen": "",
+      "titulo_info": "El presidente Javier Milei autoriza cambios en la gestión y en la política del Gobierno en el arranque del año electoral",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T22:01:29.586Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El gobernador Orrego dijo que el mapocho Orrego dijo que el Mapocho está “completamente verde” por la contaminación de manganeso",
+      "resumen": "El gobernador Orrego dijo que el mapocho Orrego dijo que el Mapocho está “completamente verde” por la contaminación de manganeso",
+      "titulo_info": "El gobernador Orrego advirtió que el río Mapocho está completamente verde por la contaminación de manganeso",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T22:01:29.586Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.clarin.com/videos/gobernador-orrego-dijo-mapocho-orrego-dijo-mapocho-completamente-verde-contaminacion-manganeso_3_53Y7KEWtCg.html",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Pensión vitalicia para travestis y trans víctimas de violencia: avanza un proyecto del kirchnerismo en la Legislatura bonaerense",
+      "resumen": "Establece un millón de pesos mensual; Diputados le dio media sanción y ahora se tratará en el Senado; la oposición cuestionó el costo fiscal",
+      "titulo_info": "Diputados dio media sanción a un proyecto kirchnerista de pensión vitalicia para travestis y trans víctimas de violencia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T22:01:26.974Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/pension-vitalicia-para-travestis-y-trans-victimas-de-violencia-avanza-un-proyecto-del-kirchnerismo-nid19122026/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "Roberto Fernández ganó las elecciones de la UTA y continuará al frente del sindicato por cuatro años más",
       "resumen": "El histórico dirigente obtuvo más del 75% de los votos y renovó su mandato hasta alcanzar 22 años consecutivos al frente del gremio de los colectiveros. La elección se desarrolló en medio de tensiones con la CGT y de una disputa judicial con sectores opositores.",
@@ -88,19 +166,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/roberto-fernandez-retuvo-el-control-de-la-uta-el-poderoso-gremio-de-los-colectiveros-nid19122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "En Moisés Ville, la gestión de Pullaro avanza con la construcción de 6 nuevas viviendas",
-      "resumen": "El Gobierno Provincial ya completó la protección en 200 metros de la defensa y consolidó la primera protección del talud en la parte sur, donde se encuentra la toma de ASSA.",
-      "titulo_info": "El Gobierno provincial avanza con la construcción de seis nuevas viviendas en Moisés Ville",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T14:03:13.564Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288265/",
-      "fuente": "Gobierno de Santa Fe"
     },
     {
       "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
@@ -297,6 +362,19 @@
       ],
       "url": "/provinciales/2026/12/17/el-oficialismo-sanciono-la-reforma-electoral-que-suspende-las-paso-en-2027-pese-al-rechazo-del-bloque-del-pj",
       "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "En Moisés Ville, la gestión de Pullaro avanza con la construcción de 6 nuevas viviendas",
+      "resumen": "El Gobierno Provincial ya completó la protección en 200 metros de la defensa y consolidó la primera protección del talud en la parte sur, donde se encuentra la toma de ASSA.",
+      "titulo_info": "El Gobierno provincial avanza con la construcción de seis nuevas viviendas en Moisés Ville",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T22:02:46.130Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288265/",
+      "fuente": "Gobierno de Santa Fe"
     },
     {
       "titulo": "Presupuesto 2027: Reunión ampliada de Diputados con el Ministro de Hacienda",
@@ -636,6 +714,19 @@
       ],
       "url": "/locales/2026/12/18/davico-defendio-la-sancion-madres-de-plaza-de-mayo-por-repintar-los-panuelos-la-ley-hay-que-cumplirla",
       "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Una decisión clave. Kicillof piensa mantener las PASO bonaerenses y unificar con la Nación el calendario electoral",
+      "resumen": "Tras la suspensión de las primarias nacionales, el gobernador de Buenos Aires tiene la potestad de fijar un cronograma propio para 2027; la provincia iría a las urnas el 8 de agosto y el 24 de octubre, cuando se celebrarán los comicios presidenciales",
+      "titulo_info": "El gobernador Kicillof planea mantener las PASO bonaerenses y unificar con la Nación el calendario electoral para 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/axel-kicillof-piensa-mantener-las-paso-bonaerenses-y-unificar-con-la-nacion-el-calendario-electoral-nid18122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "Abren un expediente. Casación denunció amenazas contra los jueces que le sacaron la tobillera a Cristina Kirchner",
@@ -1455,89 +1546,6 @@
       ],
       "url": "/noticias/2026/12/17/483274-senado-nacional-sesiona-para-aprobar-el-presupuesto-con-el-aumento-para-las-universidades",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Negociación contra reloj. Kicillof aceptó que el presupuesto bonaerense incluya un fondo a repartir entre los 135 municipios",
-      "resumen": "",
-      "titulo_info": "El gobernador Kicillof aceptó incluir un fondo para los 135 municipios en el presupuesto bonaerense tras un pedido de intendentes y legisladores",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/kicillof-acepto-que-el-presupuesto-bonaerense-incluya-un-fondo-a-repartir-entre-los-135-municipios-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Vamos a pelear por esto\". Juan Grabois se lanzó como candidato a gobernador bonaerense",
-      "resumen": "",
-      "titulo_info": "El dirigente social Juan Grabois se lanzó como candidato a gobernador bonaerense con una propuesta centrada en tierra, techo y trabajo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/juan-grabois-se-lanzo-como-candidato-a-gobernador-bonaerense-y-llamo-a-que-la-inhumanidad-sea-un-mal-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "De China a Jujuy. Gerardo Morales volvió, retomó el control de la UCR y desafía con ser candidato a gobernador",
-      "resumen": "",
-      "titulo_info": "El gobernador jujeño Gerardo Morales regresó de China y retomó el control de la Convención de la UCR para prohibir acuerdos electorales con La Libertad Avanza y el PJ",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/gerardo-morales-volvio-a-jujuy-y-desafia-con-ser-candidato-a-gobernador-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "San Juan. El gobierno de Orrego logró eliminar la ley de lemas y aprobar la boleta única de papel",
-      "resumen": "Con el aval de la Legislatura a la reforma electoral, el mandatario dejó sin efecto el Sistema de Participación Democrática (Sipad); el PJ alertó sobre los artículos que penan la difusión de información falsa durante la campaña",
-      "titulo_info": "El gobierno sanjuanino de Orrego logró aprobar la boleta única de papel y eliminar la ley de lemas en la Legislatura",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/san-juan-el-gobierno-de-orrego-logro-eliminar-la-ley-de-lemas-y-aprobar-la-boleta-unica-de-papel-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Ficha Limpia. Los dirigentes y exfuncionarios que no podrán ser candidatos en 2027 tras la sanción de la reforma electoral",
-      "resumen": "La nueva normativa impide que se presenten postulantes que estén condenados en al menos dos instancias judiciales; Guillermo Moreno, un exgobernador y un extitular de la AFIP no podrán competir",
-      "titulo_info": "La nueva ley de reforma electoral de Ficha Limpia impide ser candidatos en 2027 a dirigentes y exfuncionarios con condena en dos instancias",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/ficha-limpia-los-dirigentes-y-exfuncionarios-que-no-podran-ser-candidatos-en-2027-tras-la-sancion-de-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Megasesión en el Senado. El Gobierno busca aprobar el presupuesto 2027, el Súper RIGI y la Ley de Hojarasca",
-      "resumen": "La Cámara alta debate la ley de leyes, que volvería a Diputados tras el acuerdo con las universidades; la gestión de Milei debió postergar el tratamiento del pacto con EE.UU.",
-      "titulo_info": "El Senado debate el presupuesto 2027, el Súper RIGI y la Ley de Hojarasca impulsados por el Gobierno nacional",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
-      "fuente": "La Nación Política"
     }
   ]
 }
