@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-18T21:54:34.284Z",
-  "timestamp_epoch": 1797630874,
-  "total_noticias": 107,
+  "last_updated": "2026-12-19T01:14:14.959Z",
+  "timestamp_epoch": 1797642854,
+  "total_noticias": 110,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 45
+      "total": 44
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 21
+      "total": 22
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 39
+      "total": 42
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 22
+      "total": 23
     }
   ],
   "jurisdicciones": [
@@ -34,22 +34,22 @@
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 9
+      "total": 8
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 30
+      "total": 32
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 5
+      "total": 4
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 16
+      "total": 19
     },
     {
       "id": "chaco",
@@ -63,6 +63,111 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Pullaro destacó el trabajo en conjunto con el sector privado en la inauguración de un Parque Solar Fotovoltaico",
+      "resumen": "La nueva infraestructura pertenece a Agricultores Federados Argentinos (AFA) y está ubicada en San Martín de las Escobas. Con una inversión cercana al millón de dólares y una potencia de generación de 1 MW, es el mayor prosumidor de la provincia.",
+      "titulo_info": "El gobernador Pullaro inauguró un Parque Solar Fotovoltaico en San Martín de las Escobas construido junto a Agricultores Federados Argentinos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T01:13:15.681Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288226/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "En plena madrugada, la Legislatura aprobó el presupuesto de Kicillof",
+      "resumen": "",
+      "titulo_info": "La Legislatura aprobó en plena madrugada el presupuesto enviado por el gobernador Kicillof",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T01:12:00.223Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "“Lo que pasó fue realmente una catástrofe”: crisis del agua potable en Oberá",
+      "resumen": "La destrucción de la estación de bombeo del arroyo Bonito dejó a los obereños sin su principal proveedor de agua potable. El récord de lluvia elevó unos 20 metros el caudal del arroyo y derribó una pared de hormigón sobre la sala de máquinas. Los trabajos se ven demorados por las nuevas lluvias.",
+      "titulo_info": "El temporal destruyó la estación de bombeo del arroyo Bonito y Oberá sigue sin agua potable debido a las demoras en las reparaciones por las nuevas lluvias",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T01:11:59.388Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934417-lo-que-paso-fue-realmente-una-catastrofe-crisis-del-agua-potable-en-obera",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Ex funcionario de Frigerio ratificó su precandidatura a intendente",
+      "resumen": "",
+      "titulo_info": "El exfuncionario de Frigerio ratificó su precandidatura a intendente y oficializó su postulación para competir en las próximas elecciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T01:11:58.318Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/18/483511-ex-funcionario-de-frigerio-ratifico-su-precandidatura-a-intendente",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Patricia Doedderer asumió el Colegio de Abogados con una agenda de reformas y modernización",
+      "resumen": "La nueva presidenta planteó como prioridades la reforma de la ley de honorarios, la defensa del ejercicio profesional, una mayor presencia en el interior y la incorporación de herramientas tecnológicas.",
+      "titulo_info": "Patricia Doedderer asumió la presidencia del Colegio de Abogados con una agenda centrada en la reforma de la ley de honorarios y la modernización tecnológica",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T01:11:59.388Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934432-patricia-doedderer-asumio-el-colegio-de-abogados-con-una-agenda-de-reformas-y-modernizacion",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El ministro de Seguridad y Justicia entregó aportes del Foprose a diez municipios y comunas",
+      "resumen": "",
+      "titulo_info": "El ministro de Seguridad y Justicia entregó aportes del Foprose a diez municipios y comunas para fortalecer la gestión local",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T01:11:58.318Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/18/483592-el-ministro-de-seguridad-y-justicia-entrego-aportes-del-foprose-a-diez-municipios-y-comunas",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Habilitaron la circulación sobre la ruta provincial 10 entre Apóstoles y Concepción de la Sierra",
+      "resumen": "La medida se dispuso tras finalizar los trabajos de reparación y verificación del estado de la calzada, en el tramo que conecta las localidades de Apóstoles y Concepción de la Sierra, cuya circulación permanecía interrumpida a raíz del temporal del lunes.",
+      "titulo_info": "Habilitaron la circulación sobre la ruta provincial 10 entre Apóstoles y Concepción de la Sierra tras finalizar las reparaciones posteriores al temporal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T01:11:59.388Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934426-habilitaron-la-circulacion-sobre-la-ruta-provincial-10-entre-apostoles-y-concepcion-de-la-sierra",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El oficialismo sancionó la reforma electoral que suspende las PASO en 2027 pese al rechazo del bloque del PJ",
+      "resumen": "",
+      "titulo_info": "El oficialismo sancionó la reforma electoral que suspende las PASO en 2027 en medio del rechazo del bloque del PJ",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T01:11:58.278Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "/provinciales/2026/12/17/el-oficialismo-sanciono-la-reforma-electoral-que-suspende-las-paso-en-2027-pese-al-rechazo-del-bloque-del-pj",
+      "fuente": "Análisis Digital"
+    },
     {
       "titulo": "Presupuesto 2027: Reunión ampliada de Diputados con el Ministro de Hacienda",
       "resumen": "",
@@ -90,19 +195,6 @@
       "fuente": "Legislatura Formosa"
     },
     {
-      "titulo": "La creciente del Paraná mantiene el tránsito controlado en el puente Paranay",
-      "resumen": "La circulación sobre la ruta nacional 12 se realiza de a un vehículo por vez, con presencia de Gendarmería Nacional, Policía y personal de Camino Selva. El nivel del agua se controla cada tres horas y se establecieron parámetros técnicos para disponer un eventual cierre total del viaducto.",
-      "titulo_info": "La creciente del Paraná mantiene el tránsito controlado de a un vehículo por vez en el puente Paranay sobre la ruta nacional 12",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:15.194Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/11/934360-la-creciente-del-parana-mantiene-el-transito-controlado-en-el-puente-paranay",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "Misiones ya le puso fecha a sus elecciones: serán en abril, separadas de las nacionales",
       "resumen": "",
       "titulo_info": "Misiones fijó sus elecciones provinciales para el mes de abril de manera desdoblada de las nacionales",
@@ -114,6 +206,19 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Formosa inauguró la primera planta biosiderúrgica del país que transforma el vinal en insumo para fabricar acero",
+      "resumen": "La instalación de Fermosa Biosiderúrgica demandó una inversión superior a los 65 millones de dólares y tendrá capacidad para producir 144.000 toneladas anuales de arrabio verde. El proyecto prevé generar unos 3.000 puestos de trabajo directos e indirectos y aprovechar el vinal, una especie considerada plaga, para producir carbón vegetal.",
+      "titulo_info": "El gobierno de Formosa inauguró la primera planta biosiderúrgica del país para transformar vinal en insumo de acero",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:15.194Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934276-formosa-inauguro-la-primera-planta-biosiderurgica-del-pais-que-transforma-el-vinal-en-insumo-para-fabricar-acero",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "El gobierno, UPCN y ATE firmaron el primer convenio colectivo de trabajo de los estatales",
@@ -129,29 +234,16 @@
       "fuente": "Análisis Digital"
     },
     {
-      "titulo": "Corrientes: la creciente del Aguapey amenaza con cortar la Ruta Provincial 40 y aislar a Galarza",
-      "resumen": "El agua ya cubrió el paso en el bajo de San Benito y podría interrumpir durante esta jornada la circulación entre Santo Tomé y Colonia Carlos Pellegrini. En San Borja, el río Uruguay permanece en la línea de inundación, aunque con tendencia a descender.",
-      "titulo_info": "La creciente del arroyo Aguapey amenaza con cortar la Ruta Provincial 40 y aislar a Colonia Carlos Pellegrini en Corrientes",
+      "titulo": "La creciente del Paraná mantiene el tránsito controlado en el puente Paranay",
+      "resumen": "La circulación sobre la ruta nacional 12 se realiza de a un vehículo por vez, con presencia de Gendarmería Nacional, Policía y personal de Camino Selva. El nivel del agua se controla cada tres horas y se establecieron parámetros técnicos para disponer un eventual cierre total del viaducto.",
+      "titulo_info": "La creciente del Paraná mantiene el tránsito controlado de a un vehículo por vez en el puente Paranay sobre la ruta nacional 12",
       "titulo_info_src": "llm",
       "fecha": "2026-12-18T21:52:15.194Z",
       "jurisdiccion": "misiones",
       "categorias": [
         "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934396-corrientes-la-creciente-del-aguapey-amenaza-con-cortar-la-ruta-provincial-40-y-aislar-a-galarza",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Esperan a Gendarmería para restringir el tránsito en el puente Paranay y fijaron criterios de corte",
-      "resumen": "El operativo prevé habilitar el cruce alternado, a una velocidad máxima de 20 kilómetros por hora, mientras se monitorea la creciente. También se establecieron los niveles de agua que obligarán a cerrar preventivamente los puentes sobre los arroyos Paranay, Piray Guazú y Cuña Pirú.",
-      "titulo_info": "Vialidad y Gendarmería fijaron criterios para restringir el tránsito y habilitar cruce alternado en el puente Paranay",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:15.194Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934321-esperan-a-gendarmeria-para-restringir-el-transito-en-el-puente-paranay-y-fijaron-criterios-de-corte",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/11/934360-la-creciente-del-parana-mantiene-el-transito-controlado-en-el-puente-paranay",
       "fuente": "Territorio Digital"
     },
     {
@@ -168,6 +260,19 @@
       "fuente": "Elonce Política"
     },
     {
+      "titulo": "Esperan a Gendarmería para restringir el tránsito en el puente Paranay y fijaron criterios de corte",
+      "resumen": "El operativo prevé habilitar el cruce alternado, a una velocidad máxima de 20 kilómetros por hora, mientras se monitorea la creciente. También se establecieron los niveles de agua que obligarán a cerrar preventivamente los puentes sobre los arroyos Paranay, Piray Guazú y Cuña Pirú.",
+      "titulo_info": "Vialidad y Gendarmería fijaron criterios para restringir el tránsito y habilitar cruce alternado en el puente Paranay",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T21:52:15.194Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934321-esperan-a-gendarmeria-para-restringir-el-transito-en-el-puente-paranay-y-fijaron-criterios-de-corte",
+      "fuente": "Territorio Digital"
+    },
+    {
       "titulo": "Convenio Colectivo de Trabajo para estatales entrerrianos: \"Es un día histórico\", resaltó UPCN",
       "resumen": "",
       "titulo_info": "El sindicato UPCN resaltó como un día histórico la firma del Convenio Colectivo de Trabajo para los estatales entrerrianos",
@@ -181,16 +286,16 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Formosa inauguró la primera planta biosiderúrgica del país que transforma el vinal en insumo para fabricar acero",
-      "resumen": "La instalación de Fermosa Biosiderúrgica demandó una inversión superior a los 65 millones de dólares y tendrá capacidad para producir 144.000 toneladas anuales de arrabio verde. El proyecto prevé generar unos 3.000 puestos de trabajo directos e indirectos y aprovechar el vinal, una especie considerada plaga, para producir carbón vegetal.",
-      "titulo_info": "El gobierno de Formosa inauguró la primera planta biosiderúrgica del país para transformar vinal en insumo de acero",
+      "titulo": "Corrientes: la creciente del Aguapey amenaza con cortar la Ruta Provincial 40 y aislar a Galarza",
+      "resumen": "El agua ya cubrió el paso en el bajo de San Benito y podría interrumpir durante esta jornada la circulación entre Santo Tomé y Colonia Carlos Pellegrini. En San Borja, el río Uruguay permanece en la línea de inundación, aunque con tendencia a descender.",
+      "titulo_info": "La creciente del arroyo Aguapey amenaza con cortar la Ruta Provincial 40 y aislar a Colonia Carlos Pellegrini en Corrientes",
       "titulo_info_src": "llm",
       "fecha": "2026-12-18T21:52:15.194Z",
       "jurisdiccion": "misiones",
       "categorias": [
         "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934276-formosa-inauguro-la-primera-planta-biosiderurgica-del-pais-que-transforma-el-vinal-en-insumo-para-fabricar-acero",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934396-corrientes-la-creciente-del-aguapey-amenaza-con-cortar-la-ruta-provincial-40-y-aislar-a-galarza",
       "fuente": "Territorio Digital"
     },
     {
@@ -401,6 +506,19 @@
       ],
       "url": "/locales/2026/12/18/davico-defendio-la-sancion-madres-de-plaza-de-mayo-por-repintar-los-panuelos-la-ley-hay-que-cumplirla",
       "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Abren un expediente. Casación denunció amenazas contra los jueces que le sacaron la tobillera a Cristina Kirchner",
+      "resumen": "Informaron que una mujer llamó esta mañana a la mesa de entradas de la sala de Borinsky y Barroetaveña y dijo que ellos y sus familias iban a pagar por el fallo que firmaron en favor de la expresidenta",
+      "titulo_info": "Casación denunció amenazas contra los jueces que le sacaron la tobillera a Cristina Kirchner y abrió un expediente",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/la-camara-de-casacion-denuncio-amenazas-contra-los-jueces-que-le-sacaron-la-tobillera-a-cristina-nid18122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "Rumbo a 2027. Martín Llaryora apura una reforma electoral en Córdoba y genera el rechazo de la oposición",
@@ -790,7 +908,7 @@
     },
     {
       "titulo": "En Santa Catalina se inauguró el mayor parque solar de la provincia",
-      "resumen": "El gobernador de Corrientes, junto al presidente del Grupo Corven y al CEO de Coral Energía inauguraron la planta solar fotovoltaica que demandó una millonaria…",
+      "resumen": "",
       "titulo_info": "El gobernador inauguró en Santa Catalina el mayor parque solar fotovoltaico de la provincia de Corrientes",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T23:33:32.224Z",
@@ -1395,84 +1513,6 @@
       ],
       "url": "https://www.ellitoral.com/politica/reformaelectoralintegral-camaradediputados-javiermilei-paso-congreso-fichalimpia-parlasur-elecciones2027-direccionnacionalelectoral-simultaneidad-vedaelectoral_0_McatwqMoHI.html",
       "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Theobald: para conectar la Ruta 21 con la Autopista Rosario-Buenos Aires, la Provincia construye un puente sobre la Ruta 10s y encara las últimas tareas",
-      "resumen": "La nueva infraestructura pertenece a Agricultores Federados Argentinos (AFA) y está ubicada en San Martín de las Escobas. Con una inversión cercana al millón de dólares y una potencia de generación de 1 MW, es el mayor prosumidor de la provincia.",
-      "titulo_info": "Para conectar la Ruta 21 con la Autopista Rosario-Buenos Aires, la Provincia construye un puente sobre la Ruta 10s en Theobald",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T11:02:06.862Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288232/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Diputados aprobó la ley de Defensa de la Soberanía Nacional tras conceder cambios a la oposición",
-      "resumen": "En una jornada eufórica para el Gobierno tras la sanción de la reforma electoral, el oficialismo dio otro golpe de autoridad al aprobar en la Cámara de Diputados el proyecto de Defensa de la Soberanía Nacional, luego de conceder un paquete de cambios a fuerzas aliadas.",
-      "titulo_info": "La Cámara de Diputados aprobó el proyecto de ley de Defensa de la Soberanía Nacional tras conceder cambios a la oposición",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T10:44:44.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.ellitoral.com/politica/camaradediputados-defensadelasoberanianacional-islasmalvinas-atlanticosur-consejodeasuntosestrategicos-senado-sealion-reinounido_0_kvKFNUqN9F.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "OBTUVO DICTAMEN DE MAYORÍA EL PROYECTO QUE REGULA LOS BIOCOMBUSTIBLES",
-      "resumen": "",
-      "titulo_info": "Obtuvo dictamen de mayoría el proyecto de ley que regula los biocombustibles en el ámbito nacional",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T07:09:03.929Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/abiocombustibles021226.jpeg",
-      "fuente": "Diputados Nación"
-    },
-    {
-      "titulo": "Sesión 19: Es Ley la Declaración de Emergencia Climática e Hídrica en la provincia",
-      "resumen": "",
-      "titulo_info": "Es ley la declaración de emergencia climática e hídrica en la provincia tras ser aprobada en la sesión 19",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T07:08:58.562Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/01-768x512.jpeg",
-      "fuente": "Diputados Corrientes"
-    },
-    {
-      "titulo": "Renovaron autoridades en el Hospital Palma y en el área de Salud para Personas Mayores",
-      "resumen": "",
-      "titulo_info": "Designaron nuevas autoridades en el Hospital Palma y en el área de Salud para Personas Mayores",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T07:08:53.800Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/politica/renovaron-autoridades-en-el-hospital-palma-y-en-el-area-de-salud-para-personas-mayores.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Fondos para universidades: Bullrich y los rectores ratificaron el acuerdo antes de la sesión del jueves por el Presupuesto",
-      "resumen": "",
-      "titulo_info": "Bullrich y los rectores ratificaron el acuerdo por los fondos para universidades antes de la sesión",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T07:08:53.711Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
     }
   ]
 }

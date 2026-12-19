@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T21:52:02.486Z",
-  "timestamp_epoch": 1797630722,
+  "last_updated": "2026-12-19T01:11:46.619Z",
+  "timestamp_epoch": 1797642706,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -11,7 +11,7 @@
       "nombre": "Oficial",
       "compra": 1600,
       "venta": 1650,
-      "fechaActualizacion": "2026-12-18T18:05:00.000Z",
+      "fechaActualizacion": "2026-12-18T18:50:00.000Z",
       "variacion": 0.3
     },
     {
@@ -20,7 +20,7 @@
       "nombre": "Blue",
       "compra": 1670,
       "venta": 1690,
-      "fechaActualizacion": "2026-12-18T21:03:00.000Z",
+      "fechaActualizacion": "2026-12-18T21:48:00.000Z",
       "variacion": -0.29
     },
     {
@@ -29,7 +29,7 @@
       "nombre": "Bolsa",
       "compra": 1655.5,
       "venta": 1661.3,
-      "fechaActualizacion": "2026-12-18T21:03:00.000Z",
+      "fechaActualizacion": "2026-12-18T21:48:00.000Z",
       "variacion": -1.02
     },
     {
@@ -38,7 +38,7 @@
       "nombre": "Contado con liquidación",
       "compra": 1746.3,
       "venta": 1748.2,
-      "fechaActualizacion": "2026-12-18T21:03:00.000Z",
+      "fechaActualizacion": "2026-12-18T21:48:00.000Z",
       "variacion": 0.09
     },
     {
@@ -54,10 +54,10 @@
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1740.22,
-      "venta": 1744.48,
-      "fechaActualizacion": "2026-12-18T21:03:00.000Z",
-      "variacion": 0.25
+      "compra": 1740.11,
+      "venta": 1745.52,
+      "fechaActualizacion": "2026-12-18T21:48:00.000Z",
+      "variacion": 0.31
     },
     {
       "moneda": "USD",
@@ -65,7 +65,7 @@
       "nombre": "Tarjeta",
       "compra": 2080,
       "venta": 2145,
-      "fechaActualizacion": "2026-12-18T18:05:00.000Z",
+      "fechaActualizacion": "2026-12-18T18:50:00.000Z",
       "variacion": 0.3
     }
   ],
@@ -77,7 +77,7 @@
       "bolsa": 1661.3,
       "contadoconliqui": 1748.2,
       "mayorista": 1625,
-      "cripto": 1744.48,
+      "cripto": 1745.52,
       "tarjeta": 2145
     },
     "fecha_cierre": "2026-12-17",
