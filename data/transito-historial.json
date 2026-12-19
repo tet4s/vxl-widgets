@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T07:51:05.350Z",
+  "actualizado": "2026-12-19T14:07:30.717Z",
   "items": {
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
@@ -47,7 +47,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "sábado 19 de diciembre de 2026 20.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "sábado 19 de diciembre de 2026 29.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -63,7 +63,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "sábado 19 de diciembre de 2026 20.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "sábado 19 de diciembre de 2026 29.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -233,6 +233,132 @@
       "ultima_vez_vista": "2026-11-09T21:18:10.563Z",
       "recuperada": false
     },
+    "parana|lorenzo anselmi|obra en la via publica": {
+      "item": {
+        "id": "elonce:Vecinos reclaman mejoras en calle Lorenzo Anselmi…",
+        "titulo": "Vecinos reclaman mejoras en calle Lorenzo Anselmi y colocación de luminarias",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-18T00:00:00-03:00",
+        "fecha_raw": "2026-12-18T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Lorenzo Anselmi"
+        ],
+        "resumen": "Lorenzo Anselmi",
+        "descripcion": "Lorenzo Anselmi",
+        "enlace": "https://www.elonce.com/parana/vecinos-reclaman-mejoras-en-calle-lorenzo-anselmi-y-colocacion-de-luminarias.htm",
+        "lat": -31.720628463789026,
+        "lon": -60.557159739086096,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Lorenzo",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-20T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: corte (48 h)"
+        },
+        "vigente_hasta": "2026-12-20T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.720628463789026,
+                -60.557159739086096
+              ]
+            ],
+            "calle": "Lorenzo Anselmi",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Vecinos de calle Lorenzo Anselmi, en la zona oeste de Paraná, reclamaron mejoras en la infraestructura urbana debido al mal estado de la calzada, la acumulación de barro y la falta de iluminación.",
+            "entre": "",
+            "texto": "Lorenzo Anselmi"
+          }
+        ],
+        "puntos": [
+          [
+            -31.720628463789026,
+            -60.557159739086096
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-19T01:17:11.069Z",
+      "ultima_vez_vista": "2026-12-19T01:17:11.069Z",
+      "recuperada": false
+    },
+    "parana|larramendi|": {
+      "item": {
+        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
+        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-10T00:00:00-03:00",
+        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "horario": null,
+        "motivo": "",
+        "franja": "",
+        "calles": [
+          "Larramendi"
+        ],
+        "resumen": "Larramendi",
+        "descripcion": "Larramendi",
+        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
+        "lat": -31.71204004163131,
+        "lon": -60.55855622038711,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Larramendi",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-24T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 24/12 02:59"
+        },
+        "vigente_hasta": "2026-12-24T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.71204004163131,
+                -60.55855622038711
+              ]
+            ],
+            "calle": "Larramendi",
+            "desde": null,
+            "hasta": null,
+            "motivo": "",
+            "franja": "",
+            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
+            "vence": "2026-12-24T02:59:00.000Z",
+            "vigencia": "explicita",
+            "entre": "",
+            "texto": "Larramendi"
+          }
+        ],
+        "puntos": [
+          [
+            -31.71204004163131,
+            -60.55855622038711
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-11T15:01:26.467Z",
+      "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
+      "recuperada": false
+    },
     "parana|larramendi|obra en la via publica": {
       "item": {
         "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
@@ -295,68 +421,6 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-11T00:05:24.212Z",
       "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
-      "recuperada": false
-    },
-    "parana|lorenzo anselmi|obra en la via publica": {
-      "item": {
-        "id": "elonce:Vecinos reclaman mejoras en calle Lorenzo Anselmi…",
-        "titulo": "Vecinos reclaman mejoras en calle Lorenzo Anselmi y colocación de luminarias",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-18T00:00:00-03:00",
-        "fecha_raw": "2026-12-18T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Lorenzo Anselmi"
-        ],
-        "resumen": "Lorenzo Anselmi",
-        "descripcion": "Lorenzo Anselmi",
-        "enlace": "https://www.elonce.com/parana/vecinos-reclaman-mejoras-en-calle-lorenzo-anselmi-y-colocacion-de-luminarias.htm",
-        "lat": -31.720628463789026,
-        "lon": -60.557159739086096,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Lorenzo",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-01-17T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2027-01-17T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.720628463789026,
-                -60.557159739086096
-              ]
-            ],
-            "calle": "Lorenzo Anselmi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Vecinos de calle Lorenzo Anselmi, en la zona oeste de Paraná, reclamaron mejoras en la infraestructura urbana debido al mal estado de la calzada, la acumulación de barro y la falta de iluminación.",
-            "entre": "",
-            "texto": "Lorenzo Anselmi"
-          }
-        ],
-        "puntos": [
-          [
-            -31.720628463789026,
-            -60.557159739086096
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-19T01:17:11.069Z",
-      "ultima_vez_vista": "2026-12-19T01:17:11.069Z",
       "recuperada": true
     },
     "parana|larramendi|repavimentacion": {
@@ -421,198 +485,6 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-18T17:45:18.757Z",
       "ultima_vez_vista": "2026-12-18T17:45:18.757Z",
-      "recuperada": true
-    },
-    "parana|larramendi|": {
-      "item": {
-        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
-        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
-        "horario": null,
-        "motivo": "",
-        "franja": "",
-        "calles": [
-          "Larramendi"
-        ],
-        "resumen": "Larramendi",
-        "descripcion": "Larramendi",
-        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
-        "lat": -31.71204004163131,
-        "lon": -60.55855622038711,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Larramendi",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-24T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 24/12 02:59"
-        },
-        "vigente_hasta": "2026-12-24T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.71204004163131,
-                -60.55855622038711
-              ]
-            ],
-            "calle": "Larramendi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "",
-            "franja": "",
-            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
-            "vence": "2026-12-24T02:59:00.000Z",
-            "vigencia": "explicita",
-            "entre": "",
-            "texto": "Larramendi"
-          }
-        ],
-        "puntos": [
-          [
-            -31.71204004163131,
-            -60.55855622038711
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-11T15:01:26.467Z",
-      "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
-      "recuperada": true
-    },
-    "parana|san martin|": {
-      "item": {
-        "id": "elonce:Desde la noche de este jueves se modifican recorri…",
-        "titulo": "Desde la noche de este jueves se modifican recorridos de colectivos en el centro de Paraná",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-17T00:00:00-03:00",
-        "fecha_raw": "2026-12-17T00:00:00-03:00",
-        "horario": "hasta 100",
-        "motivo": "",
-        "franja": "",
-        "calles": [
-          "San Martín"
-        ],
-        "resumen": "San Martín",
-        "descripcion": "San Martín",
-        "enlace": "https://www.elonce.com/parana/se-modifican-recorridos-de-colectivos-en-el-centro-de-parana.htm",
-        "lat": -31.724940305005646,
-        "lon": -60.52720993296288,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle San",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-19T09:00:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 19/12 09:00"
-        },
-        "vigente_hasta": "2026-12-19T09:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.724940305005646,
-                -60.52720993296288
-              ]
-            ],
-            "calle": "San Martín",
-            "desde": null,
-            "hasta": null,
-            "motivo": "",
-            "franja": "",
-            "ctx": "Además, habrá alrededor de 40 puntos gastronómicos y diferentes actividades que se extenderán hasta calle San Martín.",
-            "vence": "2026-12-18T02:59:00.000Z",
-            "vigencia": "diaria",
-            "entre": "",
-            "texto": "San Martín"
-          }
-        ],
-        "puntos": [
-          [
-            -31.724940305005646,
-            -60.52720993296288
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-17T19:47:04.857Z",
-      "ultima_vez_vista": "2026-12-17T19:47:04.857Z",
-      "recuperada": true
-    },
-    "parana|san martin|obra en la via publica": {
-      "item": {
-        "id": "elonce:Desde la noche de este jueves se modifican recorri…",
-        "titulo": "Desde la noche de este jueves se modifican recorridos de colectivos en el centro de Paraná",
-        "categoria": "cortes",
-        "tipo": "reduccion",
-        "fecha": "2026-12-17T00:00:00-03:00",
-        "fecha_raw": "2026-12-17T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "San Martín"
-        ],
-        "resumen": "San Martín",
-        "descripcion": "San Martín",
-        "enlace": "https://www.elonce.com/parana/se-modifican-recorridos-de-colectivos-en-el-centro-de-parana.htm",
-        "lat": -31.724940305005646,
-        "lon": -60.52720993296288,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle San",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-19T09:00:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 19/12 09:00"
-        },
-        "vigente_hasta": "2026-12-19T09:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.724940305005646,
-                -60.52720993296288
-              ]
-            ],
-            "calle": "San Martín",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Además, habrá alrededor de 40 puntos gastronómicos y diferentes actividades que se extenderán hasta calle San Martín.",
-            "vence": "2026-12-18T02:59:00.000Z",
-            "vigencia": "diaria",
-            "entre": "",
-            "texto": "San Martín"
-          }
-        ],
-        "puntos": [
-          [
-            -31.724940305005646,
-            -60.52720993296288
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-16T18:59:06.702Z",
-      "ultima_vez_vista": "2026-12-16T18:59:06.702Z",
       "recuperada": true
     },
     "parana|corrientes~urquiza|obra en la via publica": {

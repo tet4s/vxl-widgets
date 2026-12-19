@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-19T07:48:17.539Z",
-  "timestamp_epoch": 1797666497,
+  "last_updated": "2026-12-19T14:04:02.085Z",
+  "timestamp_epoch": 1797689042,
   "total_noticias": 112,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 44
+      "total": 43
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 22
+      "total": 24
     },
     {
       "id": "gobierno",
@@ -22,14 +22,14 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 23
+      "total": 21
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 47
+      "total": 44
     },
     {
       "id": "santa_fe",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 19
+      "total": 20
     },
     {
       "id": "chaco",
@@ -59,10 +59,101 @@
     {
       "id": "formosa",
       "nombre": "FORMOSA",
-      "total": 1
+      "total": 3
     }
   ],
   "noticias": [
+    {
+      "titulo": "En Moisés Ville, la gestión de Pullaro avanza con la construcción de 6 nuevas viviendas",
+      "resumen": "El Gobierno Provincial ya completó la protección en 200 metros de la defensa y consolidó la primera protección del talud en la parte sur, donde se encuentra la toma de ASSA.",
+      "titulo_info": "El Gobierno provincial avanza con la construcción de seis nuevas viviendas en Moisés Ville",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T14:03:13.564Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288265/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
+      "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
+      "titulo_info": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches mediante la firma de convenios",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T14:03:13.564Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "OBTUVO DICTAMEN DE MAYORÍA EL PROYECTO QUE REGULA LOS BIOCOMBUSTIBLES",
+      "resumen": "",
+      "titulo_info": "Obtuvo dictamen de mayoría en comisión el proyecto de ley que regula los biocombustibles en el país",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T14:02:06.910Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/abiocombustibles021226.jpeg",
+      "fuente": "Diputados Nación"
+    },
+    {
+      "titulo": "En un emotivo acto encabezado por el Gobernador Insfrán y el Vicegobernador Solís, 21 empleados y empleadas legislativas celebraron la finalización del secundario",
+      "resumen": "",
+      "titulo_info": "Veintiún empleados legislativos finalizaron sus estudios secundarios en un acto encabezado por el gobernador Insfrán y el vicegobernador Solís",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T14:01:56.048Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/285/en-un-emotivo-acto-encabezado-por-el-gobernador-insfrn-y-el-vicegobernador-sols-21-empleados-y-empleadas-legislativas-celebraron-la-finalizacin-del-secundario",
+      "fuente": "Legislatura Formosa"
+    },
+    {
+      "titulo": "Una petrolera entregará 800 millones de pesos al hospital Garrahan como reparación por evadir impuestos",
+      "resumen": "",
+      "titulo_info": "Una petrolera acordó entregar 800 millones de pesos al hospital Garrahan como reparación por evadir impuestos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T14:01:55.475Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Mantienen el tránsito alternado en el puente Paranay por la crecida del arroyo",
+      "resumen": "La circulación sobre la Ruta Nacional 12 continúa condicionada en el cruce que une Montecarlo con Libertador General San Martín. El nivel del agua aumentó 21 centímetros desde el inicio del operativo, mientras que el puente sobre el Piray Guazú permanece habilitado.",
+      "titulo_info": "Mantienen el tránsito alternado en la Ruta Nacional 12 sobre el puente Paranay por la crecida del arroyo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T14:01:55.125Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/19/934501-mantienen-el-transito-alternado-en-el-puente-paranay-por-la-crecida-del-arroyo",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Día Histórico: se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial",
+      "resumen": "",
+      "titulo_info": "Se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial tras una sesión histórica",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T14:01:56.048Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/279/da-histrico-se-sancion-la-ley-que-declara-la-necesidad-de-reforma-de-la-constitucin-provincial",
+      "fuente": "Legislatura Formosa"
+    },
     {
       "titulo": "Convenio Colectivo de Trabajo: UPCN celebró la firma del primer acuerdo para estatales entrerrianos",
       "resumen": "",
@@ -882,7 +973,7 @@
     },
     {
       "titulo": "Corrientes modernizará los controles de traslado de ganado mediante un convenio entre Rentas y la Policía",
-      "resumen": "El acuerdo permitirá al personal policial consultar y verificar guías de traslado, marcas y señales a través de una plataforma digital. La Jefatura de Policía…",
+      "resumen": "",
       "titulo_info": "Corrientes modernizará los controles de traslado de ganado mediante un convenio firmado entre Rentas y la Policía",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T23:33:32.224Z",
@@ -1447,98 +1538,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/tras-la-sancion-de-la-ley-en-buenos-aires-la-campora-impulsa-un-proyecto-contra-la-ludopatia-en-la-nid17122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Uno por uno. Quiénes acompañaron al gobierno y quiénes rechazaron la “Ley Malvinas”",
-      "resumen": "Ley Malvinas: uno por uno, cómo votaron los diputados el proyecto que penaliza la explotación de recursos",
-      "titulo_info": "Ley Malvinas: se detalla quiénes acompañaron y quiénes rechazaron el proyecto que penaliza la explotación de recursos en Diputados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/quienes-acompanaron-al-gobierno-y-quienes-rechazaron-la-ley-malvinas-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Chau a la veda electoral\". Bullrich celebró los triunfos legislativos del Gobierno en el Congreso: ¡Son ley!",
-      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
-      "titulo_info": "Patricia Bullrich celebró la aprobación de los proyectos del Gobierno en el Congreso tras la sanción de las nuevas normas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Senado. Arrancó la sesión en la que el Gobierno buscará aprobar el presupuesto 2027 y el Súper RIGI",
-      "resumen": "Tal como se preveía, el oficialismo logró el quorum para iniciar el debate; la ley de leyes volvería a Diputados tras el acuerdo con las universidades; la gestión de Milei debió postergar el tratamiento del pacto con EE.UU.",
-      "titulo_info": "El Senado arrancó sesión para aprobar el presupuesto 2027 y el Súper RIGI, con acuerdo por universidades y postergación de pacto con EE.UU",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Nuevas reglas para 2027. Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candidatos",
-      "resumen": "El proyecto del Gobierno fue avalado por 139 votos a favor, 113 en contra y una abstención; la iniciativa contempla el casillero de lista completa en la boleta única de papel; flexibiliza las restricciones de campaña y reduce el financiamiento público electoral",
-      "titulo_info": "Diputados aprobó la reforma electoral que suspende las PASO e implementa la Ficha Limpia para las elecciones de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Es para la criminal Thatcher\". Así fue el momento en el que un diputado rompió una bandera británica en el debate por la ley Malvinas",
-      "resumen": "“Ese gesto es en defensa de nuestra soberanía”, vitoreó el legislador chaqueño de Unión por la Patria (UxP); el momento",
-      "titulo_info": "Un diputado de Unión por la Patria rompió una bandera británica durante el debate legislativo sobre la cuestión Malvinas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-diputado-aldo-leiva-rompio-una-bandera-britanica-en-el-debate-por-la-ley-malvinas-es-para-la-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Tercer carril de la Autopista Rosario-Santa Fe: Provincia avanza con los trabajos desde el desvío hacia los puertos de Timbúes",
-      "resumen": "Tras un mes de trabajo, la segunda etapa avanza en un tramo de 2,5 kilómetros. El ministro de Economía de Santa Fe, Pablo Olivares, recorrió la obra junto al administrador de la Dirección Provincial de Vialidad (DPV), Pablo Seghezzo, e integrantes de CAF.",
-      "titulo_info": "La Provincia avanza con las obras del tercer carril de la Autopista Rosario-Santa Fe en un tramo de 2,5 kilómetros tras un mes de trabajo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T14:42:41.370Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288234/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Elecciones 2027: los cambios que introduce la reforma electoral aprobada por el Congreso",
-      "resumen": "El principal y más conocido es la suspensión de las primarias. También habrá modificaciones referidas a las veda, a la boleta única y al debate presidencial, que pasa a ser obligatorio en una instancia de balotaje. El proyecto aprobado diferencia entre cambios permanentes y otros sólo para 2027.",
-      "titulo_info": "El Congreso aprobó la reforma electoral que suspende las PASO, modifica la boleta única y establece el debate obligatorio en balotaje",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T12:03:50.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.ellitoral.com/politica/reformaelectoralintegral-camaradediputados-javiermilei-paso-congreso-fichalimpia-parlasur-elecciones2027-direccionnacionalelectoral-simultaneidad-vedaelectoral_0_McatwqMoHI.html",
-      "fuente": "El Litoral Política"
     }
   ]
 }
