@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19T14:01:53.456Z",
-  "timestamp_epoch": 1797688913,
-  "total_noticias": 18,
+  "last_updated": "2026-12-19T18:17:51.650Z",
+  "timestamp_epoch": 1797704271,
+  "total_noticias": 19,
   "window_days": 7,
   "categorias": [
     {
@@ -9,27 +9,27 @@
       "nombre": "PODER ADQUISITIVO",
       "noticias": [
         {
+          "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-19T18:17:48.706Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
           "titulo": "La Libertad Avanza exige aportes a funcionarios en 8 provincias. Qué porcentaje del sueldo resignan en Entre Ríos",
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-19T14:01:49.342Z",
-          "fechaFormateada": "Ahora",
+          "fechaFormateada": "Hace 4 hs",
           "fuente": "El Entre Ríos"
-        },
-        {
-          "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-19T14:01:48.873Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
         },
         {
           "titulo": "El gobierno aclaró que el sueldo y el SAC no se suman para definir quién paga el aporte extraordinario",
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-19T07:46:25.139Z",
-          "fechaFormateada": "Hace 6 hs",
+          "fechaFormateada": "Hace 10 hs",
           "fuente": "El Entre Ríos"
         },
         {
@@ -37,7 +37,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-19T01:11:52.422Z",
-          "fechaFormateada": "Hace 12 hs",
+          "fechaFormateada": "Hace 17 hs",
           "fuente": "Clarín"
         },
         {
@@ -66,7 +66,7 @@
           "titulo": "Provincia y los gremios estatales firmaron el acta del primer Convenio Colectivo de Trabajo",
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-19T14:01:49.342Z",
+          "fecha": "2026-12-19T18:17:49.647Z",
           "fechaFormateada": "Ahora",
           "fuente": "El Entre Ríos"
         },
@@ -74,7 +74,7 @@
           "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-19T14:01:48.875Z",
+          "fecha": "2026-12-19T18:17:48.709Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -83,7 +83,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-19T14:01:48.875Z",
-          "fechaFormateada": "Ahora",
+          "fechaFormateada": "Hace 4 hs",
           "fuente": "Clarín"
         },
         {
@@ -91,7 +91,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-17T15:00:28.850Z",
-          "fechaFormateada": "Hace 1 día",
+          "fechaFormateada": "Hace 2 días",
           "fuente": "Clarín"
         }
       ]
@@ -155,14 +155,6 @@
           "fecha": "2026-12-16T07:59:21.072Z",
           "fechaFormateada": "Hace 3 días",
           "fuente": "Clarín"
-        },
-        {
-          "titulo": "Por el miedo a las deudas y la baja del consumo, los gastos con tarjetas de crédito cayeron 12% en el último año",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-15T16:41:55.111Z",
-          "fechaFormateada": "Hace 3 días",
-          "fuente": "Clarín"
         }
       ]
     },
@@ -171,10 +163,18 @@
       "nombre": "GOBIERNO",
       "noticias": [
         {
-          "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar l…",
+          "titulo": "“Aires de cambio”: El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-19T14:01:48.875Z",
+          "fecha": "2026-12-19T18:17:48.708Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Caputo dijo que el swap con EE.UU. solo se usará para intervenir en el dólar y que negocia por separado una recompra de bonos",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-19T18:17:48.707Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         }
@@ -182,6 +182,61 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Provincia y los gremios estatales firmaron el acta del primer Convenio Colectivo de Trabajo",
+      "descripcion": "",
+      "url": "https://www.elentrerios.com/",
+      "fecha": "2026-12-19T18:17:49.647Z",
+      "fuente": "El Entre Ríos",
+      "categorias": [
+        "servicios_hogar"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T18:17:48.709Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "servicios_hogar"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "“Aires de cambio”: El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T18:17:48.708Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Caputo dijo que el swap con EE.UU. solo se usará para intervenir en el dólar y que negocia por separado una recompra de bonos",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T18:17:48.707Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-19T18:17:48.706Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo"
+      ],
+      "titulo_src": "llm"
+    },
     {
       "titulo": "La Libertad Avanza exige aportes a funcionarios en 8 provincias. Qué porcentaje del sueldo resignan en Entre Ríos",
       "descripcion": "",
@@ -194,47 +249,13 @@
       "titulo_src": "llm"
     },
     {
-      "titulo": "Provincia y los gremios estatales firmaron el acta del primer Convenio Colectivo de Trabajo",
-      "descripcion": "",
-      "url": "https://www.elentrerios.com/",
-      "fecha": "2026-12-19T14:01:49.342Z",
-      "fuente": "El Entre Ríos",
-      "categorias": [
-        "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "“Nueva era”: diferentes sectores de la agroindustria celebraron la sanción de la nueva Ley de Biocombustibles",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-19T14:01:48.875Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
       "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar l…",
       "descripcion": "",
       "url": "https://www.clarin.com/",
       "fecha": "2026-12-19T14:01:48.875Z",
       "fuente": "Clarín",
       "categorias": [
-        "servicios_hogar",
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-19T14:01:48.873Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "poder_adquisitivo"
+        "servicios_hogar"
       ],
       "titulo_src": "llm"
     },
@@ -369,25 +390,14 @@
         "consumo_masivo"
       ],
       "titulo_src": "llm"
-    },
-    {
-      "titulo": "Por el miedo a las deudas y la baja del consumo, los gastos con tarjetas de crédito cayeron 12% en el último año",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-15T16:41:55.111Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "consumo_masivo"
-      ],
-      "titulo_src": "llm"
     }
   ],
   "alertas": [
     {
-      "titulo": "La Libertad Avanza exige aportes a funcionarios en 8 provincias. Qué porcentaje del sueldo resignan en Entre Ríos",
+      "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
       "impacto": "PODER ADQUISITIVO",
       "tiempo": "Ahora",
-      "fuente": "El Entre Ríos"
+      "fuente": "Clarín"
     },
     {
       "titulo": "Provincia y los gremios estatales firmaron el acta del primer Convenio Colectivo de Trabajo",
@@ -402,7 +412,7 @@
       "fuente": "El Entre Ríos"
     },
     {
-      "titulo": "Diputados convirtió en ley el nuevo régimen de biocombustibles: se elevan los cortes obligatorios y el Gobierno deja de fijar l…",
+      "titulo": "“Aires de cambio”: El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
       "impacto": "GOBIERNO",
       "tiempo": "Ahora",
       "fuente": "Clarín"

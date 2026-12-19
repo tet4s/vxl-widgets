@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-19T14:04:02.085Z",
-  "timestamp_epoch": 1797689042,
+  "last_updated": "2026-12-19T18:20:00.580Z",
+  "timestamp_epoch": 1797704400,
   "total_noticias": 112,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 43
+      "total": 41
     },
     {
       "id": "obras",
@@ -22,14 +22,14 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 21
+      "total": 23
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 44
+      "total": 43
     },
     {
       "id": "santa_fe",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 20
+      "total": 21
     },
     {
       "id": "chaco",
@@ -63,6 +63,32 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Roberto Fernández ganó las elecciones de la UTA y continuará al frente del sindicato por cuatro años más",
+      "resumen": "El histórico dirigente obtuvo más del 75% de los votos y renovó su mandato hasta alcanzar 22 años consecutivos al frente del gremio de los colectiveros. La elección se desarrolló en medio de tensiones con la CGT y de una disputa judicial con sectores opositores.",
+      "titulo_info": "Roberto Fernández ganó las elecciones de la UTA y continuará al frente del sindicato de colectiveros por cuatro años más tras obtener el 75 por ciento de los votos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T18:17:53.710Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/19/934468-roberto-fernandez-gano-las-elecciones-de-la-uta-y-continuara-al-frente-del-sindicato-por-cuatro-anos-mas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Elecciones en la UTA. Roberto Fernández retuvo el control del poderoso gremio de los colectiveros",
+      "resumen": "A los 82 años, logró su quinta reelección gracias a la atomización de la oposición, que compitió con tres listas; el gremio no adhiere el lunes al mini paro de la CGT",
+      "titulo_info": "Roberto Fernández retuvo el control de la UTA tras lograr su quinta reelección al frente del gremio de los colectiveros",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/roberto-fernandez-retuvo-el-control-de-la-uta-el-poderoso-gremio-de-los-colectiveros-nid19122026/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "En Moisés Ville, la gestión de Pullaro avanza con la construcción de 6 nuevas viviendas",
       "resumen": "El Gobierno Provincial ya completó la protección en 200 metros de la defensa y consolidó la primera protección del talud en la parte sur, donde se encuentra la toma de ASSA.",
@@ -638,6 +664,19 @@
       "fuente": "La Nación Política"
     },
     {
+      "titulo": "El Gobierno consiguió la aprobación en el Senado del Súper RIGI y de la ley de Hojarasca",
+      "resumen": "Las dos iniciativas ya contaban con media sanción en Diputados; el régimen de incentivo a las inversiones superiores deberá regresar a la cámara de origen para convalidar los cambios realizados en el recinto",
+      "titulo_info": "El Senado aprobó la ley de Hojarasca y el Súper RIGI, que regresa a Diputados para convalidar los cambios realizados",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-18T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-oficialismo-consiguio-la-aprobacion-del-super-rigi-y-avanza-en-el-tratamiento-de-la-ley-de-nid18122026/",
+      "fuente": "La Nación Política"
+    },
+    {
       "titulo": "Tras la presión de la Casa Rosada. El oficialismo tratará en el Senado la semana próxima el acuerdo con EE.UU",
       "resumen": "Diego Santilli se reunió con Patricia Bullrich y le transmitió la demanda del Ejecutivo de no postergar el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI) entre ambos países",
       "titulo_info": "El oficialismo tratará la semana próxima en el Senado el acuerdo comercial con EE.UU. tras un pedido de la Casa Rosada",
@@ -648,19 +687,6 @@
         "gobierno"
       ],
       "url": "https://www.lanacion.com.ar/politica/tras-la-presion-de-la-casa-rosada-el-oficialismo-tratara-la-semana-proxima-el-acuerdo-con-estados-nid18122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Megasesión. El Gobierno consiguió la aprobación en el Senado del Súper RIGI y de la ley de Hojarasca",
-      "resumen": "Las dos iniciativas ya contaban con media sanción en Diputados; el régimen de incentivo a las inversiones superiores deberá regresar a la cámara de origen para convalidar los cambios realizados en el recinto",
-      "titulo_info": "El Gobierno consiguió la aprobación en el Senado del Súper RIGI y de la Ley de Hojarasca y las iniciativas con media sanción volverán a Diputados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-oficialismo-consiguio-la-aprobacion-del-super-rigi-y-avanza-en-el-tratamiento-de-la-ley-de-nid18122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -1511,32 +1537,6 @@
         "gobierno"
       ],
       "url": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Ley Malvinas. Sin menciones al Reino Unido, con retoques que todavía generan resistencia y la sombra de Santiago Caputo",
-      "resumen": "El Gobierno excluyó al periodismo y la diplomacia de eventuales sanciones por “injerencia” en procesos electorales y modera sanciones a empresas; críticas de la oposición",
-      "titulo_info": "El Gobierno excluyó al periodismo y la diplomacia de sanciones por injerencia en la ley de reforma sobre Malvinas que genera resistencia",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/ley-malvinas-sin-menciones-al-reino-unido-con-retoques-que-todavia-generan-resistencia-y-la-sombra-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Jugada en espejo. Tras la sanción de la ley provincial, La Cámpora impulsa un proyecto contra la ludopatía en la Capital",
-      "resumen": "La iniciativa prevé la prohibición de la publicidad de las apuestas y establece el aporte de empresas del juego al financiamiento de clubes de barrio",
-      "titulo_info": "La Cámpora presentó un proyecto contra la ludopatía en la Capital para prohibir la publicidad de apuestas y financiar clubes de barrio",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/tras-la-sancion-de-la-ley-en-buenos-aires-la-campora-impulsa-un-proyecto-contra-la-ludopatia-en-la-nid17122026/",
       "fuente": "La Nación Política"
     }
   ]
