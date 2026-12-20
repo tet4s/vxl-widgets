@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-20T06:10:31.924Z",
-  "timestamp_epoch": 1797747031,
-  "total_noticias": 113,
+  "last_updated": "2026-12-20T13:14:02.380Z",
+  "timestamp_epoch": 1797772442,
+  "total_noticias": 114,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 39
+      "total": 38
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 26
+      "total": 28
     },
     {
       "id": "gobierno",
@@ -29,17 +29,17 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 41
+      "total": 39
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 8
+      "total": 9
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 34
+      "total": 35
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 22
+      "total": 23
     },
     {
       "id": "chaco",
@@ -63,6 +63,58 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "La reforma electoral de Llaryora y Passerini: modernización, autonomía y una encerrona a la oposición",
+      "resumen": "El oficialismo provincial y municipal avanza en tándem para reducir de 90 a 60 días el plazo de convocatoria a las urnas de cara a 2027. Mientras el peronismo exhibe virtudes de agilidad y actualización normativa, el arco opositor queda expuesto en su propia fragmentación.",
+      "titulo_info": "El oficialismo provincial y municipal avanza con el proyecto de reforma electoral para reducir los plazos de votación hacia 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-20T13:11:57.329Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/20/la-reforma-electoral-de-llaryora-y-passerini-modernizacion-autonomia-y-una-encerrona-a-la-oposicion/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Misiones separó sus elecciones de las nacionales y convocó a votar el 4 de abril de 2027",
+      "resumen": "",
+      "titulo_info": "El gobierno de Misiones separó sus elecciones de las nacionales y convocó oficialmente a votar para el 4 de abril de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-20T13:11:56.631Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/politica/misiones-separo-sus-elecciones-de-las-nacionales-y-convoco-a-votar-el-4-de-abril-de-2027.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Habrá restricciones de circulación sobre el puente Banana este domingo",
+      "resumen": "El tránsito estará habilitado pero será alternado, de a un vehículo por vez. Solicitan precaución a los conductores.",
+      "titulo_info": "Habrá restricciones de circulación con tránsito alternado este domingo sobre el puente Banana",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-20T13:11:55.888Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/20/934630-habra-restricciones-de-circulacion-sobre-el-puente-banana-este-domingo",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Unos 13 mil misioneros se verán beneficiados con 17 obras en el plan de electrificación rural",
+      "resumen": "Mediante financiamiento externo por más de 33 mil millones de pesos, el gobierno de Misiones encarará las diversas obras de electrificación",
+      "titulo_info": "El gobierno de Misiones presentó el plan de electrificación rural con financiamiento externo para 17 obras que beneficiarán a 13 mil misioneros",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-20T13:11:55.888Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/20/934114-unos-13-mil-misioneros-se-veran-beneficiados-con-17-obras-en-el-plan-de-electrificacion-rural",
+      "fuente": "Territorio Digital"
+    },
     {
       "titulo": "Atucha: el Gobierno abre una licitación para construir un nuevo reactor nuclear de hasta US$1.200 millones",
       "resumen": "",
@@ -166,6 +218,19 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/19/934468-roberto-fernandez-gano-las-elecciones-de-la-uta-y-continuara-al-frente-del-sindicato-por-cuatro-anos-mas",
       "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "El PJ de Santa Fe asumió el compromiso de construir un horizonte de futuro",
+      "resumen": "La reunión fue presidida por Luis Rubeo y emitió un crítico documento sobre la situación nacional y provincial. El texto convoca a los que \"deseen ser parte de la reconstrucción que devuelva felicidad y justicia distributiva a nuestro pueblo\".",
+      "titulo_info": "El PJ de Santa Fe asumió el compromiso de construir un horizonte de futuro tras una reunión presidida por Luis Rubeo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T16:24:13.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/partidojusticialista-santafe-congresoprovincial-luisrubeo-frenteelectoral-pactodemayo-peronismosantafesino_0_vpw8SQ1Koy.html",
+      "fuente": "El Litoral Política"
     },
     {
       "titulo": "Elecciones en la UTA. Roberto Fernández retuvo el control del poderoso gremio de los colectiveros",
@@ -1155,7 +1220,7 @@
     },
     {
       "titulo": "En Santa Catalina se inauguró el mayor parque solar de la provincia",
-      "resumen": "El gobernador de Corrientes, junto al presidente del Grupo Corven y al CEO de Coral Energía inauguraron la planta solar fotovoltaica que demandó una millonaria…",
+      "resumen": "",
       "titulo_info": "El gobernador inauguró en Santa Catalina el mayor parque solar fotovoltaico de la provincia de Corrientes",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T23:33:32.224Z",
@@ -1494,58 +1559,6 @@
       ],
       "url": "/noticias/2026/12/17/483295-un-joven-de-18-anos-fue-detenido-por-apunalar-y-matar-a-su-padre-en-gobernador-mansilla",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Sin PASO, así quedó el cronograma electoral rumbo a las presidenciales de 2027",
-      "resumen": "La reforma electoral sancionada por el Congreso deja una sola instancia nacional: las generales del 24 de octubre, con un eventual balotaje el 21 de noviembre. Mientras tanto, una decena de provincias ya fijó fecha para votar por separado.",
-      "titulo_info": "Sin PASO, elecciones presidenciales 2027 con generales el 24 de octubre y balotaje el 21 de noviembre",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:43.470Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/17/934003-sin-paso-asi-quedo-el-cronograma-electoral-rumbo-a-las-presidenciales-de-2027",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Ley Malvinas: con numerosos cambios, el oficialismo logró la media sanción en Diputados",
-      "resumen": "",
-      "titulo_info": "El oficialismo logró en Diputados la media sanción del proyecto de Ley Malvinas tras introducir numerosos cambios",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:43.994Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "La intimidad de una cena con rosca política: el saludo entre Bullrich y Melconian, los enviados de Milei y charlas en tono electoral",
-      "resumen": "",
-      "titulo_info": "Bullrich y Melconian se saludaron en una cena con enviados de Milei y charlas electorales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:43.994Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El FMI aprobó la tercera revisión del acuerdo con la Argentina y habilitó un desembolso de u$s900 millones",
-      "resumen": "El organismo destacó el sobrecumplimiento de la meta de reservas, la desaceleración de la inflación y los avances en las reformas estructurales. Otorgó un waiver por el incumplimiento de la pauta de superávit primario de junio y pidió acelerar el regreso a los mercados internacionales de deuda",
-      "titulo_info": "El FMI aprobó la tercera revisión del acuerdo con Argentina y habilitó un desembolso de u$s900 millones, destacando metas cumplidas y desaceleración inflacionaria",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:43.470Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/15/933586-el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-habilito-un-desembolso-de-us900-millones",
-      "fuente": "Territorio Digital"
     }
   ]
 }

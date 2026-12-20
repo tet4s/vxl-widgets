@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T06:13:17.927Z",
+  "actualizado": "2026-12-20T13:17:19.116Z",
   "items": {
     "parana|crisologo larralde entre avenida de las americas y division de los andes|obra en la via publica": {
       "item": {
@@ -117,7 +117,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "domingo 20 de diciembre de 2026 24.8ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "domingo 20 de diciembre de 2026 26.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -133,7 +133,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "domingo 20 de diciembre de 2026 24.8ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "domingo 20 de diciembre de 2026 26.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -365,6 +365,70 @@
       "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
       "recuperada": false
     },
+    "parana|larramendi|obra en la via publica": {
+      "item": {
+        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
+        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-10T00:00:00-03:00",
+        "fecha_raw": "2026-12-10T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Larramendi"
+        ],
+        "resumen": "Larramendi",
+        "descripcion": "Larramendi",
+        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
+        "lat": -31.71204004163131,
+        "lon": -60.55855622038711,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Larramendi",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-24T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 24/12 02:59"
+        },
+        "vigente_hasta": "2026-12-24T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.71204004163131,
+                -60.55855622038711
+              ]
+            ],
+            "calle": "Larramendi",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
+            "vence": "2026-12-24T02:59:00.000Z",
+            "vigencia": "explicita",
+            "entre": "",
+            "texto": "Larramendi"
+          }
+        ],
+        "puntos": [
+          [
+            -31.71204004163131,
+            -60.55855622038711
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-11T00:05:24.212Z",
+      "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
+      "recuperada": false
+    },
     "parana|larramendi|": {
       "item": {
         "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
@@ -427,70 +491,6 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-11T15:01:26.467Z",
       "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
-      "recuperada": false
-    },
-    "parana|larramendi|obra en la via publica": {
-      "item": {
-        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
-        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
-        "horario": "de 3 a 1",
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Larramendi"
-        ],
-        "resumen": "Larramendi",
-        "descripcion": "Larramendi",
-        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
-        "lat": -31.71204004163131,
-        "lon": -60.55855622038711,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Larramendi",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-24T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 24/12 02:59"
-        },
-        "vigente_hasta": "2026-12-24T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.71204004163131,
-                -60.55855622038711
-              ]
-            ],
-            "calle": "Larramendi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
-            "vence": "2026-12-24T02:59:00.000Z",
-            "vigencia": "explicita",
-            "entre": "",
-            "texto": "Larramendi"
-          }
-        ],
-        "puntos": [
-          [
-            -31.71204004163131,
-            -60.55855622038711
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-11T00:05:24.212Z",
-      "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
       "recuperada": true
     },
     "parana|larramendi|repavimentacion": {
