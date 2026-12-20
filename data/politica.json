@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-20T00:51:44.364Z",
-  "timestamp_epoch": 1797727904,
-  "total_noticias": 114,
+  "last_updated": "2026-12-20T06:10:31.924Z",
+  "timestamp_epoch": 1797747031,
+  "total_noticias": 113,
   "window_days": 7,
   "categorias": [
     {
@@ -17,7 +17,7 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 43
+      "total": 42
     },
     {
       "id": "elecciones",
@@ -29,7 +29,7 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 42
+      "total": 41
     },
     {
       "id": "santa_fe",
@@ -1155,7 +1155,7 @@
     },
     {
       "titulo": "En Santa Catalina se inauguró el mayor parque solar de la provincia",
-      "resumen": "",
+      "resumen": "El gobernador de Corrientes, junto al presidente del Grupo Corven y al CEO de Coral Energía inauguraron la planta solar fotovoltaica que demandó una millonaria…",
       "titulo_info": "El gobernador inauguró en Santa Catalina el mayor parque solar fotovoltaico de la provincia de Corrientes",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T23:33:32.224Z",
@@ -1546,19 +1546,6 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/15/933586-el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-habilito-un-desembolso-de-us900-millones",
       "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Senado nacional sesiona para aprobar el Presupuesto, con el aumento para las Universidades",
-      "resumen": "",
-      "titulo_info": "El Senado nacional sesiona para aprobar el Presupuesto, que incluye un aumento para las Universidades",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:42.559Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/17/483274-senado-nacional-sesiona-para-aprobar-el-presupuesto-con-el-aumento-para-las-universidades",
-      "fuente": "APF Digital"
     }
   ]
 }
