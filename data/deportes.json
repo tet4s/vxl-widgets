@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:04:25.400Z",
+  "actualizado": "2026-12-20T00:52:34.642Z",
   "ciudades": [
     {
       "id": "parana",
@@ -1771,8 +1771,8 @@
                     "contexto": "Conferencia Sur",
                     "local": "DEP. VIEDMA",
                     "visitante": "REGATAS (SN)",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 48,
+                    "marcador_visitante": 48,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2173/114689",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2149/114733"
@@ -1808,8 +1808,8 @@
                     "contexto": "Conferencia Sur",
                     "local": "DEP. VIEDMA",
                     "visitante": "REGATAS (SN)",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 48,
+                    "marcador_visitante": 48,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2173/114689",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2149/114733"
@@ -1956,8 +1956,8 @@
                     "contexto": "Conferencia Sur",
                     "local": "VILLA MITRE (BB)",
                     "visitante": "CENTRAL ENTRERRIANO",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 29,
+                    "marcador_visitante": 37,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
@@ -2104,8 +2104,8 @@
                     "contexto": "Conferencia Sur",
                     "local": "VILLA MITRE (BB)",
                     "visitante": "CENTRAL ENTRERRIANO",
-                    "marcador_local": 0,
-                    "marcador_visitante": 0,
+                    "marcador_local": 29,
+                    "marcador_visitante": 37,
                     "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2371/112530",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/1458/113317"
@@ -2498,26 +2498,26 @@
                   "pts": 20,
                   "pct": "81,8",
                   "ultimo": {
-                    "fecha": "2026-12-14T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "MITRE (POSADAS)",
-                    "visitante": "SALTA BASKET",
-                    "marcador_local": 81,
-                    "marcador_visitante": 89,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1725/115054",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2641/112545"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-19T21:30:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "SALTA BASKET",
                     "visitante": "EL CEIBO (SF)",
+                    "marcador_local": 24,
+                    "marcador_visitante": 10,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2039/114853"
+                  },
+                  "proximo": {
+                    "fecha": "2027-01-10T00:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SALTA BASKET",
+                    "visitante": "AMANCAY (LR)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2039/114853"
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2168/112811"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,
@@ -2535,25 +2535,25 @@
                   "pts": 18,
                   "pct": "80,0",
                   "ultimo": {
-                    "fecha": "2026-12-17T22:00:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "INDEPENDIENTE (SDE)",
-                    "visitante": "SAN ISIDRO",
-                    "marcador_local": 81,
-                    "marcador_visitante": 87,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1883/114369",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-19T21:30:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "AMANCAY (LR)",
                     "visitante": "SAN ISIDRO",
+                    "marcador_local": 18,
+                    "marcador_visitante": 26,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2168/112811",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-20T21:30:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "RIACHUELO (LR)",
+                    "visitante": "SAN ISIDRO",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2168/112811",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1903/115104",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
                   },
                   "cambio_fuente": null,
@@ -2693,7 +2693,17 @@
                     "logo_local": "https://www.laliganacional.com.ar/escudos/1691/114985",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2501/114142"
                   },
-                  "proximo": null,
+                  "proximo": {
+                    "fecha": "2027-01-20T00:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SANTA PAULA (G)",
+                    "visitante": "RIACHUELO (LR)",
+                    "marcador_local": null,
+                    "marcador_visitante": null,
+                    "estado": "programado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1691/114985",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1903/115104"
+                  },
                   "cambio_fuente": null,
                   "cambio": 0,
                   "destacado": false
@@ -2747,26 +2757,26 @@
                   "pts": 17,
                   "pct": "54,5",
                   "ultimo": {
-                    "fecha": "2026-12-10T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "AMANCAY (LR)",
-                    "visitante": "JUJUY BASQUET",
-                    "marcador_local": 73,
-                    "marcador_visitante": 87,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2168/112811",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2729/112674"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-19T21:30:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "AMANCAY (LR)",
                     "visitante": "SAN ISIDRO",
+                    "marcador_local": 18,
+                    "marcador_visitante": 26,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2168/112811",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
+                  },
+                  "proximo": {
+                    "fecha": "2027-01-10T00:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "SALTA BASKET",
+                    "visitante": "AMANCAY (LR)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2168/112811",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2043/114446"
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2168/112811"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,
@@ -2821,25 +2831,25 @@
                   "pts": 18,
                   "pct": "50,0",
                   "ultimo": {
-                    "fecha": "2026-12-17T21:30:00-03:00",
-                    "contexto": "Conferencia Norte",
-                    "local": "JUJUY BASQUET",
-                    "visitante": "EL CEIBO (SF)",
-                    "marcador_local": 90,
-                    "marcador_visitante": 70,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2729/112674",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2039/114853"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-19T21:30:00-03:00",
                     "contexto": "Conferencia Norte",
                     "local": "SALTA BASKET",
                     "visitante": "EL CEIBO (SF)",
+                    "marcador_local": 24,
+                    "marcador_visitante": 10,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2039/114853"
+                  },
+                  "proximo": {
+                    "fecha": "2026-12-21T22:00:00-03:00",
+                    "contexto": "Conferencia Norte",
+                    "local": "BARRIO JARDIN (T)",
+                    "visitante": "EL CEIBO (SF)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2641/112545",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2501/114142",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2039/114853"
                   },
                   "cambio_fuente": null,

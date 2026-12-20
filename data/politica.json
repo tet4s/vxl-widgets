@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19T22:03:35.292Z",
-  "timestamp_epoch": 1797717815,
-  "total_noticias": 113,
+  "last_updated": "2026-12-20T00:51:44.364Z",
+  "timestamp_epoch": 1797727904,
+  "total_noticias": 114,
   "window_days": 7,
   "categorias": [
     {
@@ -12,7 +12,7 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 25
+      "total": 26
     },
     {
       "id": "gobierno",
@@ -39,7 +39,7 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 33
+      "total": 34
     },
     {
       "id": "corrientes",
@@ -64,6 +64,19 @@
   ],
   "noticias": [
     {
+      "titulo": "Atucha: el Gobierno abre una licitación para construir un nuevo reactor nuclear de hasta US$1.200 millones",
+      "resumen": "",
+      "titulo_info": "El Gobierno nacional abrió una licitación para construir un nuevo reactor nuclear en Atucha por hasta 1.200 millones de dólares",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-20T00:49:43.727Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/19/483664-atucha-el-gobierno-abre-una-licitacion-para-construir-un-nuevo-reactor-nuclear-de-hasta-us1200-millones",
+      "fuente": "APF Digital"
+    },
+    {
       "titulo": "Sesión 19: Es Ley la Declaración de Emergencia Climática e Hídrica en la provincia",
       "resumen": "",
       "titulo_info": "Es ley la declaración de emergencia climática e hídrica en la provincia tras su aprobación",
@@ -77,19 +90,6 @@
       "fuente": "Diputados Corrientes"
     },
     {
-      "titulo": "Corrientes: corte total de la ruta provincial 40 por la creciente del Aguapey y Galarza quedó aislada",
-      "resumen": "La Dirección Provincial de Vialidad dispuso este sábado la interrupción total del tránsito entre los kilómetros 40 y 42, en zona de Santo Tomé, por agua sobre la calzada.",
-      "titulo_info": "La Dirección Provincial de Vialidad dispuso el corte total de la ruta provincial 40 por la creciente del Aguapey y Galarza quedó aislada",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T22:01:28.918Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/19/934573-corrientes-corte-total-de-la-ruta-provincial-40-por-la-creciente-del-aguapey-y-galarza-quedo-aislada",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "Los efectos del modelo libertario que descubre el presupuesto bonaerense 2027",
       "resumen": "El proyecto de gastos de Axel Kicillof destina el 62,7 por ciento de los recursos a servicios sociales y prevé fuertes incrementos en educación, asistencia alimentaria e infraestructura. El impacto del ajuste de Milei en el empleo, la industria y el consumo.",
       "titulo_info": "El proyecto de presupuesto bonaerense 2027 presentado por Axel Kicillof destina el 62,7 por ciento de los recursos a servicios sociales frente al ajuste nacional",
@@ -101,6 +101,19 @@
       ],
       "url": "https://www.pagina12.com.ar/2026/12/19/los-efectos-del-modelo-libertario-que-descubre-el-presupuesto-bonaerense-2027/",
       "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Corrientes: corte total de la ruta provincial 40 por la creciente del Aguapey y Galarza quedó aislada",
+      "resumen": "La Dirección Provincial de Vialidad dispuso este sábado la interrupción total del tránsito entre los kilómetros 40 y 42, en zona de Santo Tomé, por agua sobre la calzada.",
+      "titulo_info": "La Dirección Provincial de Vialidad dispuso el corte total de la ruta provincial 40 por la creciente del Aguapey y Galarza quedó aislada",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T22:01:28.918Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/19/934573-corrientes-corte-total-de-la-ruta-provincial-40-por-la-creciente-del-aguapey-y-galarza-quedo-aislada",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "En el arranque del año electoral, Javier Milei autoriza cambios en la gestión y en la política del Gobierno",
@@ -1090,7 +1103,7 @@
     },
     {
       "titulo": "Corrientes modernizará los controles de traslado de ganado mediante un convenio entre Rentas y la Policía",
-      "resumen": "",
+      "resumen": "El acuerdo permitirá al personal policial consultar y verificar guías de traslado, marcas y señales a través de una plataforma digital. La Jefatura de Policía…",
       "titulo_info": "Corrientes modernizará los controles de traslado de ganado mediante un convenio firmado entre Rentas y la Policía",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T23:33:32.224Z",

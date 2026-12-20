@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-19T22:06:31.629Z",
-  "timestamp_epoch": 1797717991,
+  "timestamp": "2026-12-20T00:54:40.530Z",
+  "timestamp_epoch": 1797728080,
   "source": "vxl-transito-ar",
   "cantidad": 9,
   "items": [
@@ -113,7 +113,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "sábado 19 de diciembre de 2026 29.4ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "sábado 19 de diciembre de 2026 27.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -129,7 +129,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "sábado 19 de diciembre de 2026 29.4ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "sábado 19 de diciembre de 2026 27.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -194,62 +194,6 @@
         [
           -31.737032534185293,
           -60.520768253695216
-        ]
-      ]
-    },
-    {
-      "id": "bing-apf-corrientes:Paraná: Modifican los recorridos del transporte ur…",
-      "titulo": "Paraná: Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes",
-      "categoria": "obras",
-      "tipo": "obra",
-      "fecha": "2026-12-19T00:00:00-03:00",
-      "fecha_raw": "2026-12-19T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "",
-      "calles": [
-        "La Paz"
-      ],
-      "resumen": "La Paz",
-      "descripcion": "La Paz",
-      "enlace": "https://www.apfdigital.com.ar/noticias/2026/10/19/475379-parana-modifican-los-recorridos-del-transporte-urbano-y-metropolitano-por-trabajos-en-calles-la-paz-y-corrientes",
-      "lat": -31.729742474037238,
-      "lon": -60.524545354427055,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2027-01-04T02:59:00.000Z",
-        "tipo": "explicita",
-        "detalle": "hasta el 04/01 02:59"
-      },
-      "vigente_hasta": "2027-01-04T02:59:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.729742474037238,
-              -60.524545354427055
-            ]
-          ],
-          "calle": "La Paz",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes La medida rige desde este lunes 19 de octubre, de manera temporal, e incluye modificaciones en ocho líneas del servicio público.",
-          "entre": "",
-          "texto": "La Paz"
-        }
-      ],
-      "puntos": [
-        [
-          -31.729742474037238,
-          -60.524545354427055
         ]
       ]
     },
@@ -335,6 +279,62 @@
         [
           -31.7278727,
           -60.5264172
+        ]
+      ]
+    },
+    {
+      "id": "bing-apf-corrientes:Paraná: Modifican los recorridos del transporte ur…",
+      "titulo": "Paraná: Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes",
+      "categoria": "obras",
+      "tipo": "obra",
+      "fecha": "2026-12-19T00:00:00-03:00",
+      "fecha_raw": "2026-12-19T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "La Paz"
+      ],
+      "resumen": "La Paz",
+      "descripcion": "La Paz",
+      "enlace": "https://www.apfdigital.com.ar/noticias/2026/10/19/475379-parana-modifican-los-recorridos-del-transporte-urbano-y-metropolitano-por-trabajos-en-calles-la-paz-y-corrientes",
+      "lat": -31.729742474037238,
+      "lon": -60.524545354427055,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2027-01-04T02:59:00.000Z",
+        "tipo": "explicita",
+        "detalle": "hasta el 04/01 02:59"
+      },
+      "vigente_hasta": "2027-01-04T02:59:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.729742474037238,
+              -60.524545354427055
+            ]
+          ],
+          "calle": "La Paz",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes La medida rige desde este lunes 19 de octubre, de manera temporal, e incluye modificaciones en ocho líneas del servicio público.",
+          "entre": "",
+          "texto": "La Paz"
+        }
+      ],
+      "puntos": [
+        [
+          -31.729742474037238,
+          -60.524545354427055
         ]
       ]
     },
@@ -534,8 +534,8 @@
       "tipo": "corte_total",
       "fecha": "2026-12-10T00:00:00-03:00",
       "fecha_raw": "2026-12-10T00:00:00-03:00",
-      "horario": "de 3 a 1",
-      "motivo": "Obra en la vía pública",
+      "horario": "hasta 90",
+      "motivo": "",
       "franja": "",
       "calles": [
         "Larramendi"
@@ -569,7 +569,7 @@
           "calle": "Larramendi",
           "desde": null,
           "hasta": null,
-          "motivo": "Obra en la vía pública",
+          "motivo": "",
           "franja": "",
           "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
           "vence": "2026-12-24T02:59:00.000Z",
