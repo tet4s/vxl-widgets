@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T18:18:30.521Z",
+  "actualizado": "2026-12-20T22:19:56.041Z",
   "ciudades": [
     {
       "id": "parana",
@@ -2026,27 +2026,17 @@
                   "pts": 18,
                   "pct": "50,0",
                   "ultimo": {
-                    "fecha": "2026-12-18T21:30:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "UNIÓN (MDP)",
-                    "visitante": "GIMNASIA (LP)",
-                    "marcador_local": 90,
-                    "marcador_visitante": 86,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2378/115029",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-20T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "QUILMES (MDP)",
                     "visitante": "GIMNASIA (LP)",
-                    "marcador_local": null,
-                    "marcador_visitante": null,
-                    "estado": "programado",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/2377/112559",
                     "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
                   },
+                  "proximo": null,
                   "cambio_fuente": null,
                   "cambio": 0,
                   "destacado": false
@@ -2100,26 +2090,26 @@
                   "pts": 15,
                   "pct": "50,0",
                   "ultimo": {
-                    "fecha": "2026-12-11T20:30:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "RACING (A)",
-                    "visitante": "RIVER",
-                    "marcador_local": 92,
-                    "marcador_visitante": 82,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/83/113741",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/85/114766"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-20T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "RIVER",
                     "visitante": "LA UNIÓN (C)",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/85/114766",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1420/113925"
+                  },
+                  "proximo": {
+                    "fecha": "2027-01-11T00:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "RIVER",
+                    "visitante": "PROVINCIAL (R)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
                     "logo_local": "https://www.laliganacional.com.ar/escudos/85/114766",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1420/113925"
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1761/114897"
                   },
                   "cambio_fuente": null,
                   "cambio": 1,
@@ -2137,26 +2127,26 @@
                   "pts": 16,
                   "pct": "45,4",
                   "ultimo": {
-                    "fecha": "2026-12-11T21:30:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "DEP. NORTE",
-                    "visitante": "QUILMES (MDP)",
-                    "marcador_local": 70,
-                    "marcador_visitante": 63,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1640/114179",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2377/112559"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-20T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "QUILMES (MDP)",
                     "visitante": "GIMNASIA (LP)",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2377/112559",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
+                  },
+                  "proximo": {
+                    "fecha": "2027-01-12T00:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "UNIÓN (MDP)",
+                    "visitante": "QUILMES (MDP)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/2377/112559",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2420/113230"
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/2378/115029",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2377/112559"
                   },
                   "cambio_fuente": null,
                   "cambio": 1,
@@ -2248,26 +2238,26 @@
                   "pts": 18,
                   "pct": "38,4",
                   "ultimo": {
-                    "fecha": "2026-12-16T21:00:00-03:00",
-                    "contexto": "Conferencia Sur",
-                    "local": "LA UNIÓN (C)",
-                    "visitante": "ROCAMORA",
-                    "marcador_local": 104,
-                    "marcador_visitante": 51,
-                    "estado": "finalizado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/1420/113925",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1385/112972"
-                  },
-                  "proximo": {
                     "fecha": "2026-12-20T21:00:00-03:00",
                     "contexto": "Conferencia Sur",
                     "local": "RIVER",
                     "visitante": "LA UNIÓN (C)",
+                    "marcador_local": 0,
+                    "marcador_visitante": 0,
+                    "estado": "finalizado",
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/85/114766",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1420/113925"
+                  },
+                  "proximo": {
+                    "fecha": "2027-01-12T00:00:00-03:00",
+                    "contexto": "Conferencia Sur",
+                    "local": "LA UNIÓN (C)",
+                    "visitante": "VILLA MITRE (BB)",
                     "marcador_local": null,
                     "marcador_visitante": null,
                     "estado": "programado",
-                    "logo_local": "https://www.laliganacional.com.ar/escudos/85/114766",
-                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/1420/113925"
+                    "logo_local": "https://www.laliganacional.com.ar/escudos/1420/113925",
+                    "logo_visitante": "https://www.laliganacional.com.ar/escudos/2371/112530"
                   },
                   "cambio_fuente": null,
                   "cambio": 0,

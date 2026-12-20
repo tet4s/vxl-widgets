@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T18:18:30.370Z",
-  "timestamp_epoch": 1797790710,
+  "last_updated": "2026-12-20T22:19:55.857Z",
+  "timestamp_epoch": 1797805195,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
@@ -12,30 +12,41 @@
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 7
+      "total": 6
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 9
+      "total": 11
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 6
+      "total": 7
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 25
+      "total": 23
     }
   ],
   "noticias": [
     {
-      "titulo": "Una cámara filmó cuando un motociclista se cayó y murió en Concordia",
+      "titulo": "Tres pibes murieron en un choque entre un auto y dos motos en Córdoba",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/cordoba-tres-jovenes-de-15-18-y-19-anos-murieron-en-un-choque-entre-un-auto-y-dos-motos.htm",
+      "fecha": "2026-12-20T22:19:05.535Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Una cámara filmó cuando un motociclista se mató solo en Concordia",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/una-camara-de-seguridad-registro-el-accidente-en-el-que-murio-un-motociclista-en-concordia.htm",
-      "fecha": "2026-12-20T18:17:39.774Z",
+      "fecha": "2026-12-20T22:19:05.535Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -43,10 +54,10 @@
       ]
     },
     {
-      "titulo": "Un conductor borracho atacó a dos policías en un control de Gualeguaychú",
+      "titulo": "Borracho y con 2,97 de alcohol, atacó a policías en Gualeguaychú",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/tenia-2-97-gramos-de-alcohol-en-sangre-y-ataco-a-dos-agentes-durante-un-control-en-gualeguaychu.htm",
-      "fecha": "2026-12-20T18:17:39.774Z",
+      "fecha": "2026-12-20T22:19:05.535Z",
       "fuente": "Elonce",
       "lugar": "Gualeguaychú",
       "categorias": [
@@ -54,10 +65,10 @@
       ]
     },
     {
-      "titulo": "Un choque de camiones en la Ruta 5 dejó un muerto y dos heridos graves",
+      "titulo": "Un camionero muerto y dos heridos graves en un choque en la Ruta 5",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/choque-multiple-de-camiones-en-la-ruta-5-un-conductor-murio-y-otros-dos-resultaron-heridos-graves.htm",
-      "fecha": "2026-12-20T18:17:39.774Z",
+      "fecha": "2026-12-20T22:19:05.535Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -68,7 +79,7 @@
       "titulo": "Un motociclista murió al chocar contra un guardarraíl en Paraná",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/murio-motociclista-tras-chocar-contra-guardarrail-en-acceso-norte.htm",
-      "fecha": "2026-12-20T18:17:39.774Z",
+      "fecha": "2026-12-20T22:19:05.535Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -76,10 +87,10 @@
       ]
     },
     {
-      "titulo": "Tres detenidos, cocaína y plata secuestradas en dos allanamientos",
+      "titulo": "Tres detenidos por drogas y plata en dos allanamientos",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detenidos-y-secuestro-de-cocaina-en-allanamientos-por-narcomenudeo.htm",
-      "fecha": "2026-12-20T18:17:39.774Z",
+      "fecha": "2026-12-20T22:19:05.535Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -90,11 +101,44 @@
       "titulo": "Atacaron a tiros a prefectos en Salto Grande y escaparon a la costa",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/salto-grande-atacaron-a-tiros-a-efectivos-de-prefectura.htm",
-      "fecha": "2026-12-20T18:17:39.774Z",
+      "fecha": "2026-12-20T22:19:05.535Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "hechos"
+      ]
+    },
+    {
+      "titulo": "Un joven quedó grave tras chocar en moto con una camioneta en Ubajay",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/un-joven-sufrio-lesiones-graves-tras-el-choque-entre-moto-y-camioneta-en-ubajay.htm",
+      "fecha": "2026-12-20T22:19:05.535Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un joven en Paraná y le secuestraron un arma casera",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-un-joven-armado-que-habria-amenazado-a-otro-hombre-en-parana.htm",
+      "fecha": "2026-12-20T22:19:05.535Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un hombre denunciado por hacer disparos en Los Hornos",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-tras-una-denuncia-por-disparos-en-barrio-los-hornos.htm",
+      "fecha": "2026-12-20T22:19:05.535Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
       ]
     },
     {
@@ -104,28 +148,6 @@
       "fecha": "2026-12-20T18:17:39.774Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Un automovilista quedó grave tras chocar en un puente cerca de Villa Elisa",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-conductor-sufrio-graves-heridas-tras-un-impacto-sobre-un-puente-de-la-ruta-130.htm",
-      "fecha": "2026-12-20T18:17:39.774Z",
-      "fuente": "Elonce",
-      "lugar": "Villa Elisa",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre denunciado por hacer disparos en barrio Los Hornos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-tras-una-denuncia-por-disparos-en-barrio-los-hornos.htm",
-      "fecha": "2026-12-20T18:17:39.774Z",
-      "fuente": "Elonce",
-      "lugar": "",
       "categorias": [
         "detenciones"
       ]
@@ -160,11 +182,11 @@
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
-        "hechos"
+        "causas"
       ]
     },
     {
-      "titulo": "Un motociclista murió al chocar con una camioneta en la ruta 11 en Recreo Sur",
+      "titulo": "Un motociclista murió en un choque contra una camioneta en Recreo Sur",
       "descripcion": "El accidente ocurrió durante la mañana del domingo, en la intersección de la Ruta Nacional 11 y calle Ayacucho. La víctima conducía una Honda CB Twister que colisionó con una Volkswagen Amarok. El conductor de la camioneta fue imputado y continuará en libertad mientras se realiz…",
       "url": "https://www.ellitoral.com/sucesos/fatal-accidente-recreo-sur-murio-motociclista-colision-recreo-sur_0_ts2B8fcVyI.html",
       "fecha": "2026-12-20T15:39:56.000Z",
@@ -175,7 +197,7 @@
       ]
     },
     {
-      "titulo": "Un auto quedó destruido tras incendiarse en la madrugada en barrio Barranquitas",
+      "titulo": "Un auto quedó destruido tras incendiarse en la calle Derqui en barrio Barranquitas",
       "descripcion": "El siniestro ocurrió durante la madrugada del domingo en calle Derqui al 3700. Una dotación de Bomberos Zapadores trabajó para extinguir las llamas que afectaban a un Fiat Tipo estacionado frente a una vivienda. Al inspeccionar el vehículo, los efectivos advirtieron que tenía la…",
       "url": "https://www.ellitoral.com/sucesos/incendio-destruccion-total-automovil-barrio-barranquitas_0_aZ9cMI5e2M.html",
       "fecha": "2026-12-20T14:13:45.000Z",
@@ -197,7 +219,7 @@
       ]
     },
     {
-      "titulo": "Enviarán a juicio a los dos detenidos por intentar robar el auto oficial de Rosatti frente a Tribunales",
+      "titulo": "Van a juicio dos jóvenes por intentar robar el auto de Rosatti",
       "descripcion": "Son dos jóvenes que intentaron acceder al auto oficial del magistrado, que estaba estacionado en la puerta de Tribunales. Ambos fueron detenidos de inmediato y quedaron en prisión preventiva. Este sábado, el caso fue elevado a juicio. El antecedente de mayo de 2024.",
       "url": "https://www.ellitoral.com/sucesos/horaciorosatti-cortesuprema-palaciodetribunales-flagrancia-prisionpreventiva-juiciooral_0_I7uaerXUoU.html",
       "fecha": "2026-12-20T13:20:13.000Z",
@@ -225,17 +247,6 @@
       "fecha": "2026-12-20T13:14:02.917Z",
       "fuente": "Elonce",
       "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Un niño hospitalizado tras un choque entre auto y moto en Concordia",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/fuerte-choque-entre-un-auto-y-una-moto-en-concordia-un-nino-fue-hospitalizado.htm",
-      "fecha": "2026-12-20T13:14:02.917Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
       "categorias": [
         "accidentes"
       ]
@@ -417,7 +428,7 @@
       ]
     },
     {
-      "titulo": "Un motociclista murió tras caer en el ingreso a Pueblo Liebig",
+      "titulo": "Un motociclista murió en un accidente en Pueblo Liebig",
       "descripcion": "El siniestro ocurrió este viernes cerca de las 11.45, sobre calle 29 de Abril. La Fiscalía de Colón investiga las circunstancias de la caída. La investigación quedó a cargo de la Unidad Fiscal de Colón, con intervención de la fiscal María Noelia Batto.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/18/pueblo-liebig-murio-un-motociclista-en-el-ingreso-la-ciudad",
       "fecha": "2026-12-18T15:00:00.000Z",
@@ -428,7 +439,7 @@
       ]
     },
     {
-      "titulo": "Denunciaron un robo de dinero y alimentos en un campo del departamento Federación",
+      "titulo": "Denunciaron un robo de plata y comida en un campo en Federación",
       "descripcion": "Según lo denunciado, habrían sustraído una suma de dinero en efectivo, alimentos y otros elementos de uso personal, para luego retirarse del lugar.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/18/departamento-federacion-denunciaron-un-asalto-en-un-establecimiento-rural",
       "fecha": "2026-12-18T15:00:00.000Z",
@@ -439,7 +450,7 @@
       ]
     },
     {
-      "titulo": "Descartan enriquecimiento ilícito en el caso Adorni y pasan la causa por posible evasión fiscal",
+      "titulo": "Descartan enriquecimiento ilícito en la causa Adorni y pasan a evasión",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/18/caso-adorni-descartan-el-enriquecimiento-ilicito-y-remiten-la-investigacion-por-posible-evasion-fiscal",
       "fecha": "2026-12-18T15:00:00.000Z",
@@ -458,17 +469,6 @@
       "lugar": "",
       "categorias": [
         "causas"
-      ]
-    },
-    {
-      "titulo": "Dos detenidos y secuestro de drogas y armas tras tres allanamientos en Diamante",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/18/483445-tres-allanamientos-en-diamante-dos-detenidos-y-secuestro-de-cocaina-marihuana-dinero-y-un-arma",
-      "fecha": "2026-12-18T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "Diamante",
-      "categorias": [
-        "allanamientos"
       ]
     },
     {
@@ -604,11 +604,66 @@
       ]
     },
     {
-      "titulo": "El robo de motos sigue afectando a trabajadores y estudiantes en Paraná",
+      "titulo": "Preocupación en Paraná por el robo constante de motos a laburantes",
       "descripcion": "El robo de motocicletas es una problemática que impacta de lleno en trabajadores y estudiantes y que en la capital entrerriana siempre tuvo presencia, aunque con una dinámica distinta a la de otras localidades de la provincia donde este tipo de delitos es prácticamente nulo",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/robo-de-motos-en-parana-un-delito-que-no-cesa",
       "fecha": "2026-12-17T15:00:00.000Z",
       "fuente": "Análisis Digital",
+      "lugar": "Paraná",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Robaron carne y electrodomésticos en el Jardín Tortuguitas de Paraná",
+      "descripcion": "Se llevaron toda la carne de los freezer y otros alimentos, pavas eléctricas, una tablets, ollas. La angustia e indignación de docentes y la Asociación del Personal Superior (APS) de la Municipalidad de Paraná.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/volvieron-robar-en-el-jardin-maternal-tortuguitas",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Paraná",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Reorganizan la cúpula y las jefaturas de la Policía de Entre Ríos",
+      "descripcion": "El Poder Ejecutivo de Entre Ríos promulgó el decreto mediante el cual se concretó una amplia reorganización en la estructura de la Policía provincial. La medida alcanza a cuatro Direcciones Generales, ocho Subdirecciones Generales, 10 Jefaturas Departamentales y 10 Subjefaturas …",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/quien-entra-y-quien-sale-relevos-y-designaciones-en-la-policia-de-entre-rios",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Dos encapuchados asaltaron a un cuidador en una quinta de Federación",
+      "descripcion": "Un hombre de 63 años fue sorprendido por dos delincuentes encapuchados cuando se encontraba pescando en un arroyo lindero a una quinta de Colonia Flores, en el Departamento Federación. Uno de los asaltantes lo habría amenazado con un elemento que aparentaba ser un arma de fuego …",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/dos-encapuchados-asaltaron-una-quinta-del-departamento-federacion-y-amenazaron-al-cuidador",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Federación",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un policía intentó suicidarse dentro de una comisaría",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/17/483367-un-policia-intento-quitarse-la-vida-en-una-comisaria",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un hombre sufrió quemaduras y golpes al escapar de un incendio en Paraná",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/17/483298-se-incendio-una-casa-en-parana-y-su-ocupante-sufrio-quemaduras-y-golpes-al-arrojarse-del-techo",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "APF Digital",
       "lugar": "Paraná",
       "categorias": [
         "hechos"
@@ -622,29 +677,7 @@
       "fuente": "Análisis Digital",
       "lugar": "",
       "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Robaron carne y electrodomésticos en el Jardín Maternal Tortuguitas de Paraná",
-      "descripcion": "Se llevaron toda la carne de los freezer y otros alimentos, pavas eléctricas, una tablets, ollas. La angustia e indignación de docentes y la Asociación del Personal Superior (APS) de la Municipalidad de Paraná.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/volvieron-robar-en-el-jardin-maternal-tortuguitas",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Paraná",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Dos encapuchados asaltaron a un cuidador en una quinta del departamento Federación",
-      "descripcion": "Un hombre de 63 años fue sorprendido por dos delincuentes encapuchados cuando se encontraba pescando en un arroyo lindero a una quinta de Colonia Flores, en el Departamento Federación. Uno de los asaltantes lo habría amenazado con un elemento que aparentaba ser un arma de fuego …",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/dos-encapuchados-asaltaron-una-quinta-del-departamento-federacion-y-amenazaron-al-cuidador",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Federación",
-      "categorias": [
-        "hechos"
+        "detenciones"
       ]
     },
     {
@@ -656,39 +689,6 @@
       "lugar": "Chajarí",
       "categorias": [
         "detenciones"
-      ]
-    },
-    {
-      "titulo": "Un efectivo policial intentó suicidarse dentro de una comisaría",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/17/483367-un-policia-intento-quitarse-la-vida-en-una-comisaria",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Un hombre sufrió quemaduras y golpes al tirarse del techo durante el incendio de su casa en Paraná",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/17/483298-se-incendio-una-casa-en-parana-y-su-ocupante-sufrio-quemaduras-y-golpes-al-arrojarse-del-techo",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "Paraná",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Dos encapuchados asaltaron a un cuidador en una quinta de Colonia Flores",
-      "descripcion": "Un hombre de 63 años fue sorprendido por dos delincuentes encapuchados cuando se encontraba pescando en un arroyo lindero a una quinta de Colonia Flores, en el Departamento Federación. Uno de los asaltantes lo habría amenazado con un elemento que aparentaba ser un arma de fuego …",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/dos-encapuchados-asaltaron-una-quinta-del-departamento-federacion-y-amenazaron-al-cuidador",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Colón",
-      "categorias": [
-        "hechos"
       ]
     }
   ]

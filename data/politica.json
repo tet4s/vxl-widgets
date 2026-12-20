@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-20T18:17:39.165Z",
-  "timestamp_epoch": 1797790659,
-  "total_noticias": 115,
+  "last_updated": "2026-12-20T22:19:04.852Z",
+  "timestamp_epoch": 1797805144,
+  "total_noticias": 112,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 37
+      "total": 34
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 29
+      "total": 30
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 42
+      "total": 40
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 22
+      "total": 21
     }
   ],
   "jurisdicciones": [
@@ -34,12 +34,12 @@
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 9
+      "total": 10
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 34
+      "total": 32
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 24
+      "total": 22
     },
     {
       "id": "chaco",
@@ -63,6 +63,32 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Sin quórum de los aliados, Patricia Bullrich patea la Ley Malvinas para febrero",
+      "resumen": "",
+      "titulo_info": "La ministra Patricia Bullrich postergó para febrero el tratamiento del proyecto de la Ley Malvinas ante la falta de quórum",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-20T22:16:42.440Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Bouquet: la gestión de Pullaro retomó la construcción de 18 viviendas abandonadas por Nación",
+      "resumen": "Así lo indicó el gobernador al asistir en Firmat a la inauguración del Parque Solar Fotovoltáico de Coral Energía, empresa del Grupo Corven, que permitirá abastecer a 3.200 hogares de la región.",
+      "titulo_info": "El gobierno provincial retomó la construcción de dieciocho viviendas abandonadas por la Nación en el departamento Bouquet",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-20T19:18:01.322Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288276/",
+      "fuente": "Gobierno de Santa Fe"
+    },
     {
       "titulo": "Horacio Marín dijo que Mauricio Macri le complicó la vida cuando lo sugirió como jefe de Gabinete: “No habló conmigo y no es lo que quiero hacer”",
       "resumen": "",
@@ -101,6 +127,19 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Candidatos libertarios. Entre la disciplina con Karina Milei y el deseo de jugar en las elecciones provinciales",
+      "resumen": "Atentos a las definiciones de la mesa política y sus acuerdos con gobernadores, distintos referentes aguardan el guiño de Karina Milei para reforzar sus campañas",
+      "titulo_info": "Referentes libertarios esperan definición de Karina Milei para avanzar en candidaturas provinciales y reforzar campañas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-20T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/los-candidatos-libertarios-entre-la-disciplina-partidaria-y-el-deseo-de-jugar-en-las-elecciones-nid20122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "La reforma electoral de Llaryora y Passerini: modernización, autonomía y una encerrona a la oposición",
@@ -1207,7 +1246,7 @@
     },
     {
       "titulo": "Corrientes modernizará los controles de traslado de ganado mediante un convenio entre Rentas y la Policía",
-      "resumen": "El acuerdo permitirá al personal policial consultar y verificar guías de traslado, marcas y señales a través de una plataforma digital. La Jefatura de Policía…",
+      "resumen": "",
       "titulo_info": "Corrientes modernizará los controles de traslado de ganado mediante un convenio firmado entre Rentas y la Policía",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T23:33:32.224Z",
@@ -1259,7 +1298,7 @@
     },
     {
       "titulo": "En Santa Catalina se inauguró el mayor parque solar de la provincia",
-      "resumen": "El gobernador de Corrientes, junto al presidente del Grupo Corven y al CEO de Coral Energía inauguraron la planta solar fotovoltaica que demandó una millonaria…",
+      "resumen": "",
       "titulo_info": "El gobernador inauguró en Santa Catalina el mayor parque solar fotovoltaico de la provincia de Corrientes",
       "titulo_info_src": "llm",
       "fecha": "2026-12-17T23:33:32.224Z",
@@ -1492,86 +1531,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "El Senado debate el Presupuesto 2027, con los fondos para las universidades",
-      "resumen": "La Cámara alta tiene una agenda cargada: además del Presupuesto se trata el Súper Rigi, la ley Hojarasca y pliegos judiciales. El oficialismo tuvo que dejar para las sesiones extraordinarias el acuerdo comercial con EE.UU.",
-      "titulo_info": "Senado debate Presupuesto 2027 y fondos universitarios, además de Súper Rigi y ley Hojarasca",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:44.492Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/17/el-senado-debate-el-presupuesto-2027-con-los-fondos-para-las-universidades/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Diputados aprobó en general la ley Malvinas que sanciona la explotación ilegal de recursos",
-      "resumen": "",
-      "titulo_info": "Diputados aprobaron ley Malvinas contra explotación ilegal de recursos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:44.006Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/diputados-aprobo-en-general-la-ley-malvinas-que-sanciona-la-explotacion-ilegal-de-recursos.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Diputados aprobó la reforma política y no habrá PASO en las elecciones presidenciales de 2027",
-      "resumen": "La iniciativa obtuvo 139 votos a favor, 113 en contra y 1 abstenciones. También se incorporará la Ficha Limpia, habrá cambios en la Boleta Única, recortes en la publicidad gratuita de los partidos y solo habrá debate presidencial antes de la segunda vuelta. Karina Milei estuvo presente en el palco junto a Diego Santilli y Lule Menem",
-      "titulo_info": "Diputados aprobaron reforma política: sin PASO en 2027, Ficha Limpia y Boleta Única",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:43.470Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/16/933760-diputados-aprobo-la-reforma-politica-y-no-habra-paso-en-las-elecciones-presidenciales-de-2027",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Diputados le dio media sanción al proyecto de soberanía nacional",
-      "resumen": "Para la oposición se trata de una ley “Caballo de Troya” para ocultar un “blanqueo a las petroleras y saqueadoras”.",
-      "titulo_info": "Diputados dio media sanción a proyecto de soberanía nacional, oposición lo tilda de Caballo de Troya",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:44.492Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/17/diputados-se-encaminaba-a-dar-media-sancion-al-proyecto-de-soberania-nacional/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Parricidio en Gobernador Mansilla: un joven apuñaló y mató a su padre tras una discusión",
-      "resumen": "",
-      "titulo_info": "Un joven de Gobernador Mansilla fue detenido tras apuñalar y matar a su padre en el marco de una discusión",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:42.559Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/17/483265-parricidio-en-gobernador-mansilla-un-joven-apunalo-y-mato-a-su-padre-tras-una-discusion",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Se suma una nueva medida judicial que frena la ordenanza de reforma electoral de Posadas",
-      "resumen": "El Juzgado de Instrucción N° 3 dictó una medida de no innovar que suspende en forma total y provisoria la Ordenanza XI N° 180. Es la segunda cautelar contra la norma en dos días y esta vez fue notificada al Concejo Deliberante.",
-      "titulo_info": "Justicia frena reforma electoral de Posadas con medida de no innovar del Juzgado N° 3",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:43.470Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/17/934015-se-suma-una-nueva-medida-judicial-que-frena-la-ordenanza-de-reforma-electoral-de-posadas",
-      "fuente": "Territorio Digital"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-20T18:20:31.178Z",
-  "timestamp_epoch": 1797790831,
+  "timestamp": "2026-12-20T22:22:01.437Z",
+  "timestamp_epoch": 1797805321,
   "source": "vxl-transito-ar",
   "cantidad": 8,
   "items": [
@@ -49,7 +49,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "domingo 20 de diciembre de 2026 32.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "domingo 20 de diciembre de 2026 32.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -65,7 +65,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "domingo 20 de diciembre de 2026 32.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "domingo 20 de diciembre de 2026 32.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -474,12 +474,12 @@
     {
       "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
       "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-      "categoria": "obras",
-      "tipo": "obra",
+      "categoria": "accidentes",
+      "tipo": "choque",
       "fecha": "2026-12-10T00:00:00-03:00",
       "fecha_raw": "2026-12-10T00:00:00-03:00",
       "horario": null,
-      "motivo": "Obra en la vía pública",
+      "motivo": "",
       "franja": "",
       "calles": [
         "Larramendi"
@@ -513,7 +513,7 @@
           "calle": "Larramendi",
           "desde": null,
           "hasta": null,
-          "motivo": "Obra en la vía pública",
+          "motivo": "",
           "franja": "",
           "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
           "vence": "2026-12-24T02:59:00.000Z",
