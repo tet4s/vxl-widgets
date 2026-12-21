@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-20T22:19:04.852Z",
-  "timestamp_epoch": 1797805144,
-  "total_noticias": 112,
+  "last_updated": "2026-12-21T02:00:35.810Z",
+  "timestamp_epoch": 1797818435,
+  "total_noticias": 114,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 34
+      "total": 35
     },
     {
       "id": "obras",
@@ -17,7 +17,7 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 40
+      "total": 41
     },
     {
       "id": "elecciones",
@@ -29,7 +29,7 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 40
+      "total": 42
     },
     {
       "id": "santa_fe",
@@ -78,7 +78,7 @@
     },
     {
       "titulo": "Bouquet: la gestión de Pullaro retomó la construcción de 18 viviendas abandonadas por Nación",
-      "resumen": "Así lo indicó el gobernador al asistir en Firmat a la inauguración del Parque Solar Fotovoltáico de Coral Energía, empresa del Grupo Corven, que permitirá abastecer a 3.200 hogares de la región.",
+      "resumen": "Fue en un acto realizado en el Estadio Invencible Rosario. En esta primera entrega se distribuyeron desde colchones a desfibriladores, pasando por equipamiento deportivo de más de 10 disciplinas.",
       "titulo_info": "El gobierno provincial retomó la construcción de dieciocho viviendas abandonadas por la Nación en el departamento Bouquet",
       "titulo_info_src": "llm",
       "fecha": "2026-12-20T19:18:01.322Z",
@@ -127,6 +127,32 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Presupuesto 2027. El Gobierno concedió $2,6 billones a aliados y gobernadores a cambio suspender las PASO y otras reformas",
+      "resumen": "La suba del gasto no alterará el resultado superavitario estimado para el año próximo; habrá más recursos para universidades, discapacidad y exenciones impositivas",
+      "titulo_info": "El Gobierno nacional concedió 2,6 billones de pesos a aliados y gobernadores a cambio de suspender las PASO y aprobar otras reformas en el Presupuesto 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-20T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/presupuesto-2027-el-gobierno-concedio-26-billones-a-aliados-y-gobernadores-a-cambio-suspender-las-nid20122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Tras las críticas de Actores. Sturzenegger defendió la derogación de la ley que obligaba a construir teatros cuando se demolía una sala",
+      "resumen": "La normativa declaraba de interés nacional la actividad teatral; desde la Asociación Argentina de Actores y Actrices denunciaron un “nuevo ataque a la cultura argentina”",
+      "titulo_info": "Federico Sturzenegger defendió la derogación de la ley que obligaba a construir teatros al demoler una sala tras las críticas de la Asociación Argentina de Actores y Actrices",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-20T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/sturzenegger-defendio-la-derogacion-de-la-ley-que-obligaba-a-construir-teatros-cuando-se-demolia-una-nid20122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "Candidatos libertarios. Entre la disciplina con Karina Milei y el deseo de jugar en las elecciones provinciales",
