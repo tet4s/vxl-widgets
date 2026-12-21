@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T01:58:23.818Z",
-  "timestamp_epoch": 1797818303,
+  "last_updated": "2026-12-21T08:45:41.794Z",
+  "timestamp_epoch": 1797842741,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -57,7 +57,7 @@
       "compra": 1745.06,
       "venta": 1748.64,
       "fechaActualizacion": "2026-12-20T21:23:00.000Z",
-      "variacion": 0.04
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -70,7 +70,7 @@
     }
   ],
   "dolares_cierre": {
-    "fecha_ultimo": "2026-12-20",
+    "fecha_ultimo": "2026-12-21",
     "ultimo_del_dia": {
       "oficial": 1650,
       "blue": 1690,
@@ -80,14 +80,14 @@
       "cripto": 1748.64,
       "tarjeta": 2145
     },
-    "fecha_cierre": "2026-12-19",
+    "fecha_cierre": "2026-12-20",
     "cierre_anterior": {
       "oficial": 1650,
       "blue": 1690,
       "bolsa": 1661.3,
       "contadoconliqui": 1748.2,
       "mayorista": 1625,
-      "cripto": 1747.91,
+      "cripto": 1748.64,
       "tarjeta": 2145
     }
   },

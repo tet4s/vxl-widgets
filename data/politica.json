@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21T02:00:35.810Z",
-  "timestamp_epoch": 1797818435,
-  "total_noticias": 114,
+  "last_updated": "2026-12-21T08:47:49.518Z",
+  "timestamp_epoch": 1797842869,
+  "total_noticias": 113,
   "window_days": 7,
   "categorias": [
     {
@@ -17,7 +17,7 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 41
+      "total": 40
     },
     {
       "id": "elecciones",
@@ -29,12 +29,12 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 42
+      "total": 43
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 10
+      "total": 9
     },
     {
       "id": "entre_rios",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 22
+      "total": 21
     },
     {
       "id": "chaco",
@@ -63,6 +63,19 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Punto por punto. El Gobierno promulgó la ley sobre la prevención de ludopatía, regularización de juegos de azar y apuestas en línea",
+      "resumen": "El Poder Ejecutivo puso en marcha la Ley 27.834 aprobada por el Congreso, que establece la prohibición de los menores a las apuestas, restringe la publicidad y endurece las penas a quienes realizan esta actividad de forma ilegal",
+      "titulo_info": "El Poder Ejecutivo promulgó la Ley 27.834 sobre prevención de ludopatía y regularización de apuestas en línea aprobada por el Congreso",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-21T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-oficializo-la-ley-sobre-la-prevencion-de-ludopatia-regularizacion-de-juegos-de-azar-y-nid21122026/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "Sin quórum de los aliados, Patricia Bullrich patea la Ley Malvinas para febrero",
       "resumen": "",
@@ -1531,32 +1544,6 @@
       ],
       "url": "/politica/sin-las-paso-como-quedara-el-calendario-electoral-de-2027-y-cuales-seran-las-fechas-clave.htm",
       "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Tensión política en Misiones: la Justicia frenó la eliminación de la Ley de Lemas en Posadas",
-      "resumen": "",
-      "titulo_info": "La Justicia frenó la eliminación de la Ley de Lemas en Posadas tras una presentación en medio de la tensión política en Misiones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:43.994Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
-      "resumen": "",
-      "titulo_info": "El gobierno provincial anunció el calendario de los comicios y definió cuándo se vota para gobernador en Santa Fe 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-17T15:00:00.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
-      "fuente": "La Nación Política"
     }
   ]
 }

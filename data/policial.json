@@ -1,36 +1,124 @@
 {
-  "last_updated": "2026-12-21T02:01:27.294Z",
-  "timestamp_epoch": 1797818487,
+  "last_updated": "2026-12-21T08:48:39.048Z",
+  "timestamp_epoch": 1797842919,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 17
+      "total": 16
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 8
+      "total": 9
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 9
+      "total": 6
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 6
+      "total": 7
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 20
+      "total": 22
     }
   ],
   "noticias": [
+    {
+      "titulo": "Policía recupera 6.200 dólares robados en una casa de Villaguay",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/villaguay-recuperaron-6-200-dolares-robados-de-una-vivienda-tras-una-investigacion-policial.htm",
+      "fecha": "2026-12-21T08:47:50.015Z",
+      "fuente": "Elonce",
+      "lugar": "Villaguay",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Paraná: iba en contramano con una moto robada, escapó y chocó",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/circulaba-en-contramano-huyo-de-la-policia-y-choco-con-una-moto-que-era-buscada.htm",
+      "fecha": "2026-12-21T08:47:50.015Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Córdoba: tres jóvenes muertos en un choque entre un auto y dos motos",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/cordoba-tres-jovenes-de-15-18-y-19-anos-murieron-en-un-choque-entre-un-auto-y-dos-motos.htm",
+      "fecha": "2026-12-21T08:47:50.015Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Identificaron al motociclista que murió en un choque en Acceso Norte",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/siniestro-fatal-en-parana.htm",
+      "fecha": "2026-12-21T08:47:50.015Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Iba borracho, atacó a dos policías en Gualeguaychú y quedó demorado",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/tenia-2-97-gramos-de-alcohol-en-sangre-y-ataco-a-dos-agentes-durante-un-control-en-gualeguaychu.htm",
+      "fecha": "2026-12-21T08:47:50.015Z",
+      "fuente": "Elonce",
+      "lugar": "Gualeguaychú",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un muerto y dos heridos graves en un choque de camiones en la Ruta 5",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/choque-multiple-de-camiones-en-la-ruta-5-un-conductor-murio-y-otros-dos-resultaron-heridos-graves.htm",
+      "fecha": "2026-12-21T08:47:50.015Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Balearon a prefectos en Salto Grande y los agresores escaparon a la costa",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/salto-grande-atacaron-a-tiros-a-efectivos-de-prefectura.htm",
+      "fecha": "2026-12-21T08:47:50.015Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un joven quedó grave tras chocar en moto contra una camioneta en Ubajay",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/un-joven-sufrio-lesiones-graves-tras-el-choque-entre-moto-y-camioneta-en-ubajay.htm",
+      "fecha": "2026-12-21T08:47:50.015Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
     {
       "titulo": "Incautaron mercadería y millones en la Ruta 12 por contrabando",
       "descripcion": "",
@@ -43,45 +131,12 @@
       ]
     },
     {
-      "titulo": "Paraná: iba en contramano con una moto robada, huyó y chocó",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/circulaba-en-contramano-huyo-de-la-policia-y-choco-con-una-moto-que-era-buscada.htm",
-      "fecha": "2026-12-21T02:00:36.363Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Córdoba: tres jóvenes murieron en un choque entre un auto y motos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/cordoba-tres-jovenes-de-15-18-y-19-anos-murieron-en-un-choque-entre-un-auto-y-dos-motos.htm",
-      "fecha": "2026-12-21T02:00:36.363Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "Una cámara grabó la caída mortal de un motociclista en Concordia",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/una-camara-de-seguridad-registro-el-accidente-en-el-que-murio-un-motociclista-en-concordia.htm",
       "fecha": "2026-12-21T02:00:36.363Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Identificaron al motociclista que murió en el Acceso Norte",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/siniestro-fatal-en-parana.htm",
-      "fecha": "2026-12-21T02:00:36.363Z",
-      "fuente": "Elonce",
-      "lugar": "",
       "categorias": [
         "accidentes"
       ]
@@ -98,17 +153,6 @@
       ]
     },
     {
-      "titulo": "Ruta 5: un camionero murió y otros dos sufrieron heridas graves",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/choque-multiple-de-camiones-en-la-ruta-5-un-conductor-murio-y-otros-dos-resultaron-heridos-graves.htm",
-      "fecha": "2026-12-21T02:00:36.363Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "Tres detenidos y secuestro de drogas y dinero tras allanamientos",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detenidos-y-secuestro-de-cocaina-en-allanamientos-por-narcomenudeo.htm",
@@ -120,28 +164,6 @@
       ]
     },
     {
-      "titulo": "Atacaron a tiros a prefectos en Salto Grande y escaparon",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/salto-grande-atacaron-a-tiros-a-efectivos-de-prefectura.htm",
-      "fecha": "2026-12-21T02:00:36.363Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Un motociclista quedó grave tras chocar con una camioneta en Ubajay",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-joven-sufrio-lesiones-graves-tras-el-choque-entre-moto-y-camioneta-en-ubajay.htm",
-      "fecha": "2026-12-21T02:00:36.363Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "Detuvieron a un pibe en Paraná por amenazas y secuestraron un arma tumbera",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-joven-armado-que-habria-amenazado-a-otro-hombre-en-parana.htm",
@@ -149,7 +171,7 @@
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
-        "detenciones"
+        "allanamientos"
       ]
     },
     {
@@ -159,28 +181,6 @@
       "fecha": "2026-12-21T02:00:36.363Z",
       "fuente": "Elonce",
       "lugar": "Villa Elisa",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Borracho y con 2,97 de alcohol, atacó a policías en Gualeguaychú",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/tenia-2-97-gramos-de-alcohol-en-sangre-y-ataco-a-dos-agentes-durante-un-control-en-gualeguaychu.htm",
-      "fecha": "2026-12-20T22:19:05.535Z",
-      "fuente": "Elonce",
-      "lugar": "Gualeguaychú",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Un camionero muerto y dos heridos graves en un choque en la Ruta 5",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/choque-multiple-de-camiones-en-la-ruta-5-un-conductor-murio-y-otros-dos-resultaron-heridos-graves.htm",
-      "fecha": "2026-12-20T22:19:05.535Z",
-      "fuente": "Elonce",
-      "lugar": "",
       "categorias": [
         "accidentes"
       ]
@@ -219,17 +219,6 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un joven armado por amenazas en la ciudad de Paraná",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-a-un-joven-armado-que-habria-amenazado-a-otro-hombre-en-parana.htm",
-      "fecha": "2026-12-20T18:17:39.774Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
       "titulo": "Secuestraron cocaína en Concordia con ayuda del perro antinarcóticos Mali",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/concordia-secuestraron-cocaina-durante-un-operativo-con-la-intervencion-del-perro-antinarcoticos-mali.htm",
@@ -252,18 +241,18 @@
       ]
     },
     {
-      "titulo": "Siguió el GPS en la Ruta 18, chocó contra un terraplén y volcó con su camioneta",
+      "titulo": "Un rosarino volcó con la camioneta en la Ruta 18 tras seguir mal el GPS",
       "descripcion": "Un conductor rosarino de 36 años ingresó con su camioneta a un sector en obras de la Ruta Nacional 18 en Entre Ríos, chocó contra un montículo de tierra y volcó. Su acompañante fue hospitalizado sin heridas graves.",
       "url": "https://www.ellitoral.com/sucesos/ruta-nacional-18-san-salvador-rios-accidente-vial-gps-conductor-rosarino_0_iDbb0jeyj1.html",
       "fecha": "2026-12-20T16:01:23.000Z",
       "fuente": "El Litoral",
-      "lugar": "",
+      "lugar": "Seguí",
       "categorias": [
         "accidentes"
       ]
     },
     {
-      "titulo": "Un auto quedó destruido tras incendiarse en la madrugada en barrio Barranquitas",
+      "titulo": "Un auto quedó destruido tras incendiarse frente a una casa en barrio Barranquitas",
       "descripcion": "El siniestro ocurrió durante la madrugada del domingo en calle Derqui al 3700. Una dotación de Bomberos Zapadores trabajó para extinguir las llamas que afectaban a un Fiat Tipo estacionado frente a una vivienda. Al inspeccionar el vehículo, los efectivos advirtieron que tenía la…",
       "url": "https://www.ellitoral.com/sucesos/incendio-destruccion-total-automovil-barrio-barranquitas_0_aZ9cMI5e2M.html",
       "fecha": "2026-12-20T14:13:45.000Z",
@@ -274,7 +263,7 @@
       ]
     },
     {
-      "titulo": "Murió un motociclista tras caer a una zanja y ser atacado por avispas",
+      "titulo": "Murió un motociclista tras caer a una zanja y ser picado por avispas",
       "descripcion": "Un hombre de 28 años murió tras protagonizar un dramático episodio durante la tarde del sábado, en inmediaciones de avenida Richieri y Libertad. Policías del Comando Radioeléctrico lo encontraron tendido en una zanja mientras era atacado por numerosos insectos y, ante la demora …",
       "url": "https://www.ellitoral.com/sucesos/cayo-moto-zanja-ataco-enjambre-avispas_0_6I6OjPhbxD.html",
       "fecha": "2026-12-20T13:56:27.000Z",
@@ -303,7 +292,7 @@
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "detenciones"
+        "causas"
       ]
     },
     {
@@ -472,17 +461,6 @@
       ]
     },
     {
-      "titulo": "La defensa aseguró que el policía no tiene responsabilidad penal en el caso Goyeneche",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/caso-goyeneche-la-defensa-rechazo-la-acusacion-de-homicidio-simple.htm",
-      "fecha": "2026-12-18T21:54:35.187Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
       "titulo": "Rescataron a un operario lesionado en una terraza en Bulevar Sargento Cabral",
       "descripcion": "El hombre sufrió una lesión en la cadera y la pierna izquierda mientras realizaba tareas en altura en Bulevar Sargento Cabral al 2200. Fue descendido con cuerdas por los Bomberos Zapadores y trasladado a Rosario.",
       "url": "https://www.ellitoral.com/sucesos/rescataron-trabajador-sufrio-accidente-laboral-terraza-vivienda_0_VbNHbCua30.html",
@@ -516,7 +494,7 @@
       ]
     },
     {
-      "titulo": "Un motociclista murió en un accidente en el ingreso a Pueblo Liebig",
+      "titulo": "Murió un motociclista en un accidente en el ingreso a Pueblo Liebig",
       "descripcion": "El siniestro ocurrió este viernes cerca de las 11.45, sobre calle 29 de Abril. La Fiscalía de Colón investiga las circunstancias de la caída. La investigación quedó a cargo de la Unidad Fiscal de Colón, con intervención de la fiscal María Noelia Batto.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/18/pueblo-liebig-murio-un-motociclista-en-el-ingreso-la-ciudad",
       "fecha": "2026-12-18T15:00:00.000Z",
@@ -524,6 +502,17 @@
       "lugar": "",
       "categorias": [
         "accidentes"
+      ]
+    },
+    {
+      "titulo": "Investigan un asalto a una estancia en el departamento Federación",
+      "descripcion": "Según lo denunciado, habrían sustraído una suma de dinero en efectivo, alimentos y otros elementos de uso personal, para luego retirarse del lugar.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/18/departamento-federacion-denunciaron-un-asalto-en-un-establecimiento-rural",
+      "fecha": "2026-12-18T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Federación",
+      "categorias": [
+        "hechos"
       ]
     },
     {
@@ -689,6 +678,17 @@
       "lugar": "",
       "categorias": [
         "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Preocupa el robo constante de motos a trabajadores en Paraná",
+      "descripcion": "El robo de motocicletas es una problemática que impacta de lleno en trabajadores y estudiantes y que en la capital entrerriana siempre tuvo presencia, aunque con una dinámica distinta a la de otras localidades de la provincia donde este tipo de delitos es prácticamente nulo",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/robo-de-motos-en-parana-un-delito-que-no-cesa",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Paraná",
+      "categorias": [
+        "hechos"
       ]
     }
   ]
