@@ -1,6 +1,78 @@
 {
-  "actualizado": "2026-12-21T08:50:55.571Z",
+  "actualizado": "2026-12-21T18:57:32.738Z",
   "items": {
+    "parana|pellegrini entre espana y peru|mantenimiento de red de agua": {
+      "item": {
+        "id": "elonce:Reparan un caño de agua en el centro de Paraná: ha…",
+        "titulo": "Reparan un caño de agua en el centro de Paraná: hay corte de tránsito",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-21T00:00:00-03:00",
+        "fecha_raw": "2026-12-21T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Mantenimiento de red de agua",
+        "franja": "",
+        "calles": [
+          "Pellegrini entre España y Perú"
+        ],
+        "resumen": "Pellegrini entre España y Perú",
+        "descripcion": "Pellegrini entre España y Perú",
+        "enlace": "https://www.elonce.com/parana/reparan-un-cano-de-agua-en-parana-hay-corte-de-transito.htm",
+        "lat": -31.7328202,
+        "lon": -60.5318413,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Pellegrini",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-22T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
+        },
+        "vigente_hasta": "2026-12-22T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.7328202,
+                -60.5318413
+              ],
+              [
+                -31.7338856,
+                -60.5323086
+              ]
+            ],
+            "calle": "Pellegrini",
+            "desde": "España",
+            "hasta": "Perú",
+            "motivo": "Mantenimiento de red de agua",
+            "franja": "",
+            "ctx": "Personal de la Municipalidad de Paraná inició este lunes trabajos de reparación de un caño de agua potable de 200 milímetros de diámetro sobre calle Pellegrini, entre España y Perú.",
+            "vence": "2026-12-22T02:59:00.000Z",
+            "vigencia": "diaria",
+            "entre": "España y Perú",
+            "texto": "Pellegrini entre España y Perú"
+          }
+        ],
+        "puntos": [
+          [
+            -31.7328202,
+            -60.5318413
+          ],
+          [
+            -31.7338856,
+            -60.5323086
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-21T18:57:32.738Z",
+      "ultima_vez_vista": "2026-12-21T18:57:32.738Z",
+      "recuperada": false
+    },
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
         "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
@@ -28,11 +100,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-04T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 04/01 02:59"
+          "hasta": "2026-12-22T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
         },
-        "vigente_hasta": "2027-01-04T02:59:00.000Z",
+        "vigente_hasta": "2026-12-22T02:59:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -47,7 +119,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "lunes 21 de diciembre de 2026 25.4ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "lunes 21 de diciembre de 2026 33.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -63,7 +135,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "lunes 21 de diciembre de 2026 25.4ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "lunes 21 de diciembre de 2026 33.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -106,11 +178,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-04T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 04/01 02:59"
+          "hasta": "2027-01-20T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2027-01-04T02:59:00.000Z",
+        "vigente_hasta": "2027-01-20T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -146,8 +218,8 @@
       "item": {
         "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
         "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-        "categoria": "accidentes",
-        "tipo": "choque",
+        "categoria": "cortes",
+        "tipo": "corte_total",
         "fecha": "2026-12-10T00:00:00-03:00",
         "fecha_raw": "2026-12-10T00:00:00-03:00",
         "horario": null,

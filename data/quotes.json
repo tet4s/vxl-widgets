@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T08:45:41.794Z",
-  "timestamp_epoch": 1797842741,
+  "last_updated": "2026-12-21T18:51:38.280Z",
+  "timestamp_epoch": 1797879098,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -9,76 +9,76 @@
       "moneda": "USD",
       "casa": "oficial",
       "nombre": "Oficial",
-      "compra": 1600,
-      "venta": 1650,
-      "fechaActualizacion": "2026-12-18T18:55:00.000Z",
-      "variacion": 0
+      "compra": 1605,
+      "venta": 1655,
+      "fechaActualizacion": "2026-12-21T15:05:00.000Z",
+      "variacion": 0.3
     },
     {
       "moneda": "USD",
       "casa": "blue",
       "nombre": "Blue",
-      "compra": 1670,
-      "venta": 1690,
-      "fechaActualizacion": "2026-12-20T21:23:00.000Z",
-      "variacion": 0
+      "compra": 1685,
+      "venta": 1705,
+      "fechaActualizacion": "2026-12-21T18:05:00.000Z",
+      "variacion": 0.89
     },
     {
       "moneda": "USD",
       "casa": "bolsa",
       "nombre": "Bolsa",
-      "compra": 1655.5,
-      "venta": 1661.3,
-      "fechaActualizacion": "2026-12-20T21:23:00.000Z",
-      "variacion": 0
+      "compra": 1664.2,
+      "venta": 1665.6,
+      "fechaActualizacion": "2026-12-21T18:05:00.000Z",
+      "variacion": 0.26
     },
     {
       "moneda": "USD",
       "casa": "contadoconliqui",
       "nombre": "Contado con liquidación",
-      "compra": 1746.3,
-      "venta": 1748.2,
-      "fechaActualizacion": "2026-12-20T21:23:00.000Z",
-      "variacion": 0
+      "compra": 1755.9,
+      "venta": 1756.7,
+      "fechaActualizacion": "2026-12-21T18:05:00.000Z",
+      "variacion": 0.49
     },
     {
       "moneda": "USD",
       "casa": "mayorista",
       "nombre": "Mayorista",
-      "compra": 1616,
-      "venta": 1625,
-      "fechaActualizacion": "2026-12-18T15:31:00.000Z",
-      "variacion": 0
+      "compra": 1619,
+      "venta": 1628,
+      "fechaActualizacion": "2026-12-21T13:40:00.000Z",
+      "variacion": 0.18
     },
     {
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1745.06,
-      "venta": 1748.64,
-      "fechaActualizacion": "2026-12-20T21:23:00.000Z",
-      "variacion": 0
+      "compra": 1752.92,
+      "venta": 1756.5,
+      "fechaActualizacion": "2026-12-21T18:05:00.000Z",
+      "variacion": 0.45
     },
     {
       "moneda": "USD",
       "casa": "tarjeta",
       "nombre": "Tarjeta",
-      "compra": 2080,
-      "venta": 2145,
-      "fechaActualizacion": "2026-12-18T18:55:00.000Z",
-      "variacion": 0
+      "compra": 2086.5,
+      "venta": 2151.5,
+      "fechaActualizacion": "2026-12-21T15:05:00.000Z",
+      "variacion": 0.3
     }
   ],
   "dolares_cierre": {
     "fecha_ultimo": "2026-12-21",
     "ultimo_del_dia": {
-      "oficial": 1650,
-      "blue": 1690,
-      "bolsa": 1661.3,
-      "contadoconliqui": 1748.2,
-      "mayorista": 1625,
-      "cripto": 1748.64,
-      "tarjeta": 2145
+      "oficial": 1655,
+      "blue": 1705,
+      "bolsa": 1665.6,
+      "contadoconliqui": 1756.7,
+      "mayorista": 1628,
+      "cripto": 1756.5,
+      "tarjeta": 2151.5
     },
     "fecha_cierre": "2026-12-20",
     "cierre_anterior": {
@@ -94,39 +94,39 @@
   "bursatil": [
     {
       "label": "PAMPA ENERGÍA",
-      "val": "$4.912,50",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$4.995,00",
+      "var": "▲ +1,67%",
+      "class": "up"
     },
     {
       "label": "YPF",
-      "val": "$6.330,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$6.475,00",
+      "var": "▲ +2,29%",
+      "class": "up"
     },
     {
       "label": "GRP FIN GALICIA",
-      "val": "$5.590,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$5.620,00",
+      "var": "▲ +0,53%",
+      "class": "up"
     },
     {
       "label": "AL30 (BONO)",
-      "val": "$86.970,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$87.990,00",
+      "var": "▲ +1,17%",
+      "class": "up"
     },
     {
       "label": "CRESUD (AGRO)",
-      "val": "$1.498,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$1.505,00",
+      "var": "▲ +0,46%",
+      "class": "up"
     },
     {
       "label": "MOLINOS AGRO",
-      "val": "$2.585,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$2.550,00",
+      "var": "▼ -1,35%",
+      "class": "down"
     }
   ],
   "historial": {
