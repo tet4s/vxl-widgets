@@ -1,17 +1,17 @@
 {
-  "generado": "2026-12-21T23:10:10.324Z",
-  "cantidad": 15,
+  "generado": "2026-12-22T05:10:10.269Z",
+  "cantidad": 16,
   "ventana_dias": 30,
   "fuentes": [
     {
       "nombre": "Agenda Santa Fe Ciudad",
       "ok": true,
-      "nota": "32 registros leídos, 16 con fecha y ciudad válida"
+      "nota": "30 registros leídos, 15 con fecha y ciudad válida"
     },
     {
       "nombre": "Eventbrite",
       "ok": true,
-      "nota": "32 registros leídos, 5 con fecha y ciudad válida"
+      "nota": "34 registros leídos, 5 con fecha y ciudad válida"
     },
     {
       "nombre": "parana",
@@ -101,22 +101,6 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/fuimos-otros-bajo-este-mismo-cielo-muestra/"
     },
     {
-      "id": "sf-disena-santa-fe",
-      "titulo": "Diseña Santa Fe",
-      "descripcion": "",
-      "fecha": "2026-12-12",
-      "hora": "18:00",
-      "fin": "2026-12-21T23:00",
-      "lugar": "Estación Belgrano",
-      "ciudad": "Santa Fe",
-      "categoria": "ferias",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/disena-santa-fe/"
-    },
-    {
       "id": "sf-museo-de-la-ciudad-temporada-navidena",
       "titulo": "Temporada navideña",
       "descripcion": "",
@@ -163,22 +147,6 @@
       "link": "",
       "fuente": "Agenda Santa Fe Ciudad",
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/feria-del-sol-y-la-luna-edicion-navidena/"
-    },
-    {
-      "id": "sf-paseo-navideno-el-molino",
-      "titulo": "Paseo Navideño El Molino",
-      "descripcion": "",
-      "fecha": "2026-12-21",
-      "hora": "17:00",
-      "fin": "2026-12-21T22:00",
-      "lugar": "Paseo del Vagón",
-      "ciudad": "Santa Fe",
-      "categoria": "ferias",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/paseo-navideno-el-molino/"
     },
     {
       "id": "sf-feria-paseo-de-las-tres-culturas-11",
@@ -245,6 +213,38 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/expo-navidena/"
     },
     {
+      "id": "sf-uriel-lozano",
+      "titulo": "Uriel Lozano",
+      "descripcion": "",
+      "fecha": "2026-12-26",
+      "hora": "21:00",
+      "fin": "2026-12-26T23:59",
+      "lugar": "Lemon Arena",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": false,
+      "precio": "Arancelado",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/uriel-lozano/"
+    },
+    {
+      "id": "sf-capacitaciones-de-verano-para-emprendedores-inscripciones-ab",
+      "titulo": "Capacitaciones de verano para emprendedores | Inscripciones abiertas",
+      "descripcion": "",
+      "fecha": "2027-01-04",
+      "hora": "",
+      "fin": "2027-01-11T23:59",
+      "lugar": "",
+      "ciudad": "Santa Fe",
+      "categoria": "ferias",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/capacitaciones-de-verano-para-emprendedores-inscripciones-abiertas/"
+    },
+    {
       "id": "eb-inteligencia-artificial-2027-la-era-de-los-agentes-tickets-2",
       "titulo": "Inteligencia Artificial 2027 La era de los Agentes",
       "descripcion": "Descubre cómo los agentes de IA están transformando el futuro en un encuentro presencial lleno de ideas y conexiones.",
@@ -259,6 +259,22 @@
       "link": "",
       "fuente": "Eventbrite",
       "fuente_url": "https://www.eventbrite.com.ar/e/inteligencia-artificial-2027-la-era-de-los-agentes-tickets-2006762926935"
+    },
+    {
+      "id": "sf-detectives-de-lo-invisible-2",
+      "titulo": "Detectives de lo invisible",
+      "descripcion": "",
+      "fecha": "2027-01-07",
+      "hora": "18:00",
+      "fin": "2027-01-07T19:00",
+      "lugar": "Centro Experimental del Color",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/detectives-de-lo-invisible-2/"
     }
   ]
 }
