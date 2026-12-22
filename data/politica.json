@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-22T08:47:38.915Z",
-  "timestamp_epoch": 1797929258,
-  "total_noticias": 109,
+  "last_updated": "2026-12-22T16:41:49.914Z",
+  "timestamp_epoch": 1797957709,
+  "total_noticias": 110,
   "window_days": 7,
   "categorias": [
     {
@@ -12,44 +12,44 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 32
+      "total": 33
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 37
+      "total": 39
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 19
+      "total": 17
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 41
+      "total": 37
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 8
+      "total": 10
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 25
+      "total": 22
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 5
+      "total": 9
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 27
+      "total": 29
     },
     {
       "id": "chaco",
@@ -64,8 +64,165 @@
   ],
   "noticias": [
     {
+      "titulo": "Balance 2026: El presidente Tassano destacó los consensos logrados para importantes leyes",
+      "resumen": "",
+      "titulo_info": "El presidente Tassano destacó en su balance 2026 los consensos logrados para importantes leyes provinciales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T16:39:35.953Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/sesion-0-768x614.jpg",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "Milei confirmó que Santilli será candidato en provincia de Buenos Aires",
+      "resumen": "El jefe de gabinete fue bendecido por el Presidente para competir por la gobernación, por encima de las aspiraciones de otros dirigentes mileístas puros como Sebastián Pareja. Las buenas migas con Bullrich y la pelea por CABA.",
+      "titulo_info": "El presidente Milei confirmó que el jefe de gabinete Santilli será candidato a gobernador de la provincia de Buenos Aires",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T16:39:28.211Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/21/milei-confirmo-que-santilli-sera-candidato-en-provincia-de-buenos-aires/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Declararon inconstitucional el decreto que estableció pagos sin aportes en el Estado provincial",
+      "resumen": "",
+      "titulo_info": "Declararon inconstitucional el decreto que estableció pagos sin aportes en la administración pública provincial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T16:39:27.902Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/declararon-inconstitucionales-pagos-sin-aportes-en-entre-rios.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Puente Posadas-Encarnación: se registran largas filas de camiones para cruzar la frontera",
+      "resumen": "Comienza a notarse en esta cabecera, el impacto del cierre del paso Clorinda - Puente Falcón, que se encuentra inhabilitado por la crecida del río Paraguay.",
+      "titulo_info": "Registran largas filas de camiones en el puente Posadas-Encarnación por el cierre del paso Clorinda - Puente Falcón debido a la crecida del río",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T16:39:27.886Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/22/934963-puente-posadas-encarnacion-se-registran-largas-filas-de-camiones-para-cruzar-la-frontera",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "En la Legislatura: Celebramos la Navidad, desde su real sentido de amor y solidaridad",
+      "resumen": "",
+      "titulo_info": "La Legislatura provincial celebró una sesión conmemorativa por la Navidad destacando su sentido de amor y solidaridad",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T16:39:35.953Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/Navidad-768x614.jfif",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "Se cayó la sesión en el Senado: el oficialismo no juntó el quórum para tratar el acuerdo con Estados Unidos",
+      "resumen": "",
+      "titulo_info": "Se cayó la sesión en el Senado porque el oficialismo no juntó el quórum necesario para tratar el acuerdo con Estados Unidos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T16:39:27.822Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El Concejo de Oberá aprobó el presupuesto municipal para el 2027",
+      "resumen": "Se contempla un monto total de $41.630.000.000 para el Ejecutivo, el Concejo Deliberante y la Defensoría del Pueblo.",
+      "titulo_info": "El Concejo Deliberante de Oberá aprobó por un monto total de 41.630.000.000 pesos el presupuesto municipal para el 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T16:39:27.886Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/22/935005-el-concejo-de-obera-aprobo-el-presupuesto-municipal-para-el-2027",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Adrián Luna Vázquez asumió como nuevo fiscal de Estado de Corrientes",
+      "resumen": "El gobernador le tomó juramento al funcionario, cuya designación quedó formalizada mediante el Decreto N° 2794/26, en un acto realizado en Casa de Gobierno.",
+      "titulo_info": "Adrián Luna Vázquez asumió como nuevo fiscal de Estado de Corrientes tras jurar ante el gobernador en la Casa de Gobierno",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T16:39:29.385Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.corrientes.gob.ar/noticias/gobernador/adrian-luna-vazquez-asumio-como-nuevo-fiscal-de-estado-de-corrientes",
+      "fuente": "Gobierno de Corrientes"
+    },
+    {
+      "titulo": "El ICAP cerró el año con la inauguración de una sede y el foco en el trabajo en red",
+      "resumen": "Directores centrales y referentes de 17 centros del Instituto Correntino de Abordaje y Prevención de Consumos Problemáticos evaluaron los primeros meses del in…",
+      "titulo_info": "El Instituto Correntino de Abordaje y Prevención de Consumos Problemáticos inauguró una nueva sede con la que cerró las actividades del año",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T16:39:29.385Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.corrientes.gob.ar/noticias/desarrollo-social/el-icap-cerro-el-ano-con-la-inauguracion-de-una-sede-y-el-foco-en-el-trabajo-en-red",
+      "fuente": "Gobierno de Corrientes"
+    },
+    {
+      "titulo": "Preocupación. Human Rights Watch alerta sobre la ley Malvinas y le envía una carta a Patricia Bullrich",
+      "resumen": "La entidad de derechos humanos solicita la modificación de las disposiciones que “podrían restringir el trabajo de las organizaciones de la sociedad civil en el país”",
+      "titulo_info": "Human Rights Watch advirtió sobre la ley Malvinas y le envió una carta a la ministra Patricia Bullrich para solicitar modificaciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/human-rights-watch-alerta-sobre-la-ley-malvinas-y-le-envia-una-carta-a-patricia-bullrich-nid22122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
+      "resumen": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
+      "titulo_info": "El gobierno de Santa Fe anunció las fechas de los comicios provinciales para elegir gobernador y definir cargos en cada departamento en 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T15:00:00.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "El Poder Ejecutivo promulgó la ley tributaria de Santa Fe y el presupuesto provincial 2027",
+      "resumen": "La primera estipula la política impositiva que se aplicará en la provincia durante el ejercicio 2027. En cuanto al proyecto de gastos y recursos, su sanción originó una nueva confrontación interna en el seno de Unidos.",
+      "titulo_info": "El Poder Ejecutivo promulgó la ley tributaria de Santa Fe y el presupuesto provincial para el ejercicio 2027 tras su sanción legislativa",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T13:58:23.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/maximilianopullaro-leytributaria-santafe-presupuesto-impuestoinmobiliario-patenteautomotor-fabianbastia-legislatura-fias-obrapublica-ingresosbrutos-poderejecutivo-unidos-juegossuramericanos2026_0_EIh6QJG9Z7.html",
+      "fuente": "El Litoral Política"
+    },
+    {
       "titulo": "Pullaro inauguró el ensanche de tres puentes sobre la Ruta 4, un corredor productivo clave del centro-norte santafesino",
-      "resumen": "El gobernador habilitó las obras ejecutadas entre Elisa y San Cristóbal, que requirieron una inversión superior a los 16.900 millones de pesos.",
+      "resumen": "El gobernador entregó las llaves a las familias adjudicatarias de ambas ciudades del departamento General Obligado. “Siempre dijimos que en nuestra gestión el norte iba a ser priorizado y no postergado, y lo estamos demostrando”, dijo el mandatario.",
       "titulo_info": "Pullaro inauguró el ensanche de tres puentes en la Ruta 4 santafesina, corredor productivo clave",
       "titulo_info_src": "llm",
       "fecha": "2026-12-22T08:46:22.096Z",
@@ -103,19 +260,6 @@
       "fuente": "Gobierno de Corrientes"
     },
     {
-      "titulo": "En una jornada de caos, 41 mil personas pasaron por el puente Posadas-Encarnación durante el lunes",
-      "resumen": "Según datos oficiales 85 micros de larga distancia salieron del país rumbo a Paraguay y 41 mil personas pasaron en la jornada del lunes en autos, motos, tren y colectivos. Por la tarde hubo grandes colas del lado de Encarnación por los ómnibus que vienen de Asunción rumbo a Buenos Aires. Entre este martes y miércoles esperan que se dé el pico del tránsito por las fiestas, que podría marcar un n…",
-      "titulo_info": "Miles de personas y micros cruzaron el puente Posadas-Encarnación en un día de alto tránsito, con picos esperados por las fiestas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T08:45:04.439Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/22/934921-en-una-jornada-de-caos-41-mil-personas-pasaron-por-el-puente-posadas-encarnacion-durante-el-lunes",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "Llaryora baraja una reforma electoral para arrinconar a la oposición",
       "resumen": "La Legislatura aprobaría este martes una reforma que acorta de 90 a 60 días el plazo previo mínimo para la convocatoria a elecciones. El gobernador podría poner en aprietos a una oposición que todavía no resuelve las tensiones entre Bornoroni, Juez y De Loredo.",
       "titulo_info": "La Legislatura cordobesa aprobaría este martes una reforma electoral impulsada por el gobernador Llaryora para acortar el plazo de convocatoria a elecciones",
@@ -127,6 +271,19 @@
       ],
       "url": "https://www.pagina12.com.ar/2026/12/21/llaryora-baraja-una-reforma-electoral-para-arrinconar-a-la-oposicion/",
       "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "En una jornada de caos, 41 mil personas pasaron por el puente Posadas-Encarnación durante el lunes",
+      "resumen": "Según datos oficiales 85 micros de larga distancia salieron del país rumbo a Paraguay y 41 mil personas pasaron en la jornada del lunes en autos, motos, tren y colectivos. Por la tarde hubo grandes colas del lado de Encarnación por los ómnibus que vienen de Asunción rumbo a Buenos Aires. Entre este martes y miércoles esperan que se dé el pico del tránsito por las fiestas, que podría marcar un n…",
+      "titulo_info": "Miles de personas y micros cruzaron el puente Posadas-Encarnación en un día de alto tránsito, con picos esperados por las fiestas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T08:45:04.439Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/22/934921-en-una-jornada-de-caos-41-mil-personas-pasaron-por-el-puente-posadas-encarnacion-durante-el-lunes",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Javier Milei habla este martes por cadena nacional y encabezará un brindis con su Gabinete",
@@ -274,16 +431,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Compras, turismo y encuentros familiares impulsan el intenso movimiento en el puente Posadas-Encarnación",
-      "resumen": "Las demoras para cruzar hacia Paraguay se extendieron durante la mañana de este lunes, con filas de vehículos y cientos de pasajeros en el tren internacional. Vendedores ambulantes en el centro de frontera advierten que las ventas todavía no acompañan la cantidad de visitantes.",
-      "titulo_info": "Compras, turismo y encuentros familiares impulsan un intenso movimiento con demoras en el puente internacional Posadas-Encarnación",
+      "titulo": "Se promulgó la Ley de Vandalismo Rural, con penas de hasta 10 años de prisión por delitos en el campo",
+      "resumen": "La normativa incorpora al Código Penal el ingreso no autorizado a establecimientos rurales y establece penas de hasta diez años de prisión por daños a bienes productivos. La protección alcanza a bosques, plantaciones, ganado, alambrados e infraestructura, entre otros.",
+      "titulo_info": "Promulgaron la Ley de Vandalismo Rural que incorpora al Código Penal penas de hasta diez años de prisión por delitos en el campo",
       "titulo_info_src": "llm",
       "fecha": "2026-12-21T18:51:48.422Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "obras"
+        "leyes"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934810-compras-turismo-y-encuentros-familiares-impulsan-el-intenso-movimiento-en-el-puente-posadas-encarnacion",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934798-se-promulgo-la-ley-de-vandalismo-rural-con-penas-de-hasta-10-anos-de-prision-por-delitos-en-el-campo",
       "fuente": "Territorio Digital"
     },
     {
@@ -313,16 +470,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Largas filas y demoras para cruzar el puente internacional Posadas-Encarnación",
-      "resumen": "El movimiento fronterizo se intensifica en vísperas de las fiestas de fin de año. A los viajes por reuniones familiares y compras navideñas se suma el cierre del paso fronterizo en Clorinda (Formosa) - Falcón debido a la crecida del río Paraguay.",
-      "titulo_info": "Registran largas filas y demoras en el puente internacional Posadas-Encarnación por las fiestas y el cierre del paso en Clorinda",
+      "titulo": "Se promulgó la ley contra la ludopatía que prohíbe la publicidad de apuestas online",
+      "resumen": "La normativa comenzará a regir este martes y establece restricciones a los patrocinios deportivos, controles biométricos para impedir el acceso de menores de edad y limitaciones en los medios de pago. También contempla multas y penas de prisión para quienes operen sin autorización.",
+      "titulo_info": "Promulgaron la ley contra la ludopatía que prohíbe la publicidad, establece controles biométricos y fija multas para operadores ilegales",
       "titulo_info_src": "llm",
       "fecha": "2026-12-21T18:51:48.422Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "obras"
+        "leyes"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934741-largas-filas-y-demoras-para-cruzar-el-puente-internacional-posadas-encarnacion",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934795-se-promulgo-la-ley-contra-la-ludopatia-que-prohibe-la-publicidad-de-apuestas-online",
       "fuente": "Territorio Digital"
     },
     {
@@ -353,16 +510,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "El Tribunal Electoral dejó sin aplicación la reforma electoral de Posadas",
-      "resumen": "La Resolución 698/2026 declaró inaplicable la Ordenanza XI Nº 180, que había eliminado la adhesión al sistema provincial de lemas e incorporado la Boleta Única de Papel.",
-      "titulo_info": "El Tribunal Electoral dejó sin aplicación la reforma electoral de Posadas mediante la Resolución 698/2026 que declaró inaplicable la ordenanza local",
+      "titulo": "Apóstoles: joven terminó preso por robar cables de un desagüe",
+      "resumen": "Al ser sorprendido por la policía, el hombre de 21 años, intentó escapar hacia el monte, pero fue rápidamente reducido.",
+      "titulo_info": "Detuvieron a un joven de 21 años en Apóstoles tras robar cables de un desagüe e intentar escapar",
       "titulo_info_src": "llm",
       "fecha": "2026-12-21T18:51:48.422Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "elecciones"
+        "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934864-el-tribunal-electoral-dejo-sin-aplicacion-la-reforma-electoral-de-posadas",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934774-apostoles-joven-termino-preso-por-robar-cables-de-un-desage",
       "fuente": "Territorio Digital"
     },
     {
@@ -392,16 +549,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Misiones aprobó el cronograma electoral para 2027",
-      "resumen": "El Tribunal Electoral de la Provincia fijó las fechas de actividades y vencimientos previos a los comicios, que serán el 4 de abril.",
-      "titulo_info": "El Tribunal Electoral de la Provincia aprobó el cronograma y fijó para el 4 de abril los comicios de 2027 en Misiones",
+      "titulo": "Compras, turismo y encuentros familiares impulsan el intenso movimiento en el puente Posadas-Encarnación",
+      "resumen": "Las demoras para cruzar hacia Paraguay se extendieron durante la mañana de este lunes, con filas de vehículos y cientos de pasajeros en el tren internacional. Vendedores ambulantes en el centro de frontera advierten que las ventas todavía no acompañan la cantidad de visitantes.",
+      "titulo_info": "Compras, turismo y encuentros familiares impulsan un intenso movimiento con demoras en el puente internacional Posadas-Encarnación",
       "titulo_info_src": "llm",
       "fecha": "2026-12-21T18:51:48.422Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "elecciones"
+        "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934831-misiones-aprobo-el-cronograma-electoral-para-2027",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934810-compras-turismo-y-encuentros-familiares-impulsan-el-intenso-movimiento-en-el-puente-posadas-encarnacion",
       "fuente": "Territorio Digital"
     },
     {
@@ -431,16 +588,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Se promulgó la Ley de Vandalismo Rural, con penas de hasta 10 años de prisión por delitos en el campo",
-      "resumen": "La normativa incorpora al Código Penal el ingreso no autorizado a establecimientos rurales y establece penas de hasta diez años de prisión por daños a bienes productivos. La protección alcanza a bosques, plantaciones, ganado, alambrados e infraestructura, entre otros.",
-      "titulo_info": "Promulgaron la Ley de Vandalismo Rural que incorpora al Código Penal penas de hasta diez años de prisión por delitos en el campo",
+      "titulo": "Largas filas y demoras para cruzar el puente internacional Posadas-Encarnación",
+      "resumen": "El movimiento fronterizo se intensifica en vísperas de las fiestas de fin de año. A los viajes por reuniones familiares y compras navideñas se suma el cierre del paso fronterizo en Clorinda (Formosa) - Falcón debido a la crecida del río Paraguay.",
+      "titulo_info": "Registran largas filas y demoras en el puente internacional Posadas-Encarnación por las fiestas y el cierre del paso en Clorinda",
       "titulo_info_src": "llm",
       "fecha": "2026-12-21T18:51:48.422Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "leyes"
+        "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934798-se-promulgo-la-ley-de-vandalismo-rural-con-penas-de-hasta-10-anos-de-prision-por-delitos-en-el-campo",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934741-largas-filas-y-demoras-para-cruzar-el-puente-internacional-posadas-encarnacion",
       "fuente": "Territorio Digital"
     },
     {
@@ -457,29 +614,29 @@
       "fuente": "La Nación Política"
     },
     {
-      "titulo": "Se promulgó la ley contra la ludopatía que prohíbe la publicidad de apuestas online",
-      "resumen": "La normativa comenzará a regir este martes y establece restricciones a los patrocinios deportivos, controles biométricos para impedir el acceso de menores de edad y limitaciones en los medios de pago. También contempla multas y penas de prisión para quienes operen sin autorización.",
-      "titulo_info": "Promulgaron la ley contra la ludopatía que prohíbe la publicidad, establece controles biométricos y fija multas para operadores ilegales",
+      "titulo": "El Tribunal Electoral dejó sin aplicación la reforma electoral de Posadas",
+      "resumen": "La Resolución 698/2026 declaró inaplicable la Ordenanza XI Nº 180, que había eliminado la adhesión al sistema provincial de lemas e incorporado la Boleta Única de Papel.",
+      "titulo_info": "El Tribunal Electoral dejó sin aplicación la reforma electoral de Posadas mediante la Resolución 698/2026 que declaró inaplicable la ordenanza local",
       "titulo_info_src": "llm",
       "fecha": "2026-12-21T18:51:48.422Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "leyes"
+        "elecciones"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934795-se-promulgo-la-ley-contra-la-ludopatia-que-prohibe-la-publicidad-de-apuestas-online",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934864-el-tribunal-electoral-dejo-sin-aplicacion-la-reforma-electoral-de-posadas",
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "Apóstoles: joven terminó preso por robar cables de un desagüe",
-      "resumen": "Al ser sorprendido por la policía, el hombre de 21 años, intentó escapar hacia el monte, pero fue rápidamente reducido.",
-      "titulo_info": "Detuvieron a un joven de 21 años en Apóstoles tras robar cables de un desagüe e intentar escapar",
+      "titulo": "Misiones aprobó el cronograma electoral para 2027",
+      "resumen": "El Tribunal Electoral de la Provincia fijó las fechas de actividades y vencimientos previos a los comicios, que serán el 4 de abril.",
+      "titulo_info": "El Tribunal Electoral de la Provincia aprobó el cronograma y fijó para el 4 de abril los comicios de 2027 en Misiones",
       "titulo_info_src": "llm",
       "fecha": "2026-12-21T18:51:48.422Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "obras"
+        "elecciones"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934774-apostoles-joven-termino-preso-por-robar-cables-de-un-desage",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934831-misiones-aprobo-el-cronograma-electoral-para-2027",
       "fuente": "Territorio Digital"
     },
     {
@@ -1344,150 +1501,6 @@
       ],
       "url": "/noticias/2026/12/18/483553-el-congreso-de-eeuu-anulo-el-veto-de-donald-trump-a-la-nueva-ley-sobre-los-archivos-de-jeffrey-epstein",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "El Paraná bajo una triple amenaza ambiental: celulosa, dragado y glifosato",
-      "resumen": "",
-      "titulo_info": "El Paraná sufre triple amenaza ambiental: celulosa, dragado y glifosato",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:30.826Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/noticias/2026/12/18/483508-el-parana-bajo-una-triple-amenaza-ambiental-celulosa-dragado-y-glifosato",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Davico defendió la sanción a Madres de Plaza de Mayo por repintar los pañuelos: \"La ley hay que cumplirla",
-      "resumen": "",
-      "titulo_info": "Davico defendió la sanción a Madres de Plaza de Mayo por repintar pañuelos: La ley hay que cumplirla",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:30.640Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/locales/2026/12/18/davico-defendio-la-sancion-madres-de-plaza-de-mayo-por-repintar-los-panuelos-la-ley-hay-que-cumplirla",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Elecciones 2027: “El consenso tiene que darse con representatividad genuina y real renovación”, afirmó Bastián",
-      "resumen": "",
-      "titulo_info": "Bastián afirmó que el consenso para 2027 debe ser con representatividad y renovación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:30.640Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/18/elecciones-2027-el-consenso-tiene-que-darse-con-representatividad-genuina-y-real-renovacion-afirmo-bastian",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Lena: “En el radicalismo ya tenemos definido nuestro apoyo a la reelección del gobernador Frigerio”",
-      "resumen": "",
-      "titulo_info": "Lena confirmó el apoyo radical a la reelección del gobernador Frigerio",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:30.640Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/provinciales/2026/12/18/lena-en-el-radicalismo-ya-tenemos-definido-nuestro-apoyo-la-reeleccion-del-gobernador-frigerio",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Una decisión clave. Kicillof piensa mantener las PASO bonaerenses y unificar con la Nación el calendario electoral",
-      "resumen": "Tras la suspensión de las primarias nacionales, el gobernador de Buenos Aires tiene la potestad de fijar un cronograma propio para 2027; la provincia iría a las urnas el 8 de agosto y el 24 de octubre, cuando se celebrarán los comicios presidenciales",
-      "titulo_info": "El gobernador Kicillof planea mantener las PASO bonaerenses y unificar con la Nación el calendario electoral para 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/axel-kicillof-piensa-mantener-las-paso-bonaerenses-y-unificar-con-la-nacion-el-calendario-electoral-nid18122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Abren un expediente. Casación denunció amenazas contra los jueces que le sacaron la tobillera a Cristina Kirchner",
-      "resumen": "Informaron que una mujer llamó esta mañana a la mesa de entradas de la sala de Borinsky y Barroetaveña y dijo que ellos y sus familias iban a pagar por el fallo que firmaron en favor de la expresidenta",
-      "titulo_info": "Casación denunció amenazas contra los jueces que le sacaron la tobillera a Cristina Kirchner y abrió un expediente",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/la-camara-de-casacion-denuncio-amenazas-contra-los-jueces-que-le-sacaron-la-tobillera-a-cristina-nid18122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Rumbo a 2027. Martín Llaryora apura una reforma electoral en Córdoba y genera el rechazo de la oposición",
-      "resumen": "El gobernador y referente del peronismo cordobés pretende ganar tiempo y acortar el plazo legal para hacer la convocatoria a los comicios; “No se pueden cambiar las reglas de juego a meses de votar”, dicen desde la UCR",
-      "titulo_info": "El gobernador de Córdoba Martín Llaryora impulsó una reforma electoral para acortar los plazos de los comicios que fue rechazada por la UCR y la oposición",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/martin-llaryora-apura-una-reforma-electoral-en-cordoba-y-genera-el-rechazo-de-la-oposicion-nid18122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "El Gobierno consiguió la aprobación en el Senado del Súper RIGI y de la ley de Hojarasca",
-      "resumen": "Las dos iniciativas ya contaban con media sanción en Diputados; el régimen de incentivo a las inversiones superiores deberá regresar a la cámara de origen para convalidar los cambios realizados en el recinto",
-      "titulo_info": "El Senado aprobó la ley de Hojarasca y el Súper RIGI, que regresa a Diputados para convalidar los cambios realizados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-oficialismo-consiguio-la-aprobacion-del-super-rigi-y-avanza-en-el-tratamiento-de-la-ley-de-nid18122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Tras la presión de la Casa Rosada. El oficialismo tratará en el Senado la semana próxima el acuerdo con EE.UU",
-      "resumen": "Diego Santilli se reunió con Patricia Bullrich y le transmitió la demanda del Ejecutivo de no postergar el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI) entre ambos países",
-      "titulo_info": "El oficialismo tratará la semana próxima en el Senado el acuerdo comercial con EE.UU. tras un pedido de la Casa Rosada",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/tras-la-presion-de-la-casa-rosada-el-oficialismo-tratara-la-semana-proxima-el-acuerdo-con-estados-nid18122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Vuelve a Diputados. El Gobierno aprobó el presupuesto en el Senado y Bullrich capitalizó el acuerdo con las universidades",
-      "resumen": "La ley de leyes fue sancionada en general y en particular; vuelve a Diputados por los cambios en la Cámara alta; la sesión sigue con el Súper RIGI y la Ley de Hojarasca",
-      "titulo_info": "El Senado aprobó la ley de Presupuesto en general y en particular y el proyecto vuelve a Diputados por los cambios introducidos en la Cámara alta",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Universidades: con la sanción del Presupuesto 2027, los salarios docentes deberán recomponerse un 34% en enero",
-      "resumen": "",
-      "titulo_info": "Los salarios docentes deberán recomponerse un 34 por ciento en enero tras la sanción del Presupuesto 2027 que incluye fondos para universidades",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T11:14:10.235Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
     }
   ]
 }
