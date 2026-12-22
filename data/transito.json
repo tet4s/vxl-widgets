@@ -1,82 +1,16 @@
 {
-  "timestamp": "2026-12-22T01:25:14.640Z",
-  "timestamp_epoch": 1797902714,
+  "timestamp": "2026-12-22T08:50:36.456Z",
+  "timestamp_epoch": 1797929436,
   "source": "vxl-transito-ar",
   "cantidad": 9,
   "items": [
-    {
-      "id": "elonce:Reparan un caño de agua en el centro de Paraná: ha…",
-      "titulo": "Reparan un caño de agua en el centro de Paraná: hay corte de tránsito",
-      "categoria": "cortes",
-      "tipo": "corte_total",
-      "fecha": "2026-12-21T00:00:00-03:00",
-      "fecha_raw": "2026-12-21T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Mantenimiento de red de agua",
-      "franja": "",
-      "calles": [
-        "Pellegrini entre España y Perú"
-      ],
-      "resumen": "Pellegrini entre España y Perú",
-      "descripcion": "Pellegrini entre España y Perú",
-      "enlace": "https://www.elonce.com/parana/reparan-un-cano-de-agua-en-parana-hay-corte-de-transito.htm",
-      "lat": -31.7328202,
-      "lon": -60.5318413,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "calle Pellegrini",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-22T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "solo ese día"
-      },
-      "vigente_hasta": "2026-12-22T02:59:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.7328202,
-              -60.5318413
-            ],
-            [
-              -31.7338856,
-              -60.5323086
-            ]
-          ],
-          "calle": "Pellegrini",
-          "desde": "España",
-          "hasta": "Perú",
-          "motivo": "Mantenimiento de red de agua",
-          "franja": "",
-          "ctx": "Personal de la Municipalidad de Paraná inició este lunes trabajos de reparación de un caño de agua potable de 200 milímetros de diámetro sobre calle Pellegrini, entre España y Perú.",
-          "vence": "2026-12-22T02:59:00.000Z",
-          "vigencia": "diaria",
-          "entre": "España y Perú",
-          "texto": "Pellegrini entre España y Perú"
-        }
-      ],
-      "puntos": [
-        [
-          -31.7328202,
-          -60.5318413
-        ],
-        [
-          -31.7338856,
-          -60.5323086
-        ]
-      ]
-    },
     {
       "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
       "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-21T00:00:00-03:00",
-      "fecha_raw": "2026-12-21T00:00:00-03:00",
+      "fecha": "2026-12-22T00:00:00-03:00",
+      "fecha_raw": "2026-12-22T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -95,11 +29,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-04-20T03:00:00.000Z",
+        "hasta": "2027-04-21T03:00:00.000Z",
         "tipo": "explicita",
-        "detalle": "120 días desde el 21/12 03:00"
+        "detalle": "120 días desde el 22/12 03:00"
       },
-      "vigente_hasta": "2027-04-20T03:00:00.000Z",
+      "vigente_hasta": "2027-04-21T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -139,8 +73,8 @@
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-21T00:00:00-03:00",
-      "fecha_raw": "2026-12-21T00:00:00-03:00",
+      "fecha": "2026-12-22T00:00:00-03:00",
+      "fecha_raw": "2026-12-22T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -160,11 +94,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-20T03:00:00.000Z",
-        "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
+        "hasta": "2026-12-23T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "solo ese día"
       },
-      "vigente_hasta": "2027-01-20T03:00:00.000Z",
+      "vigente_hasta": "2026-12-23T02:59:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -179,7 +113,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "lunes 21 de diciembre de 2026 31ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "martes 22 de diciembre de 2026 24.4ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -195,7 +129,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "lunes 21 de diciembre de 2026 31ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "martes 22 de diciembre de 2026 24.4ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -212,8 +146,8 @@
       "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-21T00:00:00-03:00",
-      "fecha_raw": "2026-12-21T00:00:00-03:00",
+      "fecha": "2026-12-22T00:00:00-03:00",
+      "fecha_raw": "2026-12-22T00:00:00-03:00",
       "horario": null,
       "motivo": "Mantenimiento de red cloacal",
       "franja": "",
@@ -232,11 +166,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-20T03:00:00.000Z",
+        "hasta": "2027-01-21T03:00:00.000Z",
         "tipo": "estimada",
         "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-20T03:00:00.000Z",
+      "vigente_hasta": "2027-01-21T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -268,8 +202,8 @@
       "titulo": "Paraná: Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-21T00:00:00-03:00",
-      "fecha_raw": "2026-12-21T00:00:00-03:00",
+      "fecha": "2026-12-22T00:00:00-03:00",
+      "fecha_raw": "2026-12-22T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -288,11 +222,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2026-12-22T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "solo ese día"
+        "hasta": "2027-01-21T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2026-12-22T02:59:00.000Z",
+      "vigente_hasta": "2027-01-21T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -308,8 +242,6 @@
           "motivo": "Obra en la vía pública",
           "franja": "",
           "ctx": "Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes La medida rige desde este lunes 19 de octubre, de manera temporal, e incluye modificaciones en ocho líneas del servicio público.",
-          "vence": "2026-12-22T02:59:00.000Z",
-          "vigencia": "diaria",
           "entre": "",
           "texto": "La Paz"
         }
@@ -318,6 +250,106 @@
         [
           -31.729742474037238,
           -60.524545354427055
+        ]
+      ]
+    },
+    {
+      "id": "bing-santafe-calle:El tránsito en la provincia de Santa Fe; la inform…",
+      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+      "categoria": "cortes",
+      "tipo": "corte_total",
+      "fecha": "2026-12-21T23:26:00-03:00",
+      "fecha_raw": "2026-12-21T23:26:00-03:00",
+      "horario": "de 8:30 a 12:30",
+      "motivo": "Desvío de tránsito",
+      "franja": "",
+      "calles": [
+        "Entre Ríos entre 1° de Mayo y 4 de Enero",
+        "4 de Enero y Jujuy",
+        "Grand Bourg y Castellanos"
+      ],
+      "resumen": "Entre Ríos entre 1° de Mayo y 4 de Enero · 4 de Enero y Jujuy · Grand Bourg y Castellanos",
+      "descripcion": "Entre Ríos entre 1° de Mayo y 4 de Enero · 4 de Enero y Jujuy · Grand Bourg y Castellanos",
+      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-puentecarretero-santotome_0_ihNyV55fIR.html",
+      "lat": -31.6595801,
+      "lon": -60.714549,
+      "sin_ubicacion": false,
+      "localidad": "Santa Fe",
+      "provincia": "Santa Fe",
+      "via": "calle Ayacucho",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-23T02:59:00.000Z",
+        "tipo": "explicita",
+        "detalle": "hasta el 23/12 02:59"
+      },
+      "vigente_hasta": "2026-12-23T02:59:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.6595801,
+              -60.714549
+            ],
+            [
+              -31.659305,
+              -60.7159008
+            ]
+          ],
+          "calle": "Entre Ríos",
+          "desde": "1° de Mayo",
+          "hasta": "4 de Enero",
+          "motivo": "Obra en la vía pública",
+          "franja": "Todo el día",
+          "ctx": "21.12.2026 Siete sectores con reducción de calzada por obras- Laureano Maradona, entre Rosario Vera Peñaloza e ingreso al Pozo: reducción permanente, durante las 24 horas, por trabajos de ASSA.- Avenida Peñaloza, entre avenida Gorriti y Callejón Roca: reducción permanente por la construcción de mandapeatones, a cargo de Acuerdo Capital.- Entre Ríos, entre 1° de Mayo y 4 de Enero: reducción permane",
+          "entre": "1° de Mayo y 4 de Enero",
+          "texto": "Entre Ríos entre 1° de Mayo y 4 de Enero"
+        },
+        {
+          "puntos": [
+            [
+              -31.6615286,
+              -60.7166371
+            ]
+          ],
+          "calle": "4 de Enero",
+          "desde": "Jujuy",
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "Todo el día",
+          "ctx": "21.12.2026 Siete sectores con reducción de calzada por obras- Laureano Maradona, entre Rosario Vera Peñaloza e ingreso al Pozo: reducción permanente, durante las 24 horas, por trabajos de ASSA.- Avenida Peñaloza, entre avenida Gorriti y Callejón Roca: reducción permanente por la construcción de mandapeatones, a cargo de Acuerdo Capital.- Entre Ríos, entre 1° de Mayo y 4 de Enero: reducción permane",
+          "entre": "Jujuy",
+          "texto": "4 de Enero y Jujuy"
+        },
+        {
+          "puntos": [
+            [
+              -31.6387912,
+              -60.6833489
+            ]
+          ],
+          "calle": "Grand Bourg",
+          "desde": "Castellanos",
+          "hasta": null,
+          "motivo": "Obras en colector cloacal",
+          "franja": "08:30 a 12:30",
+          "ctx": "Corte de 8:30 a 12:30 por trabajos de ASSA.- Colectora 7 Jefes y Maipú: corte permanente hasta el 22 de diciembre por construcción de mandapeatones.- Grand Bourg y Castellanos: corte permanente hasta el 22 de diciembre por construcción de mandapeatones.- Misiones: entre avenida 12 de Octubre y Reynares.",
+          "vence": "2026-12-23T02:59:00.000Z",
+          "vigencia": "explicita",
+          "entre": "Castellanos",
+          "texto": "Grand Bourg y Castellanos"
+        }
+      ],
+      "puntos": [
+        [
+          -31.6595801,
+          -60.714549
+        ],
+        [
+          -31.659305,
+          -60.7159008
         ]
       ]
     },
@@ -542,12 +574,12 @@
     {
       "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
       "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-      "categoria": "obras",
-      "tipo": "obra",
+      "categoria": "cortes",
+      "tipo": "corte_total",
       "fecha": "2026-12-10T00:00:00-03:00",
       "fecha_raw": "2026-12-10T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
+      "horario": "hasta 100",
+      "motivo": "",
       "franja": "",
       "calles": [
         "Larramendi"
@@ -581,7 +613,7 @@
           "calle": "Larramendi",
           "desde": null,
           "hasta": null,
-          "motivo": "Obra en la vía pública",
+          "motivo": "",
           "franja": "",
           "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
           "vence": "2026-12-24T02:59:00.000Z",

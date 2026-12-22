@@ -1,50 +1,50 @@
 {
-  "last_updated": "2026-12-22T01:22:07.375Z",
-  "timestamp_epoch": 1797902527,
-  "total_noticias": 105,
+  "last_updated": "2026-12-22T08:47:38.915Z",
+  "timestamp_epoch": 1797929258,
+  "total_noticias": 109,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 33
+      "total": 30
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 28
+      "total": 32
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 36
+      "total": 37
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 18
+      "total": 19
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 39
+      "total": 41
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 5
+      "total": 8
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 27
+      "total": 25
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 4
+      "total": 5
     },
     {
       "id": "misiones",
@@ -63,6 +63,84 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Pullaro inauguró el ensanche de tres puentes sobre la Ruta 4, un corredor productivo clave del centro-norte santafesino",
+      "resumen": "El gobernador habilitó las obras ejecutadas entre Elisa y San Cristóbal, que requirieron una inversión superior a los 16.900 millones de pesos.",
+      "titulo_info": "Pullaro inauguró el ensanche de tres puentes en la Ruta 4 santafesina, corredor productivo clave",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T08:46:22.096Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288300/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Pullaro encabezó la firma de un convenio para fortalecer las políticas de prevención de adicciones",
+      "resumen": "Se trata de una obra que “cambia el eje y la dimensión de la ciudad, y le permite poder desarrollarse. Estamos llevando adelante 5.300 obras, el plan de obra pública más ambicioso que tuvo la provincia”, precisó Pullaro.",
+      "titulo_info": "Pullaro firmó convenio para fortalecer políticas de prevención de adicciones, destacando ambicioso plan de obra pública provincial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T08:46:22.096Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288297/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "En Santa Catalina se inauguró el mayor parque solar de la provincia",
+      "resumen": "El gobernador de Corrientes, junto al presidente del Grupo Corven y al CEO de Coral Energía inauguraron la planta solar fotovoltaica que demandó una millonaria…",
+      "titulo_info": "Se inauguró en Santa Catalina el mayor parque solar de Corrientes, con inversión millonaria",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T08:45:07.053Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.corrientes.gob.ar/noticias/gobernador/en-santa-catalina-se-inauguro-el-mayor-parque-solar-de-la-provincia",
+      "fuente": "Gobierno de Corrientes"
+    },
+    {
+      "titulo": "En una jornada de caos, 41 mil personas pasaron por el puente Posadas-Encarnación durante el lunes",
+      "resumen": "Según datos oficiales 85 micros de larga distancia salieron del país rumbo a Paraguay y 41 mil personas pasaron en la jornada del lunes en autos, motos, tren y colectivos. Por la tarde hubo grandes colas del lado de Encarnación por los ómnibus que vienen de Asunción rumbo a Buenos Aires. Entre este martes y miércoles esperan que se dé el pico del tránsito por las fiestas, que podría marcar un n…",
+      "titulo_info": "Miles de personas y micros cruzaron el puente Posadas-Encarnación en un día de alto tránsito, con picos esperados por las fiestas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T08:45:04.439Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/22/934921-en-una-jornada-de-caos-41-mil-personas-pasaron-por-el-puente-posadas-encarnacion-durante-el-lunes",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Llaryora baraja una reforma electoral para arrinconar a la oposición",
+      "resumen": "La Legislatura aprobaría este martes una reforma que acorta de 90 a 60 días el plazo previo mínimo para la convocatoria a elecciones. El gobernador podría poner en aprietos a una oposición que todavía no resuelve las tensiones entre Bornoroni, Juez y De Loredo.",
+      "titulo_info": "La Legislatura cordobesa aprobaría este martes una reforma electoral impulsada por el gobernador Llaryora para acortar el plazo de convocatoria a elecciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T08:45:05.508Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/21/llaryora-baraja-una-reforma-electoral-para-arrinconar-a-la-oposicion/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Javier Milei habla este martes por cadena nacional y encabezará un brindis con su Gabinete",
+      "resumen": "",
+      "titulo_info": "El presidente Javier Milei hablará este martes por cadena nacional y encabezará un brindis con su Gabinete en un estado de anuncio oficial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T08:45:05.156Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/milei-dara-una-cadena-nacional-y-encabezara-un-brindis-con-su-gabinete.htm",
+      "fuente": "Elonce Política"
+    },
     {
       "titulo": "Presupuesto 2027: aprobado el proyecto se convirtió en Ley Provincial 6771",
       "resumen": "",
@@ -102,6 +180,19 @@
       ],
       "url": "https://misiones.gob.ar/imas-instalan-equipamiento-para-asegurar-agua-potable-en-aldea-guarani-de-san-pedro/",
       "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "Inauguraron la obra de refacción y puesta en valor de la Comisaría 8ª de Paraná",
+      "resumen": "",
+      "titulo_info": "Quedó inaugurada la obra de refacción y puesta en valor de la Comisaría 8ª de Paraná",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T01:19:44.126Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/provinciales/2026/12/21/inauguraron-la-obra-de-refaccion-y-puesta-en-valor-de-la-comisaria-8a-de-parana",
+      "fuente": "Análisis Digital"
     },
     {
       "titulo": "Corrientes modernizará los controles de traslado de ganado mediante un convenio entre Rentas y la Policía",
@@ -144,17 +235,17 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "Inauguraron la obra de refacción y puesta en valor de la Comisaría 8ª de Paraná",
-      "resumen": "",
-      "titulo_info": "Quedó inaugurada la obra de refacción y puesta en valor de la Comisaría 8ª de Paraná",
+      "titulo": "Pullaro anunció que el nuevo puente Santa Fe - Santo Tomé se inaugurará en marzo de 2027",
+      "resumen": "Durante un acto en Venado Tuerto, el mandatario provincial ratificó el plan de obras públicas santafesino y marcó diferencias con la gestión nacional.",
+      "titulo_info": "El gobernador Pullaro anunció que el nuevo puente Santa Fe - Santo Tomé se inaugurará en marzo de 2027 tras ratificar el plan de obras públicas",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-22T01:19:44.126Z",
-      "jurisdiccion": "entre_rios",
+      "fecha": "2026-12-21T21:43:20.000Z",
+      "jurisdiccion": "santa_fe",
       "categorias": [
         "obras"
       ],
-      "url": "/provinciales/2026/12/21/inauguraron-la-obra-de-refaccion-y-puesta-en-valor-de-la-comisaria-8a-de-parana",
-      "fuente": "Análisis Digital"
+      "url": "https://www.ellitoral.com/politica/maximilianopullaro-puentecarretero-santafe-santotome-obrapublica-venadotuerto-infraestructura_0_J5n6TkdscW.html",
+      "fuente": "El Litoral Política"
     },
     {
       "titulo": "Concurso público para cargos en Cámara de Diputados: aclararon los requisitos para postularse",
@@ -417,6 +508,19 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/victoria-tolosa-paz-lanzo-su-candidatura-a-gobernadora-por-la-provincia-de-buenos-aires-nid21122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Ludopatía. No se desactiva un reclamo gremial a pesar de un fondo especial que se incluyó en el presupuesto bonaerense",
+      "resumen": "En la redacción final aprobada en la Legislatura provincial la semana pasada, se buscó garantizar los ingresos de los trabajadores de casinos; el sindicato Aleara alerta sobre posibles despidos",
+      "titulo_info": "El gremio Aleara alerta sobre posibles despidos por ludopatía a pesar de que la Legislatura bonaerense aprobó un fondo especial en el presupuesto",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-21T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/no-se-desactiva-un-reclamo-gremial-por-la-ley-de-ludopatia-a-pesar-de-un-fondo-especial-que-se-nid21122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -1384,59 +1488,6 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El Senado aprobó el Presupuesto 2027 y el proyecto volverá a Diputados para su sanción definitiva",
-      "resumen": "Tras casi diez horas de debate, el oficialismo consiguió 44 votos a favor y logró avanzar con una nueva propuesta de financiamiento universitario por $9,3 billones. La iniciativa incorporó modificaciones y deberá regresar a la Cámara baja el próximo 22 de diciembre.",
-      "titulo_info": "El Senado aprobó el proyecto de Presupuesto 2027 con financiamiento universitario y el texto con modificaciones volverá a Diputados el 22 de diciembre",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T11:14:10.085Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934249-el-senado-aprobo-el-presupuesto-2027-y-el-proyecto-volvera-a-diputados-para-su-sancion-definitiva",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El Senado aprobó el Presupuesto 2027 con el aumento para las universidades",
-      "resumen": "",
-      "titulo_info": "El Senado aprobó el Presupuesto 2027 que incluye un aumento para las universidades",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T11:14:09.367Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/18/483442-el-senado-aprobo-el-presupuesto-2027-con-el-aumento-para-las-universidades",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Finalmente, el oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de normas obsoletas",
-      "resumen": "",
-      "titulo_info": "El oficialismo del Senado sancionó la Ley Hojarasca que deroga una batería de normas obsoletas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T11:14:10.235Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El Senado aprobó la Ley de Hojarasca, que busca eliminar normas obsoletas",
-      "resumen": "",
-      "titulo_info": "El Senado aprobó la Ley de Hojarasca para eliminar normas obsoletas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T11:14:09.367Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/18/483451-el-senado-aprobo-la-ley-de-hojarasca-que-busca-eliminar-normas-obsoletas",
-      "fuente": "APF Digital"
     }
   ]
 }

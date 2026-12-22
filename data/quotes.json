@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T01:19:23.024Z",
-  "timestamp_epoch": 1797902363,
+  "last_updated": "2026-12-22T08:44:52.739Z",
+  "timestamp_epoch": 1797929092,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -11,8 +11,8 @@
       "nombre": "Oficial",
       "compra": 1605,
       "venta": 1655,
-      "fechaActualizacion": "2026-12-21T18:05:00.000Z",
-      "variacion": 0.3
+      "fechaActualizacion": "2026-12-21T18:55:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -20,8 +20,8 @@
       "nombre": "Blue",
       "compra": 1685,
       "venta": 1705,
-      "fechaActualizacion": "2026-12-21T21:05:00.000Z",
-      "variacion": 0.89
+      "fechaActualizacion": "2026-12-22T02:35:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -29,8 +29,8 @@
       "nombre": "Bolsa",
       "compra": 1657.3,
       "venta": 1672.6,
-      "fechaActualizacion": "2026-12-21T21:05:00.000Z",
-      "variacion": 0.68
+      "fechaActualizacion": "2026-12-22T02:35:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -38,8 +38,8 @@
       "nombre": "Contado con liquidación",
       "compra": 1757.6,
       "venta": 1762.4,
-      "fechaActualizacion": "2026-12-21T21:05:00.000Z",
-      "variacion": 0.81
+      "fechaActualizacion": "2026-12-22T02:35:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -48,16 +48,16 @@
       "compra": 1619,
       "venta": 1628,
       "fechaActualizacion": "2026-12-21T15:15:00.000Z",
-      "variacion": 0.18
+      "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1750.29,
-      "venta": 1754.29,
-      "fechaActualizacion": "2026-12-21T21:05:00.000Z",
-      "variacion": 0.32
+      "compra": 1751.75,
+      "venta": 1755.56,
+      "fechaActualizacion": "2026-12-22T02:35:00.000Z",
+      "variacion": 0.07
     },
     {
       "moneda": "USD",
@@ -65,13 +65,23 @@
       "nombre": "Tarjeta",
       "compra": 2086.5,
       "venta": 2151.5,
-      "fechaActualizacion": "2026-12-21T18:05:00.000Z",
-      "variacion": 0.3
+      "fechaActualizacion": "2026-12-21T18:55:00.000Z",
+      "variacion": 0
     }
   ],
   "dolares_cierre": {
-    "fecha_ultimo": "2026-12-21",
+    "fecha_ultimo": "2026-12-22",
     "ultimo_del_dia": {
+      "oficial": 1655,
+      "blue": 1705,
+      "bolsa": 1672.6,
+      "contadoconliqui": 1762.4,
+      "mayorista": 1628,
+      "cripto": 1755.56,
+      "tarjeta": 2151.5
+    },
+    "fecha_cierre": "2026-12-21",
+    "cierre_anterior": {
       "oficial": 1655,
       "blue": 1705,
       "bolsa": 1672.6,
@@ -79,16 +89,6 @@
       "mayorista": 1628,
       "cripto": 1754.29,
       "tarjeta": 2151.5
-    },
-    "fecha_cierre": "2026-12-20",
-    "cierre_anterior": {
-      "oficial": 1650,
-      "blue": 1690,
-      "bolsa": 1661.3,
-      "contadoconliqui": 1748.2,
-      "mayorista": 1625,
-      "cripto": 1748.64,
-      "tarjeta": 2145
     }
   },
   "bursatil": [
@@ -113,8 +113,8 @@
     {
       "label": "AL30 (BONO)",
       "val": "$88.460,00",
-      "var": "▲ +1,71%",
-      "class": "up"
+      "var": "= 0,00%",
+      "class": "neutral"
     },
     {
       "label": "CRESUD (AGRO)",
@@ -131,7 +131,6 @@
   ],
   "historial": {
     "PAMPA ENERGÍA": [
-      4102.5,
       4235,
       4297.5,
       4327.5,
@@ -153,10 +152,10 @@
       4692.5,
       4610,
       4812.5,
-      4912.5
+      4912.5,
+      5090
     ],
     "YPF": [
-      6005,
       6165,
       6040,
       5800,
@@ -178,10 +177,10 @@
       6000,
       5910,
       6310,
-      6330
+      6330,
+      6575
     ],
     "GRP FIN GALICIA": [
-      4742.5,
       4857.5,
       4772.5,
       4552.5,
@@ -203,7 +202,8 @@
       5255,
       5185,
       5385,
-      5590
+      5590,
+      5675
     ],
     "AL30 (BONO)": [
       85250,
@@ -232,7 +232,6 @@
       85350
     ],
     "CRESUD (AGRO)": [
-      1538,
       1528,
       1450,
       1406,
@@ -254,10 +253,10 @@
       1473,
       1447,
       1476,
-      1498
+      1498,
+      1511
     ],
     "MOLINOS AGRO": [
-      2045,
       2060,
       2030,
       1940,
@@ -279,7 +278,8 @@
       2140,
       2425,
       2615,
-      2585
+      2585,
+      2560
     ]
   }
 }
