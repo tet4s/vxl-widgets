@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T05:10:10.269Z",
+  "generado": "2026-12-22T17:10:07.081Z",
   "cantidad": 16,
   "ventana_dias": 30,
   "fuentes": [
@@ -11,7 +11,7 @@
     {
       "nombre": "Eventbrite",
       "ok": true,
-      "nota": "34 registros leídos, 5 con fecha y ciudad válida"
+      "nota": "37 registros leídos, 5 con fecha y ciudad válida"
     },
     {
       "nombre": "parana",
@@ -245,6 +245,22 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/capacitaciones-de-verano-para-emprendedores-inscripciones-abiertas/"
     },
     {
+      "id": "sf-cine-bajo-las-estrellas-la-vida-de-chuck",
+      "titulo": "Cine bajo las estrellas | La vida de Chuck",
+      "descripcion": "",
+      "fecha": "2027-01-06",
+      "hora": "20:30",
+      "fin": "2027-01-06T22:30",
+      "lugar": "Mercado Progreso",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/cine-bajo-las-estrellas-la-vida-de-chuck/"
+    },
+    {
       "id": "eb-inteligencia-artificial-2027-la-era-de-los-agentes-tickets-2",
       "titulo": "Inteligencia Artificial 2027 La era de los Agentes",
       "descripcion": "Descubre cómo los agentes de IA están transformando el futuro en un encuentro presencial lleno de ideas y conexiones.",
@@ -259,22 +275,6 @@
       "link": "",
       "fuente": "Eventbrite",
       "fuente_url": "https://www.eventbrite.com.ar/e/inteligencia-artificial-2027-la-era-de-los-agentes-tickets-2006762926935"
-    },
-    {
-      "id": "sf-detectives-de-lo-invisible-2",
-      "titulo": "Detectives de lo invisible",
-      "descripcion": "",
-      "fecha": "2027-01-07",
-      "hora": "18:00",
-      "fin": "2027-01-07T19:00",
-      "lugar": "Centro Experimental del Color",
-      "ciudad": "Santa Fe",
-      "categoria": "muestras",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/detectives-de-lo-invisible-2/"
     }
   ]
 }
