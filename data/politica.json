@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-22T16:41:49.914Z",
-  "timestamp_epoch": 1797957709,
-  "total_noticias": 110,
+  "last_updated": "2026-12-22T21:55:20.128Z",
+  "timestamp_epoch": 1797976520,
+  "total_noticias": 108,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 30
+      "total": 27
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 33
+      "total": 30
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 39
+      "total": 43
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 17
+      "total": 16
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 37
+      "total": 38
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 10
+      "total": 14
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 22
+      "total": 19
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 29
+      "total": 25
     },
     {
       "id": "chaco",
@@ -63,6 +63,110 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "La comisión directiva de UATRE asumió un nuevo período de gestión, tras la intervención judicial",
+      "resumen": "",
+      "titulo_info": "La nueva comisión directiva de UATRE asumió un nuevo período de gestión tras finalizar la intervención judicial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T21:52:54.977Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Sin votos negativos: que decisión tomaron los diputados entrerrianos en las modificaciones al Presupuesto",
+      "resumen": "",
+      "titulo_info": "Los diputados entrerrianos aprobaron por unanimidad las modificaciones introducidas al proyecto de Presupuesto",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T21:52:53.696Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/22/484000-sin-votos-negativos-que-decision-tomaron-los-diputados-entrerrianos-en-las-modificaciones-al-presupuesto",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Con la aprobación de distintas ordenanzas, el Concejo Deliberante de Paraná realizó su última sesión ordinaria",
+      "resumen": "",
+      "titulo_info": "El Concejo Deliberante de Paraná realizó su última sesión ordinaria tras aprobar distintas ordenanzas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T21:52:53.696Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/22/484009-con-la-aprobacion-de-distintas-ordenanzas-el-concejo-deliberante-de-parana-realizo-su-ultima-sesion-ordinaria",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Entre brindis y la cadena nacional, Javier Milei evita criticar al Senado, que esquivó la ratificación del acuerdo con Estados Unidos",
+      "resumen": "",
+      "titulo_info": "El Senado esquivó la ratificación del acuerdo con Estados Unidos y Javier Milei evita criticarlo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T21:52:54.977Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Es ley el Súper RIGI: prevé beneficios fiscales para grandes inversiones en “nuevas industrias”",
+      "resumen": "",
+      "titulo_info": "El Súper RIGI es ley y prevé beneficios fiscales para grandes inversiones en nuevas industrias",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T21:52:53.696Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/22/484015-es-ley-el-super-rigi-preve-beneficios-fiscales-para-grandes-inversiones-en-nuevas-industrias",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Es ley la reforma de Cabotaje que habilita a barcos extranjeros a operar entre puertos argentinos",
+      "resumen": "Diputados convirtió en ley la reforma que flexibiliza el transporte de cargas entre puertos nacionales y otorga beneficios impositivos a la marina mercante argentina. El oficialismo apunta a reducir los costos logísticos, mientras que la oposición advierte sobre la pérdida de soberanía.",
+      "titulo_info": "Diputados convirtió en ley la reforma de Cabotaje que habilita a barcos extranjeros a operar entre puertos nacionales y otorga beneficios impositivos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T21:18:26.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.ellitoral.com/politica/congreso-ley-regimendecabotaje-marinamercante-transportefluvial-lalibertadavanza_0_ilmF7PHOVk.html",
+      "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "La Cámara de Diputados aprobó el Súper RIGI con 134 votos a favor",
+      "resumen": "La votación se realizó en el marco de la sesión especial que ya había aprobado el Presupuesto 2027.",
+      "titulo_info": "La Cámara de Diputados aprobó con 134 votos el Súper RIGI en una sesión especial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T19:04:04.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.ellitoral.com/politica/camaradediputados-superrigi-grandesinversiones-rigi-senado-lalibertadavanza-ahora-hoy_0_LB5Sqcy81C.html",
+      "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "El Gobierno aprobó con holgura el Presupuesto Nacional 2027 en Diputados",
+      "resumen": "Fue con 144 votos a favor, 6 en contra y 85 abstenciones. El debate continúa con el Súper RIGI.",
+      "titulo_info": "El Gobierno nacional aprobó el Presupuesto Nacional 2027 en Diputados con 144 votos a favor",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T18:05:21.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/camaradediputados-presupuestonacional2027-oficialismo-superrigi-camaradediputadosdelanacion-universidades-inversiones_0_R5Tl32Uf6q.html",
+      "fuente": "El Litoral Política"
+    },
     {
       "titulo": "Balance 2026: El presidente Tassano destacó los consensos logrados para importantes leyes",
       "resumen": "",
@@ -181,17 +285,17 @@
       "fuente": "Gobierno de Corrientes"
     },
     {
-      "titulo": "Preocupación. Human Rights Watch alerta sobre la ley Malvinas y le envía una carta a Patricia Bullrich",
-      "resumen": "La entidad de derechos humanos solicita la modificación de las disposiciones que “podrían restringir el trabajo de las organizaciones de la sociedad civil en el país”",
-      "titulo_info": "Human Rights Watch advirtió sobre la ley Malvinas y le envió una carta a la ministra Patricia Bullrich para solicitar modificaciones",
+      "titulo": "Sin quórum en el Senado, el oficialismo no logró tratar el acuerdo con EE.UU",
+      "resumen": "Se espera abrir una instancia de diálogo y participación antes de llevar el tema al recinto para su tratamiento. Varios sectores habían advertido sobre la falta de debate para un tema de tanta relevancia.",
+      "titulo_info": "El Senado no logró tratar el acuerdo con EE.UU por falta de quórum del oficialismo",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-22T15:00:00.000Z",
-      "jurisdiccion": "nacional",
+      "fecha": "2026-12-22T16:17:20.000Z",
+      "jurisdiccion": "santa_fe",
       "categorias": [
-        "leyes"
+        "gobierno"
       ],
-      "url": "https://www.lanacion.com.ar/politica/human-rights-watch-alerta-sobre-la-ley-malvinas-y-le-envia-una-carta-a-patricia-bullrich-nid22122026/",
-      "fuente": "La Nación Política"
+      "url": "https://www.ellitoral.com/politica/senadodelanacion-arti-estadosunidos-quorum-javiermilei-patriciabullrich-josemayans-acuerdocomercial_0_PQhakEHIgw.html",
+      "fuente": "El Litoral Política"
     },
     {
       "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
@@ -204,6 +308,32 @@
         "gobierno"
       ],
       "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "A qué industrias apunta. El Congreso sancionó la ley del Súper RIGI, que amplía los beneficios para las grandes inversiones",
+      "resumen": "Diputados convalidó los cambios introducidos por el Senado, que extendió el alcance del régimen a sectores productivos ya existentes en el país; contempla ventajas fiscales, aduaneras y cambiarias por 30 años para “nuevas actividades económicas”",
+      "titulo_info": "El Congreso sancionó la ley del Súper RIGI tras convalidar en Diputados los cambios introducidos por el Senado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-congreso-sanciono-la-ley-del-super-rigi-que-amplia-los-beneficios-para-las-grandes-inversiones-nid22122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Preocupación. Human Rights Watch alerta sobre la ley Malvinas y le envía una carta a Patricia Bullrich",
+      "resumen": "La entidad de derechos humanos solicita la modificación de las disposiciones que “podrían restringir el trabajo de las organizaciones de la sociedad civil en el país”",
+      "titulo_info": "Human Rights Watch advirtió sobre la ley Malvinas y le envió una carta a la ministra Patricia Bullrich para solicitar modificaciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/human-rights-watch-alerta-sobre-la-ley-malvinas-y-le-envia-una-carta-a-patricia-bullrich-nid22122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -221,6 +351,19 @@
       "fuente": "El Litoral Política"
     },
     {
+      "titulo": "Pullaro encabezó la firma de un convenio para fortalecer las políticas de prevención de adicciones",
+      "resumen": "La Provincia se sumó a la iniciativa nacional “25 Firmas”, impulsada por la Fundación La Casa de la Cultura de la Calle, que preside Gastón Pauls y promueve el compromiso de los niveles del Estado con la prevención de los consumos problemáticos.",
+      "titulo_info": "Pullaro firmó convenio para fortalecer políticas de prevención de adicciones, destacando ambicioso plan de obra pública provincial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T08:46:22.096Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288297/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
       "titulo": "Pullaro inauguró el ensanche de tres puentes sobre la Ruta 4, un corredor productivo clave del centro-norte santafesino",
       "resumen": "El gobernador entregó las llaves a las familias adjudicatarias de ambas ciudades del departamento General Obligado. “Siempre dijimos que en nuestra gestión el norte iba a ser priorizado y no postergado, y lo estamos demostrando”, dijo el mandatario.",
       "titulo_info": "Pullaro inauguró el ensanche de tres puentes en la Ruta 4 santafesina, corredor productivo clave",
@@ -231,19 +374,6 @@
         "obras"
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288300/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Pullaro encabezó la firma de un convenio para fortalecer las políticas de prevención de adicciones",
-      "resumen": "Se trata de una obra que “cambia el eje y la dimensión de la ciudad, y le permite poder desarrollarse. Estamos llevando adelante 5.300 obras, el plan de obra pública más ambicioso que tuvo la provincia”, precisó Pullaro.",
-      "titulo_info": "Pullaro firmó convenio para fortalecer políticas de prevención de adicciones, destacando ambicioso plan de obra pública provincial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T08:46:22.096Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288297/",
       "fuente": "Gobierno de Santa Fe"
     },
     {
@@ -1344,163 +1474,6 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/18/934396-corrientes-la-creciente-del-aguapey-amenaza-con-cortar-la-ruta-provincial-40-y-aislar-a-galarza",
       "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Elecciones 2027: Misiones desdobla y confirmó la fecha de la elección provincial",
-      "resumen": "",
-      "titulo_info": "El gobierno de Misiones desdobló las elecciones provinciales y confirmó la fecha oficial de los comicios",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:14.233Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/18/483601-elecciones-2027-misiones-desdobla-y-confirmo-la-fecha-de-la-eleccion-provincial",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Actualizaron la normativa del servicio de transporte puerta a puerta en Entre Ríos",
-      "resumen": "",
-      "titulo_info": "El gobierno provincial actualizó la normativa del servicio de transporte puerta a puerta en Entre Ríos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.960Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/actualizaron-la-normativa-del-servicio-de-transporte-puerta-a-puerta.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "“Lo veo a Mauricio Macri arreglando con LLA”: Bullrich tendió puentes para un acuerdo con el PRO y volvió a pedir la reactivación económica",
-      "resumen": "",
-      "titulo_info": "Patricia Bullrich tendió puentes para un acuerdo político con el PRO y pidió la reactivación económica",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.898Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Por la creciente del arroyo Paranay, restringen la circulación sobre el puente de la ruta nacional 12",
-      "resumen": "Desde las 13.30 se circula por un solo carril, con paso alternado en ambos sentidos, en el kilómetro 1502 de la ruta nacional 12. La medida es preventiva y las autoridades controlarán la estructura cada dos horas, mientras que el puente Banana sigue habilitado.",
-      "titulo_info": "Restringen la circulación a un solo carril en el puente de la ruta nacional 12 sobre el arroyo Paranay debido a la crecida del caudal",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.207Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934321-por-la-creciente-del-arroyo-paranay-restringen-la-circulacion-sobre-el-puente-de-la-ruta-nacional-12",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Entre Ríos aprobó su ley de Transformación Digital: beneficios y cambios que establece la normativa",
-      "resumen": "",
-      "titulo_info": "La provincia de Entre Ríos aprobó su ley de Transformación Digital que establece nuevos beneficios y cambios",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.960Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/entre-rios-aprobo-su-ley-de-transformacion-digital.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "La oposición le dará los votos al Gobierno para que el Presupuesto se convierta en ley tras el acuerdo con las universidades",
-      "resumen": "",
-      "titulo_info": "La oposición acordó dar los votos al Gobierno para que el Presupuesto se convierta en ley tras el entendimiento con las universidades",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.898Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El puente sobre el arroyo Pindaytí se habilitaría a fines de enero de 2027",
-      "resumen": "La Provincia asumió la finalización de la obra con recursos propios, luego de que se interrumpiera el financiamiento nacional en 2023. El viaducto sobre la ruta provincial 2 se encuentra en la etapa final y permitirá recuperar la conexión entre Colonia Aurora, Alba Posse y 25 de Mayo.",
-      "titulo_info": "La Provincia retomó con recursos propios la finalización de la obra del puente sobre el arroyo Pindaytí en la ruta provincial 2, que se encuentra en su etapa final y se habilitaría a fines de enero de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.207Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934297-el-puente-sobre-el-arroyo-pindayti-se-habilitaria-a-fines-de-enero-de-2027",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Sancionaron la Ley Hojarasca: qué normas se eliminarán y cuáles seguirán vigentes",
-      "resumen": "",
-      "titulo_info": "Sancionaron la Ley Hojarasca que elimina normas obsoletas y mantiene otras vigentes",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.960Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/sancionaron-la-ley-hojarasca-que-normas-se-eliminaran-y-cuales-seguiran-vigentes.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Puerto Esperanza aprobó por unanimidad la ordenanza de Alcoholemia Cero",
-      "resumen": "La iniciativa fue tratada sobre tablas en una sesión extraordinaria del Concejo Deliberante y establece la prohibición de conducir con cualquier cantidad de alcohol en sangre. La medida entrará en vigencia una vez promulgada por el intendente Horacio Zarza.",
-      "titulo_info": "El Concejo Deliberante de Puerto Esperanza aprobó por unanimidad la ordenanza de Alcoholemia Cero que aguarda promulgación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.207Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934279-puerto-esperanza-aprobo-por-unanimidad-la-ordenanza-de-alcoholemia-cero",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Diputados convirtió en ley el nuevo régimen de Biocombustibles: qué cambia",
-      "resumen": "",
-      "titulo_info": "Diputados convirtió en ley el nuevo régimen de Biocombustibles tras su aprobación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.960Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/biocombustibles-aprobaron-la-nueva-ley-y-cambiaron-los-cortes.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "La CACIM pidió información anticipada por posibles cortes de la ruta nacional 12",
-      "resumen": "Con el río Paraná registrando 21,85 metros en el hidrómetro de Eldorado, la autoridad marítima dispuso restricciones en los cruces fronterizos de la región. Mientras tanto, el sector comercial de Montecarlo reclamó reportes oficiales periódicos para evitar el aislamiento vivido en octubre y la viceintendenta a cargo del ejecutivo municipal, Kathia Jöerg, confirmó el monitoreo conjunto con Viali…",
-      "titulo_info": "La CACIM pidió información por posibles cortes en la RN 12 ante la crecida del Paraná y restricciones en cruces fronterizos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:32.207Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934231-la-cacim-pidio-informacion-anticipada-por-posibles-cortes-de-la-ruta-nacional-12",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El congreso de EEUU anuló el veto de Donald Trump a la nueva ley sobre los archivos de Jeffrey Epstein",
-      "resumen": "",
-      "titulo_info": "El Congreso de EEUU anuló el veto de Trump a la ley de archivos de Jeffrey Epstein",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T17:39:30.826Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/18/483553-el-congreso-de-eeuu-anulo-el-veto-de-donald-trump-a-la-nueva-ley-sobre-los-archivos-de-jeffrey-epstein",
-      "fuente": "APF Digital"
     }
   ]
 }

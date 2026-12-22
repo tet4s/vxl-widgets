@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T16:39:15.008Z",
-  "timestamp_epoch": 1797957555,
+  "last_updated": "2026-12-22T21:52:43.650Z",
+  "timestamp_epoch": 1797976363,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -11,53 +11,53 @@
       "nombre": "Oficial",
       "compra": 1605,
       "venta": 1655,
-      "fechaActualizacion": "2026-12-22T13:05:00.000Z",
+      "fechaActualizacion": "2026-12-22T18:05:00.000Z",
       "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "blue",
       "nombre": "Blue",
-      "compra": 1690,
-      "venta": 1710,
-      "fechaActualizacion": "2026-12-22T16:03:00.000Z",
-      "variacion": 0.29
+      "compra": 1685,
+      "venta": 1705,
+      "fechaActualizacion": "2026-12-22T21:03:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "bolsa",
       "nombre": "Bolsa",
-      "compra": 1665.5,
-      "venta": 1667,
-      "fechaActualizacion": "2026-12-22T16:03:00.000Z",
-      "variacion": -0.33
+      "compra": 1662.6,
+      "venta": 1673.7,
+      "fechaActualizacion": "2026-12-22T21:03:00.000Z",
+      "variacion": 0.07
     },
     {
       "moneda": "USD",
       "casa": "contadoconliqui",
       "nombre": "Contado con liquidación",
-      "compra": 1759.1,
-      "venta": 1759.7,
-      "fechaActualizacion": "2026-12-22T16:03:00.000Z",
-      "variacion": -0.15
+      "compra": 1756.2,
+      "venta": 1757.6,
+      "fechaActualizacion": "2026-12-22T21:03:00.000Z",
+      "variacion": -0.27
     },
     {
       "moneda": "USD",
       "casa": "mayorista",
       "nombre": "Mayorista",
-      "compra": 1618,
-      "venta": 1627,
-      "fechaActualizacion": "2026-12-22T12:20:00.000Z",
-      "variacion": -0.06
+      "compra": 1619,
+      "venta": 1628,
+      "fechaActualizacion": "2026-12-22T15:26:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1754.28,
-      "venta": 1757.86,
-      "fechaActualizacion": "2026-12-22T16:03:00.000Z",
-      "variacion": 0.2
+      "compra": 1752.54,
+      "venta": 1755.56,
+      "fechaActualizacion": "2026-12-22T21:03:00.000Z",
+      "variacion": 0.07
     },
     {
       "moneda": "USD",
@@ -65,7 +65,7 @@
       "nombre": "Tarjeta",
       "compra": 2086.5,
       "venta": 2151.5,
-      "fechaActualizacion": "2026-12-22T13:05:00.000Z",
+      "fechaActualizacion": "2026-12-22T18:05:00.000Z",
       "variacion": 0
     }
   ],
@@ -73,11 +73,11 @@
     "fecha_ultimo": "2026-12-22",
     "ultimo_del_dia": {
       "oficial": 1655,
-      "blue": 1710,
-      "bolsa": 1667,
-      "contadoconliqui": 1759.7,
-      "mayorista": 1627,
-      "cripto": 1757.86,
+      "blue": 1705,
+      "bolsa": 1673.7,
+      "contadoconliqui": 1757.6,
+      "mayorista": 1628,
+      "cripto": 1755.56,
       "tarjeta": 2151.5
     },
     "fecha_cierre": "2026-12-21",
@@ -94,38 +94,38 @@
   "bursatil": [
     {
       "label": "PAMPA ENERGÍA",
-      "val": "$5.140,00",
-      "var": "▲ +0,98%",
+      "val": "$5.120,00",
+      "var": "▲ +0,59%",
       "class": "up"
     },
     {
       "label": "YPF",
-      "val": "$6.775,00",
-      "var": "▲ +3,04%",
+      "val": "$6.790,00",
+      "var": "▲ +3,27%",
       "class": "up"
     },
     {
       "label": "GRP FIN GALICIA",
-      "val": "$5.675,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$5.695,00",
+      "var": "▲ +0,35%",
+      "class": "up"
     },
     {
       "label": "AL30 (BONO)",
-      "val": "$88.210,00",
-      "var": "▼ -0,28%",
+      "val": "$88.370,00",
+      "var": "▼ -0,10%",
       "class": "down"
     },
     {
       "label": "CRESUD (AGRO)",
-      "val": "$1.475,00",
-      "var": "▼ -2,38%",
+      "val": "$1.481,00",
+      "var": "▼ -1,99%",
       "class": "down"
     },
     {
       "label": "MOLINOS AGRO",
-      "val": "$2.510,00",
-      "var": "▼ -1,95%",
+      "val": "$2.475,00",
+      "var": "▼ -3,32%",
       "class": "down"
     }
   ],

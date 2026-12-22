@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-22T16:42:48.301Z",
-  "timestamp_epoch": 1797957768,
-  "total_noticias": 56,
+  "last_updated": "2026-12-22T21:56:11.044Z",
+  "timestamp_epoch": 1797976571,
+  "total_noticias": 52,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 16
+      "total": 14
     },
     {
       "id": "allanamientos",
@@ -17,7 +17,7 @@
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 7
+      "total": 6
     },
     {
       "id": "causas",
@@ -27,7 +27,7 @@
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 16
+      "total": 15
     }
   ],
   "noticias": [
@@ -35,7 +35,7 @@
       "titulo": "Investigan la muerte de una mujer hallada sin vida por su hermana en Entre Ríos",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/investigan-la-muerte-de-una-joven-de-28-anos.htm",
-      "fecha": "2026-12-22T16:41:50.410Z",
+      "fecha": "2026-12-22T21:55:20.595Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "titulo": "Dictaron prisión preventiva al adolescente acusado de matar a su padre",
+      "titulo": "Dictaron 90 días de prisión preventiva al joven acusado de matar a su padre",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/prision-preventiva-para-el-joven-acusado-de-matar-a-su-padre.htm",
-      "fecha": "2026-12-22T16:41:50.410Z",
+      "fecha": "2026-12-22T21:55:20.595Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -57,7 +57,7 @@
       "titulo": "Dos personas resultaron heridas tras un choque entre autos en la Ruta 135",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-personas-resultaron-heridas-tras-una-colision-entre-automoviles-en-la-ruta-135.htm",
-      "fecha": "2026-12-22T16:41:50.410Z",
+      "fecha": "2026-12-22T21:55:20.595Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -65,10 +65,10 @@
       ]
     },
     {
-      "titulo": "Condenaron a un entrerriano por trata sexual en una causa de hace 14 años",
+      "titulo": "Condenaron a un hombre por trata sexual y regentear un prostíbulo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/condenaron-a-entrerriano-por-trata-sexual-y-por-regentear-un-prostibulo-en-causa-que-comenzo-hace-14-anos.htm",
-      "fecha": "2026-12-22T16:41:50.410Z",
+      "fecha": "2026-12-22T21:55:20.595Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,10 +76,10 @@
       ]
     },
     {
-      "titulo": "Le robaron la moto en la puerta de su casa en Federación y la quemaron",
+      "titulo": "Le robaron la moto en la puerta de su casa en Federación y la hallaron incendiada",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/le-robaron-la-moto-frente-a-su-casa-en-federacion-y-aparecio-incendiada.htm",
-      "fecha": "2026-12-22T16:41:50.410Z",
+      "fecha": "2026-12-22T21:55:20.595Z",
       "fuente": "Elonce",
       "lugar": "Federación",
       "categorias": [
@@ -87,10 +87,10 @@
       ]
     },
     {
-      "titulo": "Un remolque perdió un eje, chocó a un camión y volcó en la Ruta 11",
+      "titulo": "Un remolque perdió un eje, chocó contra un camión y volcó en la Ruta 11",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-eje-se-desprendio-de-un-remolque-impacto-contra-un-camion-y-provoco-un-vuelco-en-ruta-11.htm",
-      "fecha": "2026-12-22T16:41:50.410Z",
+      "fecha": "2026-12-22T21:55:20.595Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,14 +98,25 @@
       ]
     },
     {
-      "titulo": "Hallaron sin vida al joven que era buscado en el río Paraná en La Paz",
+      "titulo": "Hallaron sin vida a un joven que era buscado en el río Paraná en La Paz",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/encontraron-ahogado-al-joven-buscado-en-el-rio-parana.htm",
-      "fecha": "2026-12-22T16:41:50.410Z",
+      "fecha": "2026-12-22T21:55:20.595Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
         "hechos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a dos personas por violencia de género en Gualeguaychú",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/dos-aprehendidos-por-violencia-de-genero-en-gualeguaychu.htm",
+      "fecha": "2026-12-22T21:55:20.595Z",
+      "fuente": "Elonce",
+      "lugar": "Gualeguaychú",
+      "categorias": [
+        "detenciones"
       ]
     },
     {
@@ -120,17 +131,6 @@
       ]
     },
     {
-      "titulo": "Tres jóvenes murieron en Córdoba tras un choque entre un auto y dos motos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/cordoba-tres-jovenes-de-15-18-y-19-anos-murieron-en-un-choque-entre-un-auto-y-dos-motos.htm",
-      "fecha": "2026-12-22T16:41:50.410Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "Condenaron a Luque a diez años de prisión y a penas de hasta nueve al resto de los acusados",
       "descripcion": "El fallo alcanzó a los seis imputados: Leopoldo Luque, Agustina Cosachov, Nancy Forlini, Carlos Díaz, Mariano Perroni y Ricardo Almirón, con penas de entre 3 y 10 años.",
       "url": "https://www.ellitoral.com/sucesos/diegomaradona-leopoldoluque-agustinacosachov-condena-homicidiosimple-veredicto-prision_0_WQUtkaruOW.html",
@@ -138,22 +138,11 @@
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Condenaron a Rubito por trata sexual en Gualeguaychú tras catorce años",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/22/luego-de-14-anos-condenaron-rubito-por-trata-sexual-en-gualeguaychu",
-      "fecha": "2026-12-22T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Gualeguaychú",
-      "categorias": [
         "causas"
       ]
     },
     {
-      "titulo": "Un prefecto olvidó su arma en el horno para calentar pizza y se disparó sola",
+      "titulo": "A un prefecto se le disparó el arma que había guardado en el horno en barrio Sargento Cabral",
       "descripcion": "Un agente de Prefectura protagonizó un peligroso episodio en un departamento de barrio Sargento Cabral. Según explicó, había dejado su arma reglamentaria dentro del horno para luego calentar una pizza. Se ausentó unos minutos y, al regresar, escuchó varias detonaciones.",
       "url": "https://www.ellitoral.com/sucesos/quiso-calentar-pizza-olvido-guardado-arma-horno-disparos_0_xSkcdheqNb.html",
       "fecha": "2026-12-22T14:55:23.000Z",
@@ -164,7 +153,7 @@
       ]
     },
     {
-      "titulo": "Los familiares de Maradona y los acusados estarán presentes en la lectura del fallo",
+      "titulo": "Familiares e imputados estarán presentes cuando se conozca el veredicto por la muerte de Maradona",
       "descripcion": "Dalma, Gianinna, Jana y sus hermanos acompañarán la audiencia junto a Verónica Ojeda, las hermanas del astro y los seis imputados que esperan la resolución judicial.",
       "url": "https://www.ellitoral.com/sucesos/diegoarmandomaradona-veredicto-sanisidro-juicio-agustinacosachov_0_CKDq2fw8D5.html",
       "fecha": "2026-12-22T12:29:45.000Z",
@@ -172,28 +161,6 @@
       "lugar": "",
       "categorias": [
         "causas"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a dos hombres por violencia de género en Gualeguaychú",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/dos-aprehendidos-por-violencia-de-genero-en-gualeguaychu.htm",
-      "fecha": "2026-12-22T08:47:39.497Z",
-      "fuente": "Elonce",
-      "lugar": "Gualeguaychú",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Paraná: iba en moto robada a contramano, escapó de la Policía y chocó contra un auto",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/circulaba-en-contramano-huyo-de-la-policia-y-choco-con-una-moto-que-era-buscada.htm",
-      "fecha": "2026-12-22T08:47:39.497Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "hechos"
       ]
     },
     {
@@ -219,18 +186,18 @@
       ]
     },
     {
-      "titulo": "Rechazaron los planteos de Pity Álvarez y seguirá con arresto domiciliario",
+      "titulo": "Pity Álvarez cumplirá condena domiciliaria tras rechazar la defensa sus planteos",
       "descripcion": "El TOC 29 porteño rechazó los planteos de la defensa del cantante, que cumplirá la pena bajo la modalidad de arresto domiciliario.",
       "url": "https://www.ellitoral.com/sucesos/pityalvarez-homicidio-cristianmaximilianodiaz-cristianalvarez-viejaslocas-sentencia-fundamentos-inimputabilidad-castelar-fernandoburlando-condena-intoxicados-villalugano_0_rMtDWlGZNz.html",
       "fecha": "2026-12-21T23:11:55.000Z",
       "fuente": "El Litoral",
-      "lugar": "Seguí",
+      "lugar": "",
       "categorias": [
         "causas"
       ]
     },
     {
-      "titulo": "Detuvieron a un joven de 17 años por balear a un hombre en la zona suroeste",
+      "titulo": "Detuvieron a un joven de 17 años acusado de balear a un hombre en la zona suroeste",
       "descripcion": "El brutal ataque ocurrió durante el fin de semana en la zona suroeste de la ciudad y el sospechoso, que tiene 17 años, fue atrapado este lunes por la Policía de Investigaciones.",
       "url": "https://www.ellitoral.com/sucesos/detuvieron-joven-acusado-acribillar-tiros-hombre-lucha-vida-cullen-hospital-pdi_0_7uXWZFhLlo.html",
       "fecha": "2026-12-21T20:18:00.000Z",
@@ -417,17 +384,6 @@
       ]
     },
     {
-      "titulo": "Dos hombres heridos tras el vuelco de un camión en la autovía Artigas",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/dos-hombres-resultaron-heridos-tras-el-despiste-y-vuelco-de-un-camion-en-la-autovia-artigas.htm",
-      "fecha": "2026-12-20T13:14:02.917Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "Rechazaron el acuerdo de 20 años de prisión por el crimen de Lucas Caraballo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/crimen-de-lucas-caraballo-rechazaron-el-acuerdo-de-20-anos-de-prision.htm",
@@ -560,7 +516,7 @@
       ]
     },
     {
-      "titulo": "Murió un motociclista en el ingreso a Pueblo Liebig y investiga la Fiscalía",
+      "titulo": "Un motociclista murió al caer de su moto en el ingreso a Pueblo Liebig",
       "descripcion": "El siniestro ocurrió este viernes cerca de las 11.45, sobre calle 29 de Abril. La Fiscalía de Colón investiga las circunstancias de la caída. La investigación quedó a cargo de la Unidad Fiscal de Colón, con intervención de la fiscal María Noelia Batto.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/18/pueblo-liebig-murio-un-motociclista-en-el-ingreso-la-ciudad",
       "fecha": "2026-12-18T15:00:00.000Z",
@@ -571,7 +527,7 @@
       ]
     },
     {
-      "titulo": "Denunciaron un robo de dinero y alimentos en un campo de Federación",
+      "titulo": "Denunciaron un asalto a un campo en el departamento Federación",
       "descripcion": "Según lo denunciado, habrían sustraído una suma de dinero en efectivo, alimentos y otros elementos de uso personal, para luego retirarse del lugar.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/18/departamento-federacion-denunciaron-un-asalto-en-un-establecimiento-rural",
       "fecha": "2026-12-18T15:00:00.000Z",

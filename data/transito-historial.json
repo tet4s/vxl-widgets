@@ -1,33 +1,33 @@
 {
-  "actualizado": "2026-12-22T16:45:17.727Z",
+  "actualizado": "2026-12-22T21:59:10.078Z",
   "items": {
-    "santa fe|candioti~entre rios entre 1° de mayo y 4 de enero~mendoza~mendoza entre san jeronimo y 25 de mayo~santiago de chile entre monsenor zazpe y juan de garay|desvio de transito": {
+    "santa fe|candioti~entre rios entre 1° de mayo y 4 de enero~mendoza~mendoza entre san jeronimo y 25 de mayo~santiago de chile entre monsenor zazpe y juan de garay|": {
       "item": {
         "id": "ellitoral:Santa Fe:2026-12-22",
         "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
         "categoria": "cortes",
         "tipo": "obra",
-        "fecha": "2026-12-22T10:58:00-03:00",
-        "fecha_raw": "2026-12-22T10:58:00-03:00",
+        "fecha": "2026-12-22T17:29:00-03:00",
+        "fecha_raw": "2026-12-22T17:29:00-03:00",
         "horario": "de 14:30 a 15:30",
-        "motivo": "Desvío de tránsito",
+        "motivo": "",
         "franja": "",
         "calles": [
-          "Mendoza",
-          "Mendoza entre San Jerónimo y 25 de Mayo",
           "Entre Ríos entre 1° de Mayo y 4 de Enero",
           "Santiago de Chile entre Monseñor Zazpe y Juan de Garay",
+          "Mendoza",
+          "Mendoza entre San Jerónimo y 25 de Mayo",
           "Candioti"
         ],
-        "resumen": "Mendoza · Mendoza entre San Jerónimo y 25 de Mayo · Entre Ríos entre 1° de Mayo y 4 de Enero · Santiago de Chile entre Monseñor Zazpe y Juan…",
-        "descripcion": "Mendoza · Mendoza entre San Jerónimo y 25 de Mayo · Entre Ríos entre 1° de Mayo y 4 de Enero · Santiago de Chile entre Monseñor Zazpe y Juan de Garay · Candioti",
+        "resumen": "Entre Ríos entre 1° de Mayo y 4 de Enero · Santiago de Chile entre Monseñor Zazpe y Juan de Garay · Mendoza · Mendoza entre San Jerónimo y 2…",
+        "descripcion": "Entre Ríos entre 1° de Mayo y 4 de Enero · Santiago de Chile entre Monseñor Zazpe y Juan de Garay · Mendoza · Mendoza entre San Jerónimo y 25 de Mayo · Candioti",
         "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-region-provinciadesantafe-ciudaddesantafe_0_OWB0qS1Nr6.html",
-        "lat": -31.64180011736377,
-        "lon": -60.73613126604699,
+        "lat": -31.6595801,
+        "lon": -60.714549,
         "sin_ubicacion": false,
         "localidad": "Santa Fe",
         "provincia": "Santa Fe",
-        "via": "calle Mendoza · Autopista Rosario-Santa · Autopista Rosario · Ruta Nacional 11 · avenida A",
+        "via": "avenida Circunvalación · Autopista Rosario - Santa · avenida Almirante · calle Mendoza · A",
         "km_desde": "62",
         "km_hasta": null,
         "vigencia": {
@@ -38,6 +38,54 @@
         "vigente_hasta": "2026-12-23T02:59:00.000Z",
         "fuente_tipo": "estado",
         "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.6595801,
+                -60.714549
+              ],
+              [
+                -31.659305,
+                -60.7159008
+              ]
+            ],
+            "calle": "Entre Ríos",
+            "desde": "1° de Mayo",
+            "hasta": "4 de Enero",
+            "motivo": "",
+            "franja": "",
+            "ctx": "Línea 16 (ida): por inconvenientes en Entre Ríos, entre 1° de Mayo y 4 de Enero, desvía por San Jerónimo, 3 de Febrero y 4 de Enero.",
+            "entre": "1° de Mayo y 4 de Enero",
+            "texto": "Entre Ríos entre 1° de Mayo y 4 de Enero"
+          },
+          {
+            "puntos": [
+              [
+                -31.6531372,
+                -60.7265086
+              ],
+              [
+                -31.6518243,
+                -60.726139
+              ],
+              [
+                -31.6507294,
+                -60.725787
+              ],
+              [
+                -31.649403,
+                -60.7253947
+              ]
+            ],
+            "calle": "Santiago de Chile",
+            "desde": "Monseñor Zazpe",
+            "hasta": "Juan de Garay",
+            "motivo": "",
+            "franja": "",
+            "ctx": "Línea 2 (ida): por problemas en Santiago de Chile, entre Monseñor Zazpe y Juan de Garay, circula por avenida Mosconi, Monseñor Zazpe y avenida Freyre.",
+            "entre": "Monseñor Zazpe y Juan de Garay",
+            "texto": "Santiago de Chile entre Monseñor Zazpe y Juan de Garay"
+          },
           {
             "puntos": [
               [
@@ -72,61 +120,13 @@
             "calle": "Mendoza",
             "desde": "San Jerónimo",
             "hasta": "25 de Mayo",
-            "motivo": "Desvío de tránsito",
+            "motivo": "",
             "franja": "",
             "ctx": "La Municipalidad de Santa Fe informó que este martes, de 14.30 a 15.30, estará interrumpida la circulación vehicular en calle Mendoza, entre San Jerónimo y 25 de Mayo, por trabajos de Aguas Santafesinas (ASSA).",
             "vence": "2026-12-23T02:59:00.000Z",
             "vigencia": "diaria",
             "entre": "San Jerónimo y 25 de Mayo",
             "texto": "Mendoza entre San Jerónimo y 25 de Mayo"
-          },
-          {
-            "puntos": [
-              [
-                -31.6595801,
-                -60.714549
-              ],
-              [
-                -31.659305,
-                -60.7159008
-              ]
-            ],
-            "calle": "Entre Ríos",
-            "desde": "1° de Mayo",
-            "hasta": "4 de Enero",
-            "motivo": "Desvío de tránsito",
-            "franja": "",
-            "ctx": "Entre Ríos, entre 1° de Mayo y 4 de Enero - Línea 16 (ida): desvía por San Jerónimo, 3 de Febrero y 4 de Enero, para continuar por su recorrido habitual.",
-            "entre": "1° de Mayo y 4 de Enero",
-            "texto": "Entre Ríos entre 1° de Mayo y 4 de Enero"
-          },
-          {
-            "puntos": [
-              [
-                -31.6531372,
-                -60.7265086
-              ],
-              [
-                -31.6518243,
-                -60.726139
-              ],
-              [
-                -31.6507294,
-                -60.725787
-              ],
-              [
-                -31.649403,
-                -60.7253947
-              ]
-            ],
-            "calle": "Santiago de Chile",
-            "desde": "Monseñor Zazpe",
-            "hasta": "Juan de Garay",
-            "motivo": "Desvío de tránsito",
-            "franja": "",
-            "ctx": "Santiago de Chile, entre Monseñor Zazpe y Juan de Garay - Línea 2 (ida): circula por avenida Mosconi, Monseñor Zazpe y avenida Freyre, hasta retomar su recorrido habitual.",
-            "entre": "Monseñor Zazpe y Juan de Garay",
-            "texto": "Santiago de Chile entre Monseñor Zazpe y Juan de Garay"
           },
           {
             "puntos": [
@@ -138,7 +138,7 @@
             "calle": "Candioti",
             "desde": null,
             "hasta": null,
-            "motivo": "Desvío de tránsito",
+            "motivo": "",
             "franja": "",
             "ctx": "A partir de este viernes 27 de noviembre, los conductores que ingresen a Santo Tomé deberán girar a la izquierda (hacia calle Candioti) en la intersección de Av.",
             "entre": "",
@@ -147,17 +147,21 @@
         ],
         "puntos": [
           [
-            -31.64180011736377,
-            -60.73613126604699
+            -31.6595801,
+            -60.714549
+          ],
+          [
+            -31.659305,
+            -60.7159008
           ]
         ]
       },
       "fuente_tipo": "estado",
-      "primera_vez": "2026-12-22T16:45:17.727Z",
-      "ultima_vez_vista": "2026-12-22T16:45:17.727Z",
+      "primera_vez": "2026-12-22T21:59:10.078Z",
+      "ultima_vez_vista": "2026-12-22T21:59:10.078Z",
       "recuperada": false
     },
-    "parana|panama y patagonia|choque": {
+    "parana|panama|choque": {
       "item": {
         "id": "elonce:Un auto volcó y un motociclista fue hospitalizado…",
         "titulo": "Un auto volcó y un motociclista fue hospitalizado en dos accidentes en la misma cuadra en Paraná",
@@ -165,17 +169,17 @@
         "tipo": "choque",
         "fecha": "2026-12-22T00:00:00-03:00",
         "fecha_raw": "2026-12-22T00:00:00-03:00",
-        "horario": "hasta 130",
+        "horario": null,
         "motivo": "Choque",
         "franja": "",
         "calles": [
-          "Panamá y Patagonia"
+          "Panamá"
         ],
-        "resumen": "Panamá y Patagonia",
-        "descripcion": "Panamá y Patagonia",
+        "resumen": "Panamá",
+        "descripcion": "Panamá",
         "enlace": "https://www.elonce.com/parana/un-auto-volco-y-un-motociclista-fue-hospitalizado-en-dos-accidentes-en-la-misma-cuadra.htm",
-        "lat": -31.722495,
-        "lon": -60.5387322,
+        "lat": -31.721594449999998,
+        "lon": -60.539339999999996,
         "sin_ubicacion": false,
         "localidad": "Paraná",
         "provincia": "Entre Ríos",
@@ -193,170 +197,30 @@
           {
             "puntos": [
               [
-                -31.722495,
-                -60.5387322
+                -31.721594449999998,
+                -60.539339999999996
               ]
             ],
             "calle": "Panamá",
-            "desde": "Patagonia",
+            "desde": null,
             "hasta": null,
             "motivo": "Choque",
             "franja": "",
             "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
-            "entre": "Patagonia",
-            "texto": "Panamá y Patagonia"
+            "entre": "",
+            "texto": "Panamá"
           }
         ],
         "puntos": [
           [
-            -31.722495,
-            -60.5387322
+            -31.721594449999998,
+            -60.539339999999996
           ]
         ]
       },
       "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-22T16:45:17.727Z",
-      "ultima_vez_vista": "2026-12-22T16:45:17.727Z",
-      "recuperada": false
-    },
-    "parana|gobernador crespo entre los robles y esteban echeverria|desvio de transito": {
-      "item": {
-        "id": "elonce:Seis líneas de colectivos modificaron sus recorrid…",
-        "titulo": "Seis líneas de colectivos modificaron sus recorridos por los daños que dejó el temporal en Paraná",
-        "categoria": "accidentes",
-        "tipo": "choque",
-        "fecha": "2026-12-22T00:00:00-03:00",
-        "fecha_raw": "2026-12-22T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Desvío de tránsito",
-        "franja": "",
-        "calles": [
-          "Gobernador Crespo entre Los Robles y Esteban Echeverría"
-        ],
-        "resumen": "Gobernador Crespo entre Los Robles y Esteban Echeverría",
-        "descripcion": "Gobernador Crespo entre Los Robles y Esteban Echeverría",
-        "enlace": "https://www.elonce.com/parana/colectivos-en-parana-seis-lineas-con-desvios-tras-el-temporal.htm",
-        "lat": -31.716236,
-        "lon": -60.4827396,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Gobernador",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-25T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 25/12 02:59"
-        },
-        "vigente_hasta": "2026-12-25T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.716236,
-                -60.4827396
-              ],
-              [
-                -31.7180227,
-                -60.4831343
-              ]
-            ],
-            "calle": "Gobernador Crespo",
-            "desde": "Los Robles",
-            "hasta": "Esteban Echeverría",
-            "motivo": "Desvío de tránsito",
-            "franja": "",
-            "ctx": "Línea B Presenta inconvenientes sobre calle Gobernador Crespo, entre Los Robles y Esteban Echeverría, debido a la caída de árboles.",
-            "entre": "Los Robles y Esteban Echeverría",
-            "texto": "Gobernador Crespo entre Los Robles y Esteban Echeverría"
-          }
-        ],
-        "puntos": [
-          [
-            -31.716236,
-            -60.4827396
-          ],
-          [
-            -31.7180227,
-            -60.4831343
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-22T16:45:17.727Z",
-      "ultima_vez_vista": "2026-12-22T16:45:17.727Z",
-      "recuperada": false
-    },
-    "parana|crisologo larralde entre avenida de las americas y division de los andes|obra en la via publica": {
-      "item": {
-        "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
-        "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-22T00:00:00-03:00",
-        "fecha_raw": "2026-12-22T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
-        ],
-        "resumen": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
-        "descripcion": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
-        "enlace": "https://www.apfdigital.com.ar/noticias/2018/08/13/329736-el-municipio-de-parana-adjudico-dos-importantes-obras-de-agua-y-cloaca-por-14-millones-de-pesos",
-        "lat": -31.7769427,
-        "lon": -60.5200978,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-04-21T03:00:00.000Z",
-          "tipo": "explicita",
-          "detalle": "120 días desde el 22/12 03:00"
-        },
-        "vigente_hasta": "2027-04-21T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.7769427,
-                -60.5200978
-              ],
-              [
-                -31.7770183,
-                -60.5195376
-              ]
-            ],
-            "calle": "Crisólogo Larralde",
-            "desde": "Avenida de las Américas",
-            "hasta": "División de los Andes",
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Crisólogo Larralde, entre Avenida de las Américas y División de los Andes; y Vecinal Parque Mayor, más precisamente en calles Estación Sosa, Las Garzas, La Picada, Aldea Santa María, Juan Garrigó, Aldea María Luisa y Villa Tabossi.",
-            "entre": "Avenida de las Américas y División de los Andes",
-            "texto": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
-          }
-        ],
-        "puntos": [
-          [
-            -31.7769427,
-            -60.5200978
-          ],
-          [
-            -31.7770183,
-            -60.5195376
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-11-20T01:44:05.549Z",
-      "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
+      "primera_vez": "2026-12-22T21:59:10.078Z",
+      "ultima_vez_vista": "2026-12-22T21:59:10.078Z",
       "recuperada": false
     },
     "parana|montevideo~paraguay|obra en la via publica": {
@@ -405,7 +269,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "martes 22 de diciembre de 2026 25ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "martes 22 de diciembre de 2026 23ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -421,7 +285,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "martes 22 de diciembre de 2026 25ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "martes 22 de diciembre de 2026 23ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -500,6 +364,208 @@
       "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
       "recuperada": false
     },
+    "parana|panama y patagonia|choque": {
+      "item": {
+        "id": "elonce:Un auto volcó y un motociclista fue hospitalizado…",
+        "titulo": "Un auto volcó y un motociclista fue hospitalizado en dos accidentes en la misma cuadra en Paraná",
+        "categoria": "accidentes",
+        "tipo": "choque",
+        "fecha": "2026-12-22T00:00:00-03:00",
+        "fecha_raw": "2026-12-22T00:00:00-03:00",
+        "horario": "hasta 130",
+        "motivo": "Choque",
+        "franja": "",
+        "calles": [
+          "Panamá y Patagonia"
+        ],
+        "resumen": "Panamá y Patagonia",
+        "descripcion": "Panamá y Patagonia",
+        "enlace": "https://www.elonce.com/parana/un-auto-volco-y-un-motociclista-fue-hospitalizado-en-dos-accidentes-en-la-misma-cuadra.htm",
+        "lat": -31.722495,
+        "lon": -60.5387322,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Panamá",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-23T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
+        },
+        "vigente_hasta": "2026-12-23T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.722495,
+                -60.5387322
+              ]
+            ],
+            "calle": "Panamá",
+            "desde": "Patagonia",
+            "hasta": null,
+            "motivo": "Choque",
+            "franja": "",
+            "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+            "entre": "Patagonia",
+            "texto": "Panamá y Patagonia"
+          }
+        ],
+        "puntos": [
+          [
+            -31.722495,
+            -60.5387322
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-22T16:45:17.727Z",
+      "ultima_vez_vista": "2026-12-22T16:45:17.727Z",
+      "recuperada": true
+    },
+    "parana|gobernador crespo entre los robles y esteban echeverria|desvio de transito": {
+      "item": {
+        "id": "elonce:Seis líneas de colectivos modificaron sus recorrid…",
+        "titulo": "Seis líneas de colectivos modificaron sus recorridos por los daños que dejó el temporal en Paraná",
+        "categoria": "accidentes",
+        "tipo": "choque",
+        "fecha": "2026-12-22T00:00:00-03:00",
+        "fecha_raw": "2026-12-22T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Desvío de tránsito",
+        "franja": "",
+        "calles": [
+          "Gobernador Crespo entre Los Robles y Esteban Echeverría"
+        ],
+        "resumen": "Gobernador Crespo entre Los Robles y Esteban Echeverría",
+        "descripcion": "Gobernador Crespo entre Los Robles y Esteban Echeverría",
+        "enlace": "https://www.elonce.com/parana/colectivos-en-parana-seis-lineas-con-desvios-tras-el-temporal.htm",
+        "lat": -31.716236,
+        "lon": -60.4827396,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Gobernador",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-25T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 25/12 02:59"
+        },
+        "vigente_hasta": "2026-12-25T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.716236,
+                -60.4827396
+              ],
+              [
+                -31.7180227,
+                -60.4831343
+              ]
+            ],
+            "calle": "Gobernador Crespo",
+            "desde": "Los Robles",
+            "hasta": "Esteban Echeverría",
+            "motivo": "Desvío de tránsito",
+            "franja": "",
+            "ctx": "Línea B Presenta inconvenientes sobre calle Gobernador Crespo, entre Los Robles y Esteban Echeverría, debido a la caída de árboles.",
+            "entre": "Los Robles y Esteban Echeverría",
+            "texto": "Gobernador Crespo entre Los Robles y Esteban Echeverría"
+          }
+        ],
+        "puntos": [
+          [
+            -31.716236,
+            -60.4827396
+          ],
+          [
+            -31.7180227,
+            -60.4831343
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-22T16:45:17.727Z",
+      "ultima_vez_vista": "2026-12-22T16:45:17.727Z",
+      "recuperada": true
+    },
+    "parana|crisologo larralde entre avenida de las americas y division de los andes|obra en la via publica": {
+      "item": {
+        "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
+        "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-22T00:00:00-03:00",
+        "fecha_raw": "2026-12-22T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
+        ],
+        "resumen": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
+        "descripcion": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
+        "enlace": "https://www.apfdigital.com.ar/noticias/2018/08/13/329736-el-municipio-de-parana-adjudico-dos-importantes-obras-de-agua-y-cloaca-por-14-millones-de-pesos",
+        "lat": -31.7769427,
+        "lon": -60.5200978,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-04-21T03:00:00.000Z",
+          "tipo": "explicita",
+          "detalle": "120 días desde el 22/12 03:00"
+        },
+        "vigente_hasta": "2027-04-21T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.7769427,
+                -60.5200978
+              ],
+              [
+                -31.7770183,
+                -60.5195376
+              ]
+            ],
+            "calle": "Crisólogo Larralde",
+            "desde": "Avenida de las Américas",
+            "hasta": "División de los Andes",
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Crisólogo Larralde, entre Avenida de las Américas y División de los Andes; y Vecinal Parque Mayor, más precisamente en calles Estación Sosa, Las Garzas, La Picada, Aldea Santa María, Juan Garrigó, Aldea María Luisa y Villa Tabossi.",
+            "entre": "Avenida de las Américas y División de los Andes",
+            "texto": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
+          }
+        ],
+        "puntos": [
+          [
+            -31.7769427,
+            -60.5200978
+          ],
+          [
+            -31.7770183,
+            -60.5195376
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-11-20T01:44:05.549Z",
+      "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
+      "recuperada": true
+    },
     "parana|la paz|obra en la via publica": {
       "item": {
         "id": "bing-apf-corrientes:Paraná: Modifican los recorridos del transporte ur…",
@@ -560,7 +626,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-11-20T01:44:05.549Z",
       "ultima_vez_vista": "2026-11-20T01:44:05.549Z",
-      "recuperada": false
+      "recuperada": true
     },
     "santa fe|4 de enero y jujuy~entre rios entre 1° de mayo y 4 de enero~grand bourg y castellanos|desvio de transito": {
       "item": {
