@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21T18:51:46.475Z",
-  "timestamp_epoch": 1797879106,
-  "total_noticias": 18,
+  "last_updated": "2026-12-22T01:19:42.977Z",
+  "timestamp_epoch": 1797902382,
+  "total_noticias": 20,
   "window_days": 7,
   "categorias": [
     {
@@ -12,7 +12,7 @@
           "titulo": "Menos inflación, menos consumo: las dos caras de un mismo proceso",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-21T18:51:43.225Z",
+          "fecha": "2026-12-22T01:19:28.316Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -21,7 +21,7 @@
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-21T14:52:18.000Z",
-          "fechaFormateada": "Hace 3 hs",
+          "fechaFormateada": "Hace 10 hs",
           "fuente": "El Entre Ríos"
         },
         {
@@ -61,7 +61,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-19T01:11:52.422Z",
-          "fechaFormateada": "Hace 2 días",
+          "fechaFormateada": "Hace 3 días",
           "fuente": "Clarín"
         }
       ]
@@ -74,7 +74,7 @@
           "titulo": "Amba I, el plan para renovar el transporte de electricidad que esperó durante cuatro gobiernos",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-21T18:51:43.224Z",
+          "fecha": "2026-12-22T01:19:28.314Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -82,7 +82,7 @@
           "titulo": "Belgrano Cargas: las cerealeras explicaron por qué se bajaron de la privatización de los trenes",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-21T18:51:43.223Z",
+          "fecha": "2026-12-22T01:19:28.310Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -136,7 +136,7 @@
           "titulo": "Menos inflación, menos consumo: las dos caras de un mismo proceso",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-21T18:51:43.225Z",
+          "fecha": "2026-12-22T01:19:28.316Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -144,7 +144,7 @@
           "titulo": "Sin las cerealeras y con Manzano entre los interesados, el Gobierno recibió cuatro ofertas por el Belgrano Cargas",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-21T18:51:43.223Z",
+          "fecha": "2026-12-22T01:19:28.311Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -169,15 +169,37 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-17T19:41:19.104Z",
-          "fechaFormateada": "Hace 3 días",
+          "fechaFormateada": "Hace 4 días",
+          "fuente": "Clarín"
+        }
+      ]
+    },
+    {
+      "id": "gobierno",
+      "nombre": "GOBIERNO",
+      "noticias": [
+        {
+          "titulo": "En juicio abreviado, un hombre vinculado al ámbito inmobiliario reconoció estafas por miles de dólares",
+          "descripcion": "",
+          "url": "https://www.elentrerios.com/",
+          "fecha": "2026-12-22T01:19:29.345Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "El Entre Ríos"
+        },
+        {
+          "titulo": "El Gobierno convoca a licitación para construir Atucha III con fondos privados: podría ganar una empresa de EE.UU",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-22T01:19:28.318Z",
+          "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
         {
-          "titulo": "Las familias ya deben el 40% del salario a billeteras, fintech y entidades no bancarias por cuotas de préstamos y tarjetas",
+          "titulo": "El peso argentino en caída libre y un dólar que se multiplicó por 1.650 en 25 años",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-16T18:52:26.460Z",
-          "fechaFormateada": "Hace 4 días",
+          "fecha": "2026-12-22T01:19:28.317Z",
+          "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         }
       ]
@@ -185,10 +207,43 @@
   ],
   "noticias": [
     {
+      "titulo": "En juicio abreviado, un hombre vinculado al ámbito inmobiliario reconoció estafas por miles de dólares",
+      "descripcion": "",
+      "url": "https://www.elentrerios.com/",
+      "fecha": "2026-12-22T01:19:29.345Z",
+      "fuente": "El Entre Ríos",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El Gobierno convoca a licitación para construir Atucha III con fondos privados: podría ganar una empresa de EE.UU",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-22T01:19:28.318Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El peso argentino en caída libre y un dólar que se multiplicó por 1.650 en 25 años",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-22T01:19:28.317Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
       "titulo": "Menos inflación, menos consumo: las dos caras de un mismo proceso",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-21T18:51:43.225Z",
+      "fecha": "2026-12-22T01:19:28.316Z",
       "fuente": "Clarín",
       "categorias": [
         "poder_adquisitivo",
@@ -200,18 +255,7 @@
       "titulo": "Amba I, el plan para renovar el transporte de electricidad que esperó durante cuatro gobiernos",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-21T18:51:43.224Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "Belgrano Cargas: las cerealeras explicaron por qué se bajaron de la privatización de los trenes",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-21T18:51:43.223Z",
+      "fecha": "2026-12-22T01:19:28.314Z",
       "fuente": "Clarín",
       "categorias": [
         "servicios_hogar"
@@ -222,10 +266,21 @@
       "titulo": "Sin las cerealeras y con Manzano entre los interesados, el Gobierno recibió cuatro ofertas por el Belgrano Cargas",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-21T18:51:43.223Z",
+      "fecha": "2026-12-22T01:19:28.311Z",
       "fuente": "Clarín",
       "categorias": [
         "consumo_masivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Belgrano Cargas: las cerealeras explicaron por qué se bajaron de la privatización de los trenes",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-22T01:19:28.310Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "servicios_hogar"
       ],
       "titulo_src": "llm"
     },
@@ -372,17 +427,6 @@
         "servicios_hogar"
       ],
       "titulo_src": "llm"
-    },
-    {
-      "titulo": "Las familias ya deben el 40% del salario a billeteras, fintech y entidades no bancarias por cuotas de préstamos y tarjetas",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-16T18:52:26.460Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "consumo_masivo"
-      ],
-      "titulo_src": "llm"
     }
   ],
   "alertas": [
@@ -403,6 +447,12 @@
       "impacto": "CONSUMO MASIVO",
       "tiempo": "Ahora",
       "fuente": "Clarín"
+    },
+    {
+      "titulo": "En juicio abreviado, un hombre vinculado al ámbito inmobiliario reconoció estafas por miles de dólares",
+      "impacto": "GOBIERNO",
+      "tiempo": "Ahora",
+      "fuente": "El Entre Ríos"
     }
   ]
 }

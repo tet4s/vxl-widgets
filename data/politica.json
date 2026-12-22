@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-21T18:54:22.125Z",
-  "timestamp_epoch": 1797879262,
-  "total_noticias": 111,
+  "last_updated": "2026-12-22T01:22:07.375Z",
+  "timestamp_epoch": 1797902527,
+  "total_noticias": 105,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 36
+      "total": 33
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 26
+      "total": 28
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 40
+      "total": 36
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 21
+      "total": 18
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 44
+      "total": 39
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 6
+      "total": 5
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 30
+      "total": 27
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 2
+      "total": 4
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 26
+      "total": 27
     },
     {
       "id": "chaco",
@@ -64,6 +64,99 @@
   ],
   "noticias": [
     {
+      "titulo": "Presupuesto 2027: aprobado el proyecto se convirtió en Ley Provincial 6771",
+      "resumen": "",
+      "titulo_info": "El proyecto del Presupuesto 2027 fue aprobado y se convirtió en la Ley Provincial 6771",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T01:19:57.399Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/SE_2_aprob_Presupuesto_x.jpg-768x768.jpeg",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "Acuerdo con Estados Unidos: 136 obligaciones para la Argentina, 8 para Washington",
+      "resumen": "El Senado trata este martes el Acuerdo de Comercio e Inversión Recíprocos. Prioridad minera para empresas norteamericanas, exclusión de tecnología china, apertura a lácteos, tabaco y vinos, y un golpe al Mercosur. El embajador presiona con el cupo de carne.",
+      "titulo_info": "El Senado trata este martes el Acuerdo de Comercio e Inversión Recíprocos con Estados Unidos con 136 obligaciones para la Argentina y 8 para Washington",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T01:19:47.445Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/21/acuerdo-con-estados-unidos-136-obligaciones-para-la-argentina-8-para-washington/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "IMAS: INSTALAN EQUIPAMIENTO PARA ASEGURAR AGUA POTABLE EN ALDEA GUARANÍ DE SAN PEDRO",
+      "resumen": "El Instituto Misionero de Agua y Saneamiento (IMAS) instaló nuevos equipos para propiciar el acceso al líquido vital a 60 familias de la comunidad mbya guaraní Alecrín ubicada en jurisdicción...",
+      "titulo_info": "El Instituto Misionero de Agua y Saneamiento instaló equipamiento para asegurar agua potable a 60 familias de la aldea guaraní Alecrín en San Pedro",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T01:19:46.501Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/imas-instalan-equipamiento-para-asegurar-agua-potable-en-aldea-guarani-de-san-pedro/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "Corrientes modernizará los controles de traslado de ganado mediante un convenio entre Rentas y la Policía",
+      "resumen": "El acuerdo permitirá al personal policial consultar y verificar guías de traslado, marcas y señales a través de una plataforma digital. La Jefatura de Policía…",
+      "titulo_info": "El gobierno de Corrientes modernizará los controles de traslado de ganado mediante un convenio firmado entre Rentas y la Policía",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T01:19:48.123Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.corrientes.gob.ar/noticias/seguridad/corrientes-modernizara-los-controles-de-traslado-de-ganado-mediante-un-convenio-entre-rentas-y-la-policia",
+      "fuente": "Gobierno de Corrientes"
+    },
+    {
+      "titulo": "Milei consiguió dictamen para el Presupuesto 2027 con menos fondos para las universidades",
+      "resumen": "Diputados adelantó una hora la sesión de este martes para debatir un extenso temario que incluye el Súper RIGI y cinco tratados con Estados Unidos. El oficialismo reunió el respaldo de la UCR, Provincias Unidas y Argentina Federal.",
+      "titulo_info": "El bloque oficialista consiguió dictamen en Diputados para el proyecto de Presupuesto 2027 con recortes en fondos universitarios",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T01:19:47.445Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/21/milei-consiguio-dictamen-para-el-presupuesto-2027-con-menos-fondos-para-las-universidades/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Para evitar colapsos en el puente Posadas-Encarnación, instan a cruzar por Ituzaingó–Ayolas",
+      "resumen": "Desde la Embajada Argentina en Paraguay recordaron las vías de cruce entre ambos países. Durante la jornada de este lunes, el puente San Roque González de Santa Cruz se vio colapsado de micros.",
+      "titulo_info": "La Embajada Argentina en Paraguay instó a cruzar por Ituzaingó–Ayolas tras el colapso del puente Posadas-Encarnación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T01:19:46.414Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934852-para-evitar-colapsos-en-el-puente-posadas-encarnacion-instan-a-cruzar-por-ituzaingoayolas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Inauguraron la obra de refacción y puesta en valor de la Comisaría 8ª de Paraná",
+      "resumen": "",
+      "titulo_info": "Quedó inaugurada la obra de refacción y puesta en valor de la Comisaría 8ª de Paraná",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T01:19:44.126Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/provinciales/2026/12/21/inauguraron-la-obra-de-refaccion-y-puesta-en-valor-de-la-comisaria-8a-de-parana",
+      "fuente": "Análisis Digital"
+    },
+    {
       "titulo": "Concurso público para cargos en Cámara de Diputados: aclararon los requisitos para postularse",
       "resumen": "",
       "titulo_info": "Aclararon los requisitos para postularse en el concurso público para cubrir cargos en la Cámara de Diputados",
@@ -75,19 +168,6 @@
       ],
       "url": "/politica/concurso-publico-de-diputados-requisitos-e-inscripcion.htm",
       "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Misiones aprobó el cronograma electoral para 2027",
-      "resumen": "El Tribunal Electoral de la Provincia fijó las fechas de actividades y vencimientos previos a los comicios, que serán el 4 de abril.",
-      "titulo_info": "El Tribunal Electoral de la Provincia aprobó el cronograma y fijó para el 4 de abril los comicios de 2027 en Misiones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.422Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934831-misiones-aprobo-el-cronograma-electoral-para-2027",
-      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Tensión en el Puente Pueyrredón y el Acceso Oeste entre la Policía y organizaciones sociales, en medio de la jornada de protesta de la CGT",
@@ -103,19 +183,6 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Promulgaron la ley contra la ludopatía: prohibiciones y cambios en las apuestas online",
-      "resumen": "",
-      "titulo_info": "Promulgaron la ley contra la ludopatía que establece nuevas prohibiciones y cambios en el sistema de apuestas online",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.860Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/ley-ludopatia-apuestas-online-prohibiciones.htm",
-      "fuente": "Elonce Política"
-    },
-    {
       "titulo": "Compras, turismo y encuentros familiares impulsan el intenso movimiento en el puente Posadas-Encarnación",
       "resumen": "Las demoras para cruzar hacia Paraguay se extendieron durante la mañana de este lunes, con filas de vehículos y cientos de pasajeros en el tren internacional. Vendedores ambulantes en el centro de frontera advierten que las ventas todavía no acompañan la cantidad de visitantes.",
       "titulo_info": "Compras, turismo y encuentros familiares impulsan un intenso movimiento con demoras en el puente internacional Posadas-Encarnación",
@@ -127,6 +194,19 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/21/934810-compras-turismo-y-encuentros-familiares-impulsan-el-intenso-movimiento-en-el-puente-posadas-encarnacion",
       "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Promulgaron la ley contra la ludopatía: prohibiciones y cambios en las apuestas online",
+      "resumen": "",
+      "titulo_info": "Promulgaron la ley contra la ludopatía que establece nuevas prohibiciones y cambios en el sistema de apuestas online",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-21T18:51:48.860Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/politica/ley-ludopatia-apuestas-online-prohibiciones.htm",
+      "fuente": "Elonce Política"
     },
     {
       "titulo": "Javier Milei vaticinó que Diego Santilli será el próximo gobernador de la Provincia y dijo que le “encanta” Patricia Bullrich como compañera de fórmula",
@@ -155,6 +235,19 @@
       "fuente": "Territorio Digital"
     },
     {
+      "titulo": "Abogados de la Fiscalía de Estado reclaman su Ley Orgánica y advierten posibles medidas de fuerza",
+      "resumen": "",
+      "titulo_info": "Abogados de la Fiscalía de Estado reclaman la sanción de su Ley Orgánica y advierten posibles medidas de fuerza en la provincia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-21T18:51:47.629Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/21/483805-abogados-de-la-fiscalia-de-estado-reclaman-su-ley-organica-y-advierten-posibles-medidas-de-fuerza",
+      "fuente": "APF Digital"
+    },
+    {
       "titulo": "Victoria Tolosa Paz confirmó que será candidata a gobernadora en la Provincia de Buenos Aires",
       "resumen": "",
       "titulo_info": "La dirigente Victoria Tolosa Paz confirmó que será candidata a gobernadora en la provincia de Buenos Aires",
@@ -167,19 +260,6 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Se promulgó la Ley de Transformación e Innovación Digital: Despapelización y trámites desde el celular",
-      "resumen": "",
-      "titulo_info": "Fue promulgada la Ley de Transformación e Innovación Digital que establece la despapelización y trámites desde el celular",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:47.629Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/21/483790-se-promulgo-la-ley-de-transformacion-e-innovacion-digital-despapelizacion-y-tramites-desde-el-celular",
-      "fuente": "APF Digital"
     },
     {
       "titulo": "El Tribunal Electoral dejó sin aplicación la reforma electoral de Posadas",
@@ -195,6 +275,19 @@
       "fuente": "Territorio Digital"
     },
     {
+      "titulo": "Se promulgó la Ley de Transformación e Innovación Digital: Despapelización y trámites desde el celular",
+      "resumen": "",
+      "titulo_info": "Fue promulgada la Ley de Transformación e Innovación Digital que establece la despapelización y trámites desde el celular",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-21T18:51:47.629Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/21/483790-se-promulgo-la-ley-de-transformacion-e-innovacion-digital-despapelizacion-y-tramites-desde-el-celular",
+      "fuente": "APF Digital"
+    },
+    {
       "titulo": "El futuro de Patricia Bullrich: entre su relación con Milei, el desafío electoral de 2027 y la construcción desde el Senado",
       "resumen": "",
       "titulo_info": "Patricia Bullrich analiza su futuro político entre el vínculo con Milei, el desafío electoral de 2027 y su labor en el Senado",
@@ -208,16 +301,29 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Abogados de la Fiscalía de Estado reclaman su Ley Orgánica y advierten posibles medidas de fuerza",
+      "titulo": "Misiones aprobó el cronograma electoral para 2027",
+      "resumen": "El Tribunal Electoral de la Provincia fijó las fechas de actividades y vencimientos previos a los comicios, que serán el 4 de abril.",
+      "titulo_info": "El Tribunal Electoral de la Provincia aprobó el cronograma y fijó para el 4 de abril los comicios de 2027 en Misiones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-21T18:51:48.422Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934831-misiones-aprobo-el-cronograma-electoral-para-2027",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Con una nueva red de agua potable se mejora la calidad de servicio en un complejo urbano de la zona norte de Paraná",
       "resumen": "",
-      "titulo_info": "Abogados de la Fiscalía de Estado reclaman la sanción de su Ley Orgánica y advierten posibles medidas de fuerza en la provincia",
+      "titulo_info": "Inauguraron una nueva red de agua potable que mejora la calidad de servicio en un complejo urbano de la zona norte de Paraná",
       "titulo_info_src": "llm",
       "fecha": "2026-12-21T18:51:47.629Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
-        "leyes"
+        "obras"
       ],
-      "url": "/noticias/2026/12/21/483805-abogados-de-la-fiscalia-de-estado-reclaman-su-ley-organica-y-advierten-posibles-medidas-de-fuerza",
+      "url": "/noticias/2026/12/21/483814-con-una-nueva-red-de-agua-potable-se-mejora-la-calidad-de-servicio-en-un-complejo-urbano-de-la-zona-norte-de-parana",
       "fuente": "APF Digital"
     },
     {
@@ -234,19 +340,6 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Con una nueva red de agua potable se mejora la calidad de servicio en un complejo urbano de la zona norte de Paraná",
-      "resumen": "",
-      "titulo_info": "Inauguraron una nueva red de agua potable que mejora la calidad de servicio en un complejo urbano de la zona norte de Paraná",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:47.629Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/noticias/2026/12/21/483814-con-una-nueva-red-de-agua-potable-se-mejora-la-calidad-de-servicio-en-un-complejo-urbano-de-la-zona-norte-de-parana",
-      "fuente": "APF Digital"
-    },
-    {
       "titulo": "Se promulgó la Ley de Vandalismo Rural, con penas de hasta 10 años de prisión por delitos en el campo",
       "resumen": "La normativa incorpora al Código Penal el ingreso no autorizado a establecimientos rurales y establece penas de hasta diez años de prisión por daños a bienes productivos. La protección alcanza a bosques, plantaciones, ganado, alambrados e infraestructura, entre otros.",
       "titulo_info": "Promulgaron la Ley de Vandalismo Rural que incorpora al Código Penal penas de hasta diez años de prisión por delitos en el campo",
@@ -257,19 +350,6 @@
         "leyes"
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/21/934798-se-promulgo-la-ley-de-vandalismo-rural-con-penas-de-hasta-10-anos-de-prision-por-delitos-en-el-campo",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Se promulgó la ley contra la ludopatía que prohíbe la publicidad de apuestas online",
-      "resumen": "La normativa comenzará a regir este martes y establece restricciones a los patrocinios deportivos, controles biométricos para impedir el acceso de menores de edad y limitaciones en los medios de pago. También contempla multas y penas de prisión para quienes operen sin autorización.",
-      "titulo_info": "Promulgaron la ley contra la ludopatía que prohíbe la publicidad, establece controles biométricos y fija multas para operadores ilegales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.422Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934795-se-promulgo-la-ley-contra-la-ludopatia-que-prohibe-la-publicidad-de-apuestas-online",
       "fuente": "Territorio Digital"
     },
     {
@@ -286,6 +366,19 @@
       "fuente": "La Nación Política"
     },
     {
+      "titulo": "Se promulgó la ley contra la ludopatía que prohíbe la publicidad de apuestas online",
+      "resumen": "La normativa comenzará a regir este martes y establece restricciones a los patrocinios deportivos, controles biométricos para impedir el acceso de menores de edad y limitaciones en los medios de pago. También contempla multas y penas de prisión para quienes operen sin autorización.",
+      "titulo_info": "Promulgaron la ley contra la ludopatía que prohíbe la publicidad, establece controles biométricos y fija multas para operadores ilegales",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-21T18:51:48.422Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934795-se-promulgo-la-ley-contra-la-ludopatia-que-prohibe-la-publicidad-de-apuestas-online",
+      "fuente": "Territorio Digital"
+    },
+    {
       "titulo": "Apóstoles: joven terminó preso por robar cables de un desagüe",
       "resumen": "Al ser sorprendido por la policía, el hombre de 21 años, intentó escapar hacia el monte, pero fue rápidamente reducido.",
       "titulo_info": "Detuvieron a un joven de 21 años en Apóstoles tras robar cables de un desagüe e intentar escapar",
@@ -299,16 +392,31 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "En detalle. Pensión vitalicia para travestis y trans víctimas de violencia: qué se sabe del proyecto del kirchnerismo en la Legislatura bonaerense",
-      "resumen": "La iniciativa obtuvo media sanción en Diputados y deberá ser tratada por el Senado; contempla una reparación económica, cobertura de IOMA y compatibilidad con otros ingresos, mientras la oposición cuestiona su impacto fiscal",
-      "titulo_info": "Diputados bonaerenses dio media sanción al proyecto kirchnerista de pensión vitalicia para travestis y trans",
+      "titulo": "Diputados. El Gobierno consiguió los dictámenes y buscará convertir en ley el presupuesto 2027 y el Súper RIGI",
+      "resumen": "El oficialismo avanzó sin cambios con todas las iniciativas que puso a consideración; también despachó cinco tratados internacionales vinculados a la alianza con Estados Unidos; se debatirán en el recinto este martes",
+      "titulo_info": "El Gobierno consiguió los dictámenes en Diputados y buscará convertir en ley el presupuesto 2027 y el Súper RIGI",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-19T22:01:26.974Z",
+      "fecha": "2026-12-21T15:00:00.000Z",
       "jurisdiccion": "nacional",
       "categorias": [
+        "leyes",
         "gobierno"
       ],
-      "url": "https://www.lanacion.com.ar/politica/pension-vitalicia-para-travestis-y-trans-victimas-de-violencia-que-se-sabe-del-proyecto-del-nid21122026/",
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-consiguio-los-dictamenes-y-manana-buscara-convertir-en-ley-el-presupuesto-2027-y-el-nid21122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Bajo el sello de Peronismo Federal. Victoria Tolosa Paz lanzó su candidatura a gobernadora por la provincia de Buenos Aires",
+      "resumen": "La diputada nacional dijo que trabajará para construir su postulación desde Peronismo Federal; hace una semana, Juan Grabois también anunció su postulación",
+      "titulo_info": "Victoria Tolosa Paz lanzó su candidatura a gobernadora por la provincia de Buenos Aires bajo el sello de Peronismo Federal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-21T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/victoria-tolosa-paz-lanzo-su-candidatura-a-gobernadora-por-la-provincia-de-buenos-aires-nid21122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -584,6 +692,19 @@
       ],
       "url": "https://www.clarin.com/videos/gobernador-orrego-dijo-mapocho-orrego-dijo-mapocho-completamente-verde-contaminacion-manganeso_3_53Y7KEWtCg.html",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "En detalle. Pensión vitalicia para travestis y trans víctimas de violencia: qué se sabe del proyecto del kirchnerismo en la Legislatura bonaerense",
+      "resumen": "La iniciativa obtuvo media sanción en Diputados y deberá ser tratada por el Senado; contempla una reparación económica, cobertura de IOMA y compatibilidad con otros ingresos, mientras la oposición cuestiona su impacto fiscal",
+      "titulo_info": "Diputados bonaerenses dio media sanción al proyecto kirchnerista de pensión vitalicia para travestis y trans",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-19T22:01:26.974Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/pension-vitalicia-para-travestis-y-trans-victimas-de-violencia-que-se-sabe-del-proyecto-del-nid21122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "Roberto Fernández ganó las elecciones de la UTA y continuará al frente del sindicato por cuatro años más",
@@ -1316,207 +1437,6 @@
       ],
       "url": "/noticias/2026/12/18/483451-el-senado-aprobo-la-ley-de-hojarasca-que-busca-eliminar-normas-obsoletas",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Elecciones 2027: “Vamos a ser la única opción de gobierno en la provincia de Entre Ríos”, afirmó Damasco",
-      "resumen": "",
-      "titulo_info": "El dirigente Damasco afirmó que su espacio será la única opción de gobierno en la provincia de Entre Ríos en las elecciones 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T11:14:09.299Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/17/elecciones-2027-vamos-ser-la-unica-opcion-de-gobierno-en-la-provincia-de-entre-rios-afirmo-damasco",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Primera ley tras las reuniones entre la Corte, el Ejecutivo y la Legislatura",
-      "resumen": "Es una reforma a la norma sobre Procedimiento Laboral para transformar cargos de conciliadores en jueces. Unanimidad en ambas cámaras al mensaje del Ejecutivo.",
-      "titulo_info": "Ambas cámaras aprobaron por unanimidad la reforma a la ley de Procedimiento Laboral enviada por el Ejecutivo para transformar cargos de conciliadores en jueces",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T09:01:40.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/codigodeprocedimientolaboral-maximilianopullaro-danielerbetta-fuerolaboral-cortesupremadejusticia-poderejecutivo-legislatura-rosario-jueceslaborales-oralidadefectiva-ley13840_0_btis8Mz4lW.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Transporte urbano: renunció el presidente de SAETA",
-      "resumen": "Lo reemplazaría una de las directoras de la Sociedad Anónima, designada en diciembre de 2025.",
-      "titulo_info": "Renunció el presidente de la empresa de transporte urbano SAETA y sería reemplazado por una de las directoras de la sociedad anónima",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:05.571Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/18/transporte-urbano-renuncio-el-presidente-de-saeta/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "El Senado aprobó en general el Presupuesto 2027 con más fondos para las universidades",
-      "resumen": "",
-      "titulo_info": "El Senado aprobó en general el proyecto de Presupuesto 2027 con más fondos para las universidades nacionales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:05.048Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/el-senado-aprobo-en-general-el-presupuesto-2027-con-mas-fondos-para-las-universidades.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "La CACIM pidió información anticipada por posible cortes de la ruta nacional 12",
-      "resumen": "Con el río Paraná registrando 21,85 metros en el hidrómetro de Eldorado, la autoridad marítima dispuso restricciones en los cruces fronterizos de la región. Mientras tanto, el sector comercial de Montecarlo reclamó reportes oficiales periódicos para evitar el aislamiento vivido en octubre y la viceintendenta a cargo del ejecutivo municipal, Kathia Jöerg, confirmó el monitoreo conjunto con Viali…",
-      "titulo_info": "La CACIM pidió información anticipada ante posibles cortes de la ruta nacional 12 por la crecida del río Paraná y restricciones en cruces",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:04.525Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934231-la-cacim-pidio-informacion-anticipada-por-posible-cortes-de-la-ruta-nacional-12",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Uno por uno, qué senadores votaron a favor y cuáles en contra del Presupuesto 2027",
-      "resumen": "",
-      "titulo_info": "El Senado aprobó en general y en particular el Presupuesto 2027 y se conocieron los votos a favor y en contra de cada legislador",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:05.027Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El bloque peronista rechazó la ley para suspender las PASO y adelantar las elecciones de 2027 que mandó Frigerio a la Legislatura",
-      "resumen": "",
-      "titulo_info": "Bloque peronista rechazó ley de Frigerio para suspender PASO y adelantar elecciones de 2027 en la Legislatura",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:03.596Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/17/483430-el-bloque-peronista-rechazo-la-ley-para-suspender-las-paso-y-adelantar-las-elecciones-de-2027-que-mando-frigerio-a-la-legislatura",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Tras el acuerdo con las universidades, el Senado aprobó el Presupuesto con cambios y volverá a Diputados",
-      "resumen": "",
-      "titulo_info": "El Senado aprobó el Presupuesto con cambios tras un acuerdo con las universidades y el proyecto volverá a Diputados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:05.027Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El bloque del PJ rechazó la ley para suspender las PASO y adelantar las elecciones de 2027",
-      "resumen": "",
-      "titulo_info": "Bloque del PJ rechazó ley para suspender las PASO y adelantar las elecciones de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:03.448Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/17/el-bloque-del-pj-rechazo-la-ley-para-suspender-las-paso-y-adelantar-las-elecciones-de-2027",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Grabois se lanzó como candidato a gobernador bonaerense y suma otro motivo de tensión entre Kicillof y el kirchnerismo",
-      "resumen": "",
-      "titulo_info": "Juan Grabois se lanzó como candidato a gobernador bonaerense y el proyecto político está presentado, sumando tensión entre Kicillof y el kirchnerismo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:05.027Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
-      "resumen": "",
-      "titulo_info": "Trascendió la historia secreta del acuerdo con Bessent, una frase de Caputo y los temblores en el Mercosur",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:05.027Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Sin apoyos para tomar nueva deuda por US$1000 millones, Kicillof busca aprobar su último presupuesto y la ley impositiva",
-      "resumen": "La discusión por la ley de financiamiento y fondos municipales pasó para el año que viene; Diputados y el Senado sesionarán en espejo este jueves",
-      "titulo_info": "Kicillof busca aprobar presupuesto y ley impositiva sin nueva deuda por US$1000 millones, postergando fondos municipales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:02.665Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/sin-apoyos-para-tomar-nueva-deuda-por-us1000-millones-kicillof-busca-aprobar-su-ultimo-presupuesto-y-nid16122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Ley Malvinas: Diputados dio media sanción con cambios al proyecto que penaliza la explotación ilegal de recursos en las islas",
-      "resumen": "Fue avalada por 138 apoyos y será girada al Senado; también reforma el sistema de defensa nacional e introduce nuevas figuras penales vinculadas con la injerencia extranjera; la influencia de Santiago Caputo",
-      "titulo_info": "Diputados dio media sanción a Ley Malvinas que penaliza explotación ilegal de recursos en islas y reforma defensa",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:02.665Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-se-encamina-a-darle-media-sancion-a-la-ley-malvinas-en-diputados-nid16122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "El diputado Aldo Leiva rompió una bandera británica en el debate por la ley Malvinas: “Es para la criminal Thatcher”",
-      "resumen": "“Ese gesto es en defensa de nuestra soberanía”, vitoreó el legislador chaqueño de Unión por la Patria (UxP); el momento",
-      "titulo_info": "Diputado Aldo Leiva rompió bandera británica en debate por Ley Malvinas en defensa de la soberanía",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T05:06:02.665Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-diputado-aldo-leiva-rompio-una-bandera-britanica-en-el-debate-por-la-ley-malvinas-es-para-la-nid17122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "El Senado nacional aprobó en general el Presupuesto con el aumento para las universidades",
-      "resumen": "La Cámara Alta sancionó en general el proyecto que mantiene el equilibrio fiscal de las cuentas públicas.",
-      "titulo_info": "Senado nacional aprobó en general el Presupuesto con aumento para universidades, manteniendo equilibrio fiscal",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T00:32:08.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/senado-camara-senadores-alta-congreso-nacion-argentina-proyecto-ley-presupuesto-2027-equilibrio-fiscal_0_eZB4OFgusg.html",
-      "fuente": "El Litoral Política"
     }
   ]
 }

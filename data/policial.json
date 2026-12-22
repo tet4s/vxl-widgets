@@ -1,52 +1,41 @@
 {
-  "last_updated": "2026-12-21T18:55:18.506Z",
-  "timestamp_epoch": 1797879318,
-  "total_noticias": 60,
+  "last_updated": "2026-12-22T01:23:21.674Z",
+  "timestamp_epoch": 1797902601,
+  "total_noticias": 55,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 17
+      "total": 18
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 9
+      "total": 5
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 5
+      "total": 6
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 8
+      "total": 9
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 21
+      "total": 17
     }
   ],
   "noticias": [
     {
-      "titulo": "Le robaron la moto en la puerta de su casa en Federación y se la quemaron",
+      "titulo": "Dos heridos por un choque entre autos en la Ruta 135",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/le-robaron-la-moto-frente-a-su-casa-en-federacion-y-aparecio-incendiada.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
-      "fuente": "Elonce",
-      "lugar": "Federación",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "A un remolque se le salió un eje, chocó a un camión y lo hizo volcar en la Ruta 11",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-eje-se-desprendio-de-un-remolque-impacto-contra-un-camion-y-provoco-un-vuelco-en-ruta-11.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
+      "url": "https://www.elonce.com/policiales/dos-personas-resultaron-heridas-tras-una-colision-entre-automoviles-en-la-ruta-135.htm",
+      "fecha": "2026-12-22T01:22:07.959Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,10 +43,43 @@
       ]
     },
     {
-      "titulo": "Encontraron muerto en el río Paraná a un joven que buscaban en La Paz",
+      "titulo": "Investigan la muerte de una policía y su pareja en Paraná",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/muerte-de-una-joven-policia-y-su-pareja-en-parana-que-se-sabe-de-la-investigacion-judicial.htm",
+      "fecha": "2026-12-22T01:22:07.959Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Condenan a un entrerriano por trata tras una causa de 14 años",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/condenaron-a-entrerriano-por-trata-sexual-y-por-regentear-un-prostibulo-en-causa-que-comenzo-hace-14-anos.htm",
+      "fecha": "2026-12-22T01:22:07.959Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Le robaron la moto en Federación y la hallaron incendiada",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/le-robaron-la-moto-frente-a-su-casa-en-federacion-y-aparecio-incendiada.htm",
+      "fecha": "2026-12-22T01:22:07.959Z",
+      "fuente": "Elonce",
+      "lugar": "Federación",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Hallaron muerto a un joven buscado en el río Paraná en La Paz",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/encontraron-ahogado-al-joven-buscado-en-el-rio-parana.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
+      "fecha": "2026-12-22T01:22:07.959Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -65,12 +87,56 @@
       ]
     },
     {
-      "titulo": "Detuvieron a dos hombres por violencia de género en Gualeguaychú",
+      "titulo": "Detienen a dos hombres por violencia de género en Gualeguaychú",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-aprehendidos-por-violencia-de-genero-en-gualeguaychu.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
+      "fecha": "2026-12-22T01:22:07.959Z",
       "fuente": "Elonce",
       "lugar": "Gualeguaychú",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Recuperan 6200 dólares robados en una casa de Villaguay",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/villaguay-recuperaron-6-200-dolares-robados-de-una-vivienda-tras-una-investigacion-policial.htm",
+      "fecha": "2026-12-22T01:22:07.959Z",
+      "fuente": "Elonce",
+      "lugar": "Villaguay",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Cámara en Concordia captó la caída mortal de un motociclista",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/una-camara-de-seguridad-registro-el-accidente-en-el-que-murio-un-motociclista-en-concordia.htm",
+      "fecha": "2026-12-22T01:22:07.959Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Identificaron al motociclista fallecido en Acceso Norte",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/siniestro-fatal-en-parana.htm",
+      "fecha": "2026-12-22T01:22:07.959Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Detienen a un pibe de 17 por acribillar a un hombre",
+      "descripcion": "El brutal ataque ocurrió durante el fin de semana en la zona suroeste de la ciudad y el sospechoso, que tiene 17 años, fue atrapado este lunes por la Policía de Investigaciones.",
+      "url": "https://www.ellitoral.com/sucesos/detuvieron-joven-acusado-acribillar-tiros-hombre-lucha-vida-cullen-hospital-pdi_0_7uXWZFhLlo.html",
+      "fecha": "2026-12-21T20:18:00.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
       "categorias": [
         "detenciones"
       ]
@@ -84,17 +150,6 @@
       "lugar": "",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Recuperaron en Villaguay más de seis mil dólares que habían robado de una casa",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/villaguay-recuperaron-6-200-dolares-robados-de-una-vivienda-tras-una-investigacion-policial.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
-      "fuente": "Elonce",
-      "lugar": "Villaguay",
-      "categorias": [
-        "hechos"
       ]
     },
     {
@@ -116,28 +171,6 @@
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Una cámara filmó el accidente fatal de un motociclista en Concordia",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/una-camara-de-seguridad-registro-el-accidente-en-el-que-murio-un-motociclista-en-concordia.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Identificaron al motociclista que murió en el Acceso Norte",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/siniestro-fatal-en-parana.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
         "accidentes"
       ]
     },
@@ -150,17 +183,6 @@
       "lugar": "Gualeguaychú",
       "categorias": [
         "hechos"
-      ]
-    },
-    {
-      "titulo": "Un camionero murió y otros dos sufrieron heridas graves en la Ruta 5",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/choque-multiple-de-camiones-en-la-ruta-5-un-conductor-murio-y-otros-dos-resultaron-heridos-graves.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
       ]
     },
     {
@@ -186,7 +208,18 @@
       ]
     },
     {
-      "titulo": "Hicieron 22 juicios por jurados en 12 localidades durante 2026",
+      "titulo": "Ruta 11: eje de remolque volcó un camión con madera",
+      "descripcion": "Un accidente de tránsito se registró durante la tarde del sábado 19 de diciembre sobre la Ruta 11, donde un camión que transportaba madera terminó fuera de la calzada tras recibir el impacto de una pieza que se desprendió de un remolque.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/21/un-eje-se-desprendio-de-un-remolque-impacto-contra-un-camion-y-provoco-su-vuelco-en-la-ruta-11",
+      "fecha": "2026-12-21T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "En 2026 hubo 22 juicios por jurados en 12 localidades de la provincia",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/21/en-2026-se-realizaron-22-juicios-por-jurados-en-12-localidades-de-la-provincia",
       "fecha": "2026-12-21T15:00:00.000Z",
@@ -208,18 +241,29 @@
       ]
     },
     {
-      "titulo": "Un conductor borracho atacó a golpes a policías en un control",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/21/483727-un-hombre-dio-2_97-gl-en-un-control-de-alcoholemia-y-ataco-a-cabezazos-y-trompadas-a-los-agentes",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "fuente": "APF Digital",
+      "titulo": "Decomisaron pirotecnia durante una inspección en un local de calle 1ª Junta",
+      "descripcion": "Efectivos de la Brigada de Explosivos de la Unidad Regional I retiraron distintos artículos pirotécnicos que fueron detectados durante una inspección comercial. Entre los elementos había candelas, fosforitos, estrellitas y estallos. La intervención se realizó en el marco de la o…",
+      "url": "https://www.ellitoral.com/sucesos/decomisaron-pirotecnia-comercio-1a-junta-3500_0_fdmDGyvAdf.html",
+      "fecha": "2026-12-21T14:14:44.000Z",
+      "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "hechos"
+        "allanamientos"
       ]
     },
     {
-      "titulo": "Santa Fe registró en 2026 la cifra más baja de homicidios desde 2014",
+      "titulo": "Anticipan más operativos tras la detención de Matías Gazzani, jefe de Los Menores",
+      "descripcion": "El secretario de Gestión Institucional, Federico Angelini, destacó el trabajo conjunto con el Gobierno nacional tras la detención de Matías Gazzani, señalado como jefe de Los Menores. También puso en valor la tarea de la Ciope, que ya registra 40 capturas, 26 de ellas vinculadas…",
+      "url": "https://www.ellitoral.com/sucesos/matiasgazzani-losmenores-ciope-rosario-federicoangelini_0_pJNvRRQxLG.html",
+      "fecha": "2026-12-21T14:03:00.000Z",
+      "fuente": "El Litoral",
+      "lugar": "Seguí",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Santa Fe registró en 2026 la menor cantidad de homicidios desde 2014",
       "descripcion": "La provincia registró 166 muertes violentas hasta el 14 de diciembre, un 58% menos que en 2023 y un 21% por debajo del año pasado. El Ministerio Público de la Acusación destacó además una mejora sustancial en las investigaciones criminales y puso en funcionamiento una unidad esp…",
       "url": "https://www.ellitoral.com/sucesos/santa-fe-2026-menor-cantidad-homicidios-2014_0_8bE4Ru7f9t.html",
       "fecha": "2026-12-21T12:15:54.000Z",
@@ -237,7 +281,7 @@
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "allanamientos"
+        "hechos"
       ]
     },
     {
@@ -249,17 +293,6 @@
       "lugar": "",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un pibe en Paraná por amenazas y secuestraron un arma tumbera",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-a-un-joven-armado-que-habria-amenazado-a-otro-hombre-en-parana.htm",
-      "fecha": "2026-12-21T02:00:36.363Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "allanamientos"
       ]
     },
     {
@@ -282,17 +315,6 @@
       "lugar": "Paraná",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un joven en Paraná y le secuestraron un arma casera",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-a-un-joven-armado-que-habria-amenazado-a-otro-hombre-en-parana.htm",
-      "fecha": "2026-12-20T22:19:05.535Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "allanamientos"
       ]
     },
     {
@@ -340,33 +362,11 @@
       ]
     },
     {
-      "titulo": "Rescataron a una lechuza herida en la calle con ayuda de la policía",
-      "descripcion": "El ave había sido encontrada sobre una vereda de calle Saavedra al 3300 por una mujer que decidió ponerla a resguardo. Tras un aviso al 911, intervino la Policía Ecológica, que constató que presentaba una lesión en el pico y coordinó su traslado para recibir atención profesional.",
-      "url": "https://www.ellitoral.com/sucesos/lechuza-campanario-herida-calle-rescatada-policias_0_bUxDPZzeTk.html",
-      "fecha": "2026-12-20T13:35:30.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
       "titulo": "Van a juicio dos jóvenes por el intento de robo al auto de Rosatti",
       "descripcion": "Son dos jóvenes que intentaron acceder al auto oficial del magistrado, que estaba estacionado en la puerta de Tribunales. Ambos fueron detenidos de inmediato y quedaron en prisión preventiva. Este sábado, el caso fue elevado a juicio. El antecedente de mayo de 2024.",
       "url": "https://www.ellitoral.com/sucesos/horaciorosatti-cortesuprema-palaciodetribunales-flagrancia-prisionpreventiva-juiciooral_0_I7uaerXUoU.html",
       "fecha": "2026-12-20T13:20:13.000Z",
       "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Investigan un hecho tras hallar a un hombre baleado en la vía pública",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/hallaron-a-un-hombre-con-una-herida-de-arma-de-fuego-e-investigan-lo-ocurrido.htm",
-      "fecha": "2026-12-20T13:14:02.917Z",
-      "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "causas"
@@ -381,17 +381,6 @@
       "lugar": "",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Imputaron a un profesor por grooming a una alumna en Concordia",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/imputaron-a-un-profesor-de-educacion-fisica-por-presunto-grooming-contra-una-alumna-en-concordia.htm",
-      "fecha": "2026-12-20T00:51:44.945Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
-      "categorias": [
-        "detenciones"
       ]
     },
     {
@@ -450,17 +439,6 @@
       ]
     },
     {
-      "titulo": "Prisión preventiva para un acusado de tentativa de femicidio",
-      "descripcion": "El acusado, que tiene una discapacidad visual, la despertó de madrugada, la condujo hasta un lugar apartado donde la atacó con un arma blanca. La mujer logró escapar y pedir ayuda. El hombre quedó en prisión preventiva por tentativa de femicidio. En San Cristóbal, otro hombre qu…",
-      "url": "https://www.ellitoral.com/sucesos/tribunales-rafaela-tentativa-femicidio-apunalo-violencia-genero_0_are6wUnhUE.html",
-      "fecha": "2026-12-19T15:18:36.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
       "titulo": "Un motociclista murió tras caer de su vehículo en Concordia",
       "descripcion": "La víctima tenía 37 años. El siniestro ocurrió alrededor de las 7 de este sábado, en la esquina de Chabrillón y Victorino Simón. La Justicia investiga las circunstancias del hecho.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/19/concordia-un-motociclista-murio-tras-perder-el-control-de-su-vehiculo-y-caer-sobre-el-asfalto",
@@ -505,28 +483,6 @@
       ]
     },
     {
-      "titulo": "Atraparon a un pibe de 18 años que robó una moto, chocó y terminó golpeado",
-      "descripcion": "El ladrón tiene 18 años y terminó golpeado, aunque no de gravedad. El operativo fue realizado por personal del Comando Radioeléctrico que patrullaba de manera preventiva.",
-      "url": "https://www.ellitoral.com/sucesos/robo-moto-huyo-choco-auto-atrapado-policia_0_BbdUMbMWKd.html",
-      "fecha": "2026-12-19T11:21:11.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Aparecieron sanos y salvos los dos turistas que buscaban en El Chaltén",
-      "descripcion": "Mauro Alejandro Maidana y María José Sanabria fueron localizados tras un amplio despliegue de búsqueda en la zona cordillerana. Ambos recibieron asistencia médica.",
-      "url": "https://www.ellitoral.com/sucesos/elchalten-vueltaalhuemul-mauromaidana-mariajosesanabria-santacruz-parquenacionallosglaciares-gendarmerianacional_0_iN0ycr4y7v.html",
-      "fecha": "2026-12-19T10:50:14.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
       "titulo": "Rescataron a un operario lesionado en una terraza en Bulevar Sargento Cabral",
       "descripcion": "El hombre sufrió una lesión en la cadera y la pierna izquierda mientras realizaba tareas en altura en Bulevar Sargento Cabral al 2200. Fue descendido con cuerdas por los Bomberos Zapadores y trasladado a Rosario.",
       "url": "https://www.ellitoral.com/sucesos/rescataron-trabajador-sufrio-accidente-laboral-terraza-vivienda_0_VbNHbCua30.html",
@@ -560,7 +516,7 @@
       ]
     },
     {
-      "titulo": "Un motociclista murió en el ingreso a Pueblo Liebig",
+      "titulo": "Murió un motociclista al caer en el ingreso a Pueblo Liebig",
       "descripcion": "El siniestro ocurrió este viernes cerca de las 11.45, sobre calle 29 de Abril. La Fiscalía de Colón investiga las circunstancias de la caída. La investigación quedó a cargo de la Unidad Fiscal de Colón, con intervención de la fiscal María Noelia Batto.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/18/pueblo-liebig-murio-un-motociclista-en-el-ingreso-la-ciudad",
       "fecha": "2026-12-18T15:00:00.000Z",
@@ -579,17 +535,6 @@
       "lugar": "Federación",
       "categorias": [
         "hechos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a dos personas y secuestraron droga y un arma en tres allanamientos en Diamante",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/18/483445-tres-allanamientos-en-diamante-dos-detenidos-y-secuestro-de-cocaina-marihuana-dinero-y-un-arma",
-      "fecha": "2026-12-18T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "Diamante",
-      "categorias": [
-        "allanamientos"
       ]
     },
     {
@@ -621,17 +566,6 @@
       "fecha": "2026-12-18T15:00:00.000Z",
       "fuente": "Análisis Digital",
       "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Imputan a tres policías por golpear a un joven y falsear un acta en Santa Fe",
-      "descripcion": "El procedimiento ocurrió en noviembre de 2024 en barrio Barranquitas e incluyó agresiones a familiares del joven, daños en una vivienda y amenazas en una comisaría. Uno de los acusados permanece detenido por la muerte de Mauro González, otro caso investigado por el fiscal Ezequi…",
-      "url": "https://www.ellitoral.com/sucesos/violencia-institucional-imputaron-policias-golpear-adolescente-falsear-acta-santafe-mauro-gonzalez_0_x2SZ9uZniN.html",
-      "fecha": "2026-12-18T14:44:14.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Santa Fe",
       "categorias": [
         "hechos"
       ]
@@ -670,25 +604,36 @@
       ]
     },
     {
-      "titulo": "Robaron plata a un casero tras sorprenderlo en una quinta del norte",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/encapuchados-sorprendieron-al-cuidador-de-una-quinta-en-el-norte-entrerriano-y-robaron-dinero-en-efectivo.htm",
-      "fecha": "2026-12-18T11:16:29.628Z",
-      "fuente": "Elonce",
-      "lugar": "",
+      "titulo": "El robo de motos sigue afectando a trabajadores en Paraná",
+      "descripcion": "El robo de motocicletas es una problemática que impacta de lleno en trabajadores y estudiantes y que en la capital entrerriana siempre tuvo presencia, aunque con una dinámica distinta a la de otras localidades de la provincia donde este tipo de delitos es prácticamente nulo",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/17/robo-de-motos-en-parana-un-delito-que-no-cesa",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Paraná",
       "categorias": [
         "hechos"
       ]
     },
     {
-      "titulo": "Secuestraron carne de carpincho y pescado en Primero de Mayo",
+      "titulo": "Un hombre resultó herido al tirarse del techo de su casa prendida fuego en Paraná",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/decomisaron-150-kilos-de-pescado-y-50-kilos-de-carne-de-carpincho-en-primero-de-mayo.htm",
-      "fecha": "2026-12-18T11:16:29.628Z",
-      "fuente": "Elonce",
-      "lugar": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/17/483298-se-incendio-una-casa-en-parana-y-su-ocupante-sufrio-quemaduras-y-golpes-al-arrojarse-del-techo",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "Paraná",
       "categorias": [
-        "allanamientos"
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron al acusado de matar a puñaladas a la pareja de su hija en Chajarí",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/17/483268-detuvieron-al-hombre-acusado-de-matar-a-punaladas-a-la-pareja-de-su-hija-en-chajari",
+      "fecha": "2026-12-17T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "Chajarí",
+      "categorias": [
+        "detenciones"
       ]
     }
   ]
