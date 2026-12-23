@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-23T17:14:37.750Z",
-  "timestamp_epoch": 1798046077,
-  "total_noticias": 104,
+  "last_updated": "2026-12-23T22:52:16.253Z",
+  "timestamp_epoch": 1798066336,
+  "total_noticias": 112,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 27
+      "total": 30
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 27
+      "total": 30
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 43
+      "total": 45
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 16
+      "total": 17
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 40
+      "total": 41
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 14
+      "total": 16
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 16
+      "total": 17
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 22
+      "total": 25
     },
     {
       "id": "chaco",
@@ -59,22 +59,114 @@
     {
       "id": "formosa",
       "nombre": "FORMOSA",
-      "total": 2
+      "total": 3
     }
   ],
   "noticias": [
     {
-      "titulo": "Aguas Santafesinas: una gestión “eficiente y ordenada”, con más de 140 obras en las 15 ciudades donde presta servicios",
-      "resumen": "Con un presupuesto oficial superior a los 22.600 millones de pesos, la obra permitirá mejorar la calidad y la confiabilidad del suministro eléctrico y atender el crecimiento de la demanda en el área central de la ciudad.",
-      "titulo_info": "Aguas Santafesinas ejecuta más de 140 obras presupuestadas en más de 22.600 millones de pesos para mejorar el suministro eléctrico en el área central",
+      "titulo": "Pullaro al personal penitenciario: “Ustedes, cumpliendo la ley, garantizaron el cambio en la seguridad pública de Santa Fe”",
+      "resumen": "El gobernador encabezó en el Paraninfo de la UNL el acto de egreso de los primeros 50 técnicos superiores en Gestión Penitenciaria.",
+      "titulo_info": "El gobernador Pullaro encabezó el acto de egreso de los primeros 50 técnicos superiores en Gestión Penitenciaria en la UNL",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:13:11.623Z",
+      "fecha": "2026-12-23T22:51:27.394Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288314/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Con una caravana motoquera, Pullaro inauguró 22 kilómetros de pavimento de la ruta 31",
+      "resumen": "El gobernador también habilitó la ampliación del acceso al agua potable en el norte santafesino. Las obras demandaron una inversión provincial superior a los 35.000 millones de pesos y benefician a comunidades de los departamentos Vera y General Obligado.",
+      "titulo_info": "El gobernador Pullaro inauguró veintidós kilómetros de pavimento de la ruta 31 y obras de agua potable en el norte santafesino",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T22:51:27.394Z",
       "jurisdiccion": "santa_fe",
       "categorias": [
         "obras"
       ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288311/",
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288307/",
       "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "En un emotivo acto encabezado por el Gobernador Insfrán y el Vicegobernador Solís, 21 empleados y empleadas legislativas celebraron la finalización del secundario",
+      "resumen": "",
+      "titulo_info": "El gobernador Insfrán y el vicegobernador Solís encabezaron el acto de finalización del secundario de veintiún empleados legislativos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T22:50:05.326Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/285/en-un-emotivo-acto-encabezado-por-el-gobernador-insfrn-y-el-vicegobernador-sols-21-empleados-y-empleadas-legislativas-celebraron-la-finalizacin-del-secundario",
+      "fuente": "Legislatura Formosa"
+    },
+    {
+      "titulo": "Presupuesto 2027: el Consejo Universitario celebró el aumento de fondos, pero le exigió a Milei que cumpla la ley de financiamiento",
+      "resumen": "",
+      "titulo_info": "El Consejo Universitario celebró el aumento de fondos del Presupuesto 2027 y le exigió a Milei que cumpla la ley de financiamiento",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T22:50:04.720Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "“Ya no tengo esperanza de llegar a casa para Navidad”, las historias detrás de la fila de camiones para cruzar el puente",
+      "resumen": "El cierre del paso Clorinda-Puerto Falcón por la crecida que inundó las instalaciones fronterizas del lado paraguayo desvió el transporte internacional hacia Posadas-Encarnación. En medio de una fila que superó los 200 camiones, transportistas contaron cómo atraviesan la espera: la preocupación por una vivienda afectada por el agua, una carga de productos congelados y la ilusión de llegar a tie…",
+      "titulo_info": "El cierre del paso fronterizo Clorinda-Puerto Falcón por la crecida desvió a más de doscientos camiones hacia Posadas-Encarnación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T22:50:04.407Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935479-ya-no-tengo-esperanza-de-llegar-a-casa-para-navidad-las-historias-detras-de-la-fila-de-camiones-para-cruzar-el-puente",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Motociclista despistó en Posadas y debió ser trasladado al hospital",
+      "resumen": "El hecho ocurrió esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth.",
+      "titulo_info": "Un motociclista despistó esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth en Posadas y debió ser hospitalizado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T22:50:04.407Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935470-motociclista-despisto-en-posadas-y-debio-ser-trasladado-al-hospital",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "“Quiero, vale cuatro”: el desafiante spot de Bullrich que alimenta la carrera electoral de 2027",
+      "resumen": "",
+      "titulo_info": "Patricia Bullrich lanzó un desafiante spot publicitario titulado Quiero, vale cuatro que alimenta su carrera electoral de cara a 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T22:50:03.383Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/23/484120-quiero-vale-cuatro-el-desafiante-spot-de-bullrich-que-alimenta-la-carrera-electoral-de-2027",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Nueva ley contra la ludopatía: cómo afecta a los clubes misioneros",
+      "resumen": "Los equipos no pueden tener publicidad de casas de apuestas. Crucero perdió uno de los sponsors más importantes y deberá rearmarse de cara al 2027",
+      "titulo_info": "La nueva ley contra la ludopatía aprobada prohíbe la publicidad de casas de apuestas en los clubes misioneros, afectando el financiamiento de equipos como Crucero",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T22:50:04.407Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935485-nueva-ley-contra-la-ludopatia-como-afecta-a-los-clubes-misioneros",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Presupuesto 2027 y Súper RIGI: cómo votaron los diputados cordobeses",
@@ -90,45 +182,6 @@
       "fuente": "Página/12 El País"
     },
     {
-      "titulo": "Las inundaciones obligaron a cortar la Ruta Provincial 40 en Corrientes",
-      "resumen": "El tránsito permanece totalmente interrumpido en el acceso al puente sobre el río Aguapey debido a socavamientos en la calzada. Las autoridades evalúan los daños y solicitan utilizar caminos alternativos.",
-      "titulo_info": "Las inundaciones obligaron a cortar el tránsito en la Ruta Provincial 40 en Corrientes debido a socavamientos en el acceso al puente sobre el río Aguapey",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:53.866Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935224-las-inundaciones-obligaron-a-cortar-la-ruta-provincial-40-en-corrientes",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "La Mamá Noel del Hospital Favaloro lleva 21 años repartiendo sonrisas",
-      "resumen": "Martina Solís (62) es técnica de laboratorio y cada diciembre recorre los pasillos del hospital repartiendo caramelos a niños y adultos. La iniciativa nació como un agradecimiento a la vida tras atravesar problemas de salud en su familia.",
-      "titulo_info": "Martina Solís cumple 21 años como la Mamá Noel del Hospital Favaloro repartiendo caramelos a niños y adultos en diciembre",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:53.866Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935221-la-mama-noel-del-hospital-favaloro-lleva-21-anos-repartiendo-sonrisas",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Más de 200 camiones colapsan el acceso al puente Posadas-Encarnación y hay largas filas en San José",
-      "resumen": "La congestión se extiende por varios kilómetros y supera el arroyo Zaimán hasta llegar al acceso sur de Posadas. Algunos transportistas llevan más de 24 horas de espera. El cierre del paso Puerto Falcón-Clorinda, por la crecida del río Paraguay, concentra el tránsito de cargas en el cruce misionero.",
-      "titulo_info": "Más de 200 camiones colapsan el acceso al puente Posadas-Encarnación debido al cierre del paso Puerto Falcón-Clorinda por la crecida del río Paraguay",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:53.866Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935185-mas-de-200-camiones-colapsan-el-acceso-al-puente-posadas-encarnacion-y-hay-largas-filas-en-san-jose",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "Un motociclista resultó lesionado tras despistar sobre la ruta provincial 2 en El Soberbio",
       "resumen": "El siniestro ocurrió cerca de la medianoche del martes, a la altura del kilómetro 6. El conductor, de 29 años, circulaba en una Honda XR de 150 cc cuando perdió el control del rodado.",
       "titulo_info": "Un motociclista de 29 años resultó lesionado tras despistar con su vehículo sobre la ruta provincial 2 en la localidad de El Soberbio",
@@ -139,6 +192,19 @@
         "obras"
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/23/935188-un-motociclista-resulto-lesionado-tras-despistar-sobre-la-ruta-provincial-2-en-el-soberbio",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Las inundaciones obligaron a cortar la Ruta Provincial 40 en Corrientes",
+      "resumen": "El tránsito permanece totalmente interrumpido en el acceso al puente sobre el río Aguapey debido a socavamientos en la calzada. Las autoridades evalúan los daños y solicitan utilizar caminos alternativos.",
+      "titulo_info": "Las inundaciones obligaron a cortar el tránsito en la Ruta Provincial 40 en Corrientes debido a socavamientos en el acceso al puente sobre el río Aguapey",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T17:11:53.866Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935224-las-inundaciones-obligaron-a-cortar-la-ruta-provincial-40-en-corrientes",
       "fuente": "Territorio Digital"
     },
     {
@@ -155,19 +221,6 @@
       "fuente": "Análisis Digital"
     },
     {
-      "titulo": "Buscan replicar en Paraná la Ley de Transparencia y Ética que Frigerio impulsó en Entre Ríos",
-      "resumen": "",
-      "titulo_info": "Presentan un proyecto en Paraná para replicar la Ley de Transparencia y Ética impulsada por Frigerio en Entre Ríos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:52.827Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/locales/2026/12/22/buscan-replicar-en-parana-la-ley-de-transparencia-y-etica-que-frigerio-impulso-en-entre-rios",
-      "fuente": "Análisis Digital"
-    },
-    {
       "titulo": "Brian Beers invirtió 150.000 dólares en un taller Midas sin revisar sus finanzas y todo su personal renunció el primer día, pero logró expandirse a 37 locales",
       "resumen": "Brian Beers invirtió 150.000 dólares en un taller Midas sin revisar sus finanzas y todo su personal renunció el primer día, pero logró expandirse a 37 locales.",
       "titulo_info": "El inversor Brian Beers expandió su red a 37 locales tras invertir 150.000 dólares en un taller Midas",
@@ -181,18 +234,56 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Interna. Cortocircuitos en el Gobierno tras la postergación del acuerdo con EE.UU. y la ley de Malvinas",
-      "resumen": "La caída de la sesión reavivó los cuestionamientos entre el Poder Ejecutivo y la jefa del bloque libertario; el Gobierno responsabiliza a la exministra por la falta de gestiones para reunir los votos",
-      "titulo_info": "Registran cortocircuitos en el Gobierno tras la postergación del acuerdo con EE.UU. y la ley de Malvinas",
+      "titulo": "La Mamá Noel del Hospital Favaloro lleva 21 años repartiendo sonrisas",
+      "resumen": "Martina Solís (62) es técnica de laboratorio y cada diciembre recorre los pasillos del hospital repartiendo caramelos a niños y adultos. La iniciativa nació como un agradecimiento a la vida tras atravesar problemas de salud en su familia.",
+      "titulo_info": "Martina Solís cumple 21 años como la Mamá Noel del Hospital Favaloro repartiendo caramelos a niños y adultos en diciembre",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-23T15:00:00.000Z",
-      "jurisdiccion": "nacional",
+      "fecha": "2026-12-23T17:11:53.866Z",
+      "jurisdiccion": "misiones",
       "categorias": [
-        "leyes",
-        "gobierno"
+        "obras"
       ],
-      "url": "https://www.lanacion.com.ar/politica/escalan-los-cortocircuitos-entre-la-casa-rosada-y-el-senado-tras-la-postergacion-del-acuerdo-con-nid23122026/",
-      "fuente": "La Nación Política"
+      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935221-la-mama-noel-del-hospital-favaloro-lleva-21-anos-repartiendo-sonrisas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Buscan replicar en Paraná la Ley de Transparencia y Ética que Frigerio impulsó en Entre Ríos",
+      "resumen": "",
+      "titulo_info": "Presentan un proyecto en Paraná para replicar la Ley de Transparencia y Ética impulsada por Frigerio en Entre Ríos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T17:11:52.827Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/locales/2026/12/22/buscan-replicar-en-parana-la-ley-de-transparencia-y-etica-que-frigerio-impulso-en-entre-rios",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Más de 200 camiones colapsan el acceso al puente Posadas-Encarnación y hay largas filas en San José",
+      "resumen": "La congestión se extiende por varios kilómetros y supera el arroyo Zaimán hasta llegar al acceso sur de Posadas. Algunos transportistas llevan más de 24 horas de espera. El cierre del paso Puerto Falcón-Clorinda, por la crecida del río Paraguay, concentra el tránsito de cargas en el cruce misionero.",
+      "titulo_info": "Más de 200 camiones colapsan el acceso al puente Posadas-Encarnación debido al cierre del paso Puerto Falcón-Clorinda por la crecida del río Paraguay",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T17:11:53.866Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935185-mas-de-200-camiones-colapsan-el-acceso-al-puente-posadas-encarnacion-y-hay-largas-filas-en-san-jose",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Aguas Santafesinas: una gestión “eficiente y ordenada”, con más de 140 obras en las 15 ciudades donde presta servicios",
+      "resumen": "En los primeros diez meses del año, el Gobierno de la Provincia destinó $ 1,5 billones a gastos de capital y proyecta superar los $ 1,62 billones al cierre de 2026. Esto representa un incremento del 50 % respecto de 2025.",
+      "titulo_info": "Aguas Santafesinas ejecuta más de 140 obras presupuestadas en más de 22.600 millones de pesos para mejorar el suministro eléctrico en el área central",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T16:51:27.394Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288311/",
+      "fuente": "Gobierno de Santa Fe"
     },
     {
       "titulo": "Elecciones en Formosa. Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”",
@@ -205,6 +296,20 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Interna. Cortocircuitos en el Gobierno tras la postergación del acuerdo con EE.UU. y la ley de Malvinas",
+      "resumen": "La caída de la sesión reavivó los cuestionamientos entre el Poder Ejecutivo y la jefa del bloque libertario; el Gobierno responsabiliza a la exministra por la falta de gestiones para reunir los votos",
+      "titulo_info": "Registran cortocircuitos en el Gobierno tras la postergación del acuerdo con EE.UU. y la ley de Malvinas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/escalan-los-cortocircuitos-entre-la-casa-rosada-y-el-senado-tras-la-postergacion-del-acuerdo-con-nid23122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -613,19 +718,6 @@
       "fuente": "El Litoral Política"
     },
     {
-      "titulo": "Pullaro encabezó la firma de un convenio para fortalecer las políticas de prevención de adicciones",
-      "resumen": "La Provincia se sumó a la iniciativa nacional “25 Firmas”, impulsada por la Fundación La Casa de la Cultura de la Calle, que preside Gastón Pauls y promueve el compromiso de los niveles del Estado con la prevención de los consumos problemáticos.",
-      "titulo_info": "Pullaro firmó convenio para fortalecer políticas de prevención de adicciones, destacando ambicioso plan de obra pública provincial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T08:46:22.096Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288297/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
       "titulo": "Pullaro inauguró el ensanche de tres puentes sobre la Ruta 4, un corredor productivo clave del centro-norte santafesino",
       "resumen": "El gobernador habilitó las obras ejecutadas entre Elisa y San Cristóbal, que requirieron una inversión superior a los 16.900 millones de pesos.",
       "titulo_info": "Pullaro inauguró el ensanche de tres puentes en la Ruta 4 santafesina, corredor productivo clave",
@@ -636,6 +728,19 @@
         "obras"
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288300/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Pullaro encabezó la firma de un convenio para fortalecer las políticas de prevención de adicciones",
+      "resumen": "La Provincia se sumó a la iniciativa nacional “25 Firmas”, impulsada por la Fundación La Casa de la Cultura de la Calle, que preside Gastón Pauls y promueve el compromiso de los niveles del Estado con la prevención de los consumos problemáticos.",
+      "titulo_info": "Pullaro firmó convenio para fortalecer políticas de prevención de adicciones, destacando ambicioso plan de obra pública provincial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T08:46:22.096Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288297/",
       "fuente": "Gobierno de Santa Fe"
     },
     {

@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-23T17:11:52.027Z",
-  "timestamp_epoch": 1798045912,
-  "total_noticias": 12,
+  "last_updated": "2026-12-23T22:50:02.031Z",
+  "timestamp_epoch": 1798066202,
+  "total_noticias": 16,
   "window_days": 7,
   "categorias": [
     {
@@ -12,7 +12,15 @@
           "titulo": "Ciudad: los ingresos de los cuentapropistas son los que más pierden frente a la inflación",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-23T17:11:45.004Z",
+          "fecha": "2026-12-23T22:50:00.600Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "El Gobierno resigna ingresos en los impuestos a los combustibles para contener la inflación",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-23T22:50:00.595Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -37,7 +45,7 @@
           "descripcion": "A fines de 2023 el país convivía con una inflación mensual de dos dígitos: 12,8% en noviembre y 25,5% en diciembre.El Centro de Economía Política Argentina (CEPA) midió que en septiembre de 2026 las ventas en supermercados estaban 13,5% por debajo del promedio previo a diciembre de 2023",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-20T18:15:31.768Z",
-          "fechaFormateada": "Hace 2 días",
+          "fechaFormateada": "Hace 3 días",
           "fuente": "Clarín"
         },
         {
@@ -55,14 +63,6 @@
           "fecha": "2026-12-19T14:01:49.342Z",
           "fechaFormateada": "Hace 4 días",
           "fuente": "El Entre Ríos"
-        },
-        {
-          "titulo": "El gobierno aclaró que el sueldo y el SAC no se suman para definir quién paga el aporte extraordinario",
-          "descripcion": "",
-          "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-19T07:46:25.139Z",
-          "fechaFormateada": "Hace 4 días",
-          "fuente": "El Entre Ríos"
         }
       ]
     },
@@ -71,28 +71,36 @@
       "nombre": "SERVICIOS Y HOGAR",
       "noticias": [
         {
-          "titulo": "Se quemó un transformador en el este de Concordia y cayeron árboles y ramas que también cortaron la luz en otras zonas",
+          "titulo": "YPF Luz espera recuperar antes de abril el primer proyecto aprobado bajo el RIGI, dañado por el granizo",
           "descripcion": "",
-          "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-23T17:11:45.545Z",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-23T22:50:00.600Z",
           "fechaFormateada": "Ahora",
-          "fuente": "El Entre Ríos"
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "El Gobierno resigna ingresos en los impuestos a los combustibles para contener la inflación",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-23T22:50:00.595Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
         },
         {
           "titulo": "Salto Grande informó que el lago crecerá. No descartan una creciente aguas abajo luego de Navidad",
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
-          "fecha": "2026-12-23T17:11:45.544Z",
+          "fecha": "2026-12-23T22:50:00.241Z",
           "fechaFormateada": "Ahora",
           "fuente": "El Entre Ríos"
         },
         {
-          "titulo": "YPF Luz espera recuperar antes de abril el primer proyecto aprobado bajo el RIGI, dañado por el granizo",
+          "titulo": "Se quemó un transformador en el este de Concordia y cayeron árboles y ramas que también cortaron la luz en otras zonas",
           "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-23T17:11:45.004Z",
+          "url": "https://www.elentrerios.com/",
+          "fecha": "2026-12-23T22:50:00.241Z",
           "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
+          "fuente": "El Entre Ríos"
         }
       ]
     },
@@ -104,7 +112,15 @@
           "titulo": "El consumo masivo repuntó en noviembre por segundo mes consecutivo",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-23T17:11:45.002Z",
+          "fecha": "2026-12-23T22:50:00.599Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Créditos UVA: la Corte Suprema avaló límites al aumento de las cuotas en los préstamos hipotecarios",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-23T22:50:00.596Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -113,6 +129,44 @@
           "descripcion": "El Tribunal Supremo rechazó recursos del Banco Nación en distintas causas iniciadas por deudores hipotecarios.Corresponden a expedientes de Mendoza y Misiones que establecen distintos mecanismos para recalcular los pagos.No se pronunció sobre el sistema UVA ni ordenó cambiarlo.",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-23T17:11:44.999Z",
+          "fechaFormateada": "Hace 5 hs",
+          "fuente": "Clarín"
+        }
+      ]
+    },
+    {
+      "id": "gobierno",
+      "nombre": "GOBIERNO",
+      "noticias": [
+        {
+          "titulo": "Después de la reforma de la Carta Orgánica, el Banco Central busca cubrir más de 100 puestos clave",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-23T22:50:00.599Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "El dólar se mantuvo en $ 1.655 y el riesgo país subió a 793 puntos",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-23T22:50:00.599Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Las tenencias de los argentinos en dólares aumentaron 4,3% en un año",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-23T22:50:00.598Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "El Gobierno resigna ingresos en los impuestos a los combustibles para contener la inflación",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-23T22:50:00.595Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         }
@@ -121,32 +175,10 @@
   ],
   "noticias": [
     {
-      "titulo": "Se quemó un transformador en el este de Concordia y cayeron árboles y ramas que también cortaron la luz en otras zonas",
-      "descripcion": "",
-      "url": "https://www.elentrerios.com/",
-      "fecha": "2026-12-23T17:11:45.545Z",
-      "fuente": "El Entre Ríos",
-      "categorias": [
-        "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "Salto Grande informó que el lago crecerá. No descartan una creciente aguas abajo luego de Navidad",
-      "descripcion": "",
-      "url": "https://www.elentrerios.com/",
-      "fecha": "2026-12-23T17:11:45.544Z",
-      "fuente": "El Entre Ríos",
-      "categorias": [
-        "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
       "titulo": "Ciudad: los ingresos de los cuentapropistas son los que más pierden frente a la inflación",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-23T17:11:45.004Z",
+      "fecha": "2026-12-23T22:50:00.600Z",
       "fuente": "Clarín",
       "categorias": [
         "poder_adquisitivo"
@@ -157,7 +189,7 @@
       "titulo": "YPF Luz espera recuperar antes de abril el primer proyecto aprobado bajo el RIGI, dañado por el granizo",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-23T17:11:45.004Z",
+      "fecha": "2026-12-23T22:50:00.600Z",
       "fuente": "Clarín",
       "categorias": [
         "servicios_hogar"
@@ -165,13 +197,92 @@
       "titulo_src": "llm"
     },
     {
+      "titulo": "Después de la reforma de la Carta Orgánica, el Banco Central busca cubrir más de 100 puestos clave",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-23T22:50:00.599Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
       "titulo": "El consumo masivo repuntó en noviembre por segundo mes consecutivo",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-23T17:11:45.002Z",
+      "fecha": "2026-12-23T22:50:00.599Z",
       "fuente": "Clarín",
       "categorias": [
         "consumo_masivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El dólar se mantuvo en $ 1.655 y el riesgo país subió a 793 puntos",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-23T22:50:00.599Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Las tenencias de los argentinos en dólares aumentaron 4,3% en un año",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-23T22:50:00.598Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Créditos UVA: la Corte Suprema avaló límites al aumento de las cuotas en los préstamos hipotecarios",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-23T22:50:00.596Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "consumo_masivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El Gobierno resigna ingresos en los impuestos a los combustibles para contener la inflación",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-23T22:50:00.595Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo",
+        "servicios_hogar",
+        "gobierno"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Salto Grande informó que el lago crecerá. No descartan una creciente aguas abajo luego de Navidad",
+      "descripcion": "",
+      "url": "https://www.elentrerios.com/",
+      "fecha": "2026-12-23T22:50:00.241Z",
+      "fuente": "El Entre Ríos",
+      "categorias": [
+        "servicios_hogar"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Se quemó un transformador en el este de Concordia y cayeron árboles y ramas que también cortaron la luz en otras zonas",
+      "descripcion": "",
+      "url": "https://www.elentrerios.com/",
+      "fecha": "2026-12-23T22:50:00.241Z",
+      "fuente": "El Entre Ríos",
+      "categorias": [
+        "servicios_hogar"
       ],
       "titulo_src": "llm"
     },
@@ -240,17 +351,6 @@
         "poder_adquisitivo"
       ],
       "titulo_src": "llm"
-    },
-    {
-      "titulo": "El gobierno aclaró que el sueldo y el SAC no se suman para definir quién paga el aporte extraordinario",
-      "descripcion": "",
-      "url": "https://www.elentrerios.com/",
-      "fecha": "2026-12-19T07:46:25.139Z",
-      "fuente": "El Entre Ríos",
-      "categorias": [
-        "poder_adquisitivo"
-      ],
-      "titulo_src": "llm"
     }
   ],
   "alertas": [
@@ -261,14 +361,20 @@
       "fuente": "Clarín"
     },
     {
-      "titulo": "Se quemó un transformador en el este de Concordia y cayeron árboles y ramas que también cortaron la luz en otras zonas",
+      "titulo": "YPF Luz espera recuperar antes de abril el primer proyecto aprobado bajo el RIGI, dañado por el granizo",
       "impacto": "SERVICIOS Y HOGAR",
       "tiempo": "Ahora",
-      "fuente": "El Entre Ríos"
+      "fuente": "Clarín"
     },
     {
       "titulo": "El consumo masivo repuntó en noviembre por segundo mes consecutivo",
       "impacto": "CONSUMO MASIVO",
+      "tiempo": "Ahora",
+      "fuente": "Clarín"
+    },
+    {
+      "titulo": "Después de la reforma de la Carta Orgánica, el Banco Central busca cubrir más de 100 puestos clave",
+      "impacto": "GOBIERNO",
       "tiempo": "Ahora",
       "fuente": "Clarín"
     }

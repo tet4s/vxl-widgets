@@ -1,41 +1,63 @@
 {
-  "last_updated": "2026-12-23T17:15:27.489Z",
-  "timestamp_epoch": 1798046127,
+  "last_updated": "2026-12-23T22:53:05.650Z",
+  "timestamp_epoch": 1798066385,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 15
+      "total": 17
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 8
+      "total": 7
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 10
+      "total": 9
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 8
+      "total": 9
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 19
+      "total": 18
     }
   ],
   "noticias": [
     {
-      "titulo": "Balan a un hombre en la cara tras una discusión en Concordia y hay dos detenidos",
+      "titulo": "Denunciaron por abuso sexual a un jefe de bomberos en Concordia",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/denunciaron-por-abuso-sexual-a-uno-de-los-jefes-del-cuartel-de-bomberos-voluntarios-de-concordia.htm",
+      "fecha": "2026-12-23T22:52:16.865Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Dos primos murieron ahogados en una pileta en Santa Fe",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/tragedia-en-santa-fe-dos-primos-de-tres-y-cuatro-anos-murieron-ahogados-en-una-pileta.htm",
+      "fecha": "2026-12-23T22:52:16.865Z",
+      "fuente": "Elonce",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un hombre fue baleado en la cara tras una pelea en Concordia",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/una-discusion-en-concordia-termino-con-un-hombre-baleado-en-el-rostro-y-dos-detenidos.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
+      "fecha": "2026-12-23T22:52:16.865Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -43,10 +65,10 @@
       ]
     },
     {
-      "titulo": "Piden que Pavón siga preso por el femicidio de Micaela García",
+      "titulo": "La querella pidió que Pavón siga preso por el crimen de Micaela García",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/nestor-pavon-la-querella-pidio-mantener-la-prision-preventiva.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
+      "fecha": "2026-12-23T22:52:16.865Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,14 +76,80 @@
       ]
     },
     {
-      "titulo": "Néstor Pavón declaró ante el tribunal que es inocente y negó ser asesino",
+      "titulo": "Rescataron a una mujer encerrada y golpeada por su esposo en Concordia",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/nestor-pavon-ante-el-tribunal-yo-soy-inocente.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
+      "url": "https://www.elonce.com/policiales/violencia-de-genero-rescataron-a-una-mujer-y-detuvieron-a-su-marido.htm",
+      "fecha": "2026-12-23T22:52:16.865Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Secuestraron una avioneta con cocaína, hay cinco detenidos y un herido",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/secuestraron-una-avioneta-con-450-kilos-de-cocaina-tras-un-tiroteo-cinco-detenidos-y-un-herido.htm",
+      "fecha": "2026-12-23T22:52:16.865Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Alerta por estafas mediante el robo de cuentas de WhatsApp",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/advierten-sobre-una-modalidad-de-estafa-mediante-el-robo-de-cuentas-de-whatsapp.htm",
+      "fecha": "2026-12-23T22:52:16.865Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un hombre murió al chocar contra un peaje en la autopista",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/fatal-accidente-en-la-autopista-rosario-cordoba-un-hombre-murio-al-estrellarse-contra-un-peaje.htm",
+      "fecha": "2026-12-23T22:52:16.865Z",
+      "fuente": "Elonce",
+      "lugar": "Rosario",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Investigan la muerte de una mujer hallada por su hermana",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/investigan-la-muerte-de-una-joven-de-28-anos.htm",
+      "fecha": "2026-12-23T22:52:16.865Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "causas"
+      ]
+    },
+    {
+      "titulo": "Prisión preventiva para el adolescente acusado de matar a su padre",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/prision-preventiva-para-el-joven-acusado-de-matar-a-su-padre.htm",
+      "fecha": "2026-12-23T22:52:16.865Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Siete detenidos y drogas secuestradas en cinco allanamientos",
+      "descripcion": "El operativo se desplegó este miércoles para desbaratar una banda dedicada al microtráfico de estupefacientes. Los uniformados incautaron cocaína, dinero, telefónos y municiones, entre otros elementos.",
+      "url": "https://www.ellitoral.com/sucesos/detenidos-drogas-secuestradas-allanamientos-policiafederal_0_1XRgTQTHPv.html",
+      "fecha": "2026-12-23T20:28:14.000Z",
+      "fuente": "El Litoral",
+      "lugar": "Federal",
+      "categorias": [
+        "allanamientos"
       ]
     },
     {
@@ -76,83 +164,6 @@
       ]
     },
     {
-      "titulo": "Se realizó la audiencia por el pedido de libertad de Pavón",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/femicidio-de-micaela-garcia-revisan-la-prision-preventiva-de-pavon.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Rescataron a una mujer encerrada y golpeada por su esposo en Concordia",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/violencia-de-genero-rescataron-a-una-mujer-y-detuvieron-a-su-marido.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Secuestran avioneta con cocaína tras un tiroteo con cinco detenidos y un herido",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-una-avioneta-con-450-kilos-de-cocaina-tras-un-tiroteo-cinco-detenidos-y-un-herido.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Advierten por una estafa basada en el robo de cuentas de WhatsApp",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/advierten-sobre-una-modalidad-de-estafa-mediante-el-robo-de-cuentas-de-whatsapp.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Un hombre murió al chocar su auto contra un peaje en la autopista Rosario-Córdoba",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/fatal-accidente-en-la-autopista-rosario-cordoba-un-hombre-murio-al-estrellarse-contra-un-peaje.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
-      "fuente": "Elonce",
-      "lugar": "Rosario",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Investigan la muerte de una mujer en Entre Ríos tras ser hallada sin vida por su hermana",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/investigan-la-muerte-de-una-joven-de-28-anos.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Dictan noventa días de preventiva al adolescente acusado de matar a su padre",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/prision-preventiva-para-el-joven-acusado-de-matar-a-su-padre.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
       "titulo": "Dos personas heridas tras un choque entre autos en la Ruta 135",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-personas-resultaron-heridas-tras-una-colision-entre-automoviles-en-la-ruta-135.htm",
@@ -164,7 +175,18 @@
       ]
     },
     {
-      "titulo": "Debaten sobre libertad de expresión y censura previa en un caso de violencia de género",
+      "titulo": "Pavón pidió su libertad a Casación tras ser condenado",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/23/tras-la-condena-por-el-femicidio-de-micaela-garcia-pavon-reclamo-por-su-libertad-ante-casacion",
+      "fecha": "2026-12-23T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Debaten sobre libertad de expresión en un caso de violencia de género",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/23/libertad-de-expresion-y-censura-previa-en-debate-en-un-proceso-por-violencia-de-genero",
       "fecha": "2026-12-23T15:00:00.000Z",
@@ -175,7 +197,7 @@
       ]
     },
     {
-      "titulo": "Una detenida y drogas secuestradas tras allanamientos por microtráfico en Barranquitas",
+      "titulo": "Detuvieron a una mujer y secuestraron droga en allanamientos en Barranquitas",
       "descripcion": "Las medidas fueron solicitadas por el fiscal Arturo Haidar en el marco de una investigación por microtráfico. Los efectivos inspeccionaron tres viviendas, aunque solamente una arrojó resultados positivos. Allí encontraron algunas dosis de drogas acondicionadas para la venta mino…",
       "url": "https://www.ellitoral.com/sucesos/allanamientos-barranquitas-microtrafico-mujer-detenida-secuestro-estupefacientes_0_45uz5b6Wi4.html",
       "fecha": "2026-12-23T14:18:40.000Z",
@@ -186,14 +208,14 @@
       ]
     },
     {
-      "titulo": "Dos nenes primos de tres y cuatro años murieron ahogados en una pileta en Landeta",
-      "descripcion": "Los pequeños eran primos hermanos y fueron encontrados en una piscina ubicada en el patio de una vivienda de calle Irigoyen al 657. Bomberos voluntarios y personal médico del Samco intentaron reanimarlos, pero los esfuerzos resultaron infructuosos. La Policía y la Fiscalía inves…",
-      "url": "https://www.ellitoral.com/sucesos/tragedia-landeta-nenes-murieron-ahogados-pileta_0_RQqBbMG8bk.html",
-      "fecha": "2026-12-23T12:05:48.000Z",
+      "titulo": "Una mujer de 45 años murió y cuatro personas resultaron heridas en la Panamericana",
+      "descripcion": "El siniestro ocurrió durante la madrugada de este miércoles, a la altura del kilómetro 46 del Ramal Pilar, en Malvinas Argentinas. Dos vehículos participaron del impacto. Las autoridades implementaron un desvío por la colectora mientras trabajaban en el lugar.",
+      "url": "https://www.ellitoral.com/sucesos/autopistapanamericana-choquefatal-autopistasdelsol-ramalpilar-malvinasargentinas-panamericana_0_V2WMaV0tWg.html",
+      "fecha": "2026-12-23T10:50:38.000Z",
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "hechos"
+        "accidentes"
       ]
     },
     {
@@ -307,7 +329,18 @@
       ]
     },
     {
-      "titulo": "Un joven acordó cinco años de cárcel por homicidio en Paraná",
+      "titulo": "Rossi faltó a declarar en La Paz y lo citaron para el 29 bajo apercibimiento",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/22/rossi-no-fue-declarar-tribunales-de-la-paz-lo-citaron-para-el-29-y-si-no-va-lo-trae-un-patrullero",
+      "fecha": "2026-12-22T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "La Paz",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Un joven de Paraná aceptó cinco años de cárcel por homicidio en legítima defensa",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/22/un-joven-de-parana-acordo-5-anos-de-carcel-por-homicidio-en-exceso-en-la-legitima-defensa",
       "fecha": "2026-12-22T15:00:00.000Z",
@@ -373,17 +406,6 @@
       ]
     },
     {
-      "titulo": "Tres detenidos y secuestro de drogas y dinero en dos allanamientos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detenidos-y-secuestro-de-cocaina-en-allanamientos-por-narcomenudeo.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
       "titulo": "Atacaron a tiros a prefectos en Salto Grande y escaparon a la costa",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/salto-grande-atacaron-a-tiros-a-efectivos-de-prefectura.htm",
@@ -395,7 +417,29 @@
       ]
     },
     {
-      "titulo": "Policía recupera seis mil doscientos dólares robados en Villaguay",
+      "titulo": "Un camión volcó en la ruta 11 tras recibir el impacto de un eje que se soltó",
+      "descripcion": "Un accidente de tránsito se registró durante la tarde del sábado 19 de diciembre sobre la Ruta 11, donde un camión que transportaba madera terminó fuera de la calzada tras recibir el impacto de una pieza que se desprendió de un remolque.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/21/un-eje-se-desprendio-de-un-remolque-impacto-contra-un-camion-y-provoco-su-vuelco-en-la-ruta-11",
+      "fecha": "2026-12-21T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Un conductor ebrio atacó a golpes a los agentes en un control en la ruta",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/21/483727-un-hombre-dio-2_97-gl-en-un-control-de-alcoholemia-y-ataco-a-cabezazos-y-trompadas-a-los-agentes",
+      "fecha": "2026-12-21T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Recuperaron 6200 dólares robados de una vivienda tras una investigación en Villaguay",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/21/483724-villaguay-recuperaron-6200-dolares-robados-de-una-vivienda-tras-una-investigacion-policial",
       "fecha": "2026-12-21T15:00:00.000Z",
@@ -527,23 +571,23 @@
       ]
     },
     {
+      "titulo": "Un conductor volcó con su auto tras entrar a un sector clausurado de la Ruta 18 guiado por el GPS",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/20/483676-un-conductor-siguio-las-indicaciones-del-gps-entro-a-un-sector-clausurado-de-la-ruta-18-y-volco",
+      "fecha": "2026-12-20T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
       "titulo": "Identifican al motociclista que murió en el Acceso Norte de Paraná",
       "descripcion": "El sujeto chocó contra un guardarraíl y falleció en el acto. Dieron a conocer su nombre y apellido y dónde vivía.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/20/identificaron-al-motociclista-que-murio-en-el-acceso-norte-de-parana",
       "fecha": "2026-12-20T15:00:00.000Z",
       "fuente": "Análisis Digital",
       "lugar": "Paraná",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Un conductor volcó en la Ruta 18 tras seguir las indicaciones del GPS",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/20/483676-un-conductor-siguio-las-indicaciones-del-gps-entro-a-un-sector-clausurado-de-la-ruta-18-y-volco",
-      "fecha": "2026-12-20T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "Seguí",
       "categorias": [
         "accidentes"
       ]
@@ -645,50 +689,6 @@
       "lugar": "",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Encontraron en Bolivia a una estudiante que llevaba 13 meses desaparecida",
-      "descripcion": "Delicia Mamani Mamani se presentó ante las autoridades policiales de Potosí y ahora buscan garantizar su bienestar mientras avanza la investigación para esclarecer lo ocurrido.",
-      "url": "https://www.ellitoral.com/sucesos/deliciamamanimamani-bolivia-cordoba-divisiondetrataytrafico-busqueda-estudiante_0_7nhYta5I6X.html",
-      "fecha": "2026-12-19T12:36:08.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Un detenido y autopartes secuestradas por el robo de una moto",
-      "descripcion": "La Policía de Investigaciones concretó los operativos en distintos puntos de la ciudad, tras una pista en Facebook Marketplace. El sospechoso tiene 24 años y está acusado de un violento asalto contra una mujer.",
-      "url": "https://www.ellitoral.com/sucesos/operativo-robo-moto-detenido-secuestro-autopartes-marihuana-cannabis-pdi_0_GACvg9L8D6.html",
-      "fecha": "2026-12-19T12:15:56.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Rescataron a un operario lesionado en una terraza en Bulevar Sargento Cabral",
-      "descripcion": "El hombre sufrió una lesión en la cadera y la pierna izquierda mientras realizaba tareas en altura en Bulevar Sargento Cabral al 2200. Fue descendido con cuerdas por los Bomberos Zapadores y trasladado a Rosario.",
-      "url": "https://www.ellitoral.com/sucesos/rescataron-trabajador-sufrio-accidente-laboral-terraza-vivienda_0_VbNHbCua30.html",
-      "fecha": "2026-12-18T20:42:02.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a cuatro sospechosos ligados a Los Picudos por drogas y amenazas",
-      "descripcion": "En el marco del Plan Bandera, la Policía Federal realizó ocho allanamientos ordenados por la Fiscalía de Microtráfico. tras peritajes telefónicos de un operativo previo. La banda responde a un preso en la cárcel de Piñero vinculado al entorno de Los Monos.",
-      "url": "https://www.ellitoral.com/sucesos/cayo-celula-lospicudos-detenidos-narcotrafico-amenazas-escuelas_0_N0zpCygjcZ.html",
-      "fecha": "2026-12-18T19:51:03.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
       ]
     }
   ]

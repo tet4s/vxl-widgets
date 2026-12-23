@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T17:17:43.974Z",
+  "actualizado": "2026-12-23T22:55:11.071Z",
   "items": {
     "parana|ameghino~republica de siria|": {
       "item": {
@@ -248,7 +248,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "miércoles 23 de diciembre de 2026 25ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "miércoles 23 de diciembre de 2026 29.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -264,7 +264,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "miércoles 23 de diciembre de 2026 25ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "miércoles 23 de diciembre de 2026 29.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -303,7 +303,7 @@
         "sin_ubicacion": false,
         "localidad": "Paraná",
         "provincia": "Entre Ríos",
-        "via": "",
+        "via": "calle Churrarín",
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
@@ -343,7 +343,7 @@
       "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
       "recuperada": false
     },
-    "santa fe|4 de enero y jujuy~alberdi entre calchines y sargento cabral~grand bourg y castellanos~guemes y ruperto godoy|repavimentacion": {
+    "santa fe|4 de enero y jujuy~alberdi entre calchines y sargento cabral~grand bourg y castellanos~guemes y ruperto godoy|obra en la via publica": {
       "item": {
         "id": "ellitoral:Santa Fe:",
         "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
@@ -352,7 +352,7 @@
         "fecha": "",
         "fecha_raw": "",
         "horario": null,
-        "motivo": "Repavimentación",
+        "motivo": "Obra en la vía pública",
         "franja": "Todo el día",
         "calles": [
           "4 de Enero y Jujuy",
@@ -368,15 +368,15 @@
         "sin_ubicacion": false,
         "localidad": "Santa Fe",
         "provincia": "Santa Fe",
-        "via": "Autopista Rosario-Santa · Ruta Nacional 11 · Avenida Peñaloza · Bulevar tras · Ruta 11 · R",
-        "km_desde": null,
-        "km_hasta": null,
+        "via": "autopista desde RP91 hacia Santa · Autopista Rosario - Santa · Autopista Rosario-Santa · R",
+        "km_desde": "31",
+        "km_hasta": "34.",
         "vigencia": {
-          "hasta": "2027-01-06T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 06/01 02:59"
+          "hasta": "2026-12-24T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "boletín del día"
         },
-        "vigente_hasta": "2027-01-06T02:59:00.000Z",
+        "vigente_hasta": "2026-12-24T02:59:00.000Z",
         "fuente_tipo": "estado",
         "segmentos": [
           {
@@ -389,7 +389,7 @@
             "calle": "4 de Enero",
             "desde": "Jujuy",
             "hasta": null,
-            "motivo": "Repavimentación",
+            "motivo": "Obra en la vía pública",
             "franja": "",
             "ctx": "4 de Enero y Jujuy: circulación reducida por trabajos de ASSA para reparar un socavón.",
             "entre": "Jujuy",
@@ -409,7 +409,7 @@
             "calle": "Alberdi",
             "desde": "Calchines",
             "hasta": "Sargento Cabral",
-            "motivo": "Repavimentación",
+            "motivo": "Obra en la vía pública",
             "franja": "",
             "ctx": "Alberdi, entre Calchines y Sargento Cabral: interrupción del tránsito de 8.30 a 12.30 por trabajos de Aguas Santafesinas (ASSA).",
             "entre": "Calchines y Sargento Cabral",
@@ -441,7 +441,7 @@
             "calle": "Grand Bourg",
             "desde": "Castellanos",
             "hasta": null,
-            "motivo": "Repavimentación",
+            "motivo": "Obra en la vía pública",
             "franja": "Todo el día",
             "ctx": "Grand Bourg y Castellanos: interrupción permanente durante las 24 horas por trabajos de construcción de mandapeatones, también en el marco del Acuerdo Capital.",
             "entre": "Castellanos",
@@ -456,8 +456,46 @@
         ]
       },
       "fuente_tipo": "estado",
-      "primera_vez": "2026-12-23T17:17:43.974Z",
-      "ultima_vez_vista": "2026-12-23T17:17:43.974Z",
+      "primera_vez": "2026-12-23T22:55:11.071Z",
+      "ultima_vez_vista": "2026-12-23T22:55:11.071Z",
+      "recuperada": false
+    },
+    "calzada||desvio de transito": {
+      "item": {
+        "id": "ruta0:RN 11 Santa Fe Waze hace 2 horas Nelson⇄…",
+        "titulo": "RN 11 Santa Fe Waze hace 2 horas Nelson⇄Recreo map Ver mapa Corte total: Corte total por agua en calzada · Cor…",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-23T22:53:25.746Z",
+        "fecha_raw": "2026-12-23T22:53:25.746Z",
+        "horario": null,
+        "motivo": "Desvío de tránsito",
+        "franja": "",
+        "calles": [],
+        "resumen": "",
+        "descripcion": "",
+        "enlace": "https://www.ruta0.com/estado-de-rutas/litoral/",
+        "lat": null,
+        "lon": null,
+        "sin_ubicacion": true,
+        "localidad": "calzada",
+        "provincia": "Santa Fe",
+        "via": "RN 11",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-24T22:53:25.746Z",
+          "tipo": "estimada",
+          "detalle": "estimado: ruta (24 h)"
+        },
+        "vigente_hasta": "2026-12-24T22:53:25.746Z",
+        "fuente_tipo": "estado",
+        "segmentos": [],
+        "puntos": null
+      },
+      "fuente_tipo": "estado",
+      "primera_vez": "2026-12-23T22:55:11.071Z",
+      "ultima_vez_vista": "2026-12-23T22:55:11.071Z",
       "recuperada": false
     },
     "parana|crisologo larralde entre avenida de las americas y division de los andes|obra en la via publica": {
