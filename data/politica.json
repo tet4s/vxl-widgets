@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-22T21:55:20.128Z",
-  "timestamp_epoch": 1797976520,
-  "total_noticias": 108,
+  "last_updated": "2026-12-23T02:12:30.579Z",
+  "timestamp_epoch": 1797991950,
+  "total_noticias": 102,
   "window_days": 7,
   "categorias": [
     {
@@ -12,24 +12,24 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 30
+      "total": 28
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 43
+      "total": 40
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 16
+      "total": 15
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 38
+      "total": 37
     },
     {
       "id": "santa_fe",
@@ -39,17 +39,17 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 19
+      "total": 18
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 9
+      "total": 8
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 25
+      "total": 23
     },
     {
       "id": "chaco",
@@ -59,10 +59,62 @@
     {
       "id": "formosa",
       "nombre": "FORMOSA",
-      "total": 3
+      "total": 2
     }
   ],
   "noticias": [
+    {
+      "titulo": "Senadores misioneros se bajaron del acuerdo con Estados Unidos por falta de garantías a las economías regionales",
+      "resumen": "Sonia Rojas Decut y Carlos Arce acordaron con el gobernador Hugo Passalacqua no dar quòrum. Cuestionaron las asimetrías del tratado comercial, que no garantiza mejores condiciones de exportación para la regiòn. Martín Goerling se sumó a los planteos.",
+      "titulo_info": "Los senadores misioneros Sonia Rojas Decut y Carlos Arce decidieron no dar quórum y rechazaron el acuerdo con Estados Unidos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T02:10:06.496Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/22/935140-senadores-misioneros-se-bajaron-del-acuerdo-con-estados-unidos-por-falta-de-garantias-a-las-economias-regionales",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Camiones tendrán horario extendido y circularán el fin de semana por el puente Posadas-Encarnación ante el colapso",
+      "resumen": "El cronograma especial regirá hasta el domingo y solo se interrumpirá en Navidad. La atención especial será en la Aduana de Encarnación y en el sector de cargas del lado argentino.",
+      "titulo_info": "Establecieron un horario extendido y habilitaron la circulación de camiones el fin de semana por el puente Posadas-Encarnación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T02:10:06.496Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/22/935113-camiones-tendran-horario-extendido-y-circularan-el-fin-de-semana-por-el-puente-posadas-encarnacion-ante-el-colapso",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Finalizaron los trabajos en Toma Nueva y en la planta Echeverría y ya se reanudó la producción de agua potable",
+      "resumen": "",
+      "titulo_info": "Finalizaron las obras en las plantas de Toma Nueva y Echeverría y ya quedó inaugurada la reanudación del servicio de agua potable",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T02:10:05.536Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/22/484039-finalizaron-los-trabajos-en-toma-nueva-y-en-la-planta-echeverria-y-ya-se-reanudo-la-produccion-de-agua-potable",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "El gobernador encabezó la presentación de la Supercopa Entre Ríos 2027",
+      "resumen": "",
+      "titulo_info": "El gobernador encabezó la presentación oficial del proyecto de la Supercopa Entre Ríos 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T02:10:05.536Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/22/484033-el-gobernador-encabezo-la-presentacion-de-la-supercopa-entre-rios-2027",
+      "fuente": "APF Digital"
+    },
     {
       "titulo": "La comisión directiva de UATRE asumió un nuevo período de gestión, tras la intervención judicial",
       "resumen": "",
@@ -90,19 +142,6 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Con la aprobación de distintas ordenanzas, el Concejo Deliberante de Paraná realizó su última sesión ordinaria",
-      "resumen": "",
-      "titulo_info": "El Concejo Deliberante de Paraná realizó su última sesión ordinaria tras aprobar distintas ordenanzas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T21:52:53.696Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/22/484009-con-la-aprobacion-de-distintas-ordenanzas-el-concejo-deliberante-de-parana-realizo-su-ultima-sesion-ordinaria",
-      "fuente": "APF Digital"
-    },
-    {
       "titulo": "Entre brindis y la cadena nacional, Javier Milei evita criticar al Senado, que esquivó la ratificación del acuerdo con Estados Unidos",
       "resumen": "",
       "titulo_info": "El Senado esquivó la ratificación del acuerdo con Estados Unidos y Javier Milei evita criticarlo",
@@ -114,6 +153,19 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Con la aprobación de distintas ordenanzas, el Concejo Deliberante de Paraná realizó su última sesión ordinaria",
+      "resumen": "",
+      "titulo_info": "El Concejo Deliberante de Paraná realizó su última sesión ordinaria tras aprobar distintas ordenanzas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T21:52:53.696Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/22/484009-con-la-aprobacion-de-distintas-ordenanzas-el-concejo-deliberante-de-parana-realizo-su-ultima-sesion-ordinaria",
+      "fuente": "APF Digital"
     },
     {
       "titulo": "Es ley el Súper RIGI: prevé beneficios fiscales para grandes inversiones en “nuevas industrias”",
@@ -1344,136 +1396,6 @@
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288265/",
       "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Presupuesto 2027: Reunión ampliada de Diputados con el Ministro de Hacienda",
-      "resumen": "",
-      "titulo_info": "Diputados realiza una reunión ampliada con el Ministro de Hacienda para debatir el Presupuesto 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:20.791Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/01-1-768x512.jfif",
-      "fuente": "Diputados Corrientes"
-    },
-    {
-      "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
-      "resumen": "",
-      "titulo_info": "El vicegobernador Eber Solís recibió a estudiantes de Laguna Blanca en la última visita institucional del año",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:16.707Z",
-      "jurisdiccion": "formosa",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/284/el-vicegobernador-el-dr-eber-sols-recibi-a-estudiantes-de-laguna-blanca-en-la-ltima-visita-del-ao",
-      "fuente": "Legislatura Formosa"
-    },
-    {
-      "titulo": "Misiones ya le puso fecha a sus elecciones: serán en abril, separadas de las nacionales",
-      "resumen": "",
-      "titulo_info": "Misiones fijó sus elecciones provinciales para el mes de abril de manera desdoblada de las nacionales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:15.930Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Formosa inauguró la primera planta biosiderúrgica del país que transforma el vinal en insumo para fabricar acero",
-      "resumen": "La instalación de Fermosa Biosiderúrgica demandó una inversión superior a los 65 millones de dólares y tendrá capacidad para producir 144.000 toneladas anuales de arrabio verde. El proyecto prevé generar unos 3.000 puestos de trabajo directos e indirectos y aprovechar el vinal, una especie considerada plaga, para producir carbón vegetal.",
-      "titulo_info": "El gobierno de Formosa inauguró la primera planta biosiderúrgica del país para transformar vinal en insumo de acero",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:15.194Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934276-formosa-inauguro-la-primera-planta-biosiderurgica-del-pais-que-transforma-el-vinal-en-insumo-para-fabricar-acero",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El gobierno, UPCN y ATE firmaron el primer convenio colectivo de trabajo de los estatales",
-      "resumen": "",
-      "titulo_info": "El Gobierno, UPCN y ATE firmaron el primer convenio colectivo de trabajo para los estatales, que ya quedó formalizado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:14.277Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/provinciales/2026/12/18/el-gobierno-upcn-y-ate-firmaron-el-primer-convenio-colectivo-de-trabajo-de-los-estatales",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "La creciente del Paraná mantiene el tránsito controlado en el puente Paranay",
-      "resumen": "La circulación sobre la ruta nacional 12 se realiza de a un vehículo por vez, con presencia de Gendarmería Nacional, Policía y personal de Camino Selva. El nivel del agua se controla cada tres horas y se establecieron parámetros técnicos para disponer un eventual cierre total del viaducto.",
-      "titulo_info": "La creciente del Paraná mantiene el tránsito controlado de a un vehículo por vez en el puente Paranay sobre la ruta nacional 12",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:15.194Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/11/934360-la-creciente-del-parana-mantiene-el-transito-controlado-en-el-puente-paranay",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El gobierno y los gremios estatales firmaron el primer convenio colectivo de trabajo de la administración pública",
-      "resumen": "",
-      "titulo_info": "El gobierno provincial y los gremios estatales firmaron el primer convenio colectivo de trabajo de la administración pública",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:14.233Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/el-gobierno-y-los-gremios-estatales-firmaron-el-primer-convenio-colectivo-de-trabajo-de-la-administracion-publica.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Esperan a Gendarmería para restringir el tránsito en el puente Paranay y fijaron criterios de corte",
-      "resumen": "El operativo prevé habilitar el cruce alternado, a una velocidad máxima de 20 kilómetros por hora, mientras se monitorea la creciente. También se establecieron los niveles de agua que obligarán a cerrar preventivamente los puentes sobre los arroyos Paranay, Piray Guazú y Cuña Pirú.",
-      "titulo_info": "Vialidad y Gendarmería fijaron criterios para restringir el tránsito y habilitar cruce alternado en el puente Paranay",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:15.194Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934321-esperan-a-gendarmeria-para-restringir-el-transito-en-el-puente-paranay-y-fijaron-criterios-de-corte",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Convenio Colectivo de Trabajo para estatales entrerrianos: \"Es un día histórico\", resaltó UPCN",
-      "resumen": "",
-      "titulo_info": "El sindicato UPCN resaltó como un día histórico la firma del Convenio Colectivo de Trabajo para los estatales entrerrianos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:14.233Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/18/483595-convenio-colectivo-de-trabajo-para-estatales-entrerrianos-es-un-dia-historico-resalto-upcn",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Corrientes: la creciente del Aguapey amenaza con cortar la Ruta Provincial 40 y aislar a Galarza",
-      "resumen": "El agua ya cubrió el paso en el bajo de San Benito y podría interrumpir durante esta jornada la circulación entre Santo Tomé y Colonia Carlos Pellegrini. En San Borja, el río Uruguay permanece en la línea de inundación, aunque con tendencia a descender.",
-      "titulo_info": "La creciente del arroyo Aguapey amenaza con cortar la Ruta Provincial 40 y aislar a Colonia Carlos Pellegrini en Corrientes",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T21:52:15.194Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934396-corrientes-la-creciente-del-aguapey-amenaza-con-cortar-la-ruta-provincial-40-y-aislar-a-galarza",
-      "fuente": "Territorio Digital"
     }
   ]
 }

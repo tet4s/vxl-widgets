@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T21:59:10.078Z",
+  "actualizado": "2026-12-23T02:15:33.168Z",
   "items": {
     "santa fe|candioti~entre rios entre 1° de mayo y 4 de enero~mendoza~mendoza entre san jeronimo y 25 de mayo~santiago de chile entre monsenor zazpe y juan de garay|": {
       "item": {
@@ -7,8 +7,8 @@
         "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
         "categoria": "cortes",
         "tipo": "obra",
-        "fecha": "2026-12-22T17:29:00-03:00",
-        "fecha_raw": "2026-12-22T17:29:00-03:00",
+        "fecha": "2026-12-22T20:29:00-03:00",
+        "fecha_raw": "2026-12-22T20:29:00-03:00",
         "horario": "de 14:30 a 15:30",
         "motivo": "",
         "franja": "",
@@ -27,7 +27,7 @@
         "sin_ubicacion": false,
         "localidad": "Santa Fe",
         "provincia": "Santa Fe",
-        "via": "avenida Circunvalación · Autopista Rosario - Santa · avenida Almirante · calle Mendoza · A",
+        "via": "avenida Intendente · Ruta 70 · avenida Circunvalación · Autopista Rosario - Santa · avenid",
         "km_desde": "62",
         "km_hasta": null,
         "vigencia": {
@@ -157,68 +157,6 @@
         ]
       },
       "fuente_tipo": "estado",
-      "primera_vez": "2026-12-22T21:59:10.078Z",
-      "ultima_vez_vista": "2026-12-22T21:59:10.078Z",
-      "recuperada": false
-    },
-    "parana|panama|choque": {
-      "item": {
-        "id": "elonce:Un auto volcó y un motociclista fue hospitalizado…",
-        "titulo": "Un auto volcó y un motociclista fue hospitalizado en dos accidentes en la misma cuadra en Paraná",
-        "categoria": "accidentes",
-        "tipo": "choque",
-        "fecha": "2026-12-22T00:00:00-03:00",
-        "fecha_raw": "2026-12-22T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Choque",
-        "franja": "",
-        "calles": [
-          "Panamá"
-        ],
-        "resumen": "Panamá",
-        "descripcion": "Panamá",
-        "enlace": "https://www.elonce.com/parana/un-auto-volco-y-un-motociclista-fue-hospitalizado-en-dos-accidentes-en-la-misma-cuadra.htm",
-        "lat": -31.721594449999998,
-        "lon": -60.539339999999996,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Panamá",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-23T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
-        },
-        "vigente_hasta": "2026-12-23T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.721594449999998,
-                -60.539339999999996
-              ]
-            ],
-            "calle": "Panamá",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Choque",
-            "franja": "",
-            "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
-            "entre": "",
-            "texto": "Panamá"
-          }
-        ],
-        "puntos": [
-          [
-            -31.721594449999998,
-            -60.539339999999996
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
       "primera_vez": "2026-12-22T21:59:10.078Z",
       "ultima_vez_vista": "2026-12-22T21:59:10.078Z",
       "recuperada": false
@@ -363,6 +301,68 @@
       "primera_vez": "2026-12-03T04:57:23.913Z",
       "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
       "recuperada": false
+    },
+    "parana|panama|choque": {
+      "item": {
+        "id": "elonce:Un auto volcó y un motociclista fue hospitalizado…",
+        "titulo": "Un auto volcó y un motociclista fue hospitalizado en dos accidentes en la misma cuadra en Paraná",
+        "categoria": "accidentes",
+        "tipo": "choque",
+        "fecha": "2026-12-22T00:00:00-03:00",
+        "fecha_raw": "2026-12-22T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Choque",
+        "franja": "",
+        "calles": [
+          "Panamá"
+        ],
+        "resumen": "Panamá",
+        "descripcion": "Panamá",
+        "enlace": "https://www.elonce.com/parana/un-auto-volco-y-un-motociclista-fue-hospitalizado-en-dos-accidentes-en-la-misma-cuadra.htm",
+        "lat": -31.721594449999998,
+        "lon": -60.539339999999996,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Panamá",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-23T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
+        },
+        "vigente_hasta": "2026-12-23T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.721594449999998,
+                -60.539339999999996
+              ]
+            ],
+            "calle": "Panamá",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Choque",
+            "franja": "",
+            "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+            "entre": "",
+            "texto": "Panamá"
+          }
+        ],
+        "puntos": [
+          [
+            -31.721594449999998,
+            -60.539339999999996
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-22T21:59:10.078Z",
+      "ultima_vez_vista": "2026-12-22T21:59:10.078Z",
+      "recuperada": true
     },
     "parana|panama y patagonia|choque": {
       "item": {
