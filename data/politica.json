@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-23T02:12:30.579Z",
-  "timestamp_epoch": 1797991950,
-  "total_noticias": 102,
+  "last_updated": "2026-12-23T09:52:00.309Z",
+  "timestamp_epoch": 1798019520,
+  "total_noticias": 101,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 27
+      "total": 26
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 28
+      "total": 26
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 40
+      "total": 42
     },
     {
       "id": "elecciones",
@@ -29,7 +29,7 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 37
+      "total": 38
     },
     {
       "id": "santa_fe",
@@ -39,17 +39,17 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 18
+      "total": 16
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 8
+      "total": 9
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 23
+      "total": 21
     },
     {
       "id": "chaco",
@@ -59,10 +59,76 @@
     {
       "id": "formosa",
       "nombre": "FORMOSA",
-      "total": 2
+      "total": 3
     }
   ],
   "noticias": [
+    {
+      "titulo": "Presupuesto 2027: Reunión ampliada de Diputados con el Ministro de Hacienda",
+      "resumen": "",
+      "titulo_info": "Diputados realizó una reunión ampliada con el Ministro de Hacienda para debatir el Presupuesto 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T09:49:41.459Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/01-1-768x512.jfif",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
+      "resumen": "",
+      "titulo_info": "El vicegobernador Eber Solís recibió a estudiantes de Laguna Blanca en la última visita institucional del año",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T09:49:37.325Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/284/el-vicegobernador-el-dr-eber-sols-recibi-a-estudiantes-de-laguna-blanca-en-la-ltima-visita-del-ao",
+      "fuente": "Legislatura Formosa"
+    },
+    {
+      "titulo": "Presupuesto 2027 aprobado con show de burlas de Milei",
+      "resumen": "Diputados también sancionó el plan de gastos oficialista para el próximo año y la ampliación del Régimen de Incentivo a las Grandes Inversiones (Súper RIGI), iniciativa que la oposición calificó como una “terrible entrega de soberanía”.",
+      "titulo_info": "Diputados aprobó el Presupuesto 2027 y la ampliación del Régimen de Incentivo a las Grandes Inversiones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T09:49:37.161Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/23/presupuesto-2027-aprobado-con-show-de-burlas-de-milei/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Armando Sánchez confirmó que volverá a ser candidato a intendente y cuestionó la reforma electoral",
+      "resumen": "",
+      "titulo_info": "Armando Sánchez confirmó que será candidato a intendente y cuestionó la reforma electoral vigente",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T09:49:36.691Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "/politica/armando-sanchez-confirmo-que-volvera-a-ser-candidato-a-intendente-y-cuestiono-la-reforma-electoral.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Otro bloque del Acueducto Interprovincial tiene aval legislativo al financiamiento externo",
+      "resumen": "El Fondo Opep para el Desarrollo Internacional facilita USD 32,5 millones para llegar con el agua hasta 6 localidades del dpto San Martín. Es el último bloque a trazar de la primera etapa del proyecto.",
+      "titulo_info": "El bloque del Acueducto Interprovincial que llega a seis localidades del departamento San Martín obtuvo el aval legislativo para su financiamiento externo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T09:01:47.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.ellitoral.com/politica/acueductointerprovincial-fondoopep-santafe-aguapotable-camaradediputados-acueductobiprovincial-rioparana-sanfrancisco-kuwait-cordoba_0_kvVBTHsiQI.html",
+      "fuente": "El Litoral Política"
+    },
     {
       "titulo": "Senadores misioneros se bajaron del acuerdo con Estados Unidos por falta de garantías a las economías regionales",
       "resumen": "Sonia Rojas Decut y Carlos Arce acordaron con el gobernador Hugo Passalacqua no dar quòrum. Cuestionaron las asimetrías del tratado comercial, que no garantiza mejores condiciones de exportación para la regiòn. Martín Goerling se sumó a los planteos.",
@@ -88,19 +154,6 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/22/935113-camiones-tendran-horario-extendido-y-circularan-el-fin-de-semana-por-el-puente-posadas-encarnacion-ante-el-colapso",
       "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Finalizaron los trabajos en Toma Nueva y en la planta Echeverría y ya se reanudó la producción de agua potable",
-      "resumen": "",
-      "titulo_info": "Finalizaron las obras en las plantas de Toma Nueva y Echeverría y ya quedó inaugurada la reanudación del servicio de agua potable",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T02:10:05.536Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/noticias/2026/12/22/484039-finalizaron-los-trabajos-en-toma-nueva-y-en-la-planta-echeverria-y-ya-se-reanudo-la-produccion-de-agua-potable",
-      "fuente": "APF Digital"
     },
     {
       "titulo": "El gobernador encabezó la presentación de la Supercopa Entre Ríos 2027",
@@ -155,19 +208,6 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Con la aprobación de distintas ordenanzas, el Concejo Deliberante de Paraná realizó su última sesión ordinaria",
-      "resumen": "",
-      "titulo_info": "El Concejo Deliberante de Paraná realizó su última sesión ordinaria tras aprobar distintas ordenanzas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T21:52:53.696Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/22/484009-con-la-aprobacion-de-distintas-ordenanzas-el-concejo-deliberante-de-parana-realizo-su-ultima-sesion-ordinaria",
-      "fuente": "APF Digital"
-    },
-    {
       "titulo": "Es ley el Súper RIGI: prevé beneficios fiscales para grandes inversiones en “nuevas industrias”",
       "resumen": "",
       "titulo_info": "El Súper RIGI es ley y prevé beneficios fiscales para grandes inversiones en nuevas industrias",
@@ -178,6 +218,19 @@
         "leyes"
       ],
       "url": "/noticias/2026/12/22/484015-es-ley-el-super-rigi-preve-beneficios-fiscales-para-grandes-inversiones-en-nuevas-industrias",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Con la aprobación de distintas ordenanzas, el Concejo Deliberante de Paraná realizó su última sesión ordinaria",
+      "resumen": "",
+      "titulo_info": "El Concejo Deliberante de Paraná realizó su última sesión ordinaria tras aprobar distintas ordenanzas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T21:52:53.696Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/22/484009-con-la-aprobacion-de-distintas-ordenanzas-el-concejo-deliberante-de-parana-realizo-su-ultima-sesion-ordinaria",
       "fuente": "APF Digital"
     },
     {
@@ -403,6 +456,19 @@
       "fuente": "El Litoral Política"
     },
     {
+      "titulo": "Pullaro inauguró el ensanche de tres puentes sobre la Ruta 4, un corredor productivo clave del centro-norte santafesino",
+      "resumen": "El gobernador habilitó las obras ejecutadas entre Elisa y San Cristóbal, que requirieron una inversión superior a los 16.900 millones de pesos.",
+      "titulo_info": "Pullaro inauguró el ensanche de tres puentes en la Ruta 4 santafesina, corredor productivo clave",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-22T08:46:22.096Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288300/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
       "titulo": "Pullaro encabezó la firma de un convenio para fortalecer las políticas de prevención de adicciones",
       "resumen": "La Provincia se sumó a la iniciativa nacional “25 Firmas”, impulsada por la Fundación La Casa de la Cultura de la Calle, que preside Gastón Pauls y promueve el compromiso de los niveles del Estado con la prevención de los consumos problemáticos.",
       "titulo_info": "Pullaro firmó convenio para fortalecer políticas de prevención de adicciones, destacando ambicioso plan de obra pública provincial",
@@ -413,19 +479,6 @@
         "gobierno"
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288297/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Pullaro inauguró el ensanche de tres puentes sobre la Ruta 4, un corredor productivo clave del centro-norte santafesino",
-      "resumen": "El gobernador entregó las llaves a las familias adjudicatarias de ambas ciudades del departamento General Obligado. “Siempre dijimos que en nuestra gestión el norte iba a ser priorizado y no postergado, y lo estamos demostrando”, dijo el mandatario.",
-      "titulo_info": "Pullaro inauguró el ensanche de tres puentes en la Ruta 4 santafesina, corredor productivo clave",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T08:46:22.096Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288300/",
       "fuente": "Gobierno de Santa Fe"
     },
     {
@@ -1330,72 +1383,6 @@
       ],
       "url": "/noticias/2026/12/18/483511-ex-funcionario-de-frigerio-ratifico-su-precandidatura-a-intendente",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Patricia Doedderer asumió el Colegio de Abogados con una agenda de reformas y modernización",
-      "resumen": "La nueva presidenta planteó como prioridades la reforma de la ley de honorarios, la defensa del ejercicio profesional, una mayor presencia en el interior y la incorporación de herramientas tecnológicas.",
-      "titulo_info": "Patricia Doedderer asumió la presidencia del Colegio de Abogados con una agenda centrada en la reforma de la ley de honorarios y la modernización tecnológica",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T01:11:59.388Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934432-patricia-doedderer-asumio-el-colegio-de-abogados-con-una-agenda-de-reformas-y-modernizacion",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El ministro de Seguridad y Justicia entregó aportes del Foprose a diez municipios y comunas",
-      "resumen": "",
-      "titulo_info": "El ministro de Seguridad y Justicia entregó aportes del Foprose a diez municipios y comunas para fortalecer la gestión local",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T01:11:58.318Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/18/483592-el-ministro-de-seguridad-y-justicia-entrego-aportes-del-foprose-a-diez-municipios-y-comunas",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Habilitaron la circulación sobre la ruta provincial 10 entre Apóstoles y Concepción de la Sierra",
-      "resumen": "La medida se dispuso tras finalizar los trabajos de reparación y verificación del estado de la calzada, en el tramo que conecta las localidades de Apóstoles y Concepción de la Sierra, cuya circulación permanecía interrumpida a raíz del temporal del lunes.",
-      "titulo_info": "Habilitaron la circulación sobre la ruta provincial 10 entre Apóstoles y Concepción de la Sierra tras finalizar las reparaciones posteriores al temporal",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T01:11:59.388Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/18/934426-habilitaron-la-circulacion-sobre-la-ruta-provincial-10-entre-apostoles-y-concepcion-de-la-sierra",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El oficialismo sancionó la reforma electoral que suspende las PASO en 2027 pese al rechazo del bloque del PJ",
-      "resumen": "",
-      "titulo_info": "El oficialismo sancionó la reforma electoral que suspende las PASO en 2027 en medio del rechazo del bloque del PJ",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T01:11:58.278Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "/provinciales/2026/12/17/el-oficialismo-sanciono-la-reforma-electoral-que-suspende-las-paso-en-2027-pese-al-rechazo-del-bloque-del-pj",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "En Moisés Ville, la gestión de Pullaro avanza con la construcción de 6 nuevas viviendas",
-      "resumen": "El Gobierno Provincial ya completó la protección en 200 metros de la defensa y consolidó la primera protección del talud en la parte sur, donde se encuentra la toma de ASSA.",
-      "titulo_info": "El Gobierno provincial avanza con la construcción de seis nuevas viviendas en Moisés Ville",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-18T22:02:46.130Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288265/",
-      "fuente": "Gobierno de Santa Fe"
     }
   ]
 }

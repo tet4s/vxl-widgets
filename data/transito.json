@@ -1,160 +1,70 @@
 {
-  "timestamp": "2026-12-23T02:15:33.171Z",
-  "timestamp_epoch": 1797992133,
+  "timestamp": "2026-12-23T09:55:00.477Z",
+  "timestamp_epoch": 1798019700,
   "source": "vxl-transito-ar",
-  "cantidad": 11,
+  "cantidad": 9,
   "items": [
     {
-      "id": "ellitoral:Santa Fe:2026-12-22",
-      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
-      "categoria": "cortes",
+      "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
+      "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
+      "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-22T20:29:00-03:00",
-      "fecha_raw": "2026-12-22T20:29:00-03:00",
-      "horario": "de 14:30 a 15:30",
-      "motivo": "",
+      "fecha": "2026-12-23T00:00:00-03:00",
+      "fecha_raw": "2026-12-23T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
       "franja": "",
       "calles": [
-        "Entre Ríos entre 1° de Mayo y 4 de Enero",
-        "Santiago de Chile entre Monseñor Zazpe y Juan de Garay",
-        "Mendoza",
-        "Mendoza entre San Jerónimo y 25 de Mayo",
-        "Candioti"
+        "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
       ],
-      "resumen": "Entre Ríos entre 1° de Mayo y 4 de Enero · Santiago de Chile entre Monseñor Zazpe y Juan de Garay · Mendoza · Mendoza entre San Jerónimo y 2…",
-      "descripcion": "Entre Ríos entre 1° de Mayo y 4 de Enero · Santiago de Chile entre Monseñor Zazpe y Juan de Garay · Mendoza · Mendoza entre San Jerónimo y 25 de Mayo · Candioti",
-      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-region-provinciadesantafe-ciudaddesantafe_0_OWB0qS1Nr6.html",
-      "lat": -31.6595801,
-      "lon": -60.714549,
+      "resumen": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
+      "descripcion": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
+      "enlace": "https://www.apfdigital.com.ar/noticias/2018/08/13/329736-el-municipio-de-parana-adjudico-dos-importantes-obras-de-agua-y-cloaca-por-14-millones-de-pesos",
+      "lat": -31.7769427,
+      "lon": -60.5200978,
       "sin_ubicacion": false,
-      "localidad": "Santa Fe",
-      "provincia": "Santa Fe",
-      "via": "avenida Intendente · Ruta 70 · avenida Circunvalación · Autopista Rosario - Santa · avenid",
-      "km_desde": "62",
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "",
+      "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2026-12-23T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "boletín del día"
+        "hasta": "2027-04-22T03:00:00.000Z",
+        "tipo": "explicita",
+        "detalle": "120 días desde el 23/12 03:00"
       },
-      "vigente_hasta": "2026-12-23T02:59:00.000Z",
-      "fuente_tipo": "estado",
+      "vigente_hasta": "2027-04-22T03:00:00.000Z",
+      "fuente_tipo": "noticia",
       "segmentos": [
         {
           "puntos": [
             [
-              -31.6595801,
-              -60.714549
+              -31.7769427,
+              -60.5200978
             ],
             [
-              -31.659305,
-              -60.7159008
+              -31.7770183,
+              -60.5195376
             ]
           ],
-          "calle": "Entre Ríos",
-          "desde": "1° de Mayo",
-          "hasta": "4 de Enero",
-          "motivo": "",
+          "calle": "Crisólogo Larralde",
+          "desde": "Avenida de las Américas",
+          "hasta": "División de los Andes",
+          "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "Línea 16 (ida): por inconvenientes en Entre Ríos, entre 1° de Mayo y 4 de Enero, desvía por San Jerónimo, 3 de Febrero y 4 de Enero.",
-          "entre": "1° de Mayo y 4 de Enero",
-          "texto": "Entre Ríos entre 1° de Mayo y 4 de Enero"
-        },
-        {
-          "puntos": [
-            [
-              -31.6531372,
-              -60.7265086
-            ],
-            [
-              -31.6518243,
-              -60.726139
-            ],
-            [
-              -31.6507294,
-              -60.725787
-            ],
-            [
-              -31.649403,
-              -60.7253947
-            ]
-          ],
-          "calle": "Santiago de Chile",
-          "desde": "Monseñor Zazpe",
-          "hasta": "Juan de Garay",
-          "motivo": "",
-          "franja": "",
-          "ctx": "Línea 2 (ida): por problemas en Santiago de Chile, entre Monseñor Zazpe y Juan de Garay, circula por avenida Mosconi, Monseñor Zazpe y avenida Freyre.",
-          "entre": "Monseñor Zazpe y Juan de Garay",
-          "texto": "Santiago de Chile entre Monseñor Zazpe y Juan de Garay"
-        },
-        {
-          "puntos": [
-            [
-              -31.64180011736377,
-              -60.73613126604699
-            ]
-          ],
-          "calle": "Mendoza",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Desvío de tránsito",
-          "franja": "",
-          "ctx": "22.12.2026 Corte de tránsito en calle Mendoza: desvíos para cuatro líneas de colectivos",
-          "entre": "",
-          "texto": "Mendoza"
-        },
-        {
-          "puntos": [
-            [
-              -31.6488195,
-              -60.7087031
-            ],
-            [
-              -31.6491378,
-              -60.7073767
-            ],
-            [
-              -31.649325,
-              -60.7064961
-            ]
-          ],
-          "calle": "Mendoza",
-          "desde": "San Jerónimo",
-          "hasta": "25 de Mayo",
-          "motivo": "",
-          "franja": "",
-          "ctx": "La Municipalidad de Santa Fe informó que este martes, de 14.30 a 15.30, estará interrumpida la circulación vehicular en calle Mendoza, entre San Jerónimo y 25 de Mayo, por trabajos de Aguas Santafesinas (ASSA).",
-          "vence": "2026-12-23T02:59:00.000Z",
-          "vigencia": "diaria",
-          "entre": "San Jerónimo y 25 de Mayo",
-          "texto": "Mendoza entre San Jerónimo y 25 de Mayo"
-        },
-        {
-          "puntos": [
-            [
-              -31.691358119231122,
-              -60.75930640751232
-            ]
-          ],
-          "calle": "Candioti",
-          "desde": null,
-          "hasta": null,
-          "motivo": "",
-          "franja": "",
-          "ctx": "A partir de este viernes 27 de noviembre, los conductores que ingresen a Santo Tomé deberán girar a la izquierda (hacia calle Candioti) en la intersección de Av.",
-          "entre": "",
-          "texto": "Candioti"
+          "ctx": "Crisólogo Larralde, entre Avenida de las Américas y División de los Andes; y Vecinal Parque Mayor, más precisamente en calles Estación Sosa, Las Garzas, La Picada, Aldea Santa María, Juan Garrigó, Aldea María Luisa y Villa Tabossi.",
+          "entre": "Avenida de las Américas y División de los Andes",
+          "texto": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
         }
       ],
       "puntos": [
         [
-          -31.6595801,
-          -60.714549
+          -31.7769427,
+          -60.5200978
         ],
         [
-          -31.659305,
-          -60.7159008
+          -31.7770183,
+          -60.5195376
         ]
       ]
     },
@@ -163,8 +73,8 @@
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-22T00:00:00-03:00",
-      "fecha_raw": "2026-12-22T00:00:00-03:00",
+      "fecha": "2026-12-23T00:00:00-03:00",
+      "fecha_raw": "2026-12-23T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -184,11 +94,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-21T03:00:00.000Z",
+        "hasta": "2027-01-22T03:00:00.000Z",
         "tipo": "estimada",
         "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-21T03:00:00.000Z",
+      "vigente_hasta": "2027-01-22T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -203,7 +113,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "martes 22 de diciembre de 2026 23ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "miércoles 23 de diciembre de 2026 21.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -219,7 +129,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "martes 22 de diciembre de 2026 23ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "miércoles 23 de diciembre de 2026 21.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -236,8 +146,8 @@
       "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-22T00:00:00-03:00",
-      "fecha_raw": "2026-12-22T00:00:00-03:00",
+      "fecha": "2026-12-23T00:00:00-03:00",
+      "fecha_raw": "2026-12-23T00:00:00-03:00",
       "horario": null,
       "motivo": "Mantenimiento de red cloacal",
       "franja": "",
@@ -256,11 +166,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-21T03:00:00.000Z",
+        "hasta": "2027-01-22T03:00:00.000Z",
         "tipo": "estimada",
         "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-21T03:00:00.000Z",
+      "vigente_hasta": "2027-01-22T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -288,58 +198,58 @@
       ]
     },
     {
-      "id": "elonce:Un auto volcó y un motociclista fue hospitalizado…",
-      "titulo": "Un auto volcó y un motociclista fue hospitalizado en dos accidentes en la misma cuadra en Paraná",
-      "categoria": "accidentes",
-      "tipo": "choque",
-      "fecha": "2026-12-22T00:00:00-03:00",
-      "fecha_raw": "2026-12-22T00:00:00-03:00",
+      "id": "bing-apf-corrientes:Paraná: Modifican los recorridos del transporte ur…",
+      "titulo": "Paraná: Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes",
+      "categoria": "obras",
+      "tipo": "obra",
+      "fecha": "2026-12-23T00:00:00-03:00",
+      "fecha_raw": "2026-12-23T00:00:00-03:00",
       "horario": null,
-      "motivo": "Choque",
+      "motivo": "Obra en la vía pública",
       "franja": "",
       "calles": [
-        "Panamá"
+        "La Paz"
       ],
-      "resumen": "Panamá",
-      "descripcion": "Panamá",
-      "enlace": "https://www.elonce.com/parana/un-auto-volco-y-un-motociclista-fue-hospitalizado-en-dos-accidentes-en-la-misma-cuadra.htm",
-      "lat": -31.721594449999998,
-      "lon": -60.539339999999996,
+      "resumen": "La Paz",
+      "descripcion": "La Paz",
+      "enlace": "https://www.apfdigital.com.ar/noticias/2026/10/19/475379-parana-modifican-los-recorridos-del-transporte-urbano-y-metropolitano-por-trabajos-en-calles-la-paz-y-corrientes",
+      "lat": -31.729742474037238,
+      "lon": -60.524545354427055,
       "sin_ubicacion": false,
       "localidad": "Paraná",
       "provincia": "Entre Ríos",
-      "via": "calle Panamá",
+      "via": "",
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2026-12-23T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "solo ese día"
+        "hasta": "2027-01-22T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2026-12-23T02:59:00.000Z",
+      "vigente_hasta": "2027-01-22T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
           "puntos": [
             [
-              -31.721594449999998,
-              -60.539339999999996
+              -31.729742474037238,
+              -60.524545354427055
             ]
           ],
-          "calle": "Panamá",
+          "calle": "La Paz",
           "desde": null,
           "hasta": null,
-          "motivo": "Choque",
+          "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+          "ctx": "Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes La medida rige desde este lunes 19 de octubre, de manera temporal, e incluye modificaciones en ocho líneas del servicio público.",
           "entre": "",
-          "texto": "Panamá"
+          "texto": "La Paz"
         }
       ],
       "puntos": [
         [
-          -31.721594449999998,
-          -60.539339999999996
+          -31.729742474037238,
+          -60.524545354427055
         ]
       ]
     },
@@ -404,126 +314,6 @@
         [
           -31.7180227,
           -60.4831343
-        ]
-      ]
-    },
-    {
-      "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
-      "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
-      "categoria": "obras",
-      "tipo": "obra",
-      "fecha": "2026-12-22T00:00:00-03:00",
-      "fecha_raw": "2026-12-22T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "",
-      "calles": [
-        "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
-      ],
-      "resumen": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
-      "descripcion": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
-      "enlace": "https://www.apfdigital.com.ar/noticias/2018/08/13/329736-el-municipio-de-parana-adjudico-dos-importantes-obras-de-agua-y-cloaca-por-14-millones-de-pesos",
-      "lat": -31.7769427,
-      "lon": -60.5200978,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2027-04-21T03:00:00.000Z",
-        "tipo": "explicita",
-        "detalle": "120 días desde el 22/12 03:00"
-      },
-      "vigente_hasta": "2027-04-21T03:00:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.7769427,
-              -60.5200978
-            ],
-            [
-              -31.7770183,
-              -60.5195376
-            ]
-          ],
-          "calle": "Crisólogo Larralde",
-          "desde": "Avenida de las Américas",
-          "hasta": "División de los Andes",
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Crisólogo Larralde, entre Avenida de las Américas y División de los Andes; y Vecinal Parque Mayor, más precisamente en calles Estación Sosa, Las Garzas, La Picada, Aldea Santa María, Juan Garrigó, Aldea María Luisa y Villa Tabossi.",
-          "entre": "Avenida de las Américas y División de los Andes",
-          "texto": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
-        }
-      ],
-      "puntos": [
-        [
-          -31.7769427,
-          -60.5200978
-        ],
-        [
-          -31.7770183,
-          -60.5195376
-        ]
-      ]
-    },
-    {
-      "id": "bing-apf-corrientes:Paraná: Modifican los recorridos del transporte ur…",
-      "titulo": "Paraná: Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes",
-      "categoria": "obras",
-      "tipo": "obra",
-      "fecha": "2026-12-22T00:00:00-03:00",
-      "fecha_raw": "2026-12-22T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "",
-      "calles": [
-        "La Paz"
-      ],
-      "resumen": "La Paz",
-      "descripcion": "La Paz",
-      "enlace": "https://www.apfdigital.com.ar/noticias/2026/10/19/475379-parana-modifican-los-recorridos-del-transporte-urbano-y-metropolitano-por-trabajos-en-calles-la-paz-y-corrientes",
-      "lat": -31.729742474037238,
-      "lon": -60.524545354427055,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2027-01-21T03:00:00.000Z",
-        "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
-      },
-      "vigente_hasta": "2027-01-21T03:00:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.729742474037238,
-              -60.524545354427055
-            ]
-          ],
-          "calle": "La Paz",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Modifican los recorridos del transporte urbano y metropolitano por trabajos en calles La Paz y Corrientes La medida rige desde este lunes 19 de octubre, de manera temporal, e incluye modificaciones en ocho líneas del servicio público.",
-          "entre": "",
-          "texto": "La Paz"
-        }
-      ],
-      "puntos": [
-        [
-          -31.729742474037238,
-          -60.524545354427055
         ]
       ]
     },
