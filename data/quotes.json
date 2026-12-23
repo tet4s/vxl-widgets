@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T09:49:22.519Z",
-  "timestamp_epoch": 1798019362,
+  "last_updated": "2026-12-23T17:11:37.219Z",
+  "timestamp_epoch": 1798045897,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -11,53 +11,53 @@
       "nombre": "Oficial",
       "compra": 1605,
       "venta": 1655,
-      "fechaActualizacion": "2026-12-22T18:55:00.000Z",
+      "fechaActualizacion": "2026-12-23T14:05:00.000Z",
       "variacion": 0
     },
     {
       "moneda": "USD",
       "casa": "blue",
       "nombre": "Blue",
-      "compra": 1685,
-      "venta": 1705,
-      "fechaActualizacion": "2026-12-23T00:21:00.000Z",
-      "variacion": 0
+      "compra": 1680,
+      "venta": 1700,
+      "fechaActualizacion": "2026-12-23T17:05:00.000Z",
+      "variacion": -0.29
     },
     {
       "moneda": "USD",
       "casa": "bolsa",
       "nombre": "Bolsa",
-      "compra": 1662.6,
-      "venta": 1673.7,
-      "fechaActualizacion": "2026-12-23T00:21:00.000Z",
-      "variacion": 0
+      "compra": 1662.3,
+      "venta": 1664.5,
+      "fechaActualizacion": "2026-12-23T17:05:00.000Z",
+      "variacion": -0.55
     },
     {
       "moneda": "USD",
       "casa": "contadoconliqui",
       "nombre": "Contado con liquidación",
-      "compra": 1756.2,
-      "venta": 1757.6,
-      "fechaActualizacion": "2026-12-23T00:21:00.000Z",
-      "variacion": 0
+      "compra": 1753.7,
+      "venta": 1754.4,
+      "fechaActualizacion": "2026-12-23T17:05:00.000Z",
+      "variacion": -0.18
     },
     {
       "moneda": "USD",
       "casa": "mayorista",
       "nombre": "Mayorista",
-      "compra": 1619,
-      "venta": 1628,
-      "fechaActualizacion": "2026-12-22T15:26:00.000Z",
-      "variacion": 0
+      "compra": 1620,
+      "venta": 1629,
+      "fechaActualizacion": "2026-12-23T12:40:00.000Z",
+      "variacion": 0.06
     },
     {
       "moneda": "USD",
       "casa": "cripto",
       "nombre": "Cripto",
-      "compra": 1752.55,
-      "venta": 1756.51,
-      "fechaActualizacion": "2026-12-23T00:21:00.000Z",
-      "variacion": 0
+      "compra": 1749.06,
+      "venta": 1752.38,
+      "fechaActualizacion": "2026-12-23T17:05:00.000Z",
+      "variacion": -0.24
     },
     {
       "moneda": "USD",
@@ -65,7 +65,7 @@
       "nombre": "Tarjeta",
       "compra": 2086.5,
       "venta": 2151.5,
-      "fechaActualizacion": "2026-12-22T18:55:00.000Z",
+      "fechaActualizacion": "2026-12-23T14:05:00.000Z",
       "variacion": 0
     }
   ],
@@ -73,11 +73,11 @@
     "fecha_ultimo": "2026-12-23",
     "ultimo_del_dia": {
       "oficial": 1655,
-      "blue": 1705,
-      "bolsa": 1673.7,
-      "contadoconliqui": 1757.6,
-      "mayorista": 1628,
-      "cripto": 1756.51,
+      "blue": 1700,
+      "bolsa": 1664.5,
+      "contadoconliqui": 1754.4,
+      "mayorista": 1629,
+      "cripto": 1752.38,
       "tarjeta": 2151.5
     },
     "fecha_cierre": "2026-12-22",
@@ -94,39 +94,39 @@
   "bursatil": [
     {
       "label": "PAMPA ENERGÍA",
-      "val": "$5.120,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$5.125,00",
+      "var": "▲ +0,09%",
+      "class": "up"
     },
     {
       "label": "YPF",
-      "val": "$6.790,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$6.670,00",
+      "var": "▼ -1,76%",
+      "class": "down"
     },
     {
       "label": "GRP FIN GALICIA",
-      "val": "$5.695,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$5.705,00",
+      "var": "▲ +0,17%",
+      "class": "up"
     },
     {
       "label": "AL30 (BONO)",
-      "val": "$88.370,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$88.190,00",
+      "var": "▼ -0,20%",
+      "class": "down"
     },
     {
       "label": "CRESUD (AGRO)",
-      "val": "$1.481,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$1.528,00",
+      "var": "▲ +3,17%",
+      "class": "up"
     },
     {
       "label": "MOLINOS AGRO",
-      "val": "$2.475,00",
-      "var": "= 0,00%",
-      "class": "neutral"
+      "val": "$2.515,00",
+      "var": "▲ +1,61%",
+      "class": "up"
     }
   ],
   "historial": {

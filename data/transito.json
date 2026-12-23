@@ -1,27 +1,28 @@
 {
-  "timestamp": "2026-12-23T09:55:00.477Z",
-  "timestamp_epoch": 1798019700,
+  "timestamp": "2026-12-23T17:17:43.976Z",
+  "timestamp_epoch": 1798046263,
   "source": "vxl-transito-ar",
-  "cantidad": 9,
+  "cantidad": 12,
   "items": [
     {
-      "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
-      "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
-      "categoria": "obras",
-      "tipo": "obra",
+      "id": "elonce:Vecinos de Paraná cortaron calles en reclamo por l…",
+      "titulo": "Vecinos de Paraná cortaron calles en reclamo por la falta de luz a horas de la Navidad",
+      "categoria": "cortes",
+      "tipo": "corte_total",
       "fecha": "2026-12-23T00:00:00-03:00",
       "fecha_raw": "2026-12-23T00:00:00-03:00",
       "horario": null,
-      "motivo": "Obra en la vía pública",
+      "motivo": "",
       "franja": "",
       "calles": [
-        "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
+        "Ameghino",
+        "República de Siria"
       ],
-      "resumen": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
-      "descripcion": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
-      "enlace": "https://www.apfdigital.com.ar/noticias/2018/08/13/329736-el-municipio-de-parana-adjudico-dos-importantes-obras-de-agua-y-cloaca-por-14-millones-de-pesos",
-      "lat": -31.7769427,
-      "lon": -60.5200978,
+      "resumen": "Ameghino · República de Siria",
+      "descripcion": "Ameghino · República de Siria",
+      "enlace": "https://www.elonce.com/parana/vecinos-de-parana-cortaron-calles-en-reclamo-por-la-falta-de-luz-a-horas-de-la-navidad.htm",
+      "lat": -31.721632287199597,
+      "lon": -60.563044379593094,
       "sin_ubicacion": false,
       "localidad": "Paraná",
       "provincia": "Entre Ríos",
@@ -29,42 +30,166 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-04-22T03:00:00.000Z",
-        "tipo": "explicita",
-        "detalle": "120 días desde el 23/12 03:00"
+        "hasta": "2026-12-24T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "solo ese día"
       },
-      "vigente_hasta": "2027-04-22T03:00:00.000Z",
+      "vigente_hasta": "2026-12-24T02:59:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
           "puntos": [
             [
-              -31.7769427,
-              -60.5200978
-            ],
-            [
-              -31.7770183,
-              -60.5195376
+              -31.721632287199597,
+              -60.563044379593094
             ]
           ],
-          "calle": "Crisólogo Larralde",
-          "desde": "Avenida de las Américas",
-          "hasta": "División de los Andes",
-          "motivo": "Obra en la vía pública",
+          "calle": "Ameghino",
+          "desde": null,
+          "hasta": null,
+          "motivo": "",
           "franja": "",
-          "ctx": "Crisólogo Larralde, entre Avenida de las Américas y División de los Andes; y Vecinal Parque Mayor, más precisamente en calles Estación Sosa, Las Garzas, La Picada, Aldea Santa María, Juan Garrigó, Aldea María Luisa y Villa Tabossi.",
-          "entre": "Avenida de las Américas y División de los Andes",
-          "texto": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
+          "ctx": "Vecinos de la zona de calles Ameghino y República de Siria, en Paraná, realizaron este miércoles un corte de tránsito en reclamo por la falta de suministro eléctrico, tras el fuerte temporal que azotó a la capital entrerriana el lunes por la noche.",
+          "vence": "2026-12-24T02:59:00.000Z",
+          "vigencia": "diaria",
+          "entre": "",
+          "texto": "Ameghino"
+        },
+        {
+          "puntos": [
+            [
+              -31.735339072574117,
+              -60.5562352686754
+            ]
+          ],
+          "calle": "República de Siria",
+          "desde": null,
+          "hasta": null,
+          "motivo": "",
+          "franja": "",
+          "ctx": "Vecinos de la zona de calles Ameghino y República de Siria, en Paraná, realizaron este miércoles un corte de tránsito en reclamo por la falta de suministro eléctrico, tras el fuerte temporal que azotó a la capital entrerriana el lunes por la noche.",
+          "vence": "2026-12-24T02:59:00.000Z",
+          "vigencia": "diaria",
+          "entre": "",
+          "texto": "República de Siria"
         }
       ],
       "puntos": [
         [
-          -31.7769427,
-          -60.5200978
+          -31.721632287199597,
+          -60.563044379593094
+        ]
+      ]
+    },
+    {
+      "id": "elonce:Sin agua en zona sur de Paraná: detallaron los bar…",
+      "titulo": "Sin agua en zona sur de Paraná: detallaron los barrios afectados y hasta cuándo se extenderán los trabajos",
+      "categoria": "cortes",
+      "tipo": "corte_total",
+      "fecha": "2026-12-23T00:00:00-03:00",
+      "fecha_raw": "2026-12-23T00:00:00-03:00",
+      "horario": "hasta 180",
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "General Espejo entre Padre Kentenich y Del Barco Centenera"
+      ],
+      "resumen": "General Espejo entre Padre Kentenich y Del Barco Centenera",
+      "descripcion": "General Espejo entre Padre Kentenich y Del Barco Centenera",
+      "enlace": "https://www.elonce.com/parana/suministro-de-agua-en-parana-nuevos-cortes-y-sectores-afectados.htm",
+      "lat": -31.7633266,
+      "lon": -60.5342814,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle General",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-24T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "solo ese día"
+      },
+      "vigente_hasta": "2026-12-24T02:59:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.7633266,
+              -60.5342814
+            ],
+            [
+              -31.7632095,
+              -60.5342593
+            ],
+            [
+              -31.7627946,
+              -60.5341807
+            ],
+            [
+              -31.762659,
+              -60.534155
+            ],
+            [
+              -31.762553,
+              -60.5341346
+            ],
+            [
+              -31.7621175,
+              -60.5340505
+            ],
+            [
+              -31.7610894,
+              -60.5338485
+            ],
+            [
+              -31.760986,
+              -60.5338282
+            ]
+          ],
+          "calle": "General Espejo",
+          "desde": "Padre Kentenich",
+          "hasta": "Del Barco Centenera",
+          "motivo": "Mantenimiento de red de agua",
+          "franja": "",
+          "ctx": "Como consecuencia directa de la contingencia climática y las nuevas interrupciones eléctricas, que repercutieron en los sistemas de bombeo, se produjo la rotura de una cañería distribuidora de agua potable en calle General Espejo, entre Padre Kentenich y Del Barco Centenera.",
+          "entre": "Padre Kentenich y Del Barco Centenera",
+          "texto": "General Espejo entre Padre Kentenich y Del Barco Centenera"
+        }
+      ],
+      "puntos": [
+        [
+          -31.7633266,
+          -60.5342814
         ],
         [
-          -31.7770183,
-          -60.5195376
+          -31.7632095,
+          -60.5342593
+        ],
+        [
+          -31.7627946,
+          -60.5341807
+        ],
+        [
+          -31.762659,
+          -60.534155
+        ],
+        [
+          -31.762553,
+          -60.5341346
+        ],
+        [
+          -31.7621175,
+          -60.5340505
+        ],
+        [
+          -31.7610894,
+          -60.5338485
+        ],
+        [
+          -31.760986,
+          -60.5338282
         ]
       ]
     },
@@ -113,7 +238,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "miércoles 23 de diciembre de 2026 21.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "miércoles 23 de diciembre de 2026 25ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -129,7 +254,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "miércoles 23 de diciembre de 2026 21.3ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "miércoles 23 de diciembre de 2026 25ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -194,6 +319,70 @@
         [
           -31.737032534185293,
           -60.520768253695216
+        ]
+      ]
+    },
+    {
+      "id": "bing-apf-obras:El Municipio de Paraná adjudicó dos importantes ob…",
+      "titulo": "El Municipio de Paraná adjudicó dos importantes obras de agua y cloaca por 14 millones de pesos",
+      "categoria": "obras",
+      "tipo": "obra",
+      "fecha": "2026-12-23T00:00:00-03:00",
+      "fecha_raw": "2026-12-23T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
+      ],
+      "resumen": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
+      "descripcion": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes",
+      "enlace": "https://www.apfdigital.com.ar/noticias/2018/08/13/329736-el-municipio-de-parana-adjudico-dos-importantes-obras-de-agua-y-cloaca-por-14-millones-de-pesos",
+      "lat": -31.7769427,
+      "lon": -60.5200978,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2027-04-22T03:00:00.000Z",
+        "tipo": "explicita",
+        "detalle": "120 días desde el 23/12 03:00"
+      },
+      "vigente_hasta": "2027-04-22T03:00:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.7769427,
+              -60.5200978
+            ],
+            [
+              -31.7770183,
+              -60.5195376
+            ]
+          ],
+          "calle": "Crisólogo Larralde",
+          "desde": "Avenida de las Américas",
+          "hasta": "División de los Andes",
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Crisólogo Larralde, entre Avenida de las Américas y División de los Andes; y Vecinal Parque Mayor, más precisamente en calles Estación Sosa, Las Garzas, La Picada, Aldea Santa María, Juan Garrigó, Aldea María Luisa y Villa Tabossi.",
+          "entre": "Avenida de las Américas y División de los Andes",
+          "texto": "Crisólogo Larralde entre Avenida de las Américas y División de los Andes"
+        }
+      ],
+      "puntos": [
+        [
+          -31.7769427,
+          -60.5200978
+        ],
+        [
+          -31.7770183,
+          -60.5195376
         ]
       ]
     },
@@ -663,6 +852,117 @@
         [
           -31.725549985907072,
           -60.525251049610766
+        ]
+      ]
+    },
+    {
+      "id": "ellitoral:Santa Fe:",
+      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+      "categoria": "cortes",
+      "tipo": "corte_total",
+      "fecha": "",
+      "fecha_raw": "",
+      "horario": null,
+      "motivo": "Repavimentación",
+      "franja": "Todo el día",
+      "calles": [
+        "4 de Enero y Jujuy",
+        "Alberdi entre Calchines y Sargento Cabral",
+        "Güemes y Ruperto Godoy",
+        "Grand Bourg y Castellanos"
+      ],
+      "resumen": "4 de Enero y Jujuy · Alberdi entre Calchines y Sargento Cabral · Güemes y Ruperto Godoy · Grand Bourg y Castellanos",
+      "descripcion": "4 de Enero y Jujuy · Alberdi entre Calchines y Sargento Cabral · Güemes y Ruperto Godoy · Grand Bourg y Castellanos",
+      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-informacion-areametropolitana-region_0_EHARIaENkx.html",
+      "lat": -31.6615286,
+      "lon": -60.7166371,
+      "sin_ubicacion": false,
+      "localidad": "Santa Fe",
+      "provincia": "Santa Fe",
+      "via": "Autopista Rosario-Santa · Ruta Nacional 11 · Avenida Peñaloza · Bulevar tras · Ruta 11 · R",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2027-01-06T02:59:00.000Z",
+        "tipo": "explicita",
+        "detalle": "hasta el 06/01 02:59"
+      },
+      "vigente_hasta": "2027-01-06T02:59:00.000Z",
+      "fuente_tipo": "estado",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.6615286,
+              -60.7166371
+            ]
+          ],
+          "calle": "4 de Enero",
+          "desde": "Jujuy",
+          "hasta": null,
+          "motivo": "Repavimentación",
+          "franja": "",
+          "ctx": "4 de Enero y Jujuy: circulación reducida por trabajos de ASSA para reparar un socavón.",
+          "entre": "Jujuy",
+          "texto": "4 de Enero y Jujuy"
+        },
+        {
+          "puntos": [
+            [
+              -31.6425379,
+              -60.6936371
+            ],
+            [
+              -31.6416359,
+              -60.6933743
+            ]
+          ],
+          "calle": "Alberdi",
+          "desde": "Calchines",
+          "hasta": "Sargento Cabral",
+          "motivo": "Repavimentación",
+          "franja": "",
+          "ctx": "Alberdi, entre Calchines y Sargento Cabral: interrupción del tránsito de 8.30 a 12.30 por trabajos de Aguas Santafesinas (ASSA).",
+          "entre": "Calchines y Sargento Cabral",
+          "texto": "Alberdi entre Calchines y Sargento Cabral"
+        },
+        {
+          "puntos": [
+            [
+              -31.6185317,
+              -60.6832434
+            ]
+          ],
+          "calle": "Güemes",
+          "desde": "Ruperto Godoy",
+          "hasta": null,
+          "motivo": "Bacheo",
+          "franja": "Todo el día",
+          "ctx": "Calles cortadas y zonas afectadas Güemes, entre Ruperto Godoy y Santiago Derqui: corte total permanente, durante las 24 horas, por trabajos de bacheo.",
+          "entre": "Ruperto Godoy",
+          "texto": "Güemes y Ruperto Godoy"
+        },
+        {
+          "puntos": [
+            [
+              -31.6387912,
+              -60.6833489
+            ]
+          ],
+          "calle": "Grand Bourg",
+          "desde": "Castellanos",
+          "hasta": null,
+          "motivo": "Repavimentación",
+          "franja": "Todo el día",
+          "ctx": "Grand Bourg y Castellanos: interrupción permanente durante las 24 horas por trabajos de construcción de mandapeatones, también en el marco del Acuerdo Capital.",
+          "entre": "Castellanos",
+          "texto": "Grand Bourg y Castellanos"
+        }
+      ],
+      "puntos": [
+        [
+          -31.6615286,
+          -60.7166371
         ]
       ]
     }
