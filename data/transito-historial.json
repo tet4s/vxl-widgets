@@ -1,215 +1,14 @@
 {
-  "actualizado": "2026-12-23T22:55:11.071Z",
+  "actualizado": "2026-12-24T03:15:43.374Z",
   "items": {
-    "parana|ameghino~republica de siria|": {
-      "item": {
-        "id": "elonce:Vecinos de Paraná cortaron calles en reclamo por l…",
-        "titulo": "Vecinos de Paraná cortaron calles en reclamo por la falta de luz a horas de la Navidad",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-23T00:00:00-03:00",
-        "fecha_raw": "2026-12-23T00:00:00-03:00",
-        "horario": null,
-        "motivo": "",
-        "franja": "",
-        "calles": [
-          "Ameghino",
-          "República de Siria"
-        ],
-        "resumen": "Ameghino · República de Siria",
-        "descripcion": "Ameghino · República de Siria",
-        "enlace": "https://www.elonce.com/parana/vecinos-de-parana-cortaron-calles-en-reclamo-por-la-falta-de-luz-a-horas-de-la-navidad.htm",
-        "lat": -31.721632287199597,
-        "lon": -60.563044379593094,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-24T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
-        },
-        "vigente_hasta": "2026-12-24T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.721632287199597,
-                -60.563044379593094
-              ]
-            ],
-            "calle": "Ameghino",
-            "desde": null,
-            "hasta": null,
-            "motivo": "",
-            "franja": "",
-            "ctx": "Vecinos de la zona de calles Ameghino y República de Siria, en Paraná, realizaron este miércoles un corte de tránsito en reclamo por la falta de suministro eléctrico, tras el fuerte temporal que azotó a la capital entrerriana el lunes por la noche.",
-            "vence": "2026-12-24T02:59:00.000Z",
-            "vigencia": "diaria",
-            "entre": "",
-            "texto": "Ameghino"
-          },
-          {
-            "puntos": [
-              [
-                -31.735339072574117,
-                -60.5562352686754
-              ]
-            ],
-            "calle": "República de Siria",
-            "desde": null,
-            "hasta": null,
-            "motivo": "",
-            "franja": "",
-            "ctx": "Vecinos de la zona de calles Ameghino y República de Siria, en Paraná, realizaron este miércoles un corte de tránsito en reclamo por la falta de suministro eléctrico, tras el fuerte temporal que azotó a la capital entrerriana el lunes por la noche.",
-            "vence": "2026-12-24T02:59:00.000Z",
-            "vigencia": "diaria",
-            "entre": "",
-            "texto": "República de Siria"
-          }
-        ],
-        "puntos": [
-          [
-            -31.721632287199597,
-            -60.563044379593094
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-23T17:17:43.974Z",
-      "ultima_vez_vista": "2026-12-23T17:17:43.974Z",
-      "recuperada": false
-    },
-    "parana|general espejo entre padre kentenich y del barco centenera|obra en la via publica": {
-      "item": {
-        "id": "elonce:Sin agua en zona sur de Paraná: detallaron los bar…",
-        "titulo": "Sin agua en zona sur de Paraná: detallaron los barrios afectados y hasta cuándo se extenderán los trabajos",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-23T00:00:00-03:00",
-        "fecha_raw": "2026-12-23T00:00:00-03:00",
-        "horario": "hasta 180",
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "General Espejo entre Padre Kentenich y Del Barco Centenera"
-        ],
-        "resumen": "General Espejo entre Padre Kentenich y Del Barco Centenera",
-        "descripcion": "General Espejo entre Padre Kentenich y Del Barco Centenera",
-        "enlace": "https://www.elonce.com/parana/suministro-de-agua-en-parana-nuevos-cortes-y-sectores-afectados.htm",
-        "lat": -31.7633266,
-        "lon": -60.5342814,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle General",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-24T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
-        },
-        "vigente_hasta": "2026-12-24T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.7633266,
-                -60.5342814
-              ],
-              [
-                -31.7632095,
-                -60.5342593
-              ],
-              [
-                -31.7627946,
-                -60.5341807
-              ],
-              [
-                -31.762659,
-                -60.534155
-              ],
-              [
-                -31.762553,
-                -60.5341346
-              ],
-              [
-                -31.7621175,
-                -60.5340505
-              ],
-              [
-                -31.7610894,
-                -60.5338485
-              ],
-              [
-                -31.760986,
-                -60.5338282
-              ]
-            ],
-            "calle": "General Espejo",
-            "desde": "Padre Kentenich",
-            "hasta": "Del Barco Centenera",
-            "motivo": "Mantenimiento de red de agua",
-            "franja": "",
-            "ctx": "Como consecuencia directa de la contingencia climática y las nuevas interrupciones eléctricas, que repercutieron en los sistemas de bombeo, se produjo la rotura de una cañería distribuidora de agua potable en calle General Espejo, entre Padre Kentenich y Del Barco Centenera.",
-            "entre": "Padre Kentenich y Del Barco Centenera",
-            "texto": "General Espejo entre Padre Kentenich y Del Barco Centenera"
-          }
-        ],
-        "puntos": [
-          [
-            -31.7633266,
-            -60.5342814
-          ],
-          [
-            -31.7632095,
-            -60.5342593
-          ],
-          [
-            -31.7627946,
-            -60.5341807
-          ],
-          [
-            -31.762659,
-            -60.534155
-          ],
-          [
-            -31.762553,
-            -60.5341346
-          ],
-          [
-            -31.7621175,
-            -60.5340505
-          ],
-          [
-            -31.7610894,
-            -60.5338485
-          ],
-          [
-            -31.760986,
-            -60.5338282
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-23T17:17:43.974Z",
-      "ultima_vez_vista": "2026-12-23T17:17:43.974Z",
-      "recuperada": false
-    },
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
         "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
         "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-23T00:00:00-03:00",
-        "fecha_raw": "2026-12-23T00:00:00-03:00",
+        "fecha": "2026-12-24T00:00:00-03:00",
+        "fecha_raw": "2026-12-24T00:00:00-03:00",
         "horario": null,
         "motivo": "Obra en la vía pública",
         "franja": "",
@@ -229,11 +28,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-22T03:00:00.000Z",
+          "hasta": "2027-01-23T03:00:00.000Z",
           "tipo": "estimada",
           "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2027-01-22T03:00:00.000Z",
+        "vigente_hasta": "2027-01-23T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -248,7 +47,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "miércoles 23 de diciembre de 2026 29.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "jueves 24 de diciembre de 2026 27.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -264,7 +63,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "miércoles 23 de diciembre de 2026 29.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "jueves 24 de diciembre de 2026 27.1ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -287,8 +86,8 @@
         "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
         "categoria": "obras",
         "tipo": "obra",
-        "fecha": "2026-12-23T00:00:00-03:00",
-        "fecha_raw": "2026-12-23T00:00:00-03:00",
+        "fecha": "2026-12-24T00:00:00-03:00",
+        "fecha_raw": "2026-12-24T00:00:00-03:00",
         "horario": null,
         "motivo": "Mantenimiento de red cloacal",
         "franja": "",
@@ -303,15 +102,15 @@
         "sin_ubicacion": false,
         "localidad": "Paraná",
         "provincia": "Entre Ríos",
-        "via": "calle Churrarín",
+        "via": "Avenida Urbana",
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-22T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
+          "hasta": "2026-12-25T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
         },
-        "vigente_hasta": "2027-01-22T03:00:00.000Z",
+        "vigente_hasta": "2026-12-25T02:59:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -327,6 +126,8 @@
             "motivo": "Mantenimiento de red cloacal",
             "franja": "",
             "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
+            "vence": "2026-12-25T02:59:00.000Z",
+            "vigencia": "diaria",
             "entre": "",
             "texto": "25 de Mayo"
           }
@@ -372,11 +173,11 @@
         "km_desde": "31",
         "km_hasta": "34.",
         "vigencia": {
-          "hasta": "2026-12-24T02:59:00.000Z",
+          "hasta": "2026-12-25T02:59:00.000Z",
           "tipo": "diaria",
           "detalle": "boletín del día"
         },
-        "vigente_hasta": "2026-12-24T02:59:00.000Z",
+        "vigente_hasta": "2026-12-25T02:59:00.000Z",
         "fuente_tipo": "estado",
         "segmentos": [
           {
@@ -462,12 +263,12 @@
     },
     "calzada||desvio de transito": {
       "item": {
-        "id": "ruta0:RN 11 Santa Fe Waze hace 2 horas Nelson⇄…",
-        "titulo": "RN 11 Santa Fe Waze hace 2 horas Nelson⇄Recreo map Ver mapa Corte total: Corte total por agua en calzada · Cor…",
+        "id": "ruta0:RN 11 Santa Fe Waze hace 6 horas Nelson⇄…",
+        "titulo": "RN 11 Santa Fe Waze hace 6 horas Nelson⇄Recreo map Ver mapa Corte total: Corte total por agua en calzada · Cor…",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-23T22:53:25.746Z",
-        "fecha_raw": "2026-12-23T22:53:25.746Z",
+        "fecha": "2026-12-24T03:14:01.440Z",
+        "fecha_raw": "2026-12-24T03:14:01.440Z",
         "horario": null,
         "motivo": "Desvío de tránsito",
         "franja": "",
@@ -484,11 +285,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2026-12-24T22:53:25.746Z",
+          "hasta": "2026-12-25T03:14:01.440Z",
           "tipo": "estimada",
           "detalle": "estimado: ruta (24 h)"
         },
-        "vigente_hasta": "2026-12-24T22:53:25.746Z",
+        "vigente_hasta": "2026-12-25T03:14:01.440Z",
         "fuente_tipo": "estado",
         "segmentos": [],
         "puntos": null
@@ -700,134 +501,6 @@
       "ultima_vez_vista": "2026-12-22T16:45:17.727Z",
       "recuperada": true
     },
-    "parana|larramendi|": {
-      "item": {
-        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
-        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
-        "horario": "hasta 100",
-        "motivo": "",
-        "franja": "",
-        "calles": [
-          "Larramendi"
-        ],
-        "resumen": "Larramendi",
-        "descripcion": "Larramendi",
-        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
-        "lat": -31.71204004163131,
-        "lon": -60.55855622038711,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Larramendi",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-24T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 24/12 02:59"
-        },
-        "vigente_hasta": "2026-12-24T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.71204004163131,
-                -60.55855622038711
-              ]
-            ],
-            "calle": "Larramendi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "",
-            "franja": "",
-            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
-            "vence": "2026-12-24T02:59:00.000Z",
-            "vigencia": "explicita",
-            "entre": "",
-            "texto": "Larramendi"
-          }
-        ],
-        "puntos": [
-          [
-            -31.71204004163131,
-            -60.55855622038711
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-11T15:01:26.467Z",
-      "ultima_vez_vista": "2026-12-11T15:01:26.467Z",
-      "recuperada": true
-    },
-    "parana|larramendi|obra en la via publica": {
-      "item": {
-        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
-        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Larramendi"
-        ],
-        "resumen": "Larramendi",
-        "descripcion": "Larramendi",
-        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
-        "lat": -31.71204004163131,
-        "lon": -60.55855622038711,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Larramendi",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-24T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 24/12 02:59"
-        },
-        "vigente_hasta": "2026-12-24T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.71204004163131,
-                -60.55855622038711
-              ]
-            ],
-            "calle": "Larramendi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
-            "vence": "2026-12-24T02:59:00.000Z",
-            "vigencia": "explicita",
-            "entre": "",
-            "texto": "Larramendi"
-          }
-        ],
-        "puntos": [
-          [
-            -31.71204004163131,
-            -60.55855622038711
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-11T00:05:24.212Z",
-      "ultima_vez_vista": "2026-12-11T00:05:24.212Z",
-      "recuperada": true
-    },
     "parana|corrientes entre la paz y colon~villaguay entre alsina y cura alvarez|mantenimiento de red de agua": {
       "item": {
         "id": "bing-apf-obras:El Municipio de Paraná realiza trabajos de manteni…",
@@ -917,70 +590,6 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-10-28T00:00:00-03:00",
       "ultima_vez_vista": "2026-11-09T21:18:10.563Z",
-      "recuperada": true
-    },
-    "parana|larramendi|repavimentacion": {
-      "item": {
-        "id": "bing-elonce-cortes2:El Club de Pescadores rehabilitó su ingreso por la…",
-        "titulo": "El Club de Pescadores rehabilitó su ingreso por la Costanera: cuánto cuesta disfrutar del verano",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-10T00:00:00-03:00",
-        "fecha_raw": "2026-12-10T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Repavimentación",
-        "franja": "",
-        "calles": [
-          "Larramendi"
-        ],
-        "resumen": "Larramendi",
-        "descripcion": "Larramendi",
-        "enlace": "https://www.elonce.com/parana/el-club-de-pescadores-rehabilito-su-ingreso-por-la-costanera-cuanto-cuesta-disfrutar-del-verano.htm",
-        "lat": -31.71204004163131,
-        "lon": -60.55855622038711,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Larramendi",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-24T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 24/12 02:59"
-        },
-        "vigente_hasta": "2026-12-24T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.71204004163131,
-                -60.55855622038711
-              ]
-            ],
-            "calle": "Larramendi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Repavimentación",
-            "franja": "",
-            "ctx": "Rehabilitaron el puente de ingreso principal Hasta el miércoles, el acceso a las instalaciones se realizaba por un camino alternativo denominado Camino de Santiago, lindante con calle Larramendi.",
-            "vence": "2026-12-24T02:59:00.000Z",
-            "vigencia": "explicita",
-            "entre": "",
-            "texto": "Larramendi"
-          }
-        ],
-        "puntos": [
-          [
-            -31.71204004163131,
-            -60.55855622038711
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-18T17:45:18.757Z",
-      "ultima_vez_vista": "2026-12-18T17:45:18.757Z",
       "recuperada": true
     },
     "parana|corrientes~urquiza|obra en la via publica": {

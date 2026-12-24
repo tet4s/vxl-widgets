@@ -1,41 +1,63 @@
 {
-  "last_updated": "2026-12-23T22:53:05.650Z",
-  "timestamp_epoch": 1798066385,
-  "total_noticias": 60,
+  "last_updated": "2026-12-24T03:13:43.406Z",
+  "timestamp_epoch": 1798082023,
+  "total_noticias": 58,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 17
+      "total": 14
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 7
+      "total": 6
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 9
+      "total": 10
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 9
+      "total": 11
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 18
+      "total": 17
     }
   ],
   "noticias": [
     {
+      "titulo": "Robo, un joven herido y un detenido en Bovril",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/robo-bovril-joven-herido-detenido.htm",
+      "fecha": "2026-12-24T03:12:50.600Z",
+      "fuente": "Elonce",
+      "lugar": "Bovril",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Un motociclista quedó herido tras chocar con una camioneta en Concordia",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/un-motociclista-sufrio-una-fractura-y-politraumatismos-tras-chocar-contra-una-camioneta.htm",
+      "fecha": "2026-12-24T03:12:50.600Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
       "titulo": "Denunciaron por abuso sexual a un jefe de bomberos en Concordia",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/denunciaron-por-abuso-sexual-a-uno-de-los-jefes-del-cuartel-de-bomberos-voluntarios-de-concordia.htm",
-      "fecha": "2026-12-23T22:52:16.865Z",
+      "fecha": "2026-12-24T03:12:50.600Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -46,7 +68,7 @@
       "titulo": "Dos primos murieron ahogados en una pileta en Santa Fe",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/tragedia-en-santa-fe-dos-primos-de-tres-y-cuatro-anos-murieron-ahogados-en-una-pileta.htm",
-      "fecha": "2026-12-23T22:52:16.865Z",
+      "fecha": "2026-12-24T03:12:50.600Z",
       "fuente": "Elonce",
       "lugar": "Santa Fe",
       "categorias": [
@@ -54,10 +76,10 @@
       ]
     },
     {
-      "titulo": "Un hombre fue baleado en la cara tras una pelea en Concordia",
+      "titulo": "Un hombre baleado en la cara y dos detenidos tras una pelea en Concordia",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/una-discusion-en-concordia-termino-con-un-hombre-baleado-en-el-rostro-y-dos-detenidos.htm",
-      "fecha": "2026-12-23T22:52:16.865Z",
+      "fecha": "2026-12-24T03:12:50.600Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -65,10 +87,10 @@
       ]
     },
     {
-      "titulo": "La querella pidió que Pavón siga preso por el crimen de Micaela García",
+      "titulo": "La querella pidió que Pavón siga preso por el femicidio de Micaela García",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/nestor-pavon-la-querella-pidio-mantener-la-prision-preventiva.htm",
-      "fecha": "2026-12-23T22:52:16.865Z",
+      "fecha": "2026-12-24T03:12:50.600Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,21 +98,21 @@
       ]
     },
     {
-      "titulo": "Rescataron a una mujer encerrada y golpeada por su esposo en Concordia",
+      "titulo": "Pavón ante el tribunal: Soy inocente, no soy asesino ni violador",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/violencia-de-genero-rescataron-a-una-mujer-y-detuvieron-a-su-marido.htm",
-      "fecha": "2026-12-23T22:52:16.865Z",
+      "url": "https://www.elonce.com/policiales/nestor-pavon-ante-el-tribunal-yo-soy-inocente.htm",
+      "fecha": "2026-12-24T03:12:50.600Z",
       "fuente": "Elonce",
-      "lugar": "Concordia",
+      "lugar": "",
       "categorias": [
-        "hechos"
+        "causas"
       ]
     },
     {
-      "titulo": "Secuestraron una avioneta con cocaína, hay cinco detenidos y un herido",
+      "titulo": "Abandonaron una camioneta cargada con más de 783 kilos de marihuana",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-una-avioneta-con-450-kilos-de-cocaina-tras-un-tiroteo-cinco-detenidos-y-un-herido.htm",
-      "fecha": "2026-12-23T22:52:16.865Z",
+      "url": "https://www.elonce.com/policiales/secuestraron-783-kilos-de-marihuana-en-una-camioneta-robada.htm",
+      "fecha": "2026-12-24T03:12:50.600Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,10 +120,32 @@
       ]
     },
     {
-      "titulo": "Alerta por estafas mediante el robo de cuentas de WhatsApp",
+      "titulo": "Rescataron a una mujer encerrada y golpeada por su esposo en Concordia",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/violencia-de-genero-rescataron-a-una-mujer-y-detuvieron-a-su-marido.htm",
+      "fecha": "2026-12-24T03:12:50.600Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Incautaron una avioneta con cocaína y detuvieron a cinco personas tras un tiroteo",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/secuestraron-una-avioneta-con-450-kilos-de-cocaina-tras-un-tiroteo-cinco-detenidos-y-un-herido.htm",
+      "fecha": "2026-12-24T03:12:50.600Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Advierten sobre nuevas estafas a través del robo de cuentas de WhatsApp",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/advierten-sobre-una-modalidad-de-estafa-mediante-el-robo-de-cuentas-de-whatsapp.htm",
-      "fecha": "2026-12-23T22:52:16.865Z",
+      "fecha": "2026-12-24T03:12:50.600Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -109,21 +153,10 @@
       ]
     },
     {
-      "titulo": "Un hombre murió al chocar contra un peaje en la autopista",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/fatal-accidente-en-la-autopista-rosario-cordoba-un-hombre-murio-al-estrellarse-contra-un-peaje.htm",
-      "fecha": "2026-12-23T22:52:16.865Z",
-      "fuente": "Elonce",
-      "lugar": "Rosario",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Investigan la muerte de una mujer hallada por su hermana",
+      "titulo": "Investigan la muerte de una mujer hallada por su hermana en Entre Ríos",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/investigan-la-muerte-de-una-joven-de-28-anos.htm",
-      "fecha": "2026-12-23T22:52:16.865Z",
+      "fecha": "2026-12-24T03:12:50.600Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -142,23 +175,12 @@
       ]
     },
     {
-      "titulo": "Siete detenidos y drogas secuestradas en cinco allanamientos",
+      "titulo": "Siete detenidos y drogas secuestradas en allanamientos contra el microtráfico",
       "descripcion": "El operativo se desplegó este miércoles para desbaratar una banda dedicada al microtráfico de estupefacientes. Los uniformados incautaron cocaína, dinero, telefónos y municiones, entre otros elementos.",
       "url": "https://www.ellitoral.com/sucesos/detenidos-drogas-secuestradas-allanamientos-policiafederal_0_1XRgTQTHPv.html",
       "fecha": "2026-12-23T20:28:14.000Z",
       "fuente": "El Litoral",
       "lugar": "Federal",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Hallaron una camioneta abandonada con más de 783 kilos de marihuana",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-783-kilos-de-marihuana-en-una-camioneta-robada.htm",
-      "fecha": "2026-12-23T17:14:38.275Z",
-      "fuente": "Elonce",
-      "lugar": "",
       "categorias": [
         "allanamientos"
       ]
@@ -175,18 +197,7 @@
       ]
     },
     {
-      "titulo": "Pavón pidió su libertad a Casación tras ser condenado",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/23/tras-la-condena-por-el-femicidio-de-micaela-garcia-pavon-reclamo-por-su-libertad-ante-casacion",
-      "fecha": "2026-12-23T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Debaten sobre libertad de expresión en un caso de violencia de género",
+      "titulo": "Debaten sobre libertad de expresión y censura previa en un caso de violencia de género",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/23/libertad-de-expresion-y-censura-previa-en-debate-en-un-proceso-por-violencia-de-genero",
       "fecha": "2026-12-23T15:00:00.000Z",
@@ -197,25 +208,14 @@
       ]
     },
     {
-      "titulo": "Detuvieron a una mujer y secuestraron droga en allanamientos en Barranquitas",
-      "descripcion": "Las medidas fueron solicitadas por el fiscal Arturo Haidar en el marco de una investigación por microtráfico. Los efectivos inspeccionaron tres viviendas, aunque solamente una arrojó resultados positivos. Allí encontraron algunas dosis de drogas acondicionadas para la venta mino…",
-      "url": "https://www.ellitoral.com/sucesos/allanamientos-barranquitas-microtrafico-mujer-detenida-secuestro-estupefacientes_0_45uz5b6Wi4.html",
-      "fecha": "2026-12-23T14:18:40.000Z",
-      "fuente": "El Litoral",
+      "titulo": "Pavón pidió su libertad a Casación tras ser condenado",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/23/tras-la-condena-por-el-femicidio-de-micaela-garcia-pavon-reclamo-por-su-libertad-ante-casacion",
+      "fecha": "2026-12-23T15:00:00.000Z",
+      "fuente": "Análisis Digital",
       "lugar": "",
       "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Una mujer de 45 años murió y cuatro personas resultaron heridas en la Panamericana",
-      "descripcion": "El siniestro ocurrió durante la madrugada de este miércoles, a la altura del kilómetro 46 del Ramal Pilar, en Malvinas Argentinas. Dos vehículos participaron del impacto. Las autoridades implementaron un desvío por la colectora mientras trabajaban en el lugar.",
-      "url": "https://www.ellitoral.com/sucesos/autopistapanamericana-choquefatal-autopistasdelsol-ramalpilar-malvinasargentinas-panamericana_0_V2WMaV0tWg.html",
-      "fecha": "2026-12-23T10:50:38.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
+        "causas"
       ]
     },
     {
@@ -329,7 +329,18 @@
       ]
     },
     {
-      "titulo": "Rossi faltó a declarar en La Paz y lo citaron para el 29 bajo apercibimiento",
+      "titulo": "Investigan la muerte de una mujer encontrada en una casa de Chajarí",
+      "descripcion": "Una mujer de 28 años fue hallada sin vida en una vivienda ubicada sobre calle Mitre al 2000 en Chajarí. La Justicia dispuso el traslado del cuerpo a la Morgue Judicial de Concordia para determinar las causas del fallecimiento.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/22/investigan-las-circunstancias-de-la-muerte-de-una-mujer-en-una-vivienda-de-chajari",
+      "fecha": "2026-12-22T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Chajarí",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Citaron a declarar a Rossi en La Paz y advirtieron que lo buscará un patrullero",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/22/rossi-no-fue-declarar-tribunales-de-la-paz-lo-citaron-para-el-29-y-si-no-va-lo-trae-un-patrullero",
       "fecha": "2026-12-22T15:00:00.000Z",
@@ -340,7 +351,7 @@
       ]
     },
     {
-      "titulo": "Un joven de Paraná aceptó cinco años de cárcel por homicidio en legítima defensa",
+      "titulo": "Un joven de Paraná aceptó cinco años de cárcel por homicidio",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/22/un-joven-de-parana-acordo-5-anos-de-carcel-por-homicidio-en-exceso-en-la-legitima-defensa",
       "fecha": "2026-12-22T15:00:00.000Z",
@@ -417,29 +428,7 @@
       ]
     },
     {
-      "titulo": "Un camión volcó en la ruta 11 tras recibir el impacto de un eje que se soltó",
-      "descripcion": "Un accidente de tránsito se registró durante la tarde del sábado 19 de diciembre sobre la Ruta 11, donde un camión que transportaba madera terminó fuera de la calzada tras recibir el impacto de una pieza que se desprendió de un remolque.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/21/un-eje-se-desprendio-de-un-remolque-impacto-contra-un-camion-y-provoco-su-vuelco-en-la-ruta-11",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Un conductor ebrio atacó a golpes a los agentes en un control en la ruta",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/21/483727-un-hombre-dio-2_97-gl-en-un-control-de-alcoholemia-y-ataco-a-cabezazos-y-trompadas-a-los-agentes",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Recuperaron 6200 dólares robados de una vivienda tras una investigación en Villaguay",
+      "titulo": "Recuperaron en Villaguay más de seis mil dólares que habían robado de una casa",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/21/483724-villaguay-recuperaron-6200-dolares-robados-de-una-vivienda-tras-una-investigacion-policial",
       "fecha": "2026-12-21T15:00:00.000Z",
@@ -565,17 +554,6 @@
       "url": "https://www.elonce.com/policiales/vuelco-de-una-camioneta-en-la-autovia-18-ingreso-a-un-tramo-inhabilitado-por-el-gps.htm",
       "fecha": "2026-12-20T18:17:39.774Z",
       "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Un conductor volcó con su auto tras entrar a un sector clausurado de la Ruta 18 guiado por el GPS",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/20/483676-un-conductor-siguio-las-indicaciones-del-gps-entro-a-un-sector-clausurado-de-la-ruta-18-y-volco",
-      "fecha": "2026-12-20T15:00:00.000Z",
-      "fuente": "APF Digital",
       "lugar": "",
       "categorias": [
         "accidentes"

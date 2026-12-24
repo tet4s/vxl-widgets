@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-23T22:52:16.253Z",
-  "timestamp_epoch": 1798066336,
-  "total_noticias": 112,
+  "last_updated": "2026-12-24T03:12:49.978Z",
+  "timestamp_epoch": 1798081969,
+  "total_noticias": 111,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 30
+      "total": 29
     },
     {
       "id": "obras",
@@ -29,7 +29,7 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 41
+      "total": 40
     },
     {
       "id": "santa_fe",
@@ -130,19 +130,6 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "Motociclista despistó en Posadas y debió ser trasladado al hospital",
-      "resumen": "El hecho ocurrió esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth.",
-      "titulo_info": "Un motociclista despistó esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth en Posadas y debió ser hospitalizado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T22:50:04.407Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935470-motociclista-despisto-en-posadas-y-debio-ser-trasladado-al-hospital",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "“Quiero, vale cuatro”: el desafiante spot de Bullrich que alimenta la carrera electoral de 2027",
       "resumen": "",
       "titulo_info": "Patricia Bullrich lanzó un desafiante spot publicitario titulado Quiero, vale cuatro que alimenta su carrera electoral de cara a 2027",
@@ -166,6 +153,19 @@
         "leyes"
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/23/935485-nueva-ley-contra-la-ludopatia-como-afecta-a-los-clubes-misioneros",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Motociclista despistó en Posadas y debió ser trasladado al hospital",
+      "resumen": "El hecho ocurrió esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth.",
+      "titulo_info": "Un motociclista despistó esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth en Posadas y debió ser hospitalizado",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T22:50:04.407Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935470-motociclista-despisto-en-posadas-y-debio-ser-trasladado-al-hospital",
       "fuente": "Territorio Digital"
     },
     {
@@ -274,7 +274,7 @@
     },
     {
       "titulo": "Aguas Santafesinas: una gestión “eficiente y ordenada”, con más de 140 obras en las 15 ciudades donde presta servicios",
-      "resumen": "En los primeros diez meses del año, el Gobierno de la Provincia destinó $ 1,5 billones a gastos de capital y proyecta superar los $ 1,62 billones al cierre de 2026. Esto representa un incremento del 50 % respecto de 2025.",
+      "resumen": "El gobernador también habilitó la ampliación del acceso al agua potable en el norte santafesino. Las obras demandaron una inversión provincial superior a los 35.000 millones de pesos y benefician a comunidades de los departamentos Vera y General Obligado.",
       "titulo_info": "Aguas Santafesinas ejecuta más de 140 obras presupuestadas en más de 22.600 millones de pesos para mejorar el suministro eléctrico en el área central",
       "titulo_info_src": "llm",
       "fecha": "2026-12-23T16:51:27.394Z",
@@ -1515,19 +1515,6 @@
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
       "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "OBTUVO DICTAMEN DE MAYORÍA EL PROYECTO QUE REGULA LOS BIOCOMBUSTIBLES",
-      "resumen": "",
-      "titulo_info": "Obtuvo dictamen de mayoría en comisión el proyecto de ley que regula los biocombustibles en el país",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T14:02:06.910Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/abiocombustibles021226.jpeg",
-      "fuente": "Diputados Nación"
     }
   ]
 }
