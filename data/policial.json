@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-24T03:13:43.406Z",
-  "timestamp_epoch": 1798082023,
-  "total_noticias": 58,
+  "last_updated": "2026-12-24T11:25:32.510Z",
+  "timestamp_epoch": 1798111532,
+  "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
@@ -12,7 +12,7 @@
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 6
+      "total": 10
     },
     {
       "id": "detenciones",
@@ -22,7 +22,7 @@
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 11
+      "total": 9
     },
     {
       "id": "hechos",
@@ -32,10 +32,76 @@
   ],
   "noticias": [
     {
-      "titulo": "Robo, un joven herido y un detenido en Bovril",
+      "titulo": "Tiroteo entre gendarmes y presuntos narcos en un peaje de la Ruta 8",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/video-tiroteo-entre-gendarmes-y-presuntos-narcos-en-un-peaje.htm",
+      "fecha": "2026-12-24T11:24:31.552Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Incautaron pirotecnia, bicicletas y juguetes por más de 14 millones",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/secuestraron-pirotecnia-y-juguetes-por-mas-de-14-millones.htm",
+      "fecha": "2026-12-24T11:24:31.552Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "La causa por el laboratorio de drogas en San Benito pasó a la Justicia Federal",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/laboratorio-de-ketamina-la-causa-paso-a-la-justicia-federal.htm",
+      "fecha": "2026-12-24T11:24:31.552Z",
+      "fuente": "Elonce",
+      "lugar": "San Benito",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Un camión volcó en la ruta 12 y chocaron otros dos en plena tormenta",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/ruta-12-vuelco-choque-camiones-tormenta-lucas-gonzalez.htm",
+      "fecha": "2026-12-24T11:24:31.552Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Hallaron muerto a un mecánico dentro de su auto en Chajarí",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/hallaron-sin-vida-a-un-mecanico-dentro-de-un-auto-en-chajari.htm",
+      "fecha": "2026-12-24T11:24:31.552Z",
+      "fuente": "Elonce",
+      "lugar": "Chajarí",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Cayó con cocaína tras resistirse a un control y tirar la llave de la moto",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-un-motociclista-y-secuestraron-300-gramos-de-cocaina-durante-un-operativo.htm",
+      "fecha": "2026-12-24T11:24:31.552Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Investigan un robo en Bovril con un joven herido y un detenido",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/robo-bovril-joven-herido-detenido.htm",
-      "fecha": "2026-12-24T03:12:50.600Z",
+      "fecha": "2026-12-24T11:24:31.552Z",
       "fuente": "Elonce",
       "lugar": "Bovril",
       "categorias": [
@@ -43,10 +109,10 @@
       ]
     },
     {
-      "titulo": "Un motociclista quedó herido tras chocar con una camioneta en Concordia",
+      "titulo": "Un motociclista sufrió una fractura al chocar contra una camioneta en Concordia",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-motociclista-sufrio-una-fractura-y-politraumatismos-tras-chocar-contra-una-camioneta.htm",
-      "fecha": "2026-12-24T03:12:50.600Z",
+      "fecha": "2026-12-24T11:24:31.552Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -57,7 +123,7 @@
       "titulo": "Denunciaron por abuso sexual a un jefe de bomberos en Concordia",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/denunciaron-por-abuso-sexual-a-uno-de-los-jefes-del-cuartel-de-bomberos-voluntarios-de-concordia.htm",
-      "fecha": "2026-12-24T03:12:50.600Z",
+      "fecha": "2026-12-24T11:24:31.552Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -65,10 +131,10 @@
       ]
     },
     {
-      "titulo": "Dos primos murieron ahogados en una pileta en Santa Fe",
+      "titulo": "Murieron ahogados dos primos de tres y cuatro años en una pileta en Santa Fe",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/tragedia-en-santa-fe-dos-primos-de-tres-y-cuatro-anos-murieron-ahogados-en-una-pileta.htm",
-      "fecha": "2026-12-24T03:12:50.600Z",
+      "fecha": "2026-12-24T11:24:31.552Z",
       "fuente": "Elonce",
       "lugar": "Santa Fe",
       "categorias": [
@@ -76,10 +142,10 @@
       ]
     },
     {
-      "titulo": "Un hombre baleado en la cara y dos detenidos tras una pelea en Concordia",
+      "titulo": "Baleron en la cara a un hombre tras una discusión en Concordia y hay dos detenidos",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/una-discusion-en-concordia-termino-con-un-hombre-baleado-en-el-rostro-y-dos-detenidos.htm",
-      "fecha": "2026-12-24T03:12:50.600Z",
+      "fecha": "2026-12-24T11:24:31.552Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -87,10 +153,10 @@
       ]
     },
     {
-      "titulo": "La querella pidió que Pavón siga preso por el femicidio de Micaela García",
+      "titulo": "Piden que Pavón siga preso y rechazan sus argumentos por el femicidio de Micaela García",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/nestor-pavon-la-querella-pidio-mantener-la-prision-preventiva.htm",
-      "fecha": "2026-12-24T03:12:50.600Z",
+      "fecha": "2026-12-24T11:24:31.552Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,21 +164,21 @@
       ]
     },
     {
-      "titulo": "Pavón ante el tribunal: Soy inocente, no soy asesino ni violador",
+      "titulo": "Pavón insistió en su libertad y ratificó ante la justicia que es inocente",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/nestor-pavon-ante-el-tribunal-yo-soy-inocente.htm",
-      "fecha": "2026-12-24T03:12:50.600Z",
+      "url": "https://www.elonce.com/policiales/nestor-pavon-ratifico-su-inocencia-y-su-defensa-pidio-su-libertad.htm",
+      "fecha": "2026-12-24T11:24:31.552Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
-        "causas"
+        "hechos"
       ]
     },
     {
-      "titulo": "Abandonaron una camioneta cargada con más de 783 kilos de marihuana",
+      "titulo": "Hallaron una camioneta abandonada con más de 783 kilos de marihuana",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/secuestraron-783-kilos-de-marihuana-en-una-camioneta-robada.htm",
-      "fecha": "2026-12-24T03:12:50.600Z",
+      "fecha": "2026-12-24T11:24:31.552Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -120,14 +186,25 @@
       ]
     },
     {
-      "titulo": "Rescataron a una mujer encerrada y golpeada por su esposo en Concordia",
+      "titulo": "Rescataron en Concordia a una mujer encerrada y golpeada por su esposo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/violencia-de-genero-rescataron-a-una-mujer-y-detuvieron-a-su-marido.htm",
-      "fecha": "2026-12-24T03:12:50.600Z",
+      "fecha": "2026-12-24T11:24:31.552Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
         "hechos"
+      ]
+    },
+    {
+      "titulo": "Dos jóvenes de Guadalupe Norte murieron en un choque sobre la Ruta Provincial 97 S",
+      "descripcion": "Pablo Tomás Goy, de 20 años, y Kevin Amarilla, de 21, eran oriundos de la zona rural de Guadalupe Norte. El siniestro ocurrió sobre la Ruta Provincial 97 S. El conductor del automóvil quedó arrestado por disposición de la Fiscalía",
+      "url": "https://www.ellitoral.com/sucesos/lanteri-rutaprovincial97s-pablotomasgoy-kevinamarilla-santafe-juancarloskoguc-dilanjuanlencina-choquefatal_0_9gGTTUflC3.html",
+      "fecha": "2026-12-24T10:12:26.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
       ]
     },
     {
@@ -175,7 +252,7 @@
       ]
     },
     {
-      "titulo": "Siete detenidos y drogas secuestradas en allanamientos contra el microtráfico",
+      "titulo": "Siete detenidos y drogas secuestradas en cinco allanamientos contra el microtráfico",
       "descripcion": "El operativo se desplegó este miércoles para desbaratar una banda dedicada al microtráfico de estupefacientes. Los uniformados incautaron cocaína, dinero, telefónos y municiones, entre otros elementos.",
       "url": "https://www.ellitoral.com/sucesos/detenidos-drogas-secuestradas-allanamientos-policiafederal_0_1XRgTQTHPv.html",
       "fecha": "2026-12-23T20:28:14.000Z",
@@ -197,7 +274,7 @@
       ]
     },
     {
-      "titulo": "Debaten sobre libertad de expresión y censura previa en un caso de violencia de género",
+      "titulo": "Debaten sobre libertad de expresión y censura previa en una causa por violencia de género",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/23/libertad-de-expresion-y-censura-previa-en-debate-en-un-proceso-por-violencia-de-genero",
       "fecha": "2026-12-23T15:00:00.000Z",
@@ -205,17 +282,6 @@
       "lugar": "",
       "categorias": [
         "hechos"
-      ]
-    },
-    {
-      "titulo": "Pavón pidió su libertad a Casación tras ser condenado",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/23/tras-la-condena-por-el-femicidio-de-micaela-garcia-pavon-reclamo-por-su-libertad-ante-casacion",
-      "fecha": "2026-12-23T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
       ]
     },
     {
@@ -329,18 +395,7 @@
       ]
     },
     {
-      "titulo": "Investigan la muerte de una mujer encontrada en una casa de Chajarí",
-      "descripcion": "Una mujer de 28 años fue hallada sin vida en una vivienda ubicada sobre calle Mitre al 2000 en Chajarí. La Justicia dispuso el traslado del cuerpo a la Morgue Judicial de Concordia para determinar las causas del fallecimiento.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/22/investigan-las-circunstancias-de-la-muerte-de-una-mujer-en-una-vivienda-de-chajari",
-      "fecha": "2026-12-22T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Chajarí",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Citaron a declarar a Rossi en La Paz y advirtieron que lo buscará un patrullero",
+      "titulo": "Citaban a declarar a Rossi en La Paz y advirtieron que lo buscarán con un patrullero si no va",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/22/rossi-no-fue-declarar-tribunales-de-la-paz-lo-citaron-para-el-29-y-si-no-va-lo-trae-un-patrullero",
       "fecha": "2026-12-22T15:00:00.000Z",
@@ -351,7 +406,7 @@
       ]
     },
     {
-      "titulo": "Un joven de Paraná aceptó cinco años de cárcel por homicidio",
+      "titulo": "Un joven de Paraná aceptó cinco años de cárcel por homicidio en exceso de legítima defensa",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/22/un-joven-de-parana-acordo-5-anos-de-carcel-por-homicidio-en-exceso-en-la-legitima-defensa",
       "fecha": "2026-12-22T15:00:00.000Z",
@@ -423,17 +478,6 @@
       "fecha": "2026-12-21T18:54:22.820Z",
       "fuente": "Elonce",
       "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Recuperaron en Villaguay más de seis mil dólares que habían robado de una casa",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/21/483724-villaguay-recuperaron-6200-dolares-robados-de-una-vivienda-tras-una-investigacion-policial",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "Villaguay",
       "categorias": [
         "hechos"
       ]
@@ -560,12 +604,23 @@
       ]
     },
     {
-      "titulo": "Identifican al motociclista que murió en el Acceso Norte de Paraná",
+      "titulo": "Paraná: Identificaron al motociclista muerto en Acceso Norte",
       "descripcion": "El sujeto chocó contra un guardarraíl y falleció en el acto. Dieron a conocer su nombre y apellido y dónde vivía.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/20/identificaron-al-motociclista-que-murio-en-el-acceso-norte-de-parana",
       "fecha": "2026-12-20T15:00:00.000Z",
       "fuente": "Análisis Digital",
       "lugar": "Paraná",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Ruta 18: GPS lo mandó a un sector clausurado y volcó",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/20/483676-un-conductor-siguio-las-indicaciones-del-gps-entro-a-un-sector-clausurado-de-la-ruta-18-y-volco",
+      "fecha": "2026-12-20T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "",
       "categorias": [
         "accidentes"
       ]
@@ -634,39 +689,6 @@
       "lugar": "Santa Fe",
       "categorias": [
         "causas"
-      ]
-    },
-    {
-      "titulo": "Un joven murió atropellado en la Ruta 33 a la altura de Casilda",
-      "descripcion": "El lamentable suceso ocurrió sobre la traza nacional entre las calles Mitre y España de esa localidad del departamento Caseros. El tránsito se mantuvo interrumpido. Interviene en la causa la fiscal Cosagaya.",
-      "url": "https://www.ellitoral.com/sucesos/casilda-rutanacional33-siniestrofatal-peaton-rosario-gabineteaccidentologico-accidente_0_YjNmF5QF4J.html",
-      "fecha": "2026-12-19T15:57:34.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Un motociclista murió tras caer de su vehículo en Concordia",
-      "descripcion": "La víctima tenía 37 años. El siniestro ocurrió alrededor de las 7 de este sábado, en la esquina de Chabrillón y Victorino Simón. La Justicia investiga las circunstancias del hecho.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/19/concordia-un-motociclista-murio-tras-perder-el-control-de-su-vehiculo-y-caer-sobre-el-asfalto",
-      "fecha": "2026-12-19T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Concordia",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Diecisiete heridos tras un choque entre un colectivo y un camión en Recoleta",
-      "descripcion": "Un accidente entre dos vehículos dejó varios afectados y movilizó un amplio operativo del SAME, que trasladó a 15 personas a distintos hospitales porteños.",
-      "url": "https://www.ellitoral.com/sucesos/recoleta-same-linea102-choque-heridos-traslado-colectivo-camion-transito_0_AX6Wo9z6wP.html",
-      "fecha": "2026-12-19T14:29:03.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
       ]
     }
   ]

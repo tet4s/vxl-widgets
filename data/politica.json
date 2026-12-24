@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-24T03:12:49.978Z",
-  "timestamp_epoch": 1798081969,
-  "total_noticias": 111,
+  "last_updated": "2026-12-24T11:24:30.741Z",
+  "timestamp_epoch": 1798111470,
+  "total_noticias": 113,
   "window_days": 7,
   "categorias": [
     {
@@ -17,19 +17,19 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 45
+      "total": 46
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 17
+      "total": 18
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 40
+      "total": 42
     },
     {
       "id": "santa_fe",
@@ -63,6 +63,19 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Guillermo Barros Schelotto asumió en Racing: el desafío de recuperar la identidad del equipo",
+      "resumen": "Diego Milito cumplió su objetivo de contratar al entrenador que quería y le dio un contrato por dos años. El DT tendrá la misión de recuperar el buen juego, recomponer la relación entre los hinchas, los jugadores y la dirigencia, y construir un equipo competitivo con pocos refuerzos y el posible protagonismo de los juveniles. Así lo explica Maximiliano Uria.",
+      "titulo_info": "Guillermo Barros Schelotto asumió como director técnico de Racing con un contrato por dos años",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-24T11:22:22.773Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.clarin.com/videos/guillermo-barros-schelotto-asumio-racing-desafio-recuperar-identidad-equipo_3_sSJLqfMcij.html",
+      "fuente": "Clarín Política"
+    },
     {
       "titulo": "Pullaro al personal penitenciario: “Ustedes, cumpliendo la ley, garantizaron el cambio en la seguridad pública de Santa Fe”",
       "resumen": "El gobernador encabezó en el Paraninfo de la UNL el acto de egreso de los primeros 50 técnicos superiores en Gestión Penitenciaria.",
@@ -284,6 +297,19 @@
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288311/",
       "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Elecciones 2027. Vidal vetó las PASO en Santa Cruz y apuntó contra el kirchnerismo: “Que resuelvan su interna de otra forma”",
+      "resumen": "Lo hizo al promulgar el nuevo Código Electoral que había impulsado la oposición en la Legislatura y que incluye la eliminación de la ley de lemas",
+      "titulo_info": "La gobernadora Vidal promulgó el nuevo Código Electoral en Santa Cruz que elimina las PASO y la ley de lemas tras ser impulsado por la oposición en la Legislatura",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/claudio-vidal-veto-las-paso-en-santa-cruz-y-apunto-contra-el-kirchnerismo-que-resuelvan-su-interna-nid23122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "Elecciones en Formosa. Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”",
