@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-24T11:24:30.741Z",
-  "timestamp_epoch": 1798111470,
-  "total_noticias": 113,
+  "last_updated": "2026-12-24T18:41:27.808Z",
+  "timestamp_epoch": 1798137687,
+  "total_noticias": 108,
   "window_days": 7,
   "categorias": [
     {
@@ -12,29 +12,29 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 30
+      "total": 29
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 46
+      "total": 44
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 18
+      "total": 16
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 42
+      "total": 40
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 16
+      "total": 15
     },
     {
       "id": "entre_rios",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 25
+      "total": 23
     },
     {
       "id": "chaco",
@@ -63,6 +63,45 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Santa Fe destacó la aprobación de la Ley de Cabotaje por su impacto en los costos logísticos y la actividad portuaria",
+      "resumen": "La nueva normativa amplía las alternativas de transporte fluvial, reduce los costos y potencia el movimiento puertos santafesinos. Provincia impulsó esta modificación para aprovechar el potencial logístico de la Hidrovía Paraná-Paraguay.",
+      "titulo_info": "Santa Fe celebró la promulgación de la Ley de Cabotaje impulsada por la Provincia para reducir costos logísticos y potenciar los puertos santafesinos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-24T18:40:37.674Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288315/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Sigue la puja por el presupuesto universitario: “Nos sentamos a dialogar por la extorsión del veto”",
+      "resumen": "Tras la aprobación del Presupuesto 2027, el rector de la Universidad Nacional de Río Negro, Anselmo Torres, habló con Radio 750.",
+      "titulo_info": "El rector de la Universidad Nacional de Río Negro, Anselmo Torres, criticó la extorsión del veto tras la aprobación del Presupuesto 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-24T18:39:23.685Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/24/sigue-la-puja-por-el-presupuesto-universitario-nos-sentamos-a-dialogar-por-la-extorsion-del-veto/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "El mensaje de fin de año de Mauricio Macri: sin pistas de su estrategia electoral, dijo que el PRO será “garante del cambio” en 2027",
+      "resumen": "",
+      "titulo_info": "El expresidente Mauricio Macri afirmó en su mensaje de fin de año que el PRO será garante del cambio en 2027 sin definir estrategia electoral",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-24T18:39:23.348Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
     {
       "titulo": "Guillermo Barros Schelotto asumió en Racing: el desafío de recuperar la identidad del equipo",
       "resumen": "Diego Milito cumplió su objetivo de contratar al entrenador que quería y le dio un contrato por dos años. El DT tendrá la misión de recuperar el buen juego, recomponer la relación entre los hinchas, los jugadores y la dirigencia, y construir un equipo competitivo con pocos refuerzos y el posible protagonismo de los juveniles. Así lo explica Maximiliano Uria.",
@@ -156,19 +195,6 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Nueva ley contra la ludopatía: cómo afecta a los clubes misioneros",
-      "resumen": "Los equipos no pueden tener publicidad de casas de apuestas. Crucero perdió uno de los sponsors más importantes y deberá rearmarse de cara al 2027",
-      "titulo_info": "La nueva ley contra la ludopatía aprobada prohíbe la publicidad de casas de apuestas en los clubes misioneros, afectando el financiamiento de equipos como Crucero",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T22:50:04.407Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935485-nueva-ley-contra-la-ludopatia-como-afecta-a-los-clubes-misioneros",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "Motociclista despistó en Posadas y debió ser trasladado al hospital",
       "resumen": "El hecho ocurrió esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth.",
       "titulo_info": "Un motociclista despistó esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth en Posadas y debió ser hospitalizado",
@@ -179,6 +205,19 @@
         "obras"
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/23/935470-motociclista-despisto-en-posadas-y-debio-ser-trasladado-al-hospital",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Nueva ley contra la ludopatía: cómo afecta a los clubes misioneros",
+      "resumen": "Los equipos no pueden tener publicidad de casas de apuestas. Crucero perdió uno de los sponsors más importantes y deberá rearmarse de cara al 2027",
+      "titulo_info": "La nueva ley contra la ludopatía aprobada prohíbe la publicidad de casas de apuestas en los clubes misioneros, afectando el financiamiento de equipos como Crucero",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-23T22:50:04.407Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935485-nueva-ley-contra-la-ludopatia-como-afecta-a-los-clubes-misioneros",
       "fuente": "Territorio Digital"
     },
     {
@@ -1437,110 +1476,6 @@
       ],
       "url": "https://www.pagina12.com.ar/2026/12/19/los-efectos-del-modelo-libertario-que-descubre-el-presupuesto-bonaerense-2027/",
       "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Corrientes: corte total de la ruta provincial 40 por la creciente del Aguapey y Galarza quedó aislada",
-      "resumen": "La Dirección Provincial de Vialidad dispuso este sábado la interrupción total del tránsito entre los kilómetros 40 y 42, en zona de Santo Tomé, por agua sobre la calzada.",
-      "titulo_info": "La Dirección Provincial de Vialidad dispuso el corte total de la ruta provincial 40 por la creciente del Aguapey y Galarza quedó aislada",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T22:01:28.918Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/19/934573-corrientes-corte-total-de-la-ruta-provincial-40-por-la-creciente-del-aguapey-y-galarza-quedo-aislada",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "En el arranque del año electoral, Javier Milei autoriza cambios en la gestión y en la política del Gobierno",
-      "resumen": "",
-      "titulo_info": "El presidente Javier Milei autoriza cambios en la gestión y en la política del Gobierno en el arranque del año electoral",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T22:01:29.586Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El gobernador Orrego dijo que el mapocho Orrego dijo que el Mapocho está “completamente verde” por la contaminación de manganeso",
-      "resumen": "El gobernador Orrego dijo que el mapocho Orrego dijo que el Mapocho está “completamente verde” por la contaminación de manganeso",
-      "titulo_info": "El gobernador Orrego advirtió que el río Mapocho está completamente verde por la contaminación de manganeso",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T22:01:29.586Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.clarin.com/videos/gobernador-orrego-dijo-mapocho-orrego-dijo-mapocho-completamente-verde-contaminacion-manganeso_3_53Y7KEWtCg.html",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "En detalle. Pensión vitalicia para travestis y trans víctimas de violencia: qué se sabe del proyecto del kirchnerismo en la Legislatura bonaerense",
-      "resumen": "La iniciativa obtuvo media sanción en Diputados y deberá ser tratada por el Senado; contempla una reparación económica, cobertura de IOMA y compatibilidad con otros ingresos, mientras la oposición cuestiona su impacto fiscal",
-      "titulo_info": "Diputados bonaerenses dio media sanción al proyecto kirchnerista de pensión vitalicia para travestis y trans",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T22:01:26.974Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/pension-vitalicia-para-travestis-y-trans-victimas-de-violencia-que-se-sabe-del-proyecto-del-nid21122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Roberto Fernández ganó las elecciones de la UTA y continuará al frente del sindicato por cuatro años más",
-      "resumen": "El histórico dirigente obtuvo más del 75% de los votos y renovó su mandato hasta alcanzar 22 años consecutivos al frente del gremio de los colectiveros. La elección se desarrolló en medio de tensiones con la CGT y de una disputa judicial con sectores opositores.",
-      "titulo_info": "Roberto Fernández ganó las elecciones de la UTA y continuará al frente del sindicato de colectiveros por cuatro años más tras obtener el 75 por ciento de los votos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T18:17:53.710Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/19/934468-roberto-fernandez-gano-las-elecciones-de-la-uta-y-continuara-al-frente-del-sindicato-por-cuatro-anos-mas",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El PJ de Santa Fe asumió el compromiso de construir un horizonte de futuro",
-      "resumen": "La reunión fue presidida por Luis Rubeo y emitió un crítico documento sobre la situación nacional y provincial. El texto convoca a los que \"deseen ser parte de la reconstrucción que devuelva felicidad y justicia distributiva a nuestro pueblo\".",
-      "titulo_info": "El PJ de Santa Fe asumió el compromiso de construir un horizonte de futuro tras una reunión presidida por Luis Rubeo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T16:24:13.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/partidojusticialista-santafe-congresoprovincial-luisrubeo-frenteelectoral-pactodemayo-peronismosantafesino_0_vpw8SQ1Koy.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Elecciones en la UTA. Roberto Fernández retuvo el control del poderoso gremio de los colectiveros",
-      "resumen": "A los 82 años, logró su quinta reelección gracias a la atomización de la oposición, que compitió con tres listas; el gremio no adhiere el lunes al mini paro de la CGT",
-      "titulo_info": "Roberto Fernández retuvo el control de la UTA tras lograr su quinta reelección al frente del gremio de los colectiveros",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/roberto-fernandez-retuvo-el-control-de-la-uta-el-poderoso-gremio-de-los-colectiveros-nid19122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
-      "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
-      "titulo_info": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches mediante la firma de convenios",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T14:03:13.564Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
-      "fuente": "Gobierno de Santa Fe"
     }
   ]
 }
