@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T05:49:28.513Z",
-  "timestamp_epoch": 1798177768,
+  "last_updated": "2026-12-25T13:35:25.654Z",
+  "timestamp_epoch": 1798205725,
   "total_noticias": 112,
   "window_days": 7,
   "categorias": [
@@ -17,12 +17,12 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 44
+      "total": 43
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 16
+      "total": 17
     }
   ],
   "jurisdicciones": [
@@ -155,6 +155,19 @@
       "fuente": "Clarín Política"
     },
     {
+      "titulo": "Córdoba. Llaryora logró una reforma electoral y tendrá más margen para definir cuándo se vota",
+      "resumen": "El plazo de la convocatoria a las urnas se redujo de 90 a 60 días; la oposición se retiró del recinto",
+      "titulo_info": "Córdoba: Llaryora aprobó la reforma electoral que reduce de 90 a 60 días el plazo para convocar a las urnas tras la retirada de la oposición",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-24T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/cordoba-el-gobernador-llaryora-logro-una-reforma-electoral-y-tendra-mas-margen-para-definir-cuando-nid24122026/",
+      "fuente": "La Nación Política"
+    },
+    {
       "titulo": "Guillermo Barros Schelotto asumió en Racing: el desafío de recuperar la identidad del equipo",
       "resumen": "Diego Milito cumplió su objetivo de contratar al entrenador que quería y le dio un contrato por dos años. El DT tendrá la misión de recuperar el buen juego, recomponer la relación entre los hinchas, los jugadores y la dirigencia, y construir un equipo competitivo con pocos refuerzos y el posible protagonismo de los juveniles. Así lo explica Maximiliano Uria.",
       "titulo_info": "Guillermo Barros Schelotto asumió como director técnico de Racing con un contrato por dos años",
@@ -221,16 +234,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "“Ya no tengo esperanza de llegar a casa para Navidad”, las historias detrás de la fila de camiones para cruzar el puente",
-      "resumen": "El cierre del paso Clorinda-Puerto Falcón por la crecida que inundó las instalaciones fronterizas del lado paraguayo desvió el transporte internacional hacia Posadas-Encarnación. En medio de una fila que superó los 200 camiones, transportistas contaron cómo atraviesan la espera: la preocupación por una vivienda afectada por el agua, una carga de productos congelados y la ilusión de llegar a tie…",
-      "titulo_info": "El cierre del paso fronterizo Clorinda-Puerto Falcón por la crecida desvió a más de doscientos camiones hacia Posadas-Encarnación",
+      "titulo": "Motociclista despistó en Posadas y debió ser trasladado al hospital",
+      "resumen": "El hecho ocurrió esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth.",
+      "titulo_info": "Un motociclista despistó esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth en Posadas y debió ser hospitalizado",
       "titulo_info_src": "llm",
       "fecha": "2026-12-23T22:50:04.407Z",
       "jurisdiccion": "misiones",
       "categorias": [
         "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935479-ya-no-tengo-esperanza-de-llegar-a-casa-para-navidad-las-historias-detras-de-la-fila-de-camiones-para-cruzar-el-puente",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935470-motociclista-despisto-en-posadas-y-debio-ser-trasladado-al-hospital",
       "fuente": "Territorio Digital"
     },
     {
@@ -247,16 +260,16 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Motociclista despistó en Posadas y debió ser trasladado al hospital",
-      "resumen": "El hecho ocurrió esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth.",
-      "titulo_info": "Un motociclista despistó esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth en Posadas y debió ser hospitalizado",
+      "titulo": "“Ya no tengo esperanza de llegar a casa para Navidad”, las historias detrás de la fila de camiones para cruzar el puente",
+      "resumen": "El cierre del paso Clorinda-Puerto Falcón por la crecida que inundó las instalaciones fronterizas del lado paraguayo desvió el transporte internacional hacia Posadas-Encarnación. En medio de una fila que superó los 200 camiones, transportistas contaron cómo atraviesan la espera: la preocupación por una vivienda afectada por el agua, una carga de productos congelados y la ilusión de llegar a tie…",
+      "titulo_info": "El cierre del paso fronterizo Clorinda-Puerto Falcón por la crecida desvió a más de doscientos camiones hacia Posadas-Encarnación",
       "titulo_info_src": "llm",
       "fecha": "2026-12-23T22:50:04.407Z",
       "jurisdiccion": "misiones",
       "categorias": [
         "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935470-motociclista-despisto-en-posadas-y-debio-ser-trasladado-al-hospital",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935479-ya-no-tengo-esperanza-de-llegar-a-casa-para-navidad-las-historias-detras-de-la-fila-de-camiones-para-cruzar-el-puente",
       "fuente": "Territorio Digital"
     },
     {
@@ -1515,19 +1528,6 @@
       ],
       "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/11/01-768x512.jpeg",
       "fuente": "Diputados Corrientes"
-    },
-    {
-      "titulo": "Los efectos del modelo libertario que descubre el presupuesto bonaerense 2027",
-      "resumen": "El proyecto de gastos de Axel Kicillof destina el 62,7 por ciento de los recursos a servicios sociales y prevé fuertes incrementos en educación, asistencia alimentaria e infraestructura. El impacto del ajuste de Milei en el empleo, la industria y el consumo.",
-      "titulo_info": "El proyecto de presupuesto bonaerense 2027 presentado por Axel Kicillof destina el 62,7 por ciento de los recursos a servicios sociales frente al ajuste nacional",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-19T22:01:30.282Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/19/los-efectos-del-modelo-libertario-que-descubre-el-presupuesto-bonaerense-2027/",
-      "fuente": "Página/12 El País"
     }
   ]
 }

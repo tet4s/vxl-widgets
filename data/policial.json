@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T05:50:18.076Z",
-  "timestamp_epoch": 1798177818,
+  "last_updated": "2026-12-25T13:36:27.196Z",
+  "timestamp_epoch": 1798205787,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
@@ -17,12 +17,12 @@
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 14
+      "total": 13
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 8
+      "total": 9
     },
     {
       "id": "hechos",
@@ -32,21 +32,10 @@
   ],
   "noticias": [
     {
-      "titulo": "Detuvieron a un hombre que ofrecía un arma por WhatsApp tras simular una compra",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/ofrecia-un-arma-de-fuego-por-whatsapp-y-fue-detenido-tras-simular-una-compra.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre tras apuñalar a otro en una pelea y perforarle un pulmón",
+      "titulo": "Pelea terminó con un hombre apuñalado y un detenido",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/apunalaron-a-un-hombre-durante-una-pelea-y-le-perforaron-un-pulmon-hay-un-detenido.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,10 +43,10 @@
       ]
     },
     {
-      "titulo": "Condenaron a 19 años a una mujer trans por abusar de internas y revocaron su identidad",
+      "titulo": "Condenan a mujer trans por abusos y anulan su identidad",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/condenaron-a-19-anos-de-carcel-a-una-mujer-trans-por-abusar-de-siete-presas-y-ordenaron-anular-su-cambio-de-nombre-y-sexo.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -65,10 +54,10 @@
       ]
     },
     {
-      "titulo": "Una camioneta chocó contra una alcantarilla tras perder el control en la Ruta 14",
+      "titulo": "Camioneta se estrelló contra alcantarilla en Ruta 14",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/accidente-en-la-ruta-14-perdio-el-control-de-su-camioneta-e-impacto-contra-una-alcantarilla.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,10 +65,10 @@
       ]
     },
     {
-      "titulo": "Un prefecto olvidó su arma en el horno al calentar una pizza y se registraron disparos",
+      "titulo": "Prefecto olvidó arma en horno y disparó al calentar pizza",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-prefecto-quiso-calentar-una-pizza-y-olvido-que-habia-dejado-su-arma-dentro-del-horno.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -87,10 +76,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron otra vez a un ladrón con antecedentes por robar cables en San Salvador",
+      "titulo": "Detienen a ladrón de cables con prontuario pesado",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-con-antecedentes-que-llevaba-cables.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,10 +87,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron a tres hombres tras huir de un control policial y les secuestraron una carabina",
+      "titulo": "Secuestran 900 kilos de cocaína tras tiroteo en peaje",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/tres-detenidos-en-gualeguaychu-secuestraron-un-arma-y-un-auto.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "url": "https://www.elonce.com/policiales/golpe-narco-secuestraron-900-kilos-de-cocaina-tras-tiroteo-en-peaje.htm",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -109,10 +98,21 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un policía acusado de integrar una banda y vender armas ilegales",
+      "titulo": "Huyeron de control policial y secuestran carabina",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/tres-detenidos-en-gualeguaychu-secuestraron-un-arma-y-un-auto.htm",
+      "fecha": "2026-12-25T13:35:26.118Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detienen a policía por vender armas y ser parte de banda",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-policia-bonaerense-venta-ilegal-armas-banda-delictiva.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -123,7 +123,7 @@
       "titulo": "Gendarmes y sospechosos de narcotráfico se tirotearon en un peaje de la Ruta 8",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/video-tiroteo-entre-gendarmes-y-presuntos-narcos-en-un-peaje.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -131,10 +131,10 @@
       ]
     },
     {
-      "titulo": "Incautaron pirotecnia, bicicletas eléctricas y juguetes por más de 14 millones de pesos",
+      "titulo": "Incautaron pirotecnia, juguetes y bicicletas eléctricas por más de 14 millones",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/secuestraron-pirotecnia-y-juguetes-por-mas-de-14-millones.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -142,10 +142,10 @@
       ]
     },
     {
-      "titulo": "Quitaron la tobillera a la imputada por el laboratorio narco en San Benito y pasó a fueros federales",
+      "titulo": "Quitación de tobillera y pase a la Justicia Federal por causa de drogas en San Benito",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/laboratorio-de-ketamina-la-causa-paso-a-la-justicia-federal.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "San Benito",
       "categorias": [
@@ -153,10 +153,10 @@
       ]
     },
     {
-      "titulo": "Un camión con harina volcó en la ruta 12 y luego chocaron otros dos bajo la tormenta",
+      "titulo": "Un camión volcó en la ruta 12 y chocaron otros dos durante una tormenta",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/ruta-12-vuelco-choque-camiones-tormenta-lucas-gonzalez.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -164,10 +164,10 @@
       ]
     },
     {
-      "titulo": "Hallaron muerto a un mecánico adentro de su auto en Chajarí y buscan las causas",
+      "titulo": "Hallaron a un mecánico muerto adentro de su auto en Chajarí",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/hallaron-sin-vida-a-un-mecanico-dentro-de-un-auto-en-chajari.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "Chajarí",
       "categorias": [
@@ -175,10 +175,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un hombre con condena previa por homicidio tras confesarle el crimen de su pareja a su hermana",
+      "titulo": "Detuvieron a un hombre con condena previa tras confesar el crimen de su pareja",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/femicidio-dock-sud-joven-pozo-ciego-pareja-detenida.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -186,10 +186,10 @@
       ]
     },
     {
-      "titulo": "Llevaba cocaína, tiró la llave de la moto a un techo y lo detuvieron tras resistirse a un control",
+      "titulo": "Llevaba cocaína, se resistió a un control y tiró la llave de la moto a un techo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-motociclista-y-secuestraron-300-gramos-de-cocaina-durante-un-operativo.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -200,7 +200,7 @@
       "titulo": "Investigan un robo en Bovril que dejó un joven herido y otro detenido",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/robo-bovril-joven-herido-detenido.htm",
-      "fecha": "2026-12-25T05:49:29.139Z",
+      "fecha": "2026-12-25T13:35:26.118Z",
       "fuente": "Elonce",
       "lugar": "Bovril",
       "categorias": [
@@ -208,25 +208,14 @@
       ]
     },
     {
-      "titulo": "Un hombre fue apuñalado en una pelea y hay un detenido",
+      "titulo": "Detuvieron a un hombre que ofrecía un arma por WhatsApp tras simular una compra",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/apunalaron-a-un-hombre-durante-una-pelea-y-le-perforaron-un-pulmon-hay-un-detenido.htm",
-      "fecha": "2026-12-24T23:28:21.438Z",
+      "url": "https://www.elonce.com/policiales/ofrecia-un-arma-de-fuego-por-whatsapp-y-fue-detenido-tras-simular-una-compra.htm",
+      "fecha": "2026-12-25T05:49:29.139Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "detenciones"
-      ]
-    },
-    {
-      "titulo": "Secuestraron más de 900 kilos de cocaína tras un tiroteo en un peaje",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/golpe-narco-secuestraron-900-kilos-de-cocaina-tras-tiroteo-en-peaje.htm",
-      "fecha": "2026-12-24T23:28:21.438Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
       ]
     },
     {
@@ -263,7 +252,7 @@
       ]
     },
     {
-      "titulo": "Analizan el impacto judicial de los dichos de Milei sobre el acuerdo con Novelli y Davis",
+      "titulo": "Analizan el impacto judicial de dichos de Milei sobre su acuerdo con Novelli y Davis",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/24/libra-que-impacto-judicial-pueden-tener-las-declaraciones-de-milei-sobre-su-acuerdo-con-novelli-y-davis",
       "fecha": "2026-12-24T15:00:00.000Z",
@@ -274,7 +263,7 @@
       ]
     },
     {
-      "titulo": "Un padre y su hijo debieron ser rescatados tras ser alcanzados por piedras en una cascada de Mina Clavero",
+      "titulo": "Rescataron a un padre y su hijo heridos por piedras en una cascada de Mina Clavero",
       "descripcion": "Un hombre de 45 años y su hijo sufrieron lesiones mientras descendían hacia la Cascada Mayor, en Villa Benegas. Bomberos, ETAC y voluntarios participaron del operativo de rescate.",
       "url": "https://www.ellitoral.com/sucesos/minaclavero-cascadamayor-traslasierra-rescate-cordoba-bomberosvoluntarios-padre-hijo-sierras_0_sy3CHYTPob.html",
       "fecha": "2026-12-24T14:28:47.000Z",
@@ -290,9 +279,9 @@
       "url": "https://www.ellitoral.com/sucesos/auto-sospechosos-quisieron-robarle-rosatti-radicado-santafe-prision-preventiva-buenos-aires-corte_0_tcYpxtCEha.html",
       "fecha": "2026-12-24T14:26:52.000Z",
       "fuente": "El Litoral",
-      "lugar": "Santa Fe",
+      "lugar": "",
       "categorias": [
-        "hechos"
+        "causas"
       ]
     },
     {
@@ -307,7 +296,7 @@
       ]
     },
     {
-      "titulo": "La policía recuperó un árbol de Navidad robado en la Torre 9 de barrio El Pozo",
+      "titulo": "Recuperan un árbol de Navidad robado en una torre del barrio El Pozo",
       "descripcion": "El arbolito había desaparecido de un espacio común de la Torre 9 y su ausencia generó malestar entre los vecinos que preparaban la celebración de Nochebuena. Tras analizar cámaras de seguridad y realizar tres requisas domiciliarias en el sector de Los Alisos, la Policía logró re…",
       "url": "https://www.ellitoral.com/sucesos/policia-recupero-arbol-navidad-robado-torre-barrio-pozo_0_mnxSiMo3iK.html",
       "fecha": "2026-12-24T14:18:07.000Z",
@@ -318,7 +307,7 @@
       ]
     },
     {
-      "titulo": "Robaron los ahorros de una casa en Villa Luzuriaga tras entrar con copias de llaves",
+      "titulo": "Entraron a robar con copia de llaves a una casa en Villa Luzuriaga",
       "descripcion": "El asalto ocurrió en una vivienda de La Matanza, poco después de que el marido de la propietaria saliera a trabajar. Los delincuentes sorprendieron a la empleada doméstica y encontraron a la dueña mientras dormía con su hijo de ocho años",
       "url": "https://www.ellitoral.com/sucesos/villaluzuriaga-camarasdeseguridad-lamatanza-delincuentes-asalto-robo-ahorrosfamiliares_0_9mbBGWzvci.html",
       "fecha": "2026-12-24T14:06:14.000Z",
@@ -329,7 +318,7 @@
       ]
     },
     {
-      "titulo": "Desarticulan una banda de narcotráfico que operaba con avionetas en Santa Fe",
+      "titulo": "Desarticulan una banda narco que operaba con avionetas y tenía base en Santa Fe",
       "descripcion": "La PDI y la Justicia Federal desarticularon una organización que utilizaba aeronaves clandestinas para introducir estupefacientes al país y luego trasladarlos en camionetas. Hubo procedimientos en cuatro provincias y diez personas quedaron detenidas. Entre ellas aparecen un poli…",
       "url": "https://www.ellitoral.com/sucesos/cayo-banda-traficaba-cocaina-avionetas-base-santa-fe_0_omneiibon2.html",
       "fecha": "2026-12-24T12:58:35.000Z",
@@ -648,18 +637,18 @@
       ]
     },
     {
-      "titulo": "Un camión volcó en la ruta 11 tras recibir el impacto de un eje que se desprendió",
-      "descripcion": "Un accidente de tránsito se registró durante la tarde del sábado 19 de diciembre sobre la Ruta 11, donde un camión que transportaba madera terminó fuera de la calzada tras recibir el impacto de una pieza que se desprendió de un remolque.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/21/un-eje-se-desprendio-de-un-remolque-impacto-contra-un-camion-y-provoco-su-vuelco-en-la-ruta-11",
+      "titulo": "Un conductor ebrio atacó a golpes a los agentes en un control vial",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/21/483727-un-hombre-dio-2_97-gl-en-un-control-de-alcoholemia-y-ataco-a-cabezazos-y-trompadas-a-los-agentes",
       "fecha": "2026-12-21T15:00:00.000Z",
-      "fuente": "Análisis Digital",
+      "fuente": "APF Digital",
       "lugar": "",
       "categorias": [
-        "accidentes"
+        "hechos"
       ]
     },
     {
-      "titulo": "Recuperan más de seis mil dólares robados de una casa tras operativos en Villaguay",
+      "titulo": "Recuperan dólares robados de una vivienda tras una investigación en Villaguay",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/21/483724-villaguay-recuperaron-6200-dolares-robados-de-una-vivienda-tras-una-investigacion-policial",
       "fecha": "2026-12-21T15:00:00.000Z",
@@ -689,6 +678,17 @@
       "lugar": "",
       "categorias": [
         "causas"
+      ]
+    },
+    {
+      "titulo": "Identificaron al motociclista que murió tras chocar contra un guardarraíl en Paraná",
+      "descripcion": "El sujeto chocó contra un guardarraíl y falleció en el acto. Dieron a conocer su nombre y apellido y dónde vivía.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/20/identificaron-al-motociclista-que-murio-en-el-acceso-norte-de-parana",
+      "fecha": "2026-12-20T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Paraná",
+      "categorias": [
+        "accidentes"
       ]
     }
   ]
