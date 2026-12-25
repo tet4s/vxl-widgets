@@ -1,9 +1,65 @@
 {
-  "timestamp": "2026-12-25T13:38:34.707Z",
-  "timestamp_epoch": 1798205914,
+  "timestamp": "2026-12-25T19:49:27.781Z",
+  "timestamp_epoch": 1798228167,
   "source": "vxl-transito-ar",
-  "cantidad": 7,
+  "cantidad": 8,
   "items": [
+    {
+      "id": "elonce:Temporal en Viale: cayeron unos 180 milímetros y d…",
+      "titulo": "Temporal en Viale: cayeron unos 180 milímetros y debieron cortar un ingreso a la ciudad",
+      "categoria": "accidentes",
+      "tipo": "choque",
+      "fecha": "2026-12-25T00:00:00-03:00",
+      "fecha_raw": "2026-12-25T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "Uruguay"
+      ],
+      "resumen": "Uruguay",
+      "descripcion": "Uruguay",
+      "enlace": "https://www.elonce.com/sociedad/temporal-en-viale-cayeron-unos-180-milimetros-y-debieron-cortar-un-ingreso-a-la-ciudad.htm",
+      "lat": -31.732671367237764,
+      "lon": -60.522137458225366,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle Uruguay",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-26T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "solo ese día"
+      },
+      "vigente_hasta": "2026-12-26T02:59:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.732671367237764,
+              -60.522137458225366
+            ]
+          ],
+          "calle": "Uruguay",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Entre los sectores que sufrieron las consecuencias de las precipitaciones en Viale se encuentra calle Uruguay, donde los vecinos reciben acompañamiento por parte de la Municipalidad.",
+          "entre": "",
+          "texto": "Uruguay"
+        }
+      ],
+      "puntos": [
+        [
+          -31.732671367237764,
+          -60.522137458225366
+        ]
+      ]
+    },
     {
       "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
@@ -49,7 +105,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "viernes 25 de diciembre de 2026 25.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "viernes 25 de diciembre de 2026 28ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -65,7 +121,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "viernes 25 de diciembre de 2026 25.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "viernes 25 de diciembre de 2026 28ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }

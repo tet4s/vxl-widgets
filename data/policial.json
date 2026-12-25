@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-25T13:36:27.196Z",
-  "timestamp_epoch": 1798205787,
+  "last_updated": "2026-12-25T19:47:30.457Z",
+  "timestamp_epoch": 1798228050,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 11
+      "total": 12
     },
     {
       "id": "allanamientos",
@@ -22,42 +22,53 @@
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 9
+      "total": 7
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 17
+      "total": 18
     }
   ],
   "noticias": [
     {
-      "titulo": "Pelea terminó con un hombre apuñalado y un detenido",
+      "titulo": "Borracho y agresivo, entró a la fuerza a la terminal de Concordia y le pegó a un policía",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/apunalaron-a-un-hombre-durante-una-pelea-y-le-perforaron-un-pulmon-hay-un-detenido.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
+      "url": "https://www.elonce.com/policiales/concordia-ingreso-violentamente-a-la-terminal-agredio-a-un-policia-y-dio-positivo-en-alcoholemia.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
       "fuente": "Elonce",
-      "lugar": "",
+      "lugar": "Concordia",
       "categorias": [
-        "detenciones"
+        "hechos"
       ]
     },
     {
-      "titulo": "Condenan a mujer trans por abusos y anulan su identidad",
+      "titulo": "Identificaron al pibe que murió en el vuelco cerca de Villa Elisa",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/condenaron-a-19-anos-de-carcel-a-una-mujer-trans-por-abusar-de-siete-presas-y-ordenaron-anular-su-cambio-de-nombre-y-sexo.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
+      "url": "https://www.elonce.com/policiales/identificaron-al-adolescente-que-murio-tras-un-violento-vuelco-en-cercanias-de-villa-elisa.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
       "fuente": "Elonce",
-      "lugar": "",
+      "lugar": "Villa Elisa",
       "categorias": [
-        "causas"
+        "accidentes"
       ]
     },
     {
-      "titulo": "Camioneta se estrelló contra alcantarilla en Ruta 14",
+      "titulo": "Dos choques fuertes en Concordia: uno contra un auto estacionado y un vuelco",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/accidente-en-la-ruta-14-perdio-el-control-de-su-camioneta-e-impacto-contra-una-alcantarilla.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
+      "url": "https://www.elonce.com/policiales/dos-fuertes-accidentes-en-concordia-un-choque-contra-un-vehiculo-estacionado-y-un-vuelco.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Un conductor ebrio atropelló y mató a un peatón en la Ruta 127",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/un-automovilista-atropello-y-mato-a-un-peaton-en-ruta-127-dio-positivo-en-alcoholemia.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -65,10 +76,43 @@
       ]
     },
     {
-      "titulo": "Prefecto olvidó arma en horno y disparó al calentar pizza",
+      "titulo": "Un hombre fue apuñalado en una pelea, tiene un pulmón perforado y hay un detenido",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/apunalaron-a-un-hombre-durante-una-pelea-y-le-perforaron-un-pulmon-hay-un-detenido.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Condenaron a 19 años a una mujer trans por abusar de internas y le anularon el cambio de identidad",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/condenaron-a-19-anos-de-carcel-a-una-mujer-trans-por-abusar-de-siete-presas-y-ordenaron-anular-su-cambio-de-nombre-y-sexo.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Volcó con la camioneta y chocó contra una alcantarilla en la Ruta 14",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/accidente-en-la-ruta-14-perdio-el-control-de-su-camioneta-e-impacto-contra-una-alcantarilla.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Un prefecto quiso calentar una pizza, dejó el arma en el horno y se armó un tiroteo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-prefecto-quiso-calentar-una-pizza-y-olvido-que-habia-dejado-su-arma-dentro-del-horno.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
+      "fecha": "2026-12-25T19:46:52.512Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,10 +120,10 @@
       ]
     },
     {
-      "titulo": "Detienen a ladrón de cables con prontuario pesado",
+      "titulo": "Atraparon otra vez en San Salvador a un ladrón con antecedentes por robar cables",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-con-antecedentes-que-llevaba-cables.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
+      "fecha": "2026-12-25T19:46:52.512Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -87,10 +131,10 @@
       ]
     },
     {
-      "titulo": "Secuestran 900 kilos de cocaína tras tiroteo en peaje",
+      "titulo": "Secuestraron más de 900 kilos de cocaína tras un tiroteo en un peaje",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/golpe-narco-secuestraron-900-kilos-de-cocaina-tras-tiroteo-en-peaje.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
+      "fecha": "2026-12-25T19:46:52.512Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,65 +142,10 @@
       ]
     },
     {
-      "titulo": "Huyeron de control policial y secuestran carabina",
+      "titulo": "Un camión volcó en la Autovía Artigas tras morder un espejo de agua",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/tres-detenidos-en-gualeguaychu-secuestraron-un-arma-y-un-auto.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Detienen a policía por vender armas y ser parte de banda",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-policia-bonaerense-venta-ilegal-armas-banda-delictiva.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Gendarmes y sospechosos de narcotráfico se tirotearon en un peaje de la Ruta 8",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/video-tiroteo-entre-gendarmes-y-presuntos-narcos-en-un-peaje.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Incautaron pirotecnia, juguetes y bicicletas eléctricas por más de 14 millones",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-pirotecnia-y-juguetes-por-mas-de-14-millones.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Quitación de tobillera y pase a la Justicia Federal por causa de drogas en San Benito",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/laboratorio-de-ketamina-la-causa-paso-a-la-justicia-federal.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
-      "fuente": "Elonce",
-      "lugar": "San Benito",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Un camión volcó en la ruta 12 y chocaron otros dos durante una tormenta",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/ruta-12-vuelco-choque-camiones-tormenta-lucas-gonzalez.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
+      "url": "https://www.elonce.com/policiales/volco-un-camion-que-transportaba-carne-en-la-autovia-artigas.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -164,14 +153,102 @@
       ]
     },
     {
-      "titulo": "Hallaron a un mecánico muerto adentro de su auto en Chajarí",
+      "titulo": "Atraparon a tres tipos que esquivaron un control policial y les secuestraron un arma",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/hallaron-sin-vida-a-un-mecanico-dentro-de-un-auto-en-chajari.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
+      "url": "https://www.elonce.com/policiales/tres-detenidos-en-gualeguaychu-secuestraron-un-arma-y-un-auto.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
       "fuente": "Elonce",
-      "lugar": "Chajarí",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un policía acusado de vender armas y integrar una banda",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-policia-bonaerense-venta-ilegal-armas-banda-delictiva.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Gendarmería y presuntos narcos a los tiros en un peaje de la Ruta 8",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/video-tiroteo-entre-gendarmes-y-presuntos-narcos-en-un-peaje.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Incautaron pirotecnia, bicicletas y juguetes por más de 14 millones de pesos",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/secuestraron-pirotecnia-y-juguetes-por-mas-de-14-millones.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Le sacaron la tobillera a la imputada por el laboratorio narco de San Benito",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/laboratorio-de-ketamina-la-causa-paso-a-la-justicia-federal.htm",
+      "fecha": "2026-12-25T19:46:52.512Z",
+      "fuente": "Elonce",
+      "lugar": "San Benito",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Entraron a robar en una casa de campo en Campo Andino y se llevaron dólares y armas",
+      "descripcion": "Un hombre de 72 años regresó a su vivienda rural durante la madrugada del 25 de diciembre y encontró un importante desorden. Desconocidos habían ingresado durante su ausencia y se llevaron cinco armas de fuego, cartuchos, dinero estadounidense, alianzas, anillos de oro y plata y…",
+      "url": "https://www.ellitoral.com/sucesos/audaz-golpe-campo-andino-robaron-armas-joyas-miles-dolares_0_J5MHwUfQjz.html",
+      "fecha": "2026-12-25T15:55:52.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Analizan posibles cambios en la integración del Superior Tribunal de Justicia",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/25/los-cambios-que-podrian-producirse-en-el-superior-tribunal-de-justicia",
+      "fecha": "2026-12-25T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
       "categorias": [
         "causas"
+      ]
+    },
+    {
+      "titulo": "Balearon una casa en Yapeyú por una deuda y una mujer terminó herida",
+      "descripcion": "El ataque ocurrió durante la tarde en una vivienda de María de Sanabria al 9600. Una mujer de 28 años habría sufrido un roce en uno de sus tobillos y entregó a los uniformados un elemento que sería un proyectil. Los moradores señalaron que el episodio podría estar relacionado co…",
+      "url": "https://www.ellitoral.com/sucesos/barrio-yapeyu-disparos-vivienda-presunta-deuda-mujer-herida_0_40fZ3tG2tP.html",
+      "fecha": "2026-12-25T14:24:58.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Hirieron de un tiro en la mano a un hombre para robarle la moto en Siete Jefes",
+      "descripcion": "Un hombre de 41 años fue atacado por varios delincuentes que llegaron en motocicleta hasta Laprida al 4400. Lo amenazaron con un arma de fuego, le sustrajeron una Honda Wave negra y antes de escapar le dispararon. La víctima fue trasladada al hospital Cullen y posteriormente rec…",
+      "url": "https://www.ellitoral.com/sucesos/barrio-jefes-robaron-moto-pegaron-tiro-mano_0_vxxHC260ry.html",
+      "fecha": "2026-12-25T13:52:17.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
       ]
     },
     {
@@ -219,17 +296,6 @@
       ]
     },
     {
-      "titulo": "Un camión volcó en la Autovía Artigas tras morder agua en la calzada",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/volco-un-camion-que-transportaba-carne-en-la-autovia-artigas.htm",
-      "fecha": "2026-12-24T23:28:21.438Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "Concordia: chocan una moto y una camioneta con un herido grave",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-motociclista-sufrio-una-fractura-y-politraumatismos-tras-chocar-contra-una-camioneta.htm",
@@ -263,7 +329,7 @@
       ]
     },
     {
-      "titulo": "Rescataron a un padre y su hijo heridos por piedras en una cascada de Mina Clavero",
+      "titulo": "Rescataron a un padre y a su hijo heridos por piedras en una cascada",
       "descripcion": "Un hombre de 45 años y su hijo sufrieron lesiones mientras descendían hacia la Cascada Mayor, en Villa Benegas. Bomberos, ETAC y voluntarios participaron del operativo de rescate.",
       "url": "https://www.ellitoral.com/sucesos/minaclavero-cascadamayor-traslasierra-rescate-cordoba-bomberosvoluntarios-padre-hijo-sierras_0_sy3CHYTPob.html",
       "fecha": "2026-12-24T14:28:47.000Z",
@@ -291,17 +357,6 @@
       "fecha": "2026-12-24T14:26:52.000Z",
       "fuente": "El Litoral",
       "lugar": "Santa Fe",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Recuperan un árbol de Navidad robado en una torre del barrio El Pozo",
-      "descripcion": "El arbolito había desaparecido de un espacio común de la Torre 9 y su ausencia generó malestar entre los vecinos que preparaban la celebración de Nochebuena. Tras analizar cámaras de seguridad y realizar tres requisas domiciliarias en el sector de Los Alisos, la Policía logró re…",
-      "url": "https://www.ellitoral.com/sucesos/policia-recupero-arbol-navidad-robado-torre-barrio-pozo_0_mnxSiMo3iK.html",
-      "fecha": "2026-12-24T14:18:07.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
       "categorias": [
         "hechos"
       ]
@@ -527,17 +582,6 @@
       ]
     },
     {
-      "titulo": "Un remolque perdió un eje, chocó contra un camión y volcó en la Ruta 11",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-eje-se-desprendio-de-un-remolque-impacto-contra-un-camion-y-provoco-un-vuelco-en-ruta-11.htm",
-      "fecha": "2026-12-22T21:55:20.595Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "Robaron plata de un estudio juridico en el centro de Santa Fe tras destrozar lascamaras",
       "descripcion": "Los delincuentes ingresaron a un estudio jurídico ubicado en Corrientes al 3200, revolvieron distintas oficinas y escaparon con una importante suma de dinero que estaba guardada en un cajón. También dañaron los equipos de grabación de las cámaras de seguridad.",
       "url": "https://www.ellitoral.com/sucesos/audaz-robo-estudio-juridico-escribania-centro-santafesino_0_zFU5DH5xdq.html",
@@ -637,56 +681,12 @@
       ]
     },
     {
-      "titulo": "Un conductor ebrio atacó a golpes a los agentes en un control vial",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/21/483727-un-hombre-dio-2_97-gl-en-un-control-de-alcoholemia-y-ataco-a-cabezazos-y-trompadas-a-los-agentes",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Recuperan dólares robados de una vivienda tras una investigación en Villaguay",
-      "descripcion": "",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/21/483724-villaguay-recuperaron-6200-dolares-robados-de-una-vivienda-tras-una-investigacion-policial",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "fuente": "APF Digital",
-      "lugar": "Villaguay",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Informan cómo funcionarán el expediente digital y la oralidad en la feria judicial",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/21/como-sera-el-funcionamiento-del-expediente-digital-y-la-oralidad-durante-la-feria-judicial",
+      "titulo": "Un camión volcó en la ruta 11 tras recibir el impacto de un eje suelto",
+      "descripcion": "Un accidente de tránsito se registró durante la tarde del sábado 19 de diciembre sobre la Ruta 11, donde un camión que transportaba madera terminó fuera de la calzada tras recibir el impacto de una pieza que se desprendió de un remolque.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/21/un-eje-se-desprendio-de-un-remolque-impacto-contra-un-camion-y-provoco-su-vuelco-en-la-ruta-11",
       "fecha": "2026-12-21T15:00:00.000Z",
       "fuente": "Análisis Digital",
       "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Hubo veintidós juicios por jurados en doce localidades provinciales durante 2026",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/21/en-2026-se-realizaron-22-juicios-por-jurados-en-12-localidades-de-la-provincia",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Identificaron al motociclista que murió tras chocar contra un guardarraíl en Paraná",
-      "descripcion": "El sujeto chocó contra un guardarraíl y falleció en el acto. Dieron a conocer su nombre y apellido y dónde vivía.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/20/identificaron-al-motociclista-que-murio-en-el-acceso-norte-de-parana",
-      "fecha": "2026-12-20T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Paraná",
       "categorias": [
         "accidentes"
       ]
