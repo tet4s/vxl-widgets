@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-25T19:46:52.035Z",
-  "timestamp_epoch": 1798228012,
-  "total_noticias": 113,
+  "last_updated": "2026-12-25T23:55:10.233Z",
+  "timestamp_epoch": 1798242910,
+  "total_noticias": 114,
   "window_days": 7,
   "categorias": [
     {
@@ -22,7 +22,7 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 17
+      "total": 18
     }
   ],
   "jurisdicciones": [
@@ -34,7 +34,7 @@
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 15
+      "total": 16
     },
     {
       "id": "entre_rios",
@@ -64,17 +64,17 @@
   ],
   "noticias": [
     {
-      "titulo": "Joven terminó con su moto en el agua tras despistar en el puente Zaimán de Posadas",
-      "resumen": "El motociclista de 19 años circulaba por la avenida Cabo de Hornos cuando despistó y fue ayudado por personas que transitaban por el lugar.",
-      "titulo_info": "Un joven de 19 años terminó con su moto en el agua tras despistar en el puente Zaimán de Posadas y fue auxiliado por transeúntes",
+      "titulo": "Ya son cuatro las provincias que no tendrán PASO, en sintonía con las elecciones nacionales",
+      "resumen": "Mendoza y Santa Cruz se sumaron a Entre Ríos y Chaco, que suspendieron las primarias para el próximo año. Santa Fe, en cambio, ya confirmó su calendario electoral y mantendrá las PASO.",
+      "titulo_info": "Mendoza y Santa Cruz suspendieron las PASO para el próximo año y ya son cuatro las provincias que no tendrán primarias en sintonía con las elecciones nacionales",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-25T19:44:43.545Z",
-      "jurisdiccion": "misiones",
+      "fecha": "2026-12-25T22:53:20.000Z",
+      "jurisdiccion": "santa_fe",
       "categorias": [
-        "obras"
+        "elecciones"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/25/935751-joven-termino-con-su-moto-en-el-agua-tras-despistar-en-el-puente-zaiman-de-posadas",
-      "fuente": "Territorio Digital"
+      "url": "https://www.ellitoral.com/politica/paso-mendoza-santacruz-elecciones-entrerios-chaco-alfredocornejo-claudiovidal-maximilianopullaro-santafe-primarias-rogeliofrigerio-codigoelectoral-leandrozdero-2027_0_hnvrZzOwUg.html",
+      "fuente": "El Litoral Política"
     },
     {
       "titulo": "Una nueva encuesta en Provincia midió 5 escenarios para gobernador y 5 para presidente: resultados sorpresivos",
@@ -88,6 +88,19 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Joven terminó con su moto en el agua tras despistar en el puente Zaimán de Posadas",
+      "resumen": "El motociclista de 19 años circulaba por la avenida Cabo de Hornos cuando despistó y fue ayudado por personas que transitaban por el lugar.",
+      "titulo_info": "Un joven de 19 años terminó con su moto en el agua tras despistar en el puente Zaimán de Posadas y fue auxiliado por transeúntes",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-25T19:44:43.545Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/25/935751-joven-termino-con-su-moto-en-el-agua-tras-despistar-en-el-puente-zaiman-de-posadas",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Misiones. El intendente de Posadas se anota en la pelea por la gobernación y complica a Passalacqua",
