@@ -1,89 +1,16 @@
 {
-  "timestamp": "2026-12-24T23:31:29.512Z",
-  "timestamp_epoch": 1798155089,
+  "timestamp": "2026-12-25T05:52:28.082Z",
+  "timestamp_epoch": 1798177948,
   "source": "vxl-transito-ar",
-  "cantidad": 10,
+  "cantidad": 8,
   "items": [
-    {
-      "id": "elonce:Rosario Romero repasó las obras y desafíos de Para…",
-      "titulo": "Rosario Romero repasó las obras y desafíos de Paraná y brindó un mensaje de fin de año",
-      "categoria": "obras",
-      "tipo": "obra",
-      "fecha": "2026-12-24T00:00:00-03:00",
-      "fecha_raw": "2026-12-24T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "",
-      "calles": [
-        "Corrientes",
-        "Cabildo Abierto"
-      ],
-      "resumen": "Corrientes · Cabildo Abierto",
-      "descripcion": "Corrientes · Cabildo Abierto",
-      "enlace": "https://www.elonce.com/parana/rosario-romero-anuncio-cuando-comenzara-el-estacionamiento-medido-y-repaso-las-obras-y-desafios-de-parana.htm",
-      "lat": -31.725549985907072,
-      "lon": -60.525251049610766,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "calle tiene",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-25T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "solo ese día"
-      },
-      "vigente_hasta": "2026-12-25T02:59:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.725549985907072,
-              -60.525251049610766
-            ]
-          ],
-          "calle": "Corrientes",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "También se refirió a la obra provincial sobre el arroyo La Santiagueña, iniciada durante la gobernación de Gustavo Bordet y que actualmente ocasiona cortes en calle Corrientes.",
-          "entre": "",
-          "texto": "Corrientes"
-        },
-        {
-          "puntos": [
-            [
-              -31.734237020245402,
-              -60.500302745883694
-            ]
-          ],
-          "calle": "Cabildo Abierto",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Repavimentación",
-          "franja": "",
-          "ctx": "Asimismo, enumeró trabajos de pavimentación en Bajada Grande, tareas de bacheo y una obra de contención sobre el arroyo Colorado, en inmediaciones de calle Cabildo Abierto.",
-          "entre": "",
-          "texto": "Cabildo Abierto"
-        }
-      ],
-      "puntos": [
-        [
-          -31.725549985907072,
-          -60.525251049610766
-        ]
-      ]
-    },
     {
       "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-24T00:00:00-03:00",
-      "fecha_raw": "2026-12-24T00:00:00-03:00",
+      "fecha": "2026-12-25T00:00:00-03:00",
+      "fecha_raw": "2026-12-25T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -103,11 +30,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-23T03:00:00.000Z",
+        "hasta": "2027-01-24T03:00:00.000Z",
         "tipo": "estimada",
         "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-23T03:00:00.000Z",
+      "vigente_hasta": "2027-01-24T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -122,7 +49,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "jueves 24 de diciembre de 2026 28ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "viernes 25 de diciembre de 2026 24.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -138,7 +65,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "jueves 24 de diciembre de 2026 28ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "viernes 25 de diciembre de 2026 24.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -155,8 +82,8 @@
       "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-24T00:00:00-03:00",
-      "fecha_raw": "2026-12-24T00:00:00-03:00",
+      "fecha": "2026-12-25T00:00:00-03:00",
+      "fecha_raw": "2026-12-25T00:00:00-03:00",
       "horario": null,
       "motivo": "Mantenimiento de red cloacal",
       "franja": "",
@@ -175,11 +102,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2026-12-25T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "solo ese día"
+        "hasta": "2027-01-24T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2026-12-25T02:59:00.000Z",
+      "vigente_hasta": "2027-01-24T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -195,8 +122,6 @@
           "motivo": "Mantenimiento de red cloacal",
           "franja": "",
           "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
-          "vence": "2026-12-25T02:59:00.000Z",
-          "vigencia": "diaria",
           "entre": "",
           "texto": "25 de Mayo"
         }
@@ -325,70 +250,6 @@
         [
           -31.729742474037238,
           -60.524545354427055
-        ]
-      ]
-    },
-    {
-      "id": "elonce:Seis líneas de colectivos modificaron sus recorrid…",
-      "titulo": "Seis líneas de colectivos modificaron sus recorridos por los daños que dejó el temporal en Paraná",
-      "categoria": "accidentes",
-      "tipo": "choque",
-      "fecha": "2026-12-22T00:00:00-03:00",
-      "fecha_raw": "2026-12-22T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Desvío de tránsito",
-      "franja": "",
-      "calles": [
-        "Gobernador Crespo entre Los Robles y Esteban Echeverría"
-      ],
-      "resumen": "Gobernador Crespo entre Los Robles y Esteban Echeverría",
-      "descripcion": "Gobernador Crespo entre Los Robles y Esteban Echeverría",
-      "enlace": "https://www.elonce.com/parana/colectivos-en-parana-seis-lineas-con-desvios-tras-el-temporal.htm",
-      "lat": -31.716236,
-      "lon": -60.4827396,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "calle Gobernador",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-25T02:59:00.000Z",
-        "tipo": "explicita",
-        "detalle": "hasta el 25/12 02:59"
-      },
-      "vigente_hasta": "2026-12-25T02:59:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.716236,
-              -60.4827396
-            ],
-            [
-              -31.7180227,
-              -60.4831343
-            ]
-          ],
-          "calle": "Gobernador Crespo",
-          "desde": "Los Robles",
-          "hasta": "Esteban Echeverría",
-          "motivo": "Desvío de tránsito",
-          "franja": "",
-          "ctx": "Línea B Presenta inconvenientes sobre calle Gobernador Crespo, entre Los Robles y Esteban Echeverría, debido a la caída de árboles.",
-          "entre": "Los Robles y Esteban Echeverría",
-          "texto": "Gobernador Crespo entre Los Robles y Esteban Echeverría"
-        }
-      ],
-      "puntos": [
-        [
-          -31.716236,
-          -60.4827396
-        ],
-        [
-          -31.7180227,
-          -60.4831343
         ]
       ]
     },
@@ -638,11 +499,11 @@
       "km_desde": "31",
       "km_hasta": "34.",
       "vigencia": {
-        "hasta": "2026-12-25T02:59:00.000Z",
+        "hasta": "2026-12-26T02:59:00.000Z",
         "tipo": "diaria",
         "detalle": "boletín del día"
       },
-      "vigente_hasta": "2026-12-25T02:59:00.000Z",
+      "vigente_hasta": "2026-12-26T02:59:00.000Z",
       "fuente_tipo": "estado",
       "segmentos": [
         {
@@ -726,8 +587,8 @@
       "titulo": "RN 11 Santa Fe Waze ayer Nelson⇄Recreo map Ver mapa Corte total: Corte total por agua en calzada · Corte total…",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-24T23:29:33.174Z",
-      "fecha_raw": "2026-12-24T23:29:33.174Z",
+      "fecha": "2026-12-25T05:50:39.539Z",
+      "fecha_raw": "2026-12-25T05:50:39.539Z",
       "horario": null,
       "motivo": "Desvío de tránsito",
       "franja": "",
@@ -744,11 +605,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2026-12-25T23:29:33.174Z",
+        "hasta": "2026-12-26T05:50:39.539Z",
         "tipo": "estimada",
         "detalle": "estimado: ruta (24 h)"
       },
-      "vigente_hasta": "2026-12-25T23:29:33.174Z",
+      "vigente_hasta": "2026-12-26T05:50:39.539Z",
       "fuente_tipo": "estado",
       "segmentos": [],
       "puntos": null

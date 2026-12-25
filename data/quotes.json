@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T23:26:04.768Z",
-  "timestamp_epoch": 1798154764,
+  "last_updated": "2026-12-25T05:47:09.846Z",
+  "timestamp_epoch": 1798177629,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -11,7 +11,7 @@
       "nombre": "Oficial",
       "compra": 1605,
       "venta": 1655,
-      "fechaActualizacion": "2026-12-24T18:05:00.000Z",
+      "fechaActualizacion": "2026-12-24T18:55:00.000Z",
       "variacion": 0
     },
     {
@@ -20,7 +20,7 @@
       "nombre": "Blue",
       "compra": 1685,
       "venta": 1705,
-      "fechaActualizacion": "2026-12-24T21:05:00.000Z",
+      "fechaActualizacion": "2026-12-24T23:25:00.000Z",
       "variacion": 0
     },
     {
@@ -29,8 +29,8 @@
       "nombre": "Bolsa",
       "compra": 1597,
       "venta": 1928.8,
-      "fechaActualizacion": "2026-12-24T21:05:00.000Z",
-      "variacion": 15.98
+      "fechaActualizacion": "2026-12-24T23:25:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -38,7 +38,7 @@
       "nombre": "Contado con liquidación",
       "compra": 1748.8,
       "venta": 1751.3,
-      "fechaActualizacion": "2026-12-24T21:05:00.000Z",
+      "fechaActualizacion": "2026-12-24T23:25:00.000Z",
       "variacion": 0
     },
     {
@@ -56,8 +56,8 @@
       "nombre": "Cripto",
       "compra": 1744.32,
       "venta": 1749.86,
-      "fechaActualizacion": "2026-12-24T21:05:00.000Z",
-      "variacion": -0.06
+      "fechaActualizacion": "2026-12-24T23:25:00.000Z",
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -65,12 +65,12 @@
       "nombre": "Tarjeta",
       "compra": 2086.5,
       "venta": 2151.5,
-      "fechaActualizacion": "2026-12-24T18:05:00.000Z",
+      "fechaActualizacion": "2026-12-24T18:55:00.000Z",
       "variacion": 0
     }
   ],
   "dolares_cierre": {
-    "fecha_ultimo": "2026-12-24",
+    "fecha_ultimo": "2026-12-25",
     "ultimo_del_dia": {
       "oficial": 1655,
       "blue": 1705,
@@ -80,14 +80,14 @@
       "cripto": 1749.86,
       "tarjeta": 2151.5
     },
-    "fecha_cierre": "2026-12-23",
+    "fecha_cierre": "2026-12-24",
     "cierre_anterior": {
       "oficial": 1655,
       "blue": 1705,
-      "bolsa": 1663.1,
+      "bolsa": 1928.8,
       "contadoconliqui": 1751.3,
       "mayorista": 1629,
-      "cripto": 1750.9,
+      "cripto": 1749.86,
       "tarjeta": 2151.5
     }
   },
@@ -131,7 +131,6 @@
   ],
   "historial": {
     "PAMPA ENERGÍA": [
-      4327.5,
       4360,
       4397.5,
       4440,
@@ -153,10 +152,10 @@
       4912.5,
       5090,
       5120,
-      5100
+      5100,
+      5115
     ],
     "YPF": [
-      5800,
       5835,
       5735,
       5620,
@@ -178,10 +177,10 @@
       6330,
       6575,
       6790,
-      6605
+      6605,
+      6650
     ],
     "GRP FIN GALICIA": [
-      4552.5,
       4557.5,
       4610,
       4755,
@@ -203,7 +202,8 @@
       5590,
       5675,
       5695,
-      5635
+      5635,
+      5605
     ],
     "AL30 (BONO)": [
       85250,
@@ -232,7 +232,6 @@
       85350
     ],
     "CRESUD (AGRO)": [
-      1406,
       1413,
       1430,
       1466,
@@ -254,10 +253,10 @@
       1498,
       1511,
       1481,
-      1532
+      1532,
+      1527
     ],
     "MOLINOS AGRO": [
-      1940,
       1910,
       1955,
       1925,
@@ -279,7 +278,8 @@
       2585,
       2560,
       2475,
-      2570
+      2570,
+      2575
     ]
   }
 }

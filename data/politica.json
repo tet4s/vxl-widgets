@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-24T23:28:20.890Z",
-  "timestamp_epoch": 1798154900,
-  "total_noticias": 111,
+  "last_updated": "2026-12-25T05:49:28.513Z",
+  "timestamp_epoch": 1798177768,
+  "total_noticias": 112,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 31
+      "total": 32
     },
     {
       "id": "obras",
@@ -29,7 +29,7 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 41
+      "total": 42
     },
     {
       "id": "santa_fe",
@@ -64,17 +64,17 @@
   ],
   "noticias": [
     {
-      "titulo": "Día Histórico: se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial",
+      "titulo": "DICTAMEN DE MAYORÍA AL PROYECTO DE LEY DE COMBATE CONTRA EL JUEGO ILEGAL",
       "resumen": "",
-      "titulo_info": "Se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial en una sesión histórica",
+      "titulo_info": "Emitieron dictamen de mayoría al proyecto de ley de combate contra el juego ilegal en la legislatura",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-24T23:26:17.065Z",
-      "jurisdiccion": "formosa",
+      "fecha": "2026-12-25T05:47:31.919Z",
+      "jurisdiccion": "nacional",
       "categorias": [
         "leyes"
       ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/279/da-histrico-se-sancion-la-ley-que-declara-la-necesidad-de-reforma-de-la-constitucin-provincial",
-      "fuente": "Legislatura Formosa"
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/webjuegoilegal151226a.jpeg",
+      "fuente": "Diputados Nación"
     },
     {
       "titulo": "OBTUVO DICTAMEN DE MAYORÍA EL PROYECTO QUE REGULA LOS BIOCOMBUSTIBLES",
@@ -88,6 +88,19 @@
       ],
       "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/abiocombustibles021226.jpeg",
       "fuente": "Diputados Nación"
+    },
+    {
+      "titulo": "Día Histórico: se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial",
+      "resumen": "",
+      "titulo_info": "Se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial en una sesión histórica",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-24T23:26:17.065Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/279/da-histrico-se-sancion-la-ley-que-declara-la-necesidad-de-reforma-de-la-constitucin-provincial",
+      "fuente": "Legislatura Formosa"
     },
     {
       "titulo": "Paraná: Se abrió la licitación para la finalización de la Nueva Avenida Urbana",
@@ -365,7 +378,7 @@
     },
     {
       "titulo": "Aguas Santafesinas: una gestión “eficiente y ordenada”, con más de 140 obras en las 15 ciudades donde presta servicios",
-      "resumen": "El gobernador también habilitó la ampliación del acceso al agua potable en el norte santafesino. Las obras demandaron una inversión provincial superior a los 35.000 millones de pesos y benefician a comunidades de los departamentos Vera y General Obligado.",
+      "resumen": "Durante una audiencia pública en Rosario, se expusieron la evolución de los servicios de agua potable y desagües cloacales desde 2023, las inversiones realizadas y en ejecución, y los fundamentos del nuevo régimen tarifario.",
       "titulo_info": "Aguas Santafesinas ejecuta más de 140 obras presupuestadas en más de 22.600 millones de pesos para mejorar el suministro eléctrico en el área central",
       "titulo_info_src": "llm",
       "fecha": "2026-12-23T16:51:27.394Z",
