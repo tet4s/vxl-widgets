@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T18:02:47.981Z",
-  "timestamp_epoch": 1798308167,
+  "last_updated": "2026-12-26T21:44:22.219Z",
+  "timestamp_epoch": 1798321462,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
@@ -12,41 +12,30 @@
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 11
+      "total": 12
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 11
+      "total": 9
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 8
+      "total": 7
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 17
+      "total": 19
     }
   ],
   "noticias": [
     {
-      "titulo": "Identificaron al peatón atropellado en Gualeguaychú e imputaron al conductor",
+      "titulo": "Identificaron a la víctima del femicidio en Entre Ríos y secuestraron un arma blanca",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/identificaron-al-peaton-que-murio-atropellado-en-gualeguaychu-e-imputaron-al-conductor-por-homicidio-culposo.htm",
-      "fecha": "2026-12-26T18:02:10.556Z",
-      "fuente": "Elonce",
-      "lugar": "Gualeguaychú",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Secuestraron más de una tonelada de droga en Corrientes por millones",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-mas-de-una-tonelada-de-droga-en-corrientes-valuada-en-4-820-millones.htm",
-      "fecha": "2026-12-26T18:02:10.556Z",
+      "url": "https://www.elonce.com/policiales/femicidio-identificaron-a-la-victima-secuestraron-un-cuchillo-y-revelaron-detalles-del-crimen.htm",
+      "fecha": "2026-12-26T21:43:45.483Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,10 +43,43 @@
       ]
     },
     {
-      "titulo": "Investigan un posible femicidio en San José y demoraron a la ex pareja",
+      "titulo": "Imputaron al conductor que atropelló y mató a un peatón en Gualeguaychú",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/identificaron-al-peaton-que-murio-atropellado-en-gualeguaychu-e-imputaron-al-conductor-por-homicidio-culposo.htm",
+      "fecha": "2026-12-26T21:43:45.483Z",
+      "fuente": "Elonce",
+      "lugar": "Gualeguaychú",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Secuestraron más de una tonelada de droga en Corrientes por millones de pesos",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/secuestraron-mas-de-una-tonelada-de-droga-en-corrientes-valuada-en-4-820-millones.htm",
+      "fecha": "2026-12-26T21:43:45.483Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "La policía registró una Navidad sin graves incidentes y ya se prepara para Año Nuevo",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/operativos-policiales-navidad-sin-incidentes-de-gravedad-y-preparativos-para-ano-nuevo.htm",
+      "fecha": "2026-12-26T21:43:45.483Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Investigan un femicidio en San José y demoraron a la ex pareja de la mujer hallada muerta",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/hallaron-muerta-a-una-mujer-en-san-jose-e-investigan-un-posible-femicidio-demoraron-a-su-ex-pareja.htm",
-      "fecha": "2026-12-26T18:02:10.556Z",
+      "fecha": "2026-12-26T21:43:45.483Z",
       "fuente": "Elonce",
       "lugar": "San José",
       "categorias": [
@@ -68,7 +90,7 @@
       "titulo": "Rescataron a un herido grave en una zona inundada de Bajada Grande",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/rescataron-a-una-persona-lesionada-de-gravedad-en-una-zona-inundada-de-bajada-grande.htm",
-      "fecha": "2026-12-26T18:02:10.556Z",
+      "fecha": "2026-12-26T21:43:45.483Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,10 +98,10 @@
       ]
     },
     {
-      "titulo": "Tres personas murieron en Entre Ríos por dos choques y la caída de un rayo",
+      "titulo": "Tres personas murieron en Entre Ríos por dos choques fatales y la caída de un rayo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-siniestros-viales-fatales-y-la-caida-de-un-rayo-provocaron-la-muerte-de-tres-personas-en-entre-rios.htm",
-      "fecha": "2026-12-26T18:02:10.556Z",
+      "fecha": "2026-12-26T21:43:45.483Z",
       "fuente": "Elonce",
       "lugar": "Viale",
       "categorias": [
@@ -87,10 +109,10 @@
       ]
     },
     {
-      "titulo": "Bomberos apagaron un incendio en el tablero eléctrico de una metalúrgica",
+      "titulo": "Tres dotaciones de bomberos apagaron un incendio en una metalúrgica",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-incendio-en-un-tablero-electrico-de-una-metalurgica-movilizo-a-tres-dotaciones-de-bomberos.htm",
-      "fecha": "2026-12-26T18:02:10.556Z",
+      "fecha": "2026-12-26T21:43:45.483Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,10 +120,10 @@
       ]
     },
     {
-      "titulo": "Un peatón de 27 años quedó grave tras ser embestido en la Ruta 168",
+      "titulo": "Un peatón de 27 años quedó grave tras ser embestido por una camioneta en la Ruta 168",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/grave-siniestro-vial-en-santa-fe-un-peaton-de-27-anos-fue-embestido-por-una-camioneta-en-ruta-168.htm",
-      "fecha": "2026-12-26T18:02:10.556Z",
+      "fecha": "2026-12-26T21:43:45.483Z",
       "fuente": "Elonce",
       "lugar": "Santa Fe",
       "categorias": [
@@ -109,10 +131,21 @@
       ]
     },
     {
-      "titulo": "Identificaron al pibe que murió en el vuelco cerca de Villa Elisa",
+      "titulo": "Detuvieron borracho a un hombre que rompió la terminal de Concordia y agredió a un policía",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/concordia-ingreso-violentamente-a-la-terminal-agredio-a-un-policia-y-dio-positivo-en-alcoholemia.htm",
+      "fecha": "2026-12-26T21:43:45.483Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Identificaron al adolescente que murió en un vuelco cerca de Villa Elisa",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/identificaron-al-adolescente-que-murio-tras-un-violento-vuelco-en-cercanias-de-villa-elisa.htm",
-      "fecha": "2026-12-26T18:02:10.556Z",
+      "fecha": "2026-12-26T21:43:45.483Z",
       "fuente": "Elonce",
       "lugar": "Villa Elisa",
       "categorias": [
@@ -120,10 +153,10 @@
       ]
     },
     {
-      "titulo": "Chocaron contra un auto estacionado y volcaron en Concordia",
+      "titulo": "Chocaron contra un auto estacionado y volcaron en dos accidentes distintos en Concordia",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-fuertes-accidentes-en-concordia-un-choque-contra-un-vehiculo-estacionado-y-un-vuelco.htm",
-      "fecha": "2026-12-26T18:02:10.556Z",
+      "fecha": "2026-12-26T21:43:45.483Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -131,7 +164,29 @@
       ]
     },
     {
-      "titulo": "Viajaba en remís con cocaína y lo detuvieron en un operativo en la ruta",
+      "titulo": "Lo detuvieron tras simular comprarle por WhatsApp el arma que ofrecía",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/ofrecia-un-arma-de-fuego-por-whatsapp-y-fue-detenido-tras-simular-una-compra.htm",
+      "fecha": "2026-12-26T21:43:45.483Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Incendio en Tierra Santa: bomberos trabajan en el predio y dos empleados recibieron asistencia",
+      "descripcion": "Dos empleados requirieron asistencia médica en el predio de Costanera Norte mientras los bomberos combatían el fuego. Esperan peritajes para saber el origen.",
+      "url": "https://www.ellitoral.com/sucesos/tierrasanta-incendio-costaneranorte-same-bomberos-ciudaddebuenosaires-parquetematico_0_ZvoRYUfst1.html",
+      "fecha": "2026-12-26T21:11:25.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un pasajero que llevaba cocaína en un remís interceptado por la policía",
       "descripcion": "El pasajero, de 36 años y oriundo de Sunchales, fue interceptado durante un operativo vehicular de la Guardia Provincial. El conductor, de 56 años, también fue trasladado a una dependencia policial y quedó a disposición de la Justicia.",
       "url": "https://www.ellitoral.com/sucesos/viajaba-remis-envoltorios-cocaina-termino-detenido-lehmann_0_EgT9QcTpGT.html",
       "fecha": "2026-12-26T15:13:28.000Z",
@@ -148,28 +203,6 @@
       "fecha": "2026-12-26T15:00:00.000Z",
       "fuente": "Análisis Digital",
       "lugar": "Colón",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre borracho que entró a la fuerza a la terminal y agredió a un policía",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/concordia-ingreso-violentamente-a-la-terminal-agredio-a-un-policia-y-dio-positivo-en-alcoholemia.htm",
-      "fecha": "2026-12-26T12:53:28.777Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre que vendía un arma por WhatsApp tras fingir una compra",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/ofrecia-un-arma-de-fuego-por-whatsapp-y-fue-detenido-tras-simular-una-compra.htm",
-      "fecha": "2026-12-26T12:53:28.777Z",
-      "fuente": "Elonce",
-      "lugar": "",
       "categorias": [
         "detenciones"
       ]
@@ -230,7 +263,7 @@
       ]
     },
     {
-      "titulo": "Un hombre de 60 años volcó con su auto en la Ruta 11 y salió ileso",
+      "titulo": "Un conductor de Coronda volcó con su auto en la Ruta 11 a la altura de Desvío Arijón",
       "descripcion": "El siniestro ocurrió a la altura del kilómetro 430, en jurisdicción de Desvío Arijón. El conductor, un hombre de 60 años oriundo de Coronda, perdió el control del Fiat Cronos y terminó en una cuneta.",
       "url": "https://www.ellitoral.com/sucesos/manana-navidad-ruta-11-despisto-volco-auto-salio-ileso_0_fHP6RNw58D.html",
       "fecha": "2026-12-26T12:48:50.000Z",
@@ -340,7 +373,7 @@
       ]
     },
     {
-      "titulo": "Daniel Enz analiza los posibles cambios en el Superior Tribunal de Justicia",
+      "titulo": "Analizan posibles cambios en la integración del Superior Tribunal de Justicia",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/25/los-cambios-que-podrian-producirse-en-el-superior-tribunal-de-justicia",
       "fecha": "2026-12-25T15:00:00.000Z",
@@ -656,39 +689,6 @@
       "lugar": "Federación",
       "categorias": [
         "hechos"
-      ]
-    },
-    {
-      "titulo": "Robaron plata de un estudio juridico en el centro de Santa Fe tras destrozar lascamaras",
-      "descripcion": "Los delincuentes ingresaron a un estudio jurídico ubicado en Corrientes al 3200, revolvieron distintas oficinas y escaparon con una importante suma de dinero que estaba guardada en un cajón. También dañaron los equipos de grabación de las cámaras de seguridad.",
-      "url": "https://www.ellitoral.com/sucesos/audaz-robo-estudio-juridico-escribania-centro-santafesino_0_zFU5DH5xdq.html",
-      "fecha": "2026-12-22T18:23:56.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Santa Fe",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Revisarán la preventiva de los detenidos por el crimen de Jazmina",
-      "descripcion": "Una mujer de 28 y un hombre de 33 años están detenidos desde noviembre, imputados como coautores del homicidio ocurrido en una precaria vivienda de barrio Alvear. La defensa solicitó medidas alternativas, que serán analizadas por la jueza Martha Feijoó.",
-      "url": "https://www.ellitoral.com/sucesos/camara-revisara-prision-preventiva-pareja-acusada-crimen-jazmina-canon-tribunales-santafe_0_NuAT6wqycH.html",
-      "fecha": "2026-12-22T16:48:12.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Condenaron a hasta diez años de prisión a los acusados por la muerte de Maradona",
-      "descripcion": "El fallo alcanzó a los seis imputados: Leopoldo Luque, Agustina Cosachov, Nancy Forlini, Carlos Díaz, Mariano Perroni y Ricardo Almirón, con penas de entre 3 y 10 años.",
-      "url": "https://www.ellitoral.com/sucesos/diegomaradona-leopoldoluque-agustinacosachov-condena-homicidiosimple-veredicto-prision_0_WQUtkaruOW.html",
-      "fecha": "2026-12-22T15:37:28.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "causas"
       ]
     }
   ]
