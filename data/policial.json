@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-26T05:43:51.467Z",
-  "timestamp_epoch": 1798263831,
+  "last_updated": "2026-12-26T12:54:17.993Z",
+  "timestamp_epoch": 1798289657,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 12
+      "total": 13
     },
     {
       "id": "allanamientos",
@@ -17,7 +17,7 @@
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 11
+      "total": 10
     },
     {
       "id": "causas",
@@ -32,10 +32,21 @@
   ],
   "noticias": [
     {
-      "titulo": "Tres muertos en Entre Ríos por dos choques y la caída de un rayo",
+      "titulo": "Rescataron a un herido grave en una zona inundada de Bajada Grande",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/rescataron-a-una-persona-lesionada-de-gravedad-en-una-zona-inundada-de-bajada-grande.htm",
+      "fecha": "2026-12-26T12:53:28.777Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Tres personas murieron en choques y por la caída de un rayo en Entre Ríos",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-siniestros-viales-fatales-y-la-caida-de-un-rayo-provocaron-la-muerte-de-tres-personas-en-entre-rios.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "Viale",
       "categorias": [
@@ -46,7 +57,7 @@
       "titulo": "Tres dotaciones de bomberos apagaron un incendio en una metalúrgica",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-incendio-en-un-tablero-electrico-de-una-metalurgica-movilizo-a-tres-dotaciones-de-bomberos.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,10 +65,10 @@
       ]
     },
     {
-      "titulo": "Un peatón de 27 años fue atropellado por una camioneta en la Ruta 168",
+      "titulo": "Una camioneta atropelló a un peatón de 27 años en la Ruta 168",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/grave-siniestro-vial-en-santa-fe-un-peaton-de-27-anos-fue-embestido-por-una-camioneta-en-ruta-168.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "Santa Fe",
       "categorias": [
@@ -65,10 +76,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron en la terminal de Concordia a un hombre ebrio que atacó a un policía",
+      "titulo": "Detuvieron a un hombre borracho que entró a la fuerza a la terminal y agredió a un policía",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/concordia-ingreso-violentamente-a-la-terminal-agredio-a-un-policia-y-dio-positivo-en-alcoholemia.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -76,10 +87,10 @@
       ]
     },
     {
-      "titulo": "Identificaron al adolescente que murió en el vuelco cerca de Villa Elisa",
+      "titulo": "Identificaron al adolescente que murió en un vuelco cerca de Villa Elisa",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/identificaron-al-adolescente-que-murio-tras-un-violento-vuelco-en-cercanias-de-villa-elisa.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "Villa Elisa",
       "categorias": [
@@ -87,10 +98,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un hombre que vendía un arma por WhatsApp tras pactar una falsa compra",
+      "titulo": "Detuvieron a un hombre que vendía un arma por WhatsApp tras fingir una compra",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/ofrecia-un-arma-de-fuego-por-whatsapp-y-fue-detenido-tras-simular-una-compra.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,10 +109,10 @@
       ]
     },
     {
-      "titulo": "Un hombre fue apuñalado en una pelea y hay un detenido por el ataque",
+      "titulo": "Detuvieron a un sospechoso tras apuñalar a un hombre y perforarle un pulmón",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/apunalaron-a-un-hombre-durante-una-pelea-y-le-perforaron-un-pulmon-hay-un-detenido.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -109,10 +120,10 @@
       ]
     },
     {
-      "titulo": "Condenan a 19 años de cárcel a una mujer trans por abusos y ordenan anular su cambio de identidad",
+      "titulo": "Condenaron a 19 años de cárcel a una mujer trans por abusos y revocaron su DNI",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/condenaron-a-19-anos-de-carcel-a-una-mujer-trans-por-abusar-de-siete-presas-y-ordenaron-anular-su-cambio-de-nombre-y-sexo.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -120,10 +131,10 @@
       ]
     },
     {
-      "titulo": "Un prefecto olvidó su arma en el horno al calentar una pizza y provocó disparos",
+      "titulo": "Un prefecto dejó un arma en el horno para calentar pizza y se disparó sola",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-prefecto-quiso-calentar-una-pizza-y-olvido-que-habia-dejado-su-arma-dentro-del-horno.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -131,10 +142,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron otra vez en San Salvador a un ladrón con antecedentes por robar cables",
+      "titulo": "Detuvieron otra vez a un ladrón con antecedentes por robar cables en San Salvador",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-con-antecedentes-que-llevaba-cables.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -142,10 +153,10 @@
       ]
     },
     {
-      "titulo": "Secuestraron más de 900 kilos de cocaína tras un tiroteo en un peaje",
+      "titulo": "Confirman que secuestraron más de 900 kilos de cocaína tras el tiroteo en el peaje",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/golpe-narco-secuestraron-900-kilos-de-cocaina-tras-tiroteo-en-peaje.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -153,14 +164,36 @@
       ]
     },
     {
-      "titulo": "Un camión despistó y volcó en la Autovía Artigas a causa de un espejo de agua",
+      "titulo": "Un camión volcó en la Autovía Artigas tras despistar por un espejo de agua",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/volco-un-camion-que-transportaba-carne-en-la-autovia-artigas.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
+      "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "accidentes"
+      ]
+    },
+    {
+      "titulo": "Un hombre de 60 años de Coronda volcó con su auto en la Ruta 11 y salió ileso",
+      "descripcion": "El siniestro ocurrió a la altura del kilómetro 430, en jurisdicción de Desvío Arijón. El conductor, un hombre de 60 años oriundo de Coronda, perdió el control del Fiat Cronos y terminó en una cuneta.",
+      "url": "https://www.ellitoral.com/sucesos/manana-navidad-ruta-11-despisto-volco-auto-salio-ileso_0_fHP6RNw58D.html",
+      "fecha": "2026-12-26T12:48:50.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Secuestraron armas y hubo detenidos por peleas y disparos en la región",
+      "descripcion": "Los hechos ocurrieron en La Guardia, el norte de Santa Fe y Santo Tomé. Hubo secuestros de pistolas y revólveres, aprehensiones y dos adolescentes de menos de 15 años involucrados en uno de los procedimientos.",
+      "url": "https://www.ellitoral.com/sucesos/navidad-disparos-amenazas-menores-armados-episodios-armas-fuego-region_0_EKEl4CY86O.html",
+      "fecha": "2026-12-26T12:03:17.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
       ]
     },
     {
@@ -208,7 +241,7 @@
       ]
     },
     {
-      "titulo": "Funcionarios provinciales felicitaron a los policías que hicieron guardia en Navidad",
+      "titulo": "Cococcioni y la jefa policial saludaron a los agentes que trabajaron en Navidad",
       "descripcion": "El ministro de Seguridad de Santa Fe, acompañado por la jefa de la Unidad Regional I, Margarita Romero, recorrió sectores alcanzados por el operativo especial y felicitó personalmente a los efectivos que permanecieron de guardia durante las fiestas. El dispositivo incluyó patrul…",
       "url": "https://www.ellitoral.com/sucesos/pablo-cococcioni-jefa-uri-saludaron-policias-trabajaron-nochebuena-navidad_0_P9yg3N6jWK.html",
       "fecha": "2026-12-25T23:42:06.000Z",
@@ -219,7 +252,7 @@
       ]
     },
     {
-      "titulo": "Dos choques en la madrugada del 25 de diciembre dejaron heridos graves en Santa Fe",
+      "titulo": "Dos choques en la madrugada de Navidad en Santa Fe dejaron heridos graves",
       "descripcion": "Dos accidentes ocurridos con apenas cinco minutos de diferencia marcaron la madrugada del 25 de diciembre. En jurisdicción de La Guardia, una Amarok embistió a dos jóvenes que intentaban cruzar la Ruta Provincial 1. Uno de ellos resultó herido grave. En otro episodio, un motocic…",
       "url": "https://www.ellitoral.com/sucesos/navidad-accidentada-siniestros-viales-dejaron-heridos-graves-santa-fe_0_RuyYbmZbOo.html",
       "fecha": "2026-12-25T22:20:47.000Z",
@@ -263,7 +296,7 @@
       ]
     },
     {
-      "titulo": "Analizan posibles modificaciones en el Superior Tribunal de Justicia",
+      "titulo": "Daniel Enz analiza los posibles cambios en el Superior Tribunal de Justicia",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/25/los-cambios-que-podrian-producirse-en-el-superior-tribunal-de-justicia",
       "fecha": "2026-12-25T15:00:00.000Z",
@@ -271,28 +304,6 @@
       "lugar": "",
       "categorias": [
         "causas"
-      ]
-    },
-    {
-      "titulo": "Balean una casa en barrio Yapeyú y una mujer resulta herida",
-      "descripcion": "El ataque ocurrió durante la tarde en una vivienda de María de Sanabria al 9600. Una mujer de 28 años habría sufrido un roce en uno de sus tobillos y entregó a los uniformados un elemento que sería un proyectil. Los moradores señalaron que el episodio podría estar relacionado co…",
-      "url": "https://www.ellitoral.com/sucesos/barrio-yapeyu-disparos-vivienda-presunta-deuda-mujer-herida_0_40fZ3tG2tP.html",
-      "fecha": "2026-12-25T14:24:58.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Le roban la moto a un hombre en barrio Siete Jefes y le disparan",
-      "descripcion": "Un hombre de 41 años fue atacado por varios delincuentes que llegaron en motocicleta hasta Laprida al 4400. Lo amenazaron con un arma de fuego, le sustrajeron una Honda Wave negra y antes de escapar le dispararon. La víctima fue trasladada al hospital Cullen y posteriormente rec…",
-      "url": "https://www.ellitoral.com/sucesos/barrio-jefes-robaron-moto-pegaron-tiro-mano_0_vxxHC260ry.html",
-      "fecha": "2026-12-25T13:52:17.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
       ]
     },
     {
@@ -340,7 +351,7 @@
       ]
     },
     {
-      "titulo": "Evalúan el impacto judicial de dichos de Milei sobre una criptomoneda",
+      "titulo": "Evalúan el impacto judicial de los dichos de Milei sobre Novelli y Davis",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/24/libra-que-impacto-judicial-pueden-tener-las-declaraciones-de-milei-sobre-su-acuerdo-con-novelli-y-davis",
       "fecha": "2026-12-24T15:00:00.000Z",
@@ -645,17 +656,6 @@
       "lugar": "Paraná",
       "categorias": [
         "hechos"
-      ]
-    },
-    {
-      "titulo": "Familiares de Maradona e imputados estarán presentes cuando se conozca el veredicto",
-      "descripcion": "Dalma, Gianinna, Jana y sus hermanos acompañarán la audiencia junto a Verónica Ojeda, las hermanas del astro y los seis imputados que esperan la resolución judicial.",
-      "url": "https://www.ellitoral.com/sucesos/diegoarmandomaradona-veredicto-sanisidro-juicio-agustinacosachov_0_CKDq2fw8D5.html",
-      "fecha": "2026-12-22T12:29:45.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
       ]
     },
     {

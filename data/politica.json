@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-26T05:43:10.676Z",
-  "timestamp_epoch": 1798263790,
-  "total_noticias": 111,
+  "last_updated": "2026-12-26T12:53:28.319Z",
+  "timestamp_epoch": 1798289608,
+  "total_noticias": 115,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 31
+      "total": 33
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 29
+      "total": 30
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 46
+      "total": 48
     },
     {
       "id": "elecciones",
@@ -29,12 +29,12 @@
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 44
+      "total": 46
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 16
+      "total": 17
     },
     {
       "id": "entre_rios",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 22
+      "total": 23
     },
     {
       "id": "chaco",
@@ -63,6 +63,46 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Nueva encuesta: cómo está la pelea para gobernador en una de los provincias más anti K del país",
+      "resumen": "",
+      "titulo_info": "Una nueva encuesta releva cómo está la pelea electoral para gobernador en una de las provincias más anti K del país",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-26T12:51:41.709Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El puente sobre el arroyo Pindaytí se habilitará en las primeras semanas de 2027",
+      "resumen": "El cruce de la ruta provincial 2 ya permite el paso bajo medidas especiales de seguridad. Vialidad comenzó a asfaltar el acceso del lado de Colonia Aurora y aún debe completar la pavimentación del puente y la señalización.",
+      "titulo_info": "Vialidad habilitará en las primeras semanas de 2027 el puente sobre el arroyo Pindaytí en la ruta provincial 2",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-26T12:51:41.431Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/26/935841-el-puente-sobre-el-arroyo-pindayti-se-habilitara-en-las-primeras-semanas-de-2027",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Farías: \"Voté la Ley del Presupuesto cuando el Senado incluyó en el texto el acuerdo con los rectores",
+      "resumen": "El socialista santafesino explicó las diferencias entre lo aprobado en primera y en segunda instancia en la Cámara de Diputados. También avaló las reformas de la Cámara Alta al llamado Super RIGI y la ley de Cabotaje. Dudas sobre el acuerdo con Estados Unidos.",
+      "titulo_info": "El diputado santafesino Farías defendió su voto a la Ley del Presupuesto luego de que el Senado incluyera el acuerdo con los rectores",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-26T09:30:37.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/presupuesto2027-camaradediputados-superrigi-santafe-pablofarias-leydecabotaje_0_K7ejOk94Om.html",
+      "fuente": "El Litoral Política"
+    },
     {
       "titulo": "Sáenz exigió a Transener obras de infraestructura para garantizar el servicio eléctrico en el norte argentino",
       "resumen": "Tras un nuevo apagón generalizado que afectó a Salta y a Jujuy, Tucumán y Catamarca, el gobernador Gustavo Sáenz. Cuestionó que se responsabilice a los usuarios por el uso de aires acondicionados convencionales y anunció denuncias ante CAMMESA y los organismos de control.",
@@ -114,6 +154,19 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/25/935751-joven-termino-con-su-moto-en-el-agua-tras-despistar-en-el-puente-zaiman-de-posadas",
       "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Límites y controles. Polémica en Mendoza por cambios a la Ley de Acceso a la Información Pública",
+      "resumen": "El proyecto, que ya tiene media sanción, busca que se justifique el pedido de datos e incorpora causales de rechazo; advierten sobre un retroceso en transparencia y garantías",
+      "titulo_info": "El proyecto de modificación a la Ley de Acceso a la Información Pública ya tiene media sanción en Mendoza entre polémicas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-25T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/polemica-en-mendoza-por-cambios-a-la-ley-de-acceso-a-la-informacion-publica-nid25122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "Misiones. El intendente de Posadas se anota en la pelea por la gobernación y complica a Passalacqua",
