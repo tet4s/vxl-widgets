@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T12:53:28.319Z",
-  "timestamp_epoch": 1798289608,
-  "total_noticias": 115,
+  "last_updated": "2026-12-26T18:02:09.613Z",
+  "timestamp_epoch": 1798308129,
+  "total_noticias": 111,
   "window_days": 7,
   "categorias": [
     {
@@ -12,24 +12,24 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 30
+      "total": 28
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 48
+      "total": 45
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 15
+      "total": 16
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 46
+      "total": 42
     },
     {
       "id": "santa_fe",
@@ -39,7 +39,7 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 16
+      "total": 17
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 23
+      "total": 22
     },
     {
       "id": "chaco",
@@ -64,17 +64,43 @@
   ],
   "noticias": [
     {
-      "titulo": "Nueva encuesta: cómo está la pelea para gobernador en una de los provincias más anti K del país",
-      "resumen": "",
-      "titulo_info": "Una nueva encuesta releva cómo está la pelea electoral para gobernador en una de las provincias más anti K del país",
+      "titulo": "Pullaro sobre la nueva Ley de Biocombustibles: “Es más empleo, industria y crecimiento económico para Santa Fe y el país”",
+      "resumen": "“Es un triunfo inmenso para nuestra provincia”, afirmó el gobernador a través de un video publicado en sus redes sociales.",
+      "titulo_info": "El gobernador Pullaro destacó la nueva Ley de Biocombustibles como un triunfo para el empleo y la industria de Santa Fe y el país",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-26T12:51:41.709Z",
+      "fecha": "2026-12-26T18:01:31.573Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288235/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "UCR Activa cuestionó a los legisladores radicales por acompañar \"ciegamente\" la reforma electoral de Frigerio",
+      "resumen": "",
+      "titulo_info": "El espacio UCR Activa cuestionó a los legisladores radicales por acompañar la reforma electoral impulsada por Frigerio",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-26T17:59:57.028Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/26/484224-ucr-activa-cuestiono-a-los-legisladores-radicales-por-acompanar-ciegamente-la-reforma-electoral-de-frigerio",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Reforma electoral. Sin las PASO, anticipan más candidatos, pero una disputa polarizada y con un voto útil más temprano",
+      "resumen": "Especialistas consultados por LA NACION advierten que los cambios pueden multiplicar los postulantes sin que eso implique una mayor dispersión del voto; los ciudadanos tendrán menos información para decidir en primera vuelta",
+      "titulo_info": "Especialistas advierten que la eliminación de las PASO multiplicará los candidatos y polarizará la disputa electoral generando un voto útil más temprano",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-26T15:00:00.000Z",
       "jurisdiccion": "nacional",
       "categorias": [
-        "gobierno"
+        "elecciones"
       ],
-      "url": "",
-      "fuente": "Clarín Política"
+      "url": "https://www.lanacion.com.ar/politica/elecciones-2027-sin-paso-preven-mas-candidatos-pero-no-menos-polarizacion-nid26122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "El puente sobre el arroyo Pindaytí se habilitará en las primeras semanas de 2027",
@@ -1490,84 +1516,6 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Bouquet: la gestión de Pullaro retomó la construcción de 18 viviendas abandonadas por Nación",
-      "resumen": "Fue en un acto realizado en el Estadio Invencible Rosario. En esta primera entrega se distribuyeron desde colchones a desfibriladores, pasando por equipamiento deportivo de más de 10 disciplinas.",
-      "titulo_info": "El gobierno provincial retomó la construcción de dieciocho viviendas abandonadas por la Nación en el departamento Bouquet",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-20T19:18:01.322Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288276/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Horacio Marín dijo que Mauricio Macri le complicó la vida cuando lo sugirió como jefe de Gabinete: “No habló conmigo y no es lo que quiero hacer”",
-      "resumen": "",
-      "titulo_info": "Horacio Marín rechazó los rumores sobre su posible llegada como jefe de Gabinete tras las declaraciones de Mauricio Macri",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-20T18:15:39.362Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Se inició la circulación controlada en el puente Piray Guazú mientras la crecida del Paraná avanza",
-      "resumen": "Funcionará un operativo especial con circulación de una sola mano en el viaducto que une Puerto Piray con Eldorado, bajo el mismo esquema que rige en el puente Paranay.",
-      "titulo_info": "Vialidad habilitó la circulación controlada de una sola mano en el puente Piray Guazú ante la crecida del río Paraná",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-20T18:15:38.583Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/20/934648-se-inicio-la-circulacion-controlada-en-el-puente-piray-guazu-mientras-la-crecida-del-parana-avanza",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Cristian Ritondo le bajó el pulgar a la candidatura de Hernán Lacunza: “No hay lugar para una aventura personal con la etiqueta del PRO”",
-      "resumen": "",
-      "titulo_info": "Cristian Ritondo descartó una posible candidatura de Hernán Lacunza dentro del espacio del PRO",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-20T18:15:39.362Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Tras las críticas de Actores. Sturzenegger defendió la derogación de la ley que obligaba a construir teatros cuando se demolía una sala",
-      "resumen": "La normativa, vigente desde 1959, declaraba de interés nacional la actividad teatral; desde la Asociación Argentina de Actores y Actrices denunciaron un “nuevo ataque a la cultura argentina”",
-      "titulo_info": "Federico Sturzenegger defendió la derogación de la ley que obligaba a construir teatros al demoler una sala tras las críticas de la Asociación Argentina de Actores y Actrices",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-20T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/sturzenegger-defendio-la-derogacion-de-la-ley-que-obligaba-a-construir-teatros-cuando-se-demolia-una-nid20122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Presupuesto 2027. El Gobierno concedió $2,6 billones a aliados y gobernadores a cambio suspender las PASO y otras reformas",
-      "resumen": "La suba del gasto no alterará el resultado superavitario estimado para el año próximo; habrá más recursos para universidades, discapacidad y exenciones impositivas",
-      "titulo_info": "El Gobierno nacional concedió 2,6 billones de pesos a aliados y gobernadores a cambio de suspender las PASO y aprobar otras reformas en el Presupuesto 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-20T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/presupuesto-2027-el-gobierno-concedio-26-billones-a-aliados-y-gobernadores-a-cambio-suspender-las-nid20122026/",
-      "fuente": "La Nación Política"
     }
   ]
 }

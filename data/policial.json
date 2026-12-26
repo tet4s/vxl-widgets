@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T12:54:17.993Z",
-  "timestamp_epoch": 1798289657,
+  "last_updated": "2026-12-26T18:02:47.981Z",
+  "timestamp_epoch": 1798308167,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
@@ -12,30 +12,63 @@
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 10
+      "total": 11
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 10
+      "total": 11
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 7
+      "total": 8
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 20
+      "total": 17
     }
   ],
   "noticias": [
     {
+      "titulo": "Identificaron al peatón atropellado en Gualeguaychú e imputaron al conductor",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/identificaron-al-peaton-que-murio-atropellado-en-gualeguaychu-e-imputaron-al-conductor-por-homicidio-culposo.htm",
+      "fecha": "2026-12-26T18:02:10.556Z",
+      "fuente": "Elonce",
+      "lugar": "Gualeguaychú",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Secuestraron más de una tonelada de droga en Corrientes por millones",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/secuestraron-mas-de-una-tonelada-de-droga-en-corrientes-valuada-en-4-820-millones.htm",
+      "fecha": "2026-12-26T18:02:10.556Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Investigan un posible femicidio en San José y demoraron a la ex pareja",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/hallaron-muerta-a-una-mujer-en-san-jose-e-investigan-un-posible-femicidio-demoraron-a-su-ex-pareja.htm",
+      "fecha": "2026-12-26T18:02:10.556Z",
+      "fuente": "Elonce",
+      "lugar": "San José",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
       "titulo": "Rescataron a un herido grave en una zona inundada de Bajada Grande",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/rescataron-a-una-persona-lesionada-de-gravedad-en-una-zona-inundada-de-bajada-grande.htm",
-      "fecha": "2026-12-26T12:53:28.777Z",
+      "fecha": "2026-12-26T18:02:10.556Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -43,10 +76,10 @@
       ]
     },
     {
-      "titulo": "Tres personas murieron en choques y por la caída de un rayo en Entre Ríos",
+      "titulo": "Tres personas murieron en Entre Ríos por dos choques y la caída de un rayo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-siniestros-viales-fatales-y-la-caida-de-un-rayo-provocaron-la-muerte-de-tres-personas-en-entre-rios.htm",
-      "fecha": "2026-12-26T12:53:28.777Z",
+      "fecha": "2026-12-26T18:02:10.556Z",
       "fuente": "Elonce",
       "lugar": "Viale",
       "categorias": [
@@ -54,10 +87,10 @@
       ]
     },
     {
-      "titulo": "Tres dotaciones de bomberos apagaron un incendio en una metalúrgica",
+      "titulo": "Bomberos apagaron un incendio en el tablero eléctrico de una metalúrgica",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-incendio-en-un-tablero-electrico-de-una-metalurgica-movilizo-a-tres-dotaciones-de-bomberos.htm",
-      "fecha": "2026-12-26T12:53:28.777Z",
+      "fecha": "2026-12-26T18:02:10.556Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -65,14 +98,58 @@
       ]
     },
     {
-      "titulo": "Una camioneta atropelló a un peatón de 27 años en la Ruta 168",
+      "titulo": "Un peatón de 27 años quedó grave tras ser embestido en la Ruta 168",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/grave-siniestro-vial-en-santa-fe-un-peaton-de-27-anos-fue-embestido-por-una-camioneta-en-ruta-168.htm",
-      "fecha": "2026-12-26T12:53:28.777Z",
+      "fecha": "2026-12-26T18:02:10.556Z",
       "fuente": "Elonce",
       "lugar": "Santa Fe",
       "categorias": [
         "accidentes"
+      ]
+    },
+    {
+      "titulo": "Identificaron al pibe que murió en el vuelco cerca de Villa Elisa",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/identificaron-al-adolescente-que-murio-tras-un-violento-vuelco-en-cercanias-de-villa-elisa.htm",
+      "fecha": "2026-12-26T18:02:10.556Z",
+      "fuente": "Elonce",
+      "lugar": "Villa Elisa",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Chocaron contra un auto estacionado y volcaron en Concordia",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/dos-fuertes-accidentes-en-concordia-un-choque-contra-un-vehiculo-estacionado-y-un-vuelco.htm",
+      "fecha": "2026-12-26T18:02:10.556Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Viajaba en remís con cocaína y lo detuvieron en un operativo en la ruta",
+      "descripcion": "El pasajero, de 36 años y oriundo de Sunchales, fue interceptado durante un operativo vehicular de la Guardia Provincial. El conductor, de 56 años, también fue trasladado a una dependencia policial y quedó a disposición de la Justicia.",
+      "url": "https://www.ellitoral.com/sucesos/viajaba-remis-envoltorios-cocaina-termino-detenido-lehmann_0_EgT9QcTpGT.html",
+      "fecha": "2026-12-26T15:13:28.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a la expareja de una mujer de 34 años asesinada en Colón",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/26/conmocion-en-colon-una-mujer-de-34-anos-fue-victima-de-un-femicidio-y-su-expareja-quedo-detenida",
+      "fecha": "2026-12-26T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Colón",
+      "categorias": [
+        "detenciones"
       ]
     },
     {
@@ -81,20 +158,9 @@
       "url": "https://www.elonce.com/policiales/concordia-ingreso-violentamente-a-la-terminal-agredio-a-un-policia-y-dio-positivo-en-alcoholemia.htm",
       "fecha": "2026-12-26T12:53:28.777Z",
       "fuente": "Elonce",
-      "lugar": "Concordia",
+      "lugar": "",
       "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Identificaron al adolescente que murió en un vuelco cerca de Villa Elisa",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/identificaron-al-adolescente-que-murio-tras-un-violento-vuelco-en-cercanias-de-villa-elisa.htm",
-      "fecha": "2026-12-26T12:53:28.777Z",
-      "fuente": "Elonce",
-      "lugar": "Villa Elisa",
-      "categorias": [
-        "accidentes"
+        "detenciones"
       ]
     },
     {
@@ -153,17 +219,6 @@
       ]
     },
     {
-      "titulo": "Confirman que secuestraron más de 900 kilos de cocaína tras el tiroteo en el peaje",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/golpe-narco-secuestraron-900-kilos-de-cocaina-tras-tiroteo-en-peaje.htm",
-      "fecha": "2026-12-26T12:53:28.777Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
       "titulo": "Un camión volcó en la Autovía Artigas tras despistar por un espejo de agua",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/volco-un-camion-que-transportaba-carne-en-la-autovia-artigas.htm",
@@ -175,7 +230,7 @@
       ]
     },
     {
-      "titulo": "Un hombre de 60 años de Coronda volcó con su auto en la Ruta 11 y salió ileso",
+      "titulo": "Un hombre de 60 años volcó con su auto en la Ruta 11 y salió ileso",
       "descripcion": "El siniestro ocurrió a la altura del kilómetro 430, en jurisdicción de Desvío Arijón. El conductor, un hombre de 60 años oriundo de Coronda, perdió el control del Fiat Cronos y terminó en una cuneta.",
       "url": "https://www.ellitoral.com/sucesos/manana-navidad-ruta-11-despisto-volco-auto-salio-ileso_0_fHP6RNw58D.html",
       "fecha": "2026-12-26T12:48:50.000Z",
@@ -186,7 +241,7 @@
       ]
     },
     {
-      "titulo": "Secuestraron armas y hubo detenidos por peleas y disparos en la región",
+      "titulo": "Acribillaron a tiros, amenazaron y pelearon con armas en la región",
       "descripcion": "Los hechos ocurrieron en La Guardia, el norte de Santa Fe y Santo Tomé. Hubo secuestros de pistolas y revólveres, aprehensiones y dos adolescentes de menos de 15 años involucrados en uno de los procedimientos.",
       "url": "https://www.ellitoral.com/sucesos/navidad-disparos-amenazas-menores-armados-episodios-armas-fuego-region_0_EKEl4CY86O.html",
       "fecha": "2026-12-26T12:03:17.000Z",
@@ -205,17 +260,6 @@
       "lugar": "",
       "categorias": [
         "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Chocaron contra un auto estacionado y volcaron en dos accidentes en Concordia",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/dos-fuertes-accidentes-en-concordia-un-choque-contra-un-vehiculo-estacionado-y-un-vuelco.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
-      "categorias": [
-        "accidentes"
       ]
     },
     {
@@ -351,7 +395,7 @@
       ]
     },
     {
-      "titulo": "Evalúan el impacto judicial de los dichos de Milei sobre Novelli y Davis",
+      "titulo": "Analizan el impacto judicial de dichos de Milei sobre su acuerdo con Novelli y Davis",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/24/libra-que-impacto-judicial-pueden-tener-las-declaraciones-de-milei-sobre-su-acuerdo-con-novelli-y-davis",
       "fecha": "2026-12-24T15:00:00.000Z",
@@ -645,50 +689,6 @@
       "lugar": "",
       "categorias": [
         "causas"
-      ]
-    },
-    {
-      "titulo": "Un joven de Paraná aceptó cinco años de cárcel por homicidio en exceso de legítima defensa",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/22/un-joven-de-parana-acordo-5-anos-de-carcel-por-homicidio-en-exceso-en-la-legitima-defensa",
-      "fecha": "2026-12-22T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Paraná",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Concordia: una cámara grabó la caída fatal de un motociclista",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/una-camara-de-seguridad-registro-el-accidente-en-el-que-murio-un-motociclista-en-concordia.htm",
-      "fecha": "2026-12-22T08:47:39.497Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un joven de 17 años acusado de balear a un hombre en la zona suroeste",
-      "descripcion": "El brutal ataque ocurrió durante el fin de semana en la zona suroeste de la ciudad y el sospechoso, que tiene 17 años, fue atrapado este lunes por la Policía de Investigaciones.",
-      "url": "https://www.ellitoral.com/sucesos/detuvieron-joven-acusado-acribillar-tiros-hombre-lucha-vida-cullen-hospital-pdi_0_7uXWZFhLlo.html",
-      "fecha": "2026-12-21T20:18:00.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Con alcohol en sangre, un conductor agredió a policías en Gualeguaychú",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/tenia-2-97-gramos-de-alcohol-en-sangre-y-ataco-a-dos-agentes-durante-un-control-en-gualeguaychu.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
-      "fuente": "Elonce",
-      "lugar": "Gualeguaychú",
-      "categorias": [
-        "hechos"
       ]
     }
   ]
