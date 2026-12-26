@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-25T23:55:47.631Z",
-  "timestamp_epoch": 1798242947,
+  "last_updated": "2026-12-26T05:43:51.467Z",
+  "timestamp_epoch": 1798263831,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 11
+      "total": 12
     },
     {
       "id": "allanamientos",
@@ -17,7 +17,7 @@
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 13
+      "total": 11
     },
     {
       "id": "causas",
@@ -27,15 +27,37 @@
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 19
+      "total": 20
     }
   ],
   "noticias": [
     {
-      "titulo": "Atropellaron a un peatón de 27 años con una camioneta en la Ruta 168",
+      "titulo": "Tres muertos en Entre Ríos por dos choques y la caída de un rayo",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/dos-siniestros-viales-fatales-y-la-caida-de-un-rayo-provocaron-la-muerte-de-tres-personas-en-entre-rios.htm",
+      "fecha": "2026-12-26T05:43:11.205Z",
+      "fuente": "Elonce",
+      "lugar": "Viale",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Tres dotaciones de bomberos apagaron un incendio en una metalúrgica",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/un-incendio-en-un-tablero-electrico-de-una-metalurgica-movilizo-a-tres-dotaciones-de-bomberos.htm",
+      "fecha": "2026-12-26T05:43:11.205Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un peatón de 27 años fue atropellado por una camioneta en la Ruta 168",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/grave-siniestro-vial-en-santa-fe-un-peaton-de-27-anos-fue-embestido-por-una-camioneta-en-ruta-168.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
+      "fecha": "2026-12-26T05:43:11.205Z",
       "fuente": "Elonce",
       "lugar": "Santa Fe",
       "categorias": [
@@ -43,10 +65,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron borracho a un hombre que entró a la fuerza a la terminal de Concordia y atacó a un policía",
+      "titulo": "Detuvieron en la terminal de Concordia a un hombre ebrio que atacó a un policía",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/concordia-ingreso-violentamente-a-la-terminal-agredio-a-un-policia-y-dio-positivo-en-alcoholemia.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
+      "fecha": "2026-12-26T05:43:11.205Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -54,14 +76,102 @@
       ]
     },
     {
-      "titulo": "Identificaron al joven que murió en el vuelco cerca de Villa Elisa",
+      "titulo": "Identificaron al adolescente que murió en el vuelco cerca de Villa Elisa",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/identificaron-al-adolescente-que-murio-tras-un-violento-vuelco-en-cercanias-de-villa-elisa.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
+      "fecha": "2026-12-26T05:43:11.205Z",
       "fuente": "Elonce",
       "lugar": "Villa Elisa",
       "categorias": [
         "accidentes"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un hombre que vendía un arma por WhatsApp tras pactar una falsa compra",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/ofrecia-un-arma-de-fuego-por-whatsapp-y-fue-detenido-tras-simular-una-compra.htm",
+      "fecha": "2026-12-26T05:43:11.205Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Un hombre fue apuñalado en una pelea y hay un detenido por el ataque",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/apunalaron-a-un-hombre-durante-una-pelea-y-le-perforaron-un-pulmon-hay-un-detenido.htm",
+      "fecha": "2026-12-26T05:43:11.205Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Condenan a 19 años de cárcel a una mujer trans por abusos y ordenan anular su cambio de identidad",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/condenaron-a-19-anos-de-carcel-a-una-mujer-trans-por-abusar-de-siete-presas-y-ordenaron-anular-su-cambio-de-nombre-y-sexo.htm",
+      "fecha": "2026-12-26T05:43:11.205Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Un prefecto olvidó su arma en el horno al calentar una pizza y provocó disparos",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/un-prefecto-quiso-calentar-una-pizza-y-olvido-que-habia-dejado-su-arma-dentro-del-horno.htm",
+      "fecha": "2026-12-26T05:43:11.205Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron otra vez en San Salvador a un ladrón con antecedentes por robar cables",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-con-antecedentes-que-llevaba-cables.htm",
+      "fecha": "2026-12-26T05:43:11.205Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Secuestraron más de 900 kilos de cocaína tras un tiroteo en un peaje",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/golpe-narco-secuestraron-900-kilos-de-cocaina-tras-tiroteo-en-peaje.htm",
+      "fecha": "2026-12-26T05:43:11.205Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Un camión despistó y volcó en la Autovía Artigas a causa de un espejo de agua",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/volco-un-camion-que-transportaba-carne-en-la-autovia-artigas.htm",
+      "fecha": "2026-12-26T05:43:11.205Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Tres hombres fueron detenidos tras escapar de un control policial y les secuestraron una carabina",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/tres-detenidos-en-gualeguaychu-secuestraron-un-arma-y-un-auto.htm",
+      "fecha": "2026-12-26T05:43:11.205Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
       ]
     },
     {
@@ -76,94 +186,6 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un hombre que vendía un arma por WhatsApp tras fingir una compra",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/ofrecia-un-arma-de-fuego-por-whatsapp-y-fue-detenido-tras-simular-una-compra.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un sospechoso tras apuñalar a un hombre en una pelea y perforarle un pulmón",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/apunalaron-a-un-hombre-durante-una-pelea-y-le-perforaron-un-pulmon-hay-un-detenido.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Condenaron a 19 años de cárcel a una mujer trans por abusos y le anularon el cambio de identidad",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/condenaron-a-19-anos-de-carcel-a-una-mujer-trans-por-abusar-de-siete-presas-y-ordenaron-anular-su-cambio-de-nombre-y-sexo.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Un prefecto metió una pizza al horno sin acordarse de que tenía su arma adentro y se disparó",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-prefecto-quiso-calentar-una-pizza-y-olvido-que-habia-dejado-su-arma-dentro-del-horno.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Atraparon otra vez a un ladrón con antecedentes por robar cables en San Salvador",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-con-antecedentes-que-llevaba-cables.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Secuestraron más de 900 kilos de cocaína tras el tiroteo en el peaje",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/golpe-narco-secuestraron-900-kilos-de-cocaina-tras-tiroteo-en-peaje.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Un charco de agua hizo que un camión se despiste y vuelque en la Autovía Artigas",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/volco-un-camion-que-transportaba-carne-en-la-autovia-artigas.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a tres tipos que escaparon de un control y les secuestraron una carabina",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/tres-detenidos-en-gualeguaychu-secuestraron-un-arma-y-un-auto.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
       "titulo": "Arrestaron a un policía acusado de vender armas y formar parte de una banda",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-policia-bonaerense-venta-ilegal-armas-banda-delictiva.htm",
@@ -171,7 +193,7 @@
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
-        "detenciones"
+        "hechos"
       ]
     },
     {
@@ -186,7 +208,7 @@
       ]
     },
     {
-      "titulo": "Cococcioni y la jefa policial felicitaron a los agentes que hicieron guardia en las fiestas",
+      "titulo": "Funcionarios provinciales felicitaron a los policías que hicieron guardia en Navidad",
       "descripcion": "El ministro de Seguridad de Santa Fe, acompañado por la jefa de la Unidad Regional I, Margarita Romero, recorrió sectores alcanzados por el operativo especial y felicitó personalmente a los efectivos que permanecieron de guardia durante las fiestas. El dispositivo incluyó patrul…",
       "url": "https://www.ellitoral.com/sucesos/pablo-cococcioni-jefa-uri-saludaron-policias-trabajaron-nochebuena-navidad_0_P9yg3N6jWK.html",
       "fecha": "2026-12-25T23:42:06.000Z",
@@ -230,7 +252,7 @@
       ]
     },
     {
-      "titulo": "Entraron a robar en una casa de Campo Andino y se llevaron armas, joyas y dólares",
+      "titulo": "Robaron armas, joyas y dólares de una vivienda rural en Campo Andino",
       "descripcion": "Un hombre de 72 años regresó a su vivienda rural durante la madrugada del 25 de diciembre y encontró un importante desorden. Desconocidos habían ingresado durante su ausencia y se llevaron cinco armas de fuego, cartuchos, dinero estadounidense, alianzas, anillos de oro y plata y…",
       "url": "https://www.ellitoral.com/sucesos/audaz-golpe-campo-andino-robaron-armas-joyas-miles-dolares_0_J5MHwUfQjz.html",
       "fecha": "2026-12-25T15:55:52.000Z",
@@ -252,7 +274,7 @@
       ]
     },
     {
-      "titulo": "Balearon una casa en barrio Yapeyú y hirieron a una mujer en un tobillo",
+      "titulo": "Balean una casa en barrio Yapeyú y una mujer resulta herida",
       "descripcion": "El ataque ocurrió durante la tarde en una vivienda de María de Sanabria al 9600. Una mujer de 28 años habría sufrido un roce en uno de sus tobillos y entregó a los uniformados un elemento que sería un proyectil. Los moradores señalaron que el episodio podría estar relacionado co…",
       "url": "https://www.ellitoral.com/sucesos/barrio-yapeyu-disparos-vivienda-presunta-deuda-mujer-herida_0_40fZ3tG2tP.html",
       "fecha": "2026-12-25T14:24:58.000Z",
@@ -263,7 +285,7 @@
       ]
     },
     {
-      "titulo": "Le robaron la moto a un hombre en barrio Siete Jefes y le dispararon en una mano",
+      "titulo": "Le roban la moto a un hombre en barrio Siete Jefes y le disparan",
       "descripcion": "Un hombre de 41 años fue atacado por varios delincuentes que llegaron en motocicleta hasta Laprida al 4400. Lo amenazaron con un arma de fuego, le sustrajeron una Honda Wave negra y antes de escapar le dispararon. La víctima fue trasladada al hospital Cullen y posteriormente rec…",
       "url": "https://www.ellitoral.com/sucesos/barrio-jefes-robaron-moto-pegaron-tiro-mano_0_vxxHC260ry.html",
       "fecha": "2026-12-25T13:52:17.000Z",
@@ -271,17 +293,6 @@
       "lugar": "",
       "categorias": [
         "hechos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre con condena previa tras confesar el crimen de su pareja",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/femicidio-dock-sud-joven-pozo-ciego-pareja-detenida.htm",
-      "fecha": "2026-12-25T13:35:26.118Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
       ]
     },
     {
@@ -329,7 +340,7 @@
       ]
     },
     {
-      "titulo": "Evalúan el impacto judicial de los dichos de Milei sobre Novelli y Davis",
+      "titulo": "Evalúan el impacto judicial de dichos de Milei sobre una criptomoneda",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/24/libra-que-impacto-judicial-pueden-tener-las-declaraciones-de-milei-sobre-su-acuerdo-con-novelli-y-davis",
       "fecha": "2026-12-24T15:00:00.000Z",
@@ -676,17 +687,6 @@
       "fecha": "2026-12-21T18:54:22.820Z",
       "fuente": "Elonce",
       "lugar": "Gualeguaychú",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Atacaron a tiros a prefectos en Salto Grande y escaparon a la costa",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/salto-grande-atacaron-a-tiros-a-efectivos-de-prefectura.htm",
-      "fecha": "2026-12-21T18:54:22.820Z",
-      "fuente": "Elonce",
-      "lugar": "",
       "categorias": [
         "hechos"
       ]

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T23:53:22.882Z",
-  "timestamp_epoch": 1798242802,
+  "last_updated": "2026-12-26T05:40:51.139Z",
+  "timestamp_epoch": 1798263651,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -70,7 +70,7 @@
     }
   ],
   "dolares_cierre": {
-    "fecha_ultimo": "2026-12-25",
+    "fecha_ultimo": "2026-12-26",
     "ultimo_del_dia": {
       "oficial": 1655,
       "blue": 1705,
@@ -80,7 +80,7 @@
       "cripto": 1749.86,
       "tarjeta": 2151.5
     },
-    "fecha_cierre": "2026-12-24",
+    "fecha_cierre": "2026-12-25",
     "cierre_anterior": {
       "oficial": 1655,
       "blue": 1705,
@@ -131,7 +131,6 @@
   ],
   "historial": {
     "PAMPA ENERGÍA": [
-      4360,
       4397.5,
       4440,
       4585,
@@ -156,7 +155,6 @@
       5115
     ],
     "YPF": [
-      5835,
       5735,
       5620,
       5945,
@@ -181,7 +179,6 @@
       6650
     ],
     "GRP FIN GALICIA": [
-      4557.5,
       4610,
       4755,
       4910,
@@ -232,7 +229,6 @@
       85350
     ],
     "CRESUD (AGRO)": [
-      1413,
       1430,
       1466,
       1553,
@@ -257,7 +253,6 @@
       1527
     ],
     "MOLINOS AGRO": [
-      1910,
       1955,
       1925,
       1950,
