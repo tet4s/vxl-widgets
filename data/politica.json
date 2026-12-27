@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-27T08:43:41.710Z",
-  "timestamp_epoch": 1798361021,
-  "total_noticias": 118,
+  "last_updated": "2026-12-27T16:03:56.169Z",
+  "timestamp_epoch": 1798387436,
+  "total_noticias": 119,
   "window_days": 7,
   "categorias": [
     {
@@ -17,19 +17,19 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 45
+      "total": 44
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 18
+      "total": 21
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 45
+      "total": 44
     },
     {
       "id": "santa_fe",
@@ -39,7 +39,7 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 18
+      "total": 19
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 23
+      "total": 24
     },
     {
       "id": "chaco",
@@ -63,6 +63,85 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Elecciones 2027: seis provincias confirmaron sus fechas y votarán antes de los comicios nacionales",
+      "resumen": "",
+      "titulo_info": "Seis provincias confirmaron sus fechas y votarán antes de los comicios nacionales de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T16:02:02.250Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/politica/elecciones-2027-fechas-confirmadas-y-cuando-podria-votar-entre-rios.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Un incendio provocado por un cortocircuito afectó a tres viviendas en Posadas",
+      "resumen": "El hecho ocurrió en la mañana de este domingo en la chacra 239. No se registraron lesionados.",
+      "titulo_info": "Un incendio provocado por un cortocircuito afectó a tres viviendas en la chacra 239 de Posadas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T16:02:01.744Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/27/935991-un-incendio-provocado-por-un-cortocircuito-afecto-a-tres-viviendas-en-posadas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Elecciones 2027: Seis provincias ya se despegaron de Nación y votarán en el primer semestre",
+      "resumen": "",
+      "titulo_info": "Seis provincias ya se despegaron de Nación y votarán en el primer semestre de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T16:02:00.622Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/27/484269-elecciones-2027-seis-provincias-ya-se-despegaron-de-nacion-y-votaran-en-el-primer-semestre",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Passalacqua: “Es un decreto bien misionero”, dijo sobre fecha electoral",
+      "resumen": "El pasado viernes 18 de diciembre de 2026, el gobernador Hugo Passalacqua puso fin al misterio. Ese día anunció en sus redes sociales la firma del decreto que convoca a elecciones provinciales y municipales para el domingo 4 de abril de 2027, desdoblándolas de las presidenciales previstas para el 24 de octubre. “Lo hacemos en forma diferente al tiempo de Nación, que es en octubre, justamente pa…",
+      "titulo_info": "El gobernador Hugo Passalacqua firmó el decreto que convoca a elecciones provinciales para el 4 de abril de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T16:02:01.744Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/27/935305-passalacqua-es-un-decreto-bien-misionero-dijo-sobre-fecha-electoral",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Inundaciones: Fuerza Suma advirtió que hay casi $340.000 millones sin ejecutar para obras hídricas",
+      "resumen": "La agrupación difundió un documento con 15 propuestas para enfrentar la emergencia que afecta a 52 localidades de siete provincias. Cuestionó el manejo del Fondo Fiduciario de Infraestructura Hídrica, reclamó reactivar obras paralizadas y pidió declarar la emergencia hídrica nacional.",
+      "titulo_info": "La agrupación Fuerza Suma advirtió que hay casi 340.000 millones de pesos sin ejecutar para obras hídricas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T16:02:01.744Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/27/936012-inundaciones-fuerza-suma-advirtio-que-hay-casi-340000-millones-sin-ejecutar-para-obras-hidricas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "La estrategia oficialista. Milei busca acordar con gobernadores aliados un calendario electoral favorable",
+      "resumen": "El oficialismo pretende intercalar triunfos para neutralizar las derrotas y llegar fortalecido a las presidenciales de octubre; Santilli negocia para consensuar las fechas de los desdoblamientos",
+      "titulo_info": "El oficialismo busca acordar con gobernadores aliados un calendario electoral favorable para las presidenciales de octubre",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/la-estrategia-oficialista-javier-milei-busca-acordar-con-gobernadores-aliados-un-calendario-nid27122026/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
       "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
@@ -1539,71 +1618,6 @@
         "obras"
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/21/934810-compras-turismo-y-encuentros-familiares-impulsan-el-intenso-movimiento-en-el-puente-posadas-encarnacion",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Con una nueva red de agua potable se mejora la calidad de servicio en un complejo urbano de la zona norte de Paraná",
-      "resumen": "",
-      "titulo_info": "Inauguraron una nueva red de agua potable que mejora la calidad de servicio en un complejo urbano de la zona norte de Paraná",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:47.629Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/noticias/2026/12/21/483814-con-una-nueva-red-de-agua-potable-se-mejora-la-calidad-de-servicio-en-un-complejo-urbano-de-la-zona-norte-de-parana",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Promulgaron la ley contra la ludopatía: prohíbe la publicidad y establece nuevas restricciones a las apuestas online",
-      "resumen": "",
-      "titulo_info": "Promulgaron la ley contra la ludopatía que prohíbe la publicidad y establece nuevas restricciones a las apuestas online",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.724Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Largas filas y demoras para cruzar el puente internacional Posadas-Encarnación",
-      "resumen": "El movimiento fronterizo se intensifica en vísperas de las fiestas de fin de año. A los viajes por reuniones familiares y compras navideñas se suma el cierre del paso fronterizo en Clorinda (Formosa) - Falcón debido a la crecida del río Paraguay.",
-      "titulo_info": "Registran largas filas y demoras en el puente internacional Posadas-Encarnación por las fiestas y el cierre del paso en Clorinda",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.422Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934741-largas-filas-y-demoras-para-cruzar-el-puente-internacional-posadas-encarnacion",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El Gobierno acelera en Diputados para sancionar el presupuesto 2027 antes de la Navidad",
-      "resumen": "El oficialismo convocó a tres reuniones de comisión para el lunes y a una sesión especial para el martes; buscará aprobar los cambios introducidos por el Senado al presupuesto 2027 y al Súper RIGI, entre otras iniciativas",
-      "titulo_info": "El Gobierno nacional acelera en Diputados el tratamiento para sancionar antes de Navidad el presupuesto 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:47.001Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-acelera-en-diputados-para-sancionar-el-presupuesto-2027-antes-de-la-navidad-nid21122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "El Tribunal Electoral dejó sin aplicación la reforma electoral de Posadas",
-      "resumen": "La Resolución 698/2026 declaró inaplicable la Ordenanza XI Nº 180, que había eliminado la adhesión al sistema provincial de lemas e incorporado la Boleta Única de Papel.",
-      "titulo_info": "El Tribunal Electoral dejó sin aplicación la reforma electoral de Posadas mediante la Resolución 698/2026 que declaró inaplicable la ordenanza local",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.422Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934864-el-tribunal-electoral-dejo-sin-aplicacion-la-reforma-electoral-de-posadas",
       "fuente": "Territorio Digital"
     }
   ]
