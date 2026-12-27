@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T21:43:44.938Z",
-  "timestamp_epoch": 1798321424,
-  "total_noticias": 116,
+  "last_updated": "2026-12-27T01:26:01.842Z",
+  "timestamp_epoch": 1798334761,
+  "total_noticias": 118,
   "window_days": 7,
   "categorias": [
     {
@@ -12,24 +12,24 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 28
+      "total": 29
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 48
+      "total": 46
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 18
+      "total": 20
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 46
+      "total": 47
     },
     {
       "id": "santa_fe",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 22
+      "total": 23
     },
     {
       "id": "chaco",
@@ -63,6 +63,71 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "EL GOBIERNO DE MISIONES MOVILIZA RECURSOS NECESARIOS PARA RECUPERAR EL SERVICIO DE AGUA POTABLE EN OBERÁ",
+      "resumen": "El Gobierno de Misiones asumió como una prioridad la recuperación del suministro de agua potable y comprometió los fondos, el equipamiento, el personal y la asistencia técnica necesarios para superar...",
+      "titulo_info": "El gobierno de misiones moviliza recursos para recuperar el servicio de agua potable en oberá",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T01:24:05.113Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/el-gobierno-de-misiones-moviliza-recursos-necesarios-para-recuperar-el-servicio-de-agua-potable-en-obera/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "Logo de la Honorable Cámara de Diputados de la Nacion Argentina",
+      "resumen": "Av. Rivadavia 1864 - Ciudad Autónoma de Bs. As. (C.P.C1033AAV) | + 54 11 6075-0000",
+      "titulo_info": "La honorable cámara de diputados de la nación argentina mantiene su sede en la ciudad autónoma de buenos aires",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T01:24:13.407Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.hcdn.gob.ar/export/system/modules/ar.gob.hcdn.base/resources/img/logo-hcdn-blanco.svg",
+      "fuente": "Diputados Nación"
+    },
+    {
+      "titulo": "El Gobierno cubrió 200 vacantes judiciales en 2026 y va por 100 cargos más en el año electoral",
+      "resumen": "",
+      "titulo_info": "El gobierno cubrió 200 vacantes judiciales en 2026 y proyecta 100 cargos más en el año electoral",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T01:24:05.077Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Tras las críticas de Milei y en la previa al año electoral, Villarruel dio un mensaje navideño y habló de “momentos de incertidumbre”",
+      "resumen": "",
+      "titulo_info": "La vicepresidenta victoria villarruel emitió un mensaje navideño con críticas y menciones a la incertidumbre",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T01:24:05.077Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Milei: el primer presidente que dictó más DNU que leyes sancionadas por el Congreso",
+      "resumen": "Un informe revela que el mandatario firmó 124 decretos de necesidad y urgencia en sus primeros tres años, frente a 104 leyes aprobadas por el Parlamento. Se ubica cuarto en el ranking histórico y su administración registra una cantidad inédita de rechazos legislativos.",
+      "titulo_info": "El presidente javier milei dictó 124 dnu frente a 104 leyes aprobadas por el congreso en tres años",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-26T23:16:43.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.ellitoral.com/politica/javiermilei-dnu-congreso-universidadaustral-poderejecutivo-leyes-congresodelanacion_0_YtuyeipwZl.html",
+      "fuente": "El Litoral Política"
+    },
     {
       "titulo": "A un año del DNU que le dio más poder a la SIDE, se reabre la discusión judicial",
       "resumen": "Sin siquiera sustanciarlo, el juez federal Esteban Furnari rechazó un amparo colectivo que había presentado el CELS. El organismo apeló y remarcó que el magistrado, para fallar en sintonía con los intereses del Gobierno, había desconocido toda la jurisprudencia de la Corte.",
@@ -166,6 +231,19 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/elecciones-2027-cuales-son-las-cuatro-provincias-que-entranan-un-dilema-para-la-libertad-avanza-nid26122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "La “silla eléctrica”. Cómo hizo Caputo para durar más que cualquier otro ministro de Economía en 20 años",
+      "resumen": "Con 1113 días de gestión, integra el reducido grupo de cinco funcionarios del área que superaron los 1000 días desde el regreso de la democracia; el respaldo de Milei, las diferencias con su paso por el macrismo y las dos caras del programa económico",
+      "titulo_info": "El ministro de economía luis caputo superó los 1000 días de gestión con el respaldo del presidente javier milei",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-26T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -369,7 +447,7 @@
       "resumen": "",
       "titulo_info": "El expresidente Mauricio Macri afirmó en su mensaje de fin de año que el PRO será garante del cambio en 2027 sin definir estrategia electoral",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-24T18:39:23.348Z",
+      "fecha": "2026-12-24T15:00:00.000Z",
       "jurisdiccion": "nacional",
       "categorias": [
         "elecciones"
@@ -1528,59 +1606,6 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/victoria-tolosa-paz-lanzo-su-candidatura-a-gobernadora-por-la-provincia-de-buenos-aires-nid21122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Ludopatía. No se desactiva un reclamo gremial a pesar de un fondo especial que se incluyó en el presupuesto bonaerense",
-      "resumen": "En la redacción final aprobada en la Legislatura provincial la semana pasada, se buscó garantizar los ingresos de los trabajadores de casinos; el sindicato Aleara alerta sobre posibles despidos",
-      "titulo_info": "El gremio Aleara alerta sobre posibles despidos por ludopatía a pesar de que la Legislatura bonaerense aprobó un fondo especial en el presupuesto",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/no-se-desactiva-un-reclamo-gremial-por-la-ley-de-ludopatia-a-pesar-de-un-fondo-especial-que-se-nid21122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Bajo presión. El Gobierno acelera en el Senado el acuerdo con Estados Unidos, pero posterga la ley de Malvinas",
-      "resumen": "El oficialismo convocó a una sesión para este martes en la que solo se tratará el acuerdo con la administración de Trump; gestiones de funcionarios y del embajador Lamelas",
-      "titulo_info": "El Gobierno convocó a sesión en el Senado para este martes para tratar el acuerdo con Estados Unidos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-acelera-en-el-senado-el-acuerdo-con-estados-unidos-pero-posterga-la-ley-de-malvinas-nid21122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Semana corta, agenda recargada. El Gobierno acelera en Diputados para sancionar el presupuesto 2027 antes de la Navidad",
-      "resumen": "El oficialismo convocó a tres reuniones de comisión para el lunes y a una sesión especial para el martes; buscará aprobar los cambios introducidos por el Senado al presupuesto 2027 y al Súper RIGI, entre otras iniciativas",
-      "titulo_info": "El oficialismo convocó a sesión especial para este martes en Diputados para aprobar el presupuesto 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-acelera-en-diputados-para-sancionar-el-presupuesto-2027-antes-de-la-navidad-nid21122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Punto por punto. El Gobierno promulgó la ley sobre la prevención de ludopatía, regularización de juegos de azar y apuestas en línea",
-      "resumen": "El Poder Ejecutivo puso en marcha la Ley 27.834 aprobada por el Congreso, que establece la prohibición de los menores a las apuestas, restringe la publicidad y endurece las penas a quienes realizan esta actividad de forma ilegal",
-      "titulo_info": "El Poder Ejecutivo promulgó la Ley 27.834 sobre prevención de ludopatía y regularización de apuestas en línea aprobada por el Congreso",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-oficializo-la-ley-sobre-la-prevencion-de-ludopatia-regularizacion-de-juegos-de-azar-y-nid21122026/",
       "fuente": "La Nación Política"
     }
   ]
