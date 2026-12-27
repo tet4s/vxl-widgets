@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T01:26:01.842Z",
-  "timestamp_epoch": 1798334761,
+  "last_updated": "2026-12-27T08:43:41.710Z",
+  "timestamp_epoch": 1798361021,
   "total_noticias": 118,
   "window_days": 7,
   "categorias": [
@@ -12,29 +12,29 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 29
+      "total": 30
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 46
+      "total": 45
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 20
+      "total": 18
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 47
+      "total": 45
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 17
+      "total": 19
     },
     {
       "id": "entre_rios",
@@ -64,17 +64,43 @@
   ],
   "noticias": [
     {
-      "titulo": "EL GOBIERNO DE MISIONES MOVILIZA RECURSOS NECESARIOS PARA RECUPERAR EL SERVICIO DE AGUA POTABLE EN OBERÁ",
-      "resumen": "El Gobierno de Misiones asumió como una prioridad la recuperación del suministro de agua potable y comprometió los fondos, el equipamiento, el personal y la asistencia técnica necesarios para superar...",
-      "titulo_info": "El gobierno de misiones moviliza recursos para recuperar el servicio de agua potable en oberá",
+      "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
+      "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
+      "titulo_info": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches mediante convenios firmados con el Ministerio de Justicia y Seguridad",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-27T01:24:05.113Z",
+      "fecha": "2026-12-27T08:43:04.656Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Alivio fiscal: en 2026 Santa Fe ya devolvió casi $ 9.500 millones a los contribuyentes de la provincia por saldos a favor de Ingresos Brutos",
+      "resumen": "El Gobierno Provincial amplió en noviembre el importe para que los contribuyentes puedan solicitar la devolución de saldos a favor de Ingresos Brutos a $ 15 millones mensuales.",
+      "titulo_info": "El Gobierno Provincial devolvió casi 9.500 millones de pesos a contribuyentes santafesinos por saldos a favor de Ingresos Brutos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T08:43:04.656Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288199/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Puerto Esperanza: el municipio y la Cooperativa coordinan acciones por la calidad del agua potable",
+      "resumen": "Tras los reclamos vecinales por la presencia de turbidez en la red y la baja presión provocada por las altas temperaturas, el intendente Horacio Zarza convocó a una mesa de trabajo con el Consejo de Administración de la Cooperativa de Servicios Públicos Esperanza Ltda. En paralelo, la entidad activó cortes programados de cuatro horas para recuperar cisternas y tanques",
+      "titulo_info": "El municipio de Puerto Esperanza y la Cooperativa de Servicios Públicos coordinan acciones mediante una mesa de trabajo para solucionar los problemas de agua potable",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T08:41:45.489Z",
       "jurisdiccion": "misiones",
       "categorias": [
         "obras"
       ],
-      "url": "https://misiones.gob.ar/el-gobierno-de-misiones-moviliza-recursos-necesarios-para-recuperar-el-servicio-de-agua-potable-en-obera/",
-      "fuente": "Gobierno de Misiones"
+      "url": "https://www.territoriodigital.com/noticias/2026/12/26/935970-puerto-esperanza-el-municipio-y-la-cooperativa-coordinan-acciones-por-la-calidad-del-agua-potable",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Logo de la Honorable Cámara de Diputados de la Nacion Argentina",
@@ -88,6 +114,19 @@
       ],
       "url": "https://www.hcdn.gob.ar/export/system/modules/ar.gob.hcdn.base/resources/img/logo-hcdn-blanco.svg",
       "fuente": "Diputados Nación"
+    },
+    {
+      "titulo": "EL GOBIERNO DE MISIONES MOVILIZA RECURSOS NECESARIOS PARA RECUPERAR EL SERVICIO DE AGUA POTABLE EN OBERÁ",
+      "resumen": "El Gobierno de Misiones asumió como una prioridad la recuperación del suministro de agua potable y comprometió los fondos, el equipamiento, el personal y la asistencia técnica necesarios para superar...",
+      "titulo_info": "El gobierno de misiones moviliza recursos para recuperar el servicio de agua potable en oberá",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T01:24:05.113Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/el-gobierno-de-misiones-moviliza-recursos-necesarios-para-recuperar-el-servicio-de-agua-potable-en-obera/",
+      "fuente": "Gobierno de Misiones"
     },
     {
       "titulo": "El Gobierno cubrió 200 vacantes judiciales en 2026 y va por 100 cargos más en el año electoral",
@@ -1566,47 +1605,6 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/21/934864-el-tribunal-electoral-dejo-sin-aplicacion-la-reforma-electoral-de-posadas",
       "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Misiones aprobó el cronograma electoral para 2027",
-      "resumen": "El Tribunal Electoral de la Provincia fijó las fechas de actividades y vencimientos previos a los comicios, que serán el 4 de abril.",
-      "titulo_info": "El Tribunal Electoral de la Provincia aprobó el cronograma y fijó para el 4 de abril los comicios de 2027 en Misiones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.422Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934831-misiones-aprobo-el-cronograma-electoral-para-2027",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Diputados. El Gobierno consiguió los dictámenes y buscará convertir en ley el presupuesto 2027 y el Súper RIGI",
-      "resumen": "El oficialismo avanzó sin cambios con todas las iniciativas que puso a consideración; también despachó cinco tratados internacionales vinculados a la alianza con Estados Unidos; se debatirán en el recinto este martes",
-      "titulo_info": "El Gobierno consiguió los dictámenes en Diputados y buscará convertir en ley el presupuesto 2027 y el Súper RIGI",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-consiguio-los-dictamenes-y-manana-buscara-convertir-en-ley-el-presupuesto-2027-y-el-nid21122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Bajo el sello de Peronismo Federal. Victoria Tolosa Paz lanzó su candidatura a gobernadora por la provincia de Buenos Aires",
-      "resumen": "La diputada nacional dijo que trabajará para construir su postulación desde Peronismo Federal; hace una semana, Juan Grabois también anunció su postulación",
-      "titulo_info": "Victoria Tolosa Paz lanzó su candidatura a gobernadora por la provincia de Buenos Aires bajo el sello de Peronismo Federal",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/victoria-tolosa-paz-lanzo-su-candidatura-a-gobernadora-por-la-provincia-de-buenos-aires-nid21122026/",
-      "fuente": "La Nación Política"
     }
   ]
 }

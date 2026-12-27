@@ -1,6 +1,147 @@
 {
-  "actualizado": "2026-12-27T01:28:52.696Z",
+  "actualizado": "2026-12-27T08:46:49.505Z",
   "items": {
+    "parana|montevideo~paraguay|obra en la via publica": {
+      "item": {
+        "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
+        "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-27T00:00:00-03:00",
+        "fecha_raw": "2026-12-27T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Paraguay",
+          "Montevideo"
+        ],
+        "resumen": "Paraguay · Montevideo",
+        "descripcion": "Paraguay · Montevideo",
+        "enlace": "https://www.apfdigital.com.ar/noticias/2024/11/22/426912-realizan-obras-en-las-redes-de-agua-y-cloaca-sobre-calle-pellegrini-de-parana",
+        "lat": -31.733901575748387,
+        "lon": -60.53809628939044,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Pellegrini",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-26T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
+        },
+        "vigente_hasta": "2027-01-26T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.733901575748387,
+                -60.53809628939044
+              ]
+            ],
+            "calle": "Paraguay",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "domingo 27 de diciembre de 2026 18.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "entre": "",
+            "texto": "Paraguay"
+          },
+          {
+            "puntos": [
+              [
+                -31.735974343618533,
+                -60.53661560393757
+              ]
+            ],
+            "calle": "Montevideo",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "domingo 27 de diciembre de 2026 18.6ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "entre": "",
+            "texto": "Montevideo"
+          }
+        ],
+        "puntos": [
+          [
+            -31.733901575748387,
+            -60.53809628939044
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-11-19T21:29:16.198Z",
+      "ultima_vez_vista": "2026-11-19T21:29:16.198Z",
+      "recuperada": false
+    },
+    "parana|25 de mayo|mantenimiento de red cloacal": {
+      "item": {
+        "id": "bing-apf-obras:Paraná: Corte de tránsito por reparación de cloaca…",
+        "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-27T00:00:00-03:00",
+        "fecha_raw": "2026-12-27T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Mantenimiento de red cloacal",
+        "franja": "",
+        "calles": [
+          "25 de Mayo"
+        ],
+        "resumen": "25 de Mayo",
+        "descripcion": "25 de Mayo",
+        "enlace": "https://www.apfdigital.com.ar/noticias/2015/08/06/276350-parana-corte-de-transito-por-reparacion-de-cloacas",
+        "lat": -31.737032534185293,
+        "lon": -60.520768253695216,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "Avenida Urbana",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-26T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
+        },
+        "vigente_hasta": "2027-01-26T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.737032534185293,
+                -60.520768253695216
+              ]
+            ],
+            "calle": "25 de Mayo",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Mantenimiento de red cloacal",
+            "franja": "",
+            "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
+            "entre": "",
+            "texto": "25 de Mayo"
+          }
+        ],
+        "puntos": [
+          [
+            -31.737032534185293,
+            -60.520768253695216
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-03T04:57:23.913Z",
+      "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
+      "recuperada": false
+    },
     "parana|pablo crausaz|mantenimiento de red de agua": {
       "item": {
         "id": "elonce:Un socavón afectó parte de la calzada y la vereda…",
@@ -9,7 +150,7 @@
         "tipo": "corte_total",
         "fecha": "2026-12-26T00:00:00-03:00",
         "fecha_raw": "2026-12-26T00:00:00-03:00",
-        "horario": null,
+        "horario": "hasta 12",
         "motivo": "Mantenimiento de red de agua",
         "franja": "",
         "calles": [
@@ -63,147 +204,6 @@
       "ultima_vez_vista": "2026-12-26T21:46:37.989Z",
       "recuperada": false
     },
-    "parana|montevideo~paraguay|obra en la via publica": {
-      "item": {
-        "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
-        "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-26T00:00:00-03:00",
-        "fecha_raw": "2026-12-26T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Paraguay",
-          "Montevideo"
-        ],
-        "resumen": "Paraguay · Montevideo",
-        "descripcion": "Paraguay · Montevideo",
-        "enlace": "https://www.apfdigital.com.ar/noticias/2024/11/22/426912-realizan-obras-en-las-redes-de-agua-y-cloaca-sobre-calle-pellegrini-de-parana",
-        "lat": -31.733901575748387,
-        "lon": -60.53809628939044,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Pellegrini",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-01-25T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2027-01-25T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.733901575748387,
-                -60.53809628939044
-              ]
-            ],
-            "calle": "Paraguay",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "sábado 26 de diciembre de 2026 23.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
-            "entre": "",
-            "texto": "Paraguay"
-          },
-          {
-            "puntos": [
-              [
-                -31.735974343618533,
-                -60.53661560393757
-              ]
-            ],
-            "calle": "Montevideo",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "sábado 26 de diciembre de 2026 23.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
-            "entre": "",
-            "texto": "Montevideo"
-          }
-        ],
-        "puntos": [
-          [
-            -31.733901575748387,
-            -60.53809628939044
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-11-19T21:29:16.198Z",
-      "ultima_vez_vista": "2026-11-19T21:29:16.198Z",
-      "recuperada": false
-    },
-    "parana|25 de mayo|mantenimiento de red cloacal": {
-      "item": {
-        "id": "bing-apf-obras:Paraná: Corte de tránsito por reparación de cloaca…",
-        "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-26T00:00:00-03:00",
-        "fecha_raw": "2026-12-26T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Mantenimiento de red cloacal",
-        "franja": "",
-        "calles": [
-          "25 de Mayo"
-        ],
-        "resumen": "25 de Mayo",
-        "descripcion": "25 de Mayo",
-        "enlace": "https://www.apfdigital.com.ar/noticias/2015/08/06/276350-parana-corte-de-transito-por-reparacion-de-cloacas",
-        "lat": -31.737032534185293,
-        "lon": -60.520768253695216,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "Avenida Urbana",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-01-25T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2027-01-25T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.737032534185293,
-                -60.520768253695216
-              ]
-            ],
-            "calle": "25 de Mayo",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Mantenimiento de red cloacal",
-            "franja": "",
-            "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
-            "entre": "",
-            "texto": "25 de Mayo"
-          }
-        ],
-        "puntos": [
-          [
-            -31.737032534185293,
-            -60.520768253695216
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-03T04:57:23.913Z",
-      "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
-      "recuperada": false
-    },
     "santa fe|4 de enero y jujuy~alberdi entre calchines y sargento cabral~grand bourg y castellanos~guemes y ruperto godoy|obra en la via publica": {
       "item": {
         "id": "ellitoral:Santa Fe:",
@@ -233,11 +233,11 @@
         "km_desde": "31",
         "km_hasta": "34.",
         "vigencia": {
-          "hasta": "2026-12-27T02:59:00.000Z",
+          "hasta": "2026-12-28T02:59:00.000Z",
           "tipo": "diaria",
           "detalle": "boletín del día"
         },
-        "vigente_hasta": "2026-12-27T02:59:00.000Z",
+        "vigente_hasta": "2026-12-28T02:59:00.000Z",
         "fuente_tipo": "estado",
         "segmentos": [
           {
@@ -320,68 +320,6 @@
       "primera_vez": "2026-12-23T22:55:11.071Z",
       "ultima_vez_vista": "2026-12-23T22:55:11.071Z",
       "recuperada": false
-    },
-    "parana|uruguay|obra en la via publica": {
-      "item": {
-        "id": "elonce:Viale después del temporal: el intendente confirmó…",
-        "titulo": "Viale después del temporal: el intendente confirmó que la situación está controlada",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-26T00:00:00-03:00",
-        "fecha_raw": "2026-12-26T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Uruguay"
-        ],
-        "resumen": "Uruguay",
-        "descripcion": "Uruguay",
-        "enlace": "https://www.elonce.com/sociedad/viale-despues-del-temporal-el-intendente-confirmo-que-la-situacion-esta-controlada.htm",
-        "lat": -31.732671367237764,
-        "lon": -60.522137458225366,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Uruguay",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-27T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: ruta (24 h) (sin plazo en la nota)"
-        },
-        "vigente_hasta": "2026-12-27T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.732671367237764,
-                -60.522137458225366
-              ]
-            ],
-            "calle": "Uruguay",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Unas 30 familias residen en la zona afectada Weiss señaló que aproximadamente 30 familias viven en las inmediaciones del arroyo Teodoro Ríos, principalmente sobre calle Uruguay, uno de los sectores de Viale más expuestos a las crecidas. “Algunos sí tuvieron ingreso de agua en sus domicilios, pero muy poco.",
-            "entre": "",
-            "texto": "Uruguay"
-          }
-        ],
-        "puntos": [
-          [
-            -31.732671367237764,
-            -60.522137458225366
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-25T19:49:27.779Z",
-      "ultima_vez_vista": "2026-12-25T19:49:27.779Z",
-      "recuperada": true
     },
     "parana|cabildo abierto~corrientes|obra en la via publica": {
       "item": {
