@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-27T16:04:33.776Z",
-  "timestamp_epoch": 1798387473,
+  "last_updated": "2026-12-27T20:37:28.024Z",
+  "timestamp_epoch": 1798403848,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 13
+      "total": 14
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 12
+      "total": 13
     },
     {
       "id": "detenciones",
@@ -27,15 +27,26 @@
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 19
+      "total": 17
     }
   ],
   "noticias": [
     {
-      "titulo": "Detuvieron a un hombre a una cuadra de su casa en Bovril por romper el arresto domiciliario",
+      "titulo": "Dos mujeres heridas tras el despiste de un auto en la Autovía Artigas",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/despiste-en-la-autovia-artigas-dos-mujeres-resultaron-heridas.htm",
+      "fecha": "2026-12-27T20:36:50.943Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Detuvieron en Bovril a un hombre por incumplir el arresto domiciliario",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-por-quebrantar-el-arresto-domiciliario.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
+      "fecha": "2026-12-27T20:36:50.943Z",
       "fuente": "Elonce",
       "lugar": "Bovril",
       "categorias": [
@@ -46,7 +57,7 @@
       "titulo": "Cuatro heridos tras un choque entre dos motos en Concepción del Uruguay",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/choque-entre-dos-motocicletas-dejo-cuatro-heridos.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
+      "fecha": "2026-12-27T20:36:50.943Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,10 +65,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron en Paraná a un hombre por encerrar a su pareja y amenazar con prender fuego la casa",
+      "titulo": "Detuvieron a un hombre por encerrar y amenazar a su pareja en Paraná",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detenido-por-presuntas-amenazas-contra-su-pareja-con-armas.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
+      "fecha": "2026-12-27T20:36:50.943Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -65,10 +76,10 @@
       ]
     },
     {
-      "titulo": "Cayó una banda narco con 842 kilos de cocaína tras un tiroteo en un peaje",
+      "titulo": "Cayó una banda narco con 842 kilos de cocaína tras un tiroteo en el peaje",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/como-operaba-la-banda-narco-que-cayo-con-842-kilos-de-cocaina.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
+      "fecha": "2026-12-27T20:36:50.943Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,10 +87,10 @@
       ]
     },
     {
-      "titulo": "Investigan los antecedentes judiciales por amenazas y denuncias del acusado de matar a su expareja",
+      "titulo": "Investigan los antecedentes judiciales del acusado de matar a su expareja",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/femicidio-de-adriana-pereyra-los-antecedentes-del-acusado.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
+      "fecha": "2026-12-27T20:36:50.943Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -87,14 +98,80 @@
       ]
     },
     {
-      "titulo": "Dos detenidos, cocaína y más de un millón de pesos secuestrados en tres allanamientos en Concordia",
+      "titulo": "Dos detenidos y drogas secuestradas en tres allanamientos en Concordia",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/tres-allanamientos-por-drogas-en-concordia-secuestraron-cocaina-mas-de-1-millon-y-detuvieron-a-dos-personas.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
+      "fecha": "2026-12-27T20:36:50.943Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
         "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Hicieron allanamientos por un robo en Paraná y hallaron drogas y dinero",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/investigaban-un-robo-y-secuestraron-359-dosis-de-cocaina-y-dinero-en-efectivo-en-barrio-de-parana.htm",
+      "fecha": "2026-12-27T20:36:50.943Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Identificaron a la víctima del femicidio en Entre Ríos y hallaron un cuchillo",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/femicidio-identificaron-a-la-victima-secuestraron-un-cuchillo-y-revelaron-detalles-del-crimen.htm",
+      "fecha": "2026-12-27T20:36:50.943Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Secuestran más de una tonelada de droga en Corrientes",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/secuestraron-mas-de-una-tonelada-de-droga-en-corrientes-valuada-en-4-820-millones.htm",
+      "fecha": "2026-12-27T20:36:50.943Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Hubo operativos policiales sin graves incidentes por Navidad",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/operativos-policiales-navidad-sin-incidentes-de-gravedad-y-preparativos-para-ano-nuevo.htm",
+      "fecha": "2026-12-27T20:36:50.943Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Investigan un femicidio en San José y demoraron a la ex pareja",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/hallaron-muerta-a-una-mujer-en-san-jose-e-investigan-un-posible-femicidio-demoraron-a-su-ex-pareja.htm",
+      "fecha": "2026-12-27T20:36:50.943Z",
+      "fuente": "Elonce",
+      "lugar": "San José",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Rescataron a un herido grave en una zona inundada de Bajada Grande",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/rescataron-a-una-persona-lesionada-de-gravedad-en-una-zona-inundada-de-bajada-grande.htm",
+      "fecha": "2026-12-27T20:36:50.943Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
       ]
     },
     {
@@ -109,78 +186,12 @@
       ]
     },
     {
-      "titulo": "Identificaron a la víctima de femicidio en Entre Ríos y secuestraron un cuchillo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/femicidio-identificaron-a-la-victima-secuestraron-un-cuchillo-y-revelaron-detalles-del-crimen.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Identificaron al peatón atropellado y muerto en Gualeguaychú e imputaron al conductor",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/identificaron-al-peaton-que-murio-atropellado-en-gualeguaychu-e-imputaron-al-conductor-por-homicidio-culposo.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
-      "fuente": "Elonce",
-      "lugar": "Gualeguaychú",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Secuestraron más de una tonelada de droga en Corrientes por un valor millonario",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-mas-de-una-tonelada-de-droga-en-corrientes-valuada-en-4-820-millones.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "La policía informó que Navidad pasó sin graves incidentes y ya se prepara para Año Nuevo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/operativos-policiales-navidad-sin-incidentes-de-gravedad-y-preparativos-para-ano-nuevo.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Investigan la muerte de una mujer en San José y demoraron a su ex pareja",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/hallaron-muerta-a-una-mujer-en-san-jose-e-investigan-un-posible-femicidio-demoraron-a-su-ex-pareja.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
-      "fuente": "Elonce",
-      "lugar": "San José",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Rescataron a un herido grave en una zona inundada del barrio Bajada Grande",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/rescataron-a-una-persona-lesionada-de-gravedad-en-una-zona-inundada-de-bajada-grande.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
       "titulo": "Tres personas murieron en Entre Ríos por dos choques fatales y la caída de un rayo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/dos-siniestros-viales-fatales-y-la-caida-de-un-rayo-provocaron-la-muerte-de-tres-personas-en-entre-rios.htm",
       "fecha": "2026-12-27T16:03:56.784Z",
       "fuente": "Elonce",
-      "lugar": "Viale",
+      "lugar": "",
       "categorias": [
         "accidentes"
       ]
@@ -197,7 +208,7 @@
       ]
     },
     {
-      "titulo": "Se prendió fuego una casilla en Alto Verde pero controlaron las llamas a tiempo",
+      "titulo": "Incendio en una casa precaria de Alto Verde sin heridos graves",
       "descripcion": "El episodio ocurrió durante la madrugada de este domingo en la zona de la Curva del Surubí, sobre calle Demetrio Gómez. Las llamas alcanzaron parcialmente una construcción de madera y nylon, utilizada como dormitorio. Personal de emergencia logró controlar el foco ígneo y evitar…",
       "url": "https://www.ellitoral.com/sucesos/susto-alto-verde-incendio-vivienda-precaria-fuego-paredes-techo_0_P0maSHlRug.html",
       "fecha": "2026-12-27T15:30:44.000Z",
@@ -208,7 +219,18 @@
       ]
     },
     {
-      "titulo": "Investigan la muerte de un joven de 18 años hallado junto a una pileta en el norte",
+      "titulo": "Un motociclista murió en un accidente en la ruta 68 cerca de Humboldt",
+      "descripcion": "La víctima fue identificada como Alexis Daniel Funes, oriundo de Cavour. El siniestro ocurrió durante la madrugada de este domingo, a la altura del kilómetro 3,5 de la ruta provincial 68 S. Los primeros peritajes no detectaron indicios de la participación de otro vehículo.",
+      "url": "https://www.ellitoral.com/sucesos/motociclista-murio-accidente-ruta-68-cerca-humboldt_0_DLydPbBWgu.html",
+      "fecha": "2026-12-27T15:00:53.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Investigan la muerte de un joven de 18 años hallado junto a una pileta",
       "descripcion": "El muchacho fue encontrado junto a la piscina de su vivienda, ubicada en calle Rivadavia al 8900. Su madre comenzó a practicarle maniobras de reanimación y luego continuaron los médicos del servicio 107 durante 45 minutos, hasta que constataron el fallecimiento.",
       "url": "https://www.ellitoral.com/sucesos/investigan-muerte-joven-18-anos-pileta-zona-norte-ciudad_0_hTXLUQtx04.html",
       "fecha": "2026-12-27T14:37:43.000Z",
@@ -219,7 +241,7 @@
       ]
     },
     {
-      "titulo": "Un joven murió y otro resultó herido al volcar con el auto en la avenida General Paz",
+      "titulo": "Un joven murió y otro resultó herido tras un vuelco en General Paz",
       "descripcion": "El conductor perdió el control de su vehículo y volcó a la altura de la bajada de avenida del Libertador, en Buenos Aires",
       "url": "https://www.ellitoral.com/sucesos/generalpaz-volkswagenbora-accidentedetransito-nunez-avenidadellibertador-same-hospitaltornu_0_80pNaF9tUI.html",
       "fecha": "2026-12-27T10:53:58.000Z",
@@ -285,7 +307,7 @@
       ]
     },
     {
-      "titulo": "Dos empleados fueron asistidos por un incendio en el parque temático Tierra Santa",
+      "titulo": "Bomberos y SAME combaten un incendio en el parque Tierra Santa",
       "descripcion": "Dos empleados requirieron asistencia médica en el predio de Costanera Norte mientras los bomberos combatían el fuego. Esperan peritajes para saber el origen.",
       "url": "https://www.ellitoral.com/sucesos/tierrasanta-incendio-costaneranorte-same-bomberos-ciudaddebuenosaires-parquetematico_0_ZvoRYUfst1.html",
       "fecha": "2026-12-26T21:11:25.000Z",
@@ -318,7 +340,18 @@
       ]
     },
     {
-      "titulo": "Detuvieron a la expareja de una mujer de 34 años asesinada en Colón",
+      "titulo": "Un conductor borracho atropelló y mató a un peatón de 61 años en Gualeguaychú",
+      "descripcion": "El siniestro vial ocurrió durante la noche del viernes 25 de diciembre, en la zona Noroeste de Gualeguaychú. La víctima fue trasladada de urgencia al Hospital Centenario, donde falleció pese a la atención médica. El conductor de la camioneta dio positivo en el test de alcoholemi…",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/26/gualeguaychu-un-peaton-de-61-anos-murio-tras-ser-atropellado-por-un-conductor-alcoholizado",
+      "fecha": "2026-12-26T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Gualeguaychú",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un hombre por el femicidio de su expareja de 34 años en Colón",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/26/conmocion-en-colon-una-mujer-de-34-anos-fue-victima-de-un-femicidio-y-su-expareja-quedo-detenida",
       "fecha": "2026-12-26T15:00:00.000Z",
@@ -326,6 +359,17 @@
       "lugar": "Colón",
       "categorias": [
         "detenciones"
+      ]
+    },
+    {
+      "titulo": "Identificaron a la mujer asesinada en San José y secuestraron un cuchillo",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/26/484245-femicidio-en-san-jose-identificaron-a-la-victima-secuestraron-un-cuchillo-y-revelaron-detalles-del-crimen",
+      "fecha": "2026-12-26T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "San José",
+      "categorias": [
+        "allanamientos"
       ]
     },
     {
@@ -641,50 +685,6 @@
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/nestor-pavon-la-querella-pidio-mantener-la-prision-preventiva.htm",
       "fecha": "2026-12-24T11:24:31.552Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Hallaron una camioneta abandonada con más de 783 kilos de marihuana",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-783-kilos-de-marihuana-en-una-camioneta-robada.htm",
-      "fecha": "2026-12-24T11:24:31.552Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Rescataron en Concordia a una mujer encerrada y golpeada por su esposo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/violencia-de-genero-rescataron-a-una-mujer-y-detuvieron-a-su-marido.htm",
-      "fecha": "2026-12-24T11:24:31.552Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Dos jóvenes de Guadalupe Norte murieron en un choque sobre la Ruta Provincial 97 S",
-      "descripcion": "Pablo Tomás Goy, de 20 años, y Kevin Amarilla, de 21, eran oriundos de la zona rural de Guadalupe Norte. El siniestro ocurrió sobre la Ruta Provincial 97 S. El conductor del automóvil quedó arrestado por disposición de la Fiscalía",
-      "url": "https://www.ellitoral.com/sucesos/lanteri-rutaprovincial97s-pablotomasgoy-kevinamarilla-santafe-juancarloskoguc-dilanjuanlencina-choquefatal_0_9gGTTUflC3.html",
-      "fecha": "2026-12-24T10:12:26.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Advierten sobre nuevas estafas a través del robo de cuentas de WhatsApp",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/advierten-sobre-una-modalidad-de-estafa-mediante-el-robo-de-cuentas-de-whatsapp.htm",
-      "fecha": "2026-12-24T03:12:50.600Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
