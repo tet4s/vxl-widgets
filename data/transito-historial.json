@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T01:00:58.726Z",
+  "actualizado": "2026-12-28T08:03:04.674Z",
   "items": {
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
@@ -7,8 +7,8 @@
         "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
         "categoria": "cortes",
         "tipo": "corte_total",
-        "fecha": "2026-12-27T00:00:00-03:00",
-        "fecha_raw": "2026-12-27T00:00:00-03:00",
+        "fecha": "2026-12-28T00:00:00-03:00",
+        "fecha_raw": "2026-12-28T00:00:00-03:00",
         "horario": null,
         "motivo": "Obra en la vía pública",
         "franja": "",
@@ -28,11 +28,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-26T03:00:00.000Z",
+          "hasta": "2027-01-27T03:00:00.000Z",
           "tipo": "estimada",
           "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2027-01-26T03:00:00.000Z",
+        "vigente_hasta": "2027-01-27T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -47,7 +47,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "domingo 27 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "lunes 28 de diciembre de 2026 21ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -63,7 +63,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "domingo 27 de diciembre de 2026 26ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "lunes 28 de diciembre de 2026 21ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -86,8 +86,8 @@
         "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
         "categoria": "obras",
         "tipo": "obra",
-        "fecha": "2026-12-27T00:00:00-03:00",
-        "fecha_raw": "2026-12-27T00:00:00-03:00",
+        "fecha": "2026-12-28T00:00:00-03:00",
+        "fecha_raw": "2026-12-28T00:00:00-03:00",
         "horario": null,
         "motivo": "Mantenimiento de red cloacal",
         "franja": "",
@@ -106,11 +106,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2027-01-26T03:00:00.000Z",
+          "hasta": "2027-01-27T03:00:00.000Z",
           "tipo": "estimada",
           "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2027-01-26T03:00:00.000Z",
+        "vigente_hasta": "2027-01-27T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -142,6 +142,68 @@
       "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
       "recuperada": false
     },
+    "parana|pablo crausaz|mantenimiento de red de agua": {
+      "item": {
+        "id": "bing-elonce-cortes:Un socavón afectó parte de la calzada y la vereda…",
+        "titulo": "Un socavón afectó parte de la calzada y la vereda en Paraná: realizan trabajos de contención",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-26T00:00:00-03:00",
+        "fecha_raw": "2026-12-26T00:00:00-03:00",
+        "horario": "hasta 90",
+        "motivo": "Mantenimiento de red de agua",
+        "franja": "",
+        "calles": [
+          "Pablo Crausaz"
+        ],
+        "resumen": "Pablo Crausaz",
+        "descripcion": "Pablo Crausaz",
+        "enlace": "https://www.elonce.com/parana/un-socavon-afecto-parte-de-la-calzada-y-la-vereda-realizan-trabajos-de-contencion.htm",
+        "lat": -31.765051723424207,
+        "lon": -60.531679379654044,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Pablo",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-30T03:00:00.000Z",
+          "tipo": "explicita",
+          "detalle": "cuatro días desde el 26/12 03:00"
+        },
+        "vigente_hasta": "2026-12-30T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.765051723424207,
+                -60.531679379654044
+              ]
+            ],
+            "calle": "Pablo Crausaz",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Mantenimiento de red de agua",
+            "franja": "",
+            "ctx": "26 de Diciembre de 2026 Socavón en calle Pablo Crausaz.",
+            "entre": "",
+            "texto": "Pablo Crausaz"
+          }
+        ],
+        "puntos": [
+          [
+            -31.765051723424207,
+            -60.531679379654044
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-26T21:46:37.989Z",
+      "ultima_vez_vista": "2026-12-26T21:46:37.989Z",
+      "recuperada": false
+    },
     "santa fe|4 de enero y jujuy~alberdi entre calchines y sargento cabral~grand bourg y castellanos~guemes y ruperto godoy|obra en la via publica": {
       "item": {
         "id": "ellitoral:Santa Fe:",
@@ -171,11 +233,11 @@
         "km_desde": "31",
         "km_hasta": "34.",
         "vigencia": {
-          "hasta": "2026-12-28T02:59:00.000Z",
+          "hasta": "2026-12-29T02:59:00.000Z",
           "tipo": "diaria",
           "detalle": "boletín del día"
         },
-        "vigente_hasta": "2026-12-28T02:59:00.000Z",
+        "vigente_hasta": "2026-12-29T02:59:00.000Z",
         "fuente_tipo": "estado",
         "segmentos": [
           {
@@ -258,68 +320,6 @@
       "primera_vez": "2026-12-23T22:55:11.071Z",
       "ultima_vez_vista": "2026-12-23T22:55:11.071Z",
       "recuperada": false
-    },
-    "parana|pablo crausaz|mantenimiento de red de agua": {
-      "item": {
-        "id": "elonce:Un socavón afectó parte de la calzada y la vereda…",
-        "titulo": "Un socavón afectó parte de la calzada y la vereda en Paraná: realizan trabajos de contención",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-26T00:00:00-03:00",
-        "fecha_raw": "2026-12-26T00:00:00-03:00",
-        "horario": "hasta 12",
-        "motivo": "Mantenimiento de red de agua",
-        "franja": "",
-        "calles": [
-          "Pablo Crausaz"
-        ],
-        "resumen": "Pablo Crausaz",
-        "descripcion": "Pablo Crausaz",
-        "enlace": "https://www.elonce.com/parana/un-socavon-afecto-parte-de-la-calzada-y-la-vereda-realizan-trabajos-de-contencion.htm",
-        "lat": -31.765051723424207,
-        "lon": -60.531679379654044,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Pablo",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-29T02:59:00.000Z",
-          "tipo": "explicita",
-          "detalle": "hasta el 29/12 02:59"
-        },
-        "vigente_hasta": "2026-12-29T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.765051723424207,
-                -60.531679379654044
-              ]
-            ],
-            "calle": "Pablo Crausaz",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Mantenimiento de red de agua",
-            "franja": "",
-            "ctx": "26 de Diciembre de 2026 Socavón en calle Pablo Crausaz.",
-            "entre": "",
-            "texto": "Pablo Crausaz"
-          }
-        ],
-        "puntos": [
-          [
-            -31.765051723424207,
-            -60.531679379654044
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-26T21:46:37.989Z",
-      "ultima_vez_vista": "2026-12-26T21:46:37.989Z",
-      "recuperada": true
     },
     "parana|cabildo abierto~corrientes|obra en la via publica": {
       "item": {

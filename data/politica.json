@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-28T00:58:16.224Z",
-  "timestamp_epoch": 1798419496,
-  "total_noticias": 117,
+  "last_updated": "2026-12-28T08:00:22.597Z",
+  "timestamp_epoch": 1798444822,
+  "total_noticias": 116,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 33
+      "total": 32
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 30
+      "total": 29
     },
     {
       "id": "gobierno",
@@ -22,7 +22,7 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 20
+      "total": 21
     }
   ],
   "jurisdicciones": [
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 21
+      "total": 20
     },
     {
       "id": "chaco",
@@ -64,17 +64,17 @@
   ],
   "noticias": [
     {
-      "titulo": "Nahuel Maciel Entre Ríos tiene pendiente una ley que podría fortalecer la capacidad de respuesta frente a las inundaciones",
+      "titulo": "Diego Santilli habló de una posible candidatura y dijo cómo es su relación con Patricia Bullrich: “Hablamos todo el día”",
       "resumen": "",
-      "titulo_info": "El periodista Nahuel Maciel advirtió que la provincia de Entre Ríos tiene pendiente el proyecto de ley para fortalecer la respuesta ante inundaciones",
+      "titulo_info": "El funcionario nacional Diego Santilli confirmó que dialoga permanentemente con Patricia Bullrich y analizó una posible candidatura a gobernador",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-28T00:56:20.342Z",
-      "jurisdiccion": "entre_rios",
+      "fecha": "2026-12-28T07:58:27.539Z",
+      "jurisdiccion": "nacional",
       "categorias": [
-        "leyes"
+        "elecciones"
       ],
-      "url": "/provinciales/2026/12/27/entre-rios-tiene-pendiente-una-ley-que-podria-fortalecer-la-capacidad-de-respuesta-frente-las-inundaciones",
-      "fuente": "Análisis Digital"
+      "url": "",
+      "fuente": "Clarín Política"
     },
     {
       "titulo": "Vecinos marplantenses repudiaron la inauguración de un bar donde funcionó un centro clandestino de detención",
@@ -88,6 +88,19 @@
       ],
       "url": "https://www.pagina12.com.ar/2026/12/28/vecinos-marplantenses-repudiaron-la-inauguracion-de-un-bar-donde-funciono-un-centro-clandestino-de-detencion/",
       "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Nahuel Maciel Entre Ríos tiene pendiente una ley que podría fortalecer la capacidad de respuesta frente a las inundaciones",
+      "resumen": "",
+      "titulo_info": "El periodista Nahuel Maciel advirtió que la provincia de Entre Ríos tiene pendiente el proyecto de ley para fortalecer la respuesta ante inundaciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T00:56:20.342Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/27/entre-rios-tiene-pendiente-una-ley-que-podria-fortalecer-la-capacidad-de-respuesta-frente-las-inundaciones",
+      "fuente": "Análisis Digital"
     },
     {
       "titulo": "El Gobierno descarta cambios en la comunicación, aunque admiten que faltan “voceros” para el año electoral",
@@ -1567,32 +1580,6 @@
       ],
       "url": "/politica/concurso-publico-de-diputados-requisitos-e-inscripcion.htm",
       "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Tensión en el Puente Pueyrredón y el Acceso Oeste entre la Policía y organizaciones sociales, en medio de la jornada de protesta de la CGT",
-      "resumen": "",
-      "titulo_info": "Registran tensión entre la Policía y organizaciones sociales en el Puente Pueyrredón y el Acceso Oeste durante la protesta de la CGT",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.724Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "obras"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Se promulgó la Ley de Vandalismo Rural, con penas de hasta 10 años de prisión por delitos en el campo",
-      "resumen": "La normativa incorpora al Código Penal el ingreso no autorizado a establecimientos rurales y establece penas de hasta diez años de prisión por daños a bienes productivos. La protección alcanza a bosques, plantaciones, ganado, alambrados e infraestructura, entre otros.",
-      "titulo_info": "Promulgaron la Ley de Vandalismo Rural que incorpora al Código Penal penas de hasta diez años de prisión por delitos en el campo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.422Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934798-se-promulgo-la-ley-de-vandalismo-rural-con-penas-de-hasta-10-anos-de-prision-por-delitos-en-el-campo",
-      "fuente": "Territorio Digital"
     }
   ]
 }
