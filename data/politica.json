@@ -1,35 +1,35 @@
 {
-  "last_updated": "2026-12-27T20:36:50.364Z",
-  "timestamp_epoch": 1798403810,
+  "last_updated": "2026-12-28T00:58:16.224Z",
+  "timestamp_epoch": 1798419496,
   "total_noticias": 117,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 34
+      "total": 33
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 29
+      "total": 30
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 45
+      "total": 44
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 19
+      "total": 20
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 44
+      "total": 45
     },
     {
       "id": "santa_fe",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 22
+      "total": 21
     },
     {
       "id": "chaco",
@@ -63,6 +63,45 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Nahuel Maciel Entre Ríos tiene pendiente una ley que podría fortalecer la capacidad de respuesta frente a las inundaciones",
+      "resumen": "",
+      "titulo_info": "El periodista Nahuel Maciel advirtió que la provincia de Entre Ríos tiene pendiente el proyecto de ley para fortalecer la respuesta ante inundaciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T00:56:20.342Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/27/entre-rios-tiene-pendiente-una-ley-que-podria-fortalecer-la-capacidad-de-respuesta-frente-las-inundaciones",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Vecinos marplantenses repudiaron la inauguración de un bar donde funcionó un centro clandestino de detención",
+      "resumen": "Hasta el predio ubicado junto al Faro de Mar del Plata, a la vera de la ruta 11, llegaron vecinos y organizaciones sociales. Las denuncias.",
+      "titulo_info": "Vecinos y organizaciones sociales repudiaron la inauguración de un bar presentado en un ex centro clandestino de detención en Mar del Plata",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T00:56:21.976Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/28/vecinos-marplantenses-repudiaron-la-inauguracion-de-un-bar-donde-funciono-un-centro-clandestino-de-detencion/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "El Gobierno descarta cambios en la comunicación, aunque admiten que faltan “voceros” para el año electoral",
+      "resumen": "",
+      "titulo_info": "El Gobierno nacional descartó cambios en su esquema de comunicación a pesar de admitir la falta de voceros para el año electoral",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T00:56:21.553Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
     {
       "titulo": "Inundaciones: denuncian que hay 15 obras hídricas paralizadas y $340.000 millones sin ejecutar",
       "resumen": "",
@@ -1553,45 +1592,6 @@
         "leyes"
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/21/934798-se-promulgo-la-ley-de-vandalismo-rural-con-penas-de-hasta-10-anos-de-prision-por-delitos-en-el-campo",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Promulgaron la ley contra la ludopatía: prohibiciones y cambios en las apuestas online",
-      "resumen": "",
-      "titulo_info": "Promulgaron la ley contra la ludopatía que establece nuevas prohibiciones y cambios en el sistema de apuestas online",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.860Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/ley-ludopatia-apuestas-online-prohibiciones.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Javier Milei vaticinó que Diego Santilli será el próximo gobernador de la Provincia y dijo que le “encanta” Patricia Bullrich como compañera de fórmula",
-      "resumen": "",
-      "titulo_info": "Javier Milei vaticinó que Diego Santilli será el próximo gobernador de la provincia y elogió a Patricia Bullrich como fórmula",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.724Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Se promulgó la ley contra la ludopatía que prohíbe la publicidad de apuestas online",
-      "resumen": "La normativa comenzará a regir este martes y establece restricciones a los patrocinios deportivos, controles biométricos para impedir el acceso de menores de edad y limitaciones en los medios de pago. También contempla multas y penas de prisión para quienes operen sin autorización.",
-      "titulo_info": "Promulgaron la ley contra la ludopatía que prohíbe la publicidad, establece controles biométricos y fija multas para operadores ilegales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.422Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934795-se-promulgo-la-ley-contra-la-ludopatia-que-prohibe-la-publicidad-de-apuestas-online",
       "fuente": "Territorio Digital"
     }
   ]
