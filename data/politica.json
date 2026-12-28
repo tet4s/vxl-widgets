@@ -1,35 +1,35 @@
 {
-  "last_updated": "2026-12-28T08:00:22.597Z",
-  "timestamp_epoch": 1798444822,
+  "last_updated": "2026-12-28T18:56:47.112Z",
+  "timestamp_epoch": 1798484207,
   "total_noticias": 116,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 32
+      "total": 31
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 29
+      "total": 27
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 44
+      "total": 42
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 21
+      "total": 24
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 45
+      "total": 46
     },
     {
       "id": "santa_fe",
@@ -39,12 +39,12 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 18
+      "total": 19
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 10
+      "total": 7
     },
     {
       "id": "misiones",
@@ -54,7 +54,7 @@
     {
       "id": "chaco",
       "nombre": "CHACO",
-      "total": 0
+      "total": 1
     },
     {
       "id": "formosa",
@@ -63,6 +63,188 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Fuerte polémica por un proyecto de ley que restringe el acceso a la información pública en Mendoza",
+      "resumen": "",
+      "titulo_info": "Presentaron un proyecto de ley para restringir el acceso a la información pública en Mendoza en medio de una fuerte polémica",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T18:54:48.139Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Karina Milei sobrevoló las zonas inundadas en Chaco y Corrientes y el gobernador Valdés le pidió obras para contener las crecidas de los ríos",
+      "resumen": "",
+      "titulo_info": "El gobernador Valdés le pidió a Karina Milei obras para contener las crecidas tras sobrevolar las zonas inundadas en Chaco y Corrientes",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T18:54:48.139Z",
+      "jurisdiccion": "chaco",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El Tribunal Electoral arrancó con el movimiento del equipo de urnas",
+      "resumen": "Se encuentra en marcha ya a pleno la organización de los próximos comicios provinciales que se celebrarán el 4 de abril.",
+      "titulo_info": "El Tribunal Electoral ya puso en marcha el operativo con las urnas para los comicios provinciales que se celebrarán el 4 de abril",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T18:54:47.913Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/28/936174-el-tribunal-electoral-arranco-con-el-movimiento-del-equipo-de-urnas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Paritaria: sindicatos docentes esperan la convocatoria para la tercera audiencia de conciliación",
+      "resumen": "",
+      "titulo_info": "Los sindicatos docentes esperan la convocatoria oficial para la tercera audiencia de conciliación en el marco de la paritaria",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T18:54:47.018Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/provinciales/2026/12/28/paritaria-sindicatos-docentes-esperan-la-convocatoria-para-la-tercera-audiencia-de-conciliacion",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Salió una nueva encuesta electoral con datos muy llamativos para la presidencial 2027",
+      "resumen": "",
+      "titulo_info": "Difundieron una nueva encuesta electoral con datos llamativos de cara a los comicios presidenciales previstos para el 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T18:54:48.139Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Más de 170 mil personas, 1400 camiones y cerca de 400 colectivos pasaron por el puente Posadas-Encarnación",
+      "resumen": "Son los datos de los últimos 7 días, donde el tránsito se cuadruplicó a lo habitual por las fiestas de fin de año y el cierre del paso entre Clorinda y Puerto Falcón. Afirman que las largas colas de camiones en el acceso sur seguirán por varios días, ya que es el único cruce habilitado para tránsito pesado a Paraguay. Las muestras de solidaridad se multiplican en Posadas.",
+      "titulo_info": "Más de 170 mil personas, 1400 camiones y 400 colectivos cruzaron el puente Posadas-Encarnación en los últimos siete días",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T18:54:47.913Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/28/936105-mas-de-170-mil-personas-1400-camiones-y-cerca-de-400-colectivos-pasaron-por-el-puente-posadas-encarnacion",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Paraná tendrá 466 nuevas viviendas en el predio del ex Procrear sobre Avenida Ejército",
+      "resumen": "",
+      "titulo_info": "Anunciaron la construcción de 466 nuevas viviendas en el predio del ex Procrear sobre la Avenida Ejército en la ciudad de Paraná",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T18:54:46.914Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/28/484386-parana-tendra-466-nuevas-viviendas-en-el-predio-del-ex-procrear-sobre-avenida-ejercito",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Jujuy: con la UCR casi partida, los libertarios quieren aprovechar y dar pelea por la gobernación",
+      "resumen": "",
+      "titulo_info": "Los libertarios buscan dar pelea por la gobernación en Jujuy en un escenario donde la UCR se encuentra casi partida",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T18:54:48.139Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Puerto Libertad inaugura el nuevo edificio de su hospital tras más de 80 años en su histórica sede",
+      "resumen": "El acto de apertura está previsto para este lunes a las 17. La renovación integral demandó aproximadamente un año de construcción y permitirá fortalecer la atención sanitaria para unos 9.000 habitantes, además de recibir pacientes de localidades vecinas como Wanda.",
+      "titulo_info": "El gobierno municipal inauguró el nuevo edificio del hospital de Puerto Libertad tras una renovación integral que demandó un año de construcción",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T18:54:47.913Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/28/936090-puerto-libertad-inaugura-el-nuevo-edificio-de-su-hospital-tras-mas-de-80-anos-en-su-historica-sede",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Un auto despistó en la Autovía Artigas y dos mujeres resultaron heridas",
+      "resumen": "",
+      "titulo_info": "Dos mujeres resultaron heridas tras el despiste de un auto en la Autovía Artigas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T18:54:46.914Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/28/484299-un-auto-despisto-en-la-autovia-artigas-y-dos-mujeres-resultaron-heridas",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Pese a los trascendidos, el Reino Unido elude confirmar qué medidas prepara contra la Argentina por la ley Malvinas",
+      "resumen": "Según los medios locales, podría embargar bienes argentinos o bloquear la incorporación a una alianza comercial; el análisis de los expertos",
+      "titulo_info": "El gobierno del Reino Unido evita confirmar las medidas que prepara contra la Argentina en respuesta a la ley Malvinas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/pese-a-los-trascendidos-el-reino-unido-elude-confirmar-que-medidas-prepara-contra-la-argentina-por-nid27122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Congreso. El Gobierno buscaría otra vez en febrero aprobar el acuerdo comercial con EE.UU. y la ley Malvinas",
+      "resumen": "Tras conseguir la aprobación de sus principales reformas, el Gobierno cerró el año legislativo con algunos asuntos sin resolver; la ley Malvinas, la alianza con Estados Unidos y 25 pliegos judiciales, entre otros",
+      "titulo_info": "El Gobierno nacional buscaría aprobar en febrero el acuerdo comercial con Estados Unidos y la ley Malvinas en el Congreso",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/tregua-en-el-congreso-los-cinco-temas-que-quedaron-pendientes-y-podrian-volver-a-discutirse-en-nid28122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Uno por uno. El mapa de aliados y enemigos con los que Milei encarará el año electoral",
+      "resumen": "En el plano local, consolidó la sociedad con los gobernadores, mientras profundizó su distancia con la Iglesia y el periodismo; en el frente externo, ratificó el alineamiento con Donald Trump; los actores en tensión",
+      "titulo_info": "El mapa político muestra las alianzas y tensiones con las que Milei encarará el próximo año electoral",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-mapa-de-aliados-y-enemigos-con-los-que-milei-encarara-el-ano-electoral-nid28122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "El calendario electoral 2027 delinea diferentes estrategias con adelantamientos y desdoblamientos",
+      "resumen": "Los próximos 12 meses se encuentran cargados a nivel nacional y en los diferentes distritos electorales. Qué provincias ya definieron y cuáles adelantaron la fecha.",
+      "titulo_info": "Las provincias delinean sus estrategias electorales para 2027 mediante adelantamientos y desdoblamientos en los próximos doce meses",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T09:01:03.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.ellitoral.com/politica/paso-calendarioelectoral-javiermilei-desdoblamiento-santacruz-claudiovidal-reformaelectoral-santafe-eleccionesnacionales-debatepresidencial_0_XPZzyGEono.html",
+      "fuente": "El Litoral Política"
+    },
     {
       "titulo": "Diego Santilli habló de una posible candidatura y dijo cómo es su relación con Patricia Bullrich: “Hablamos todo el día”",
       "resumen": "",
@@ -169,16 +351,17 @@
       "fuente": "Elonce Política"
     },
     {
-      "titulo": "Un incendio provocado por un cortocircuito afectó a tres viviendas en Posadas",
-      "resumen": "El hecho ocurrió en la mañana de este domingo en la chacra 239. No se registraron lesionados.",
-      "titulo_info": "Un incendio provocado por un cortocircuito afectó a tres viviendas en la chacra 239 de Posadas",
+      "titulo": "Passalacqua: “Es un decreto bien misionero”, dijo sobre fecha electoral",
+      "resumen": "El pasado viernes 18 de diciembre de 2026, el gobernador Hugo Passalacqua puso fin al misterio. Ese día anunció en sus redes sociales la firma del decreto que convoca a elecciones provinciales y municipales para el domingo 4 de abril de 2027, desdoblándolas de las presidenciales previstas para el 24 de octubre. “Lo hacemos en forma diferente al tiempo de Nación, que es en octubre, justamente pa…",
+      "titulo_info": "El gobernador Hugo Passalacqua firmó el decreto que convoca a elecciones provinciales para el 4 de abril de 2027",
       "titulo_info_src": "llm",
       "fecha": "2026-12-27T16:02:01.744Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "obras"
+        "leyes",
+        "elecciones"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/27/935991-un-incendio-provocado-por-un-cortocircuito-afecto-a-tres-viviendas-en-posadas",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/27/935305-passalacqua-es-un-decreto-bien-misionero-dijo-sobre-fecha-electoral",
       "fuente": "Territorio Digital"
     },
     {
@@ -195,20 +378,6 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Passalacqua: “Es un decreto bien misionero”, dijo sobre fecha electoral",
-      "resumen": "El pasado viernes 18 de diciembre de 2026, el gobernador Hugo Passalacqua puso fin al misterio. Ese día anunció en sus redes sociales la firma del decreto que convoca a elecciones provinciales y municipales para el domingo 4 de abril de 2027, desdoblándolas de las presidenciales previstas para el 24 de octubre. “Lo hacemos en forma diferente al tiempo de Nación, que es en octubre, justamente pa…",
-      "titulo_info": "El gobernador Hugo Passalacqua firmó el decreto que convoca a elecciones provinciales para el 4 de abril de 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-27T16:02:01.744Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes",
-        "elecciones"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/27/935305-passalacqua-es-un-decreto-bien-misionero-dijo-sobre-fecha-electoral",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "Inundaciones: Fuerza Suma advirtió que hay casi $340.000 millones sin ejecutar para obras hídricas",
       "resumen": "La agrupación difundió un documento con 15 propuestas para enfrentar la emergencia que afecta a 52 localidades de siete provincias. Cuestionó el manejo del Fondo Fiduciario de Infraestructura Hídrica, reclamó reactivar obras paralizadas y pidió declarar la emergencia hídrica nacional.",
       "titulo_info": "La agrupación Fuerza Suma advirtió que hay casi 340.000 millones de pesos sin ejecutar para obras hídricas",
@@ -222,17 +391,17 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "Incautación del oro, bloqueo y embargos. El Reino Unido elude confirmar qué medidas prepara contra la Argentina por la ley Malvinas",
-      "resumen": "Según los medios locales, podría embargar bienes argentinos o bloquear la incorporación a una alianza comercial; el análisis de los expertos",
-      "titulo_info": "El Reino Unido evita confirmar qué medidas prepara contra la Argentina tras la sanción de la ley Malvinas",
+      "titulo": "Un incendio provocado por un cortocircuito afectó a tres viviendas en Posadas",
+      "resumen": "El hecho ocurrió en la mañana de este domingo en la chacra 239. No se registraron lesionados.",
+      "titulo_info": "Un incendio provocado por un cortocircuito afectó a tres viviendas en la chacra 239 de Posadas",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-27T15:00:00.000Z",
-      "jurisdiccion": "nacional",
+      "fecha": "2026-12-27T16:02:01.744Z",
+      "jurisdiccion": "misiones",
       "categorias": [
-        "leyes"
+        "obras"
       ],
-      "url": "https://www.lanacion.com.ar/politica/pese-a-los-trascendidos-el-reino-unido-elude-confirmar-que-medidas-prepara-contra-la-argentina-por-nid27122026/",
-      "fuente": "La Nación Política"
+      "url": "https://www.territoriodigital.com/noticias/2026/12/27/935991-un-incendio-provocado-por-un-cortocircuito-afecto-a-tres-viviendas-en-posadas",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "La estrategia oficialista. Milei busca acordar con gobernadores aliados un calendario electoral favorable",
@@ -444,9 +613,9 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Elecciones 2027. Cuáles son las cuatro provincias que entrañan un dilema para La Libertad Avanza",
+      "titulo": "Elecciones 2027: cuáles son las cuatro provincias que entrañan un dilema para La Libertad Avanza",
       "resumen": "En Salta, Mendoza, Capital Federal y Santa Fe hay gobernadores aliados, pero alianzas complejas; Karina Milei debe definir si apuesta o no por candidatos propios en los próximos comicios",
-      "titulo_info": "La Libertad Avanza enfrenta un dilema con aliados en cuatro provincias donde Karina Milei debe definir si presenta candidatos propios",
+      "titulo_info": "La Libertad Avanza enfrenta un dilema político con gobernadores aliados en Salta, Mendoza, Capital Federal y Santa Fe de cara a 2027",
       "titulo_info_src": "llm",
       "fecha": "2026-12-26T15:00:00.000Z",
       "jurisdiccion": "nacional",
@@ -1409,177 +1578,6 @@
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288297/",
       "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "En Santa Catalina se inauguró el mayor parque solar de la provincia",
-      "resumen": "El gobernador de Corrientes, junto al presidente del Grupo Corven y al CEO de Coral Energía inauguraron la planta solar fotovoltaica que demandó una millonaria…",
-      "titulo_info": "Se inauguró en Santa Catalina el mayor parque solar de Corrientes, con inversión millonaria",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T08:45:07.053Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.corrientes.gob.ar/noticias/gobernador/en-santa-catalina-se-inauguro-el-mayor-parque-solar-de-la-provincia",
-      "fuente": "Gobierno de Corrientes"
-    },
-    {
-      "titulo": "Llaryora baraja una reforma electoral para arrinconar a la oposición",
-      "resumen": "La Legislatura aprobaría este martes una reforma que acorta de 90 a 60 días el plazo previo mínimo para la convocatoria a elecciones. El gobernador podría poner en aprietos a una oposición que todavía no resuelve las tensiones entre Bornoroni, Juez y De Loredo.",
-      "titulo_info": "La Legislatura cordobesa aprobaría este martes una reforma electoral impulsada por el gobernador Llaryora para acortar el plazo de convocatoria a elecciones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T08:45:05.508Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/21/llaryora-baraja-una-reforma-electoral-para-arrinconar-a-la-oposicion/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "En una jornada de caos, 41 mil personas pasaron por el puente Posadas-Encarnación durante el lunes",
-      "resumen": "Según datos oficiales 85 micros de larga distancia salieron del país rumbo a Paraguay y 41 mil personas pasaron en la jornada del lunes en autos, motos, tren y colectivos. Por la tarde hubo grandes colas del lado de Encarnación por los ómnibus que vienen de Asunción rumbo a Buenos Aires. Entre este martes y miércoles esperan que se dé el pico del tránsito por las fiestas, que podría marcar un n…",
-      "titulo_info": "Miles de personas y micros cruzaron el puente Posadas-Encarnación en un día de alto tránsito, con picos esperados por las fiestas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T08:45:04.439Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/22/934921-en-una-jornada-de-caos-41-mil-personas-pasaron-por-el-puente-posadas-encarnacion-durante-el-lunes",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Javier Milei habla este martes por cadena nacional y encabezará un brindis con su Gabinete",
-      "resumen": "",
-      "titulo_info": "El presidente Javier Milei hablará este martes por cadena nacional y encabezará un brindis con su Gabinete en un estado de anuncio oficial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T08:45:05.156Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/politica/milei-dara-una-cadena-nacional-y-encabezara-un-brindis-con-su-gabinete.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Presupuesto 2027: aprobado el proyecto se convirtió en Ley Provincial 6771",
-      "resumen": "",
-      "titulo_info": "El proyecto del Presupuesto 2027 fue aprobado y se convirtió en la Ley Provincial 6771",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T01:19:57.399Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/SE_2_aprob_Presupuesto_x.jpg-768x768.jpeg",
-      "fuente": "Diputados Corrientes"
-    },
-    {
-      "titulo": "Acuerdo con Estados Unidos: 136 obligaciones para la Argentina, 8 para Washington",
-      "resumen": "El Senado trata este martes el Acuerdo de Comercio e Inversión Recíprocos. Prioridad minera para empresas norteamericanas, exclusión de tecnología china, apertura a lácteos, tabaco y vinos, y un golpe al Mercosur. El embajador presiona con el cupo de carne.",
-      "titulo_info": "El Senado trata este martes el Acuerdo de Comercio e Inversión Recíprocos con Estados Unidos con 136 obligaciones para la Argentina y 8 para Washington",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T01:19:47.445Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/21/acuerdo-con-estados-unidos-136-obligaciones-para-la-argentina-8-para-washington/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "IMAS: INSTALAN EQUIPAMIENTO PARA ASEGURAR AGUA POTABLE EN ALDEA GUARANÍ DE SAN PEDRO",
-      "resumen": "El Instituto Misionero de Agua y Saneamiento (IMAS) instaló nuevos equipos para propiciar el acceso al líquido vital a 60 familias de la comunidad mbya guaraní Alecrín ubicada en jurisdicción...",
-      "titulo_info": "El Instituto Misionero de Agua y Saneamiento instaló equipamiento para asegurar agua potable a 60 familias de la aldea guaraní Alecrín en San Pedro",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T01:19:46.501Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://misiones.gob.ar/imas-instalan-equipamiento-para-asegurar-agua-potable-en-aldea-guarani-de-san-pedro/",
-      "fuente": "Gobierno de Misiones"
-    },
-    {
-      "titulo": "Inauguraron la obra de refacción y puesta en valor de la Comisaría 8ª de Paraná",
-      "resumen": "",
-      "titulo_info": "Quedó inaugurada la obra de refacción y puesta en valor de la Comisaría 8ª de Paraná",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T01:19:44.126Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/provinciales/2026/12/21/inauguraron-la-obra-de-refaccion-y-puesta-en-valor-de-la-comisaria-8a-de-parana",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Corrientes modernizará los controles de traslado de ganado mediante un convenio entre Rentas y la Policía",
-      "resumen": "El acuerdo permitirá al personal policial consultar y verificar guías de traslado, marcas y señales a través de una plataforma digital. La Jefatura de Policía…",
-      "titulo_info": "El gobierno de Corrientes modernizará los controles de traslado de ganado mediante un convenio firmado entre Rentas y la Policía",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T01:19:48.123Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.corrientes.gob.ar/noticias/seguridad/corrientes-modernizara-los-controles-de-traslado-de-ganado-mediante-un-convenio-entre-rentas-y-la-policia",
-      "fuente": "Gobierno de Corrientes"
-    },
-    {
-      "titulo": "Milei consiguió dictamen para el Presupuesto 2027 con menos fondos para las universidades",
-      "resumen": "Diputados adelantó una hora la sesión de este martes para debatir un extenso temario que incluye el Súper RIGI y cinco tratados con Estados Unidos. El oficialismo reunió el respaldo de la UCR, Provincias Unidas y Argentina Federal.",
-      "titulo_info": "El bloque oficialista consiguió dictamen en Diputados para el proyecto de Presupuesto 2027 con recortes en fondos universitarios",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T01:19:47.445Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/21/milei-consiguio-dictamen-para-el-presupuesto-2027-con-menos-fondos-para-las-universidades/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Para evitar colapsos en el puente Posadas-Encarnación, instan a cruzar por Ituzaingó–Ayolas",
-      "resumen": "Desde la Embajada Argentina en Paraguay recordaron las vías de cruce entre ambos países. Durante la jornada de este lunes, el puente San Roque González de Santa Cruz se vio colapsado de micros.",
-      "titulo_info": "La Embajada Argentina en Paraguay instó a cruzar por Ituzaingó–Ayolas tras el colapso del puente Posadas-Encarnación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T01:19:46.414Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/21/934852-para-evitar-colapsos-en-el-puente-posadas-encarnacion-instan-a-cruzar-por-ituzaingoayolas",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Pullaro anunció que el nuevo puente Santa Fe - Santo Tomé se inaugurará en marzo de 2027",
-      "resumen": "Durante un acto en Venado Tuerto, el mandatario provincial ratificó el plan de obras públicas santafesino y marcó diferencias con la gestión nacional.",
-      "titulo_info": "El gobernador Pullaro anunció que el nuevo puente Santa Fe - Santo Tomé se inaugurará en marzo de 2027 tras ratificar el plan de obras públicas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T21:43:20.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.ellitoral.com/politica/maximilianopullaro-puentecarretero-santafe-santotome-obrapublica-venadotuerto-infraestructura_0_J5n6TkdscW.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Concurso público para cargos en Cámara de Diputados: aclararon los requisitos para postularse",
-      "resumen": "",
-      "titulo_info": "Aclararon los requisitos para postularse en el concurso público para cubrir cargos en la Cámara de Diputados",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-21T18:51:48.860Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/concurso-publico-de-diputados-requisitos-e-inscripcion.htm",
-      "fuente": "Elonce Política"
     }
   ]
 }

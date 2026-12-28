@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T08:03:04.674Z",
+  "actualizado": "2026-12-28T18:59:34.616Z",
   "items": {
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
@@ -47,7 +47,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "lunes 28 de diciembre de 2026 21ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "lunes 28 de diciembre de 2026 28.5ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -63,7 +63,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "lunes 28 de diciembre de 2026 21ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "lunes 28 de diciembre de 2026 28.5ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -102,7 +102,7 @@
         "sin_ubicacion": false,
         "localidad": "Paraná",
         "provincia": "Entre Ríos",
-        "via": "calle Pablo",
+        "via": "Avenida Ejército",
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
@@ -142,23 +142,23 @@
       "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
       "recuperada": false
     },
-    "parana|pablo crausaz|mantenimiento de red de agua": {
+    "parana|pablo crausaz|obra en la via publica": {
       "item": {
-        "id": "bing-elonce-cortes:Un socavón afectó parte de la calzada y la vereda…",
-        "titulo": "Un socavón afectó parte de la calzada y la vereda en Paraná: realizan trabajos de contención",
+        "id": "elonce:El Municipio interviene en calle Pablo Crausaz tra…",
+        "titulo": "El Municipio interviene en calle Pablo Crausaz tras un desmoronamiento",
         "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-26T00:00:00-03:00",
-        "fecha_raw": "2026-12-26T00:00:00-03:00",
-        "horario": "hasta 90",
-        "motivo": "Mantenimiento de red de agua",
+        "tipo": "reduccion",
+        "fecha": "2026-12-27T00:00:00-03:00",
+        "fecha_raw": "2026-12-27T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
         "franja": "",
         "calles": [
           "Pablo Crausaz"
         ],
         "resumen": "Pablo Crausaz",
         "descripcion": "Pablo Crausaz",
-        "enlace": "https://www.elonce.com/parana/un-socavon-afecto-parte-de-la-calzada-y-la-vereda-realizan-trabajos-de-contencion.htm",
+        "enlace": "https://www.elonce.com/panorama-municipal/el-municipio-interviene-en-calle-pablo-crausaz-tras-un-desmoronamiento.htm",
         "lat": -31.765051723424207,
         "lon": -60.531679379654044,
         "sin_ubicacion": false,
@@ -168,11 +168,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2026-12-30T03:00:00.000Z",
-          "tipo": "explicita",
-          "detalle": "cuatro días desde el 26/12 03:00"
+          "hasta": "2027-01-26T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
         },
-        "vigente_hasta": "2026-12-30T03:00:00.000Z",
+        "vigente_hasta": "2027-01-26T03:00:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -185,9 +185,9 @@
             "calle": "Pablo Crausaz",
             "desde": null,
             "hasta": null,
-            "motivo": "Mantenimiento de red de agua",
+            "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "26 de Diciembre de 2026 Socavón en calle Pablo Crausaz.",
+            "ctx": "La Municipalidad de Paraná “comenzó con los trabajos preliminares para realizar una intervención integral en calle Pablo Crausaz, donde se produjo un desmoronamiento en el contexto de las intensas precipitaciones registradas desde el 21 de diciembre, que acumularon alrededor de 160 milímetros”, informó el coordinador general de la Secretaría de Planificación e Infraestructura, Xavier Bilbao, quien",
             "entre": "",
             "texto": "Pablo Crausaz"
           }
@@ -200,8 +200,8 @@
         ]
       },
       "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-26T21:46:37.989Z",
-      "ultima_vez_vista": "2026-12-26T21:46:37.989Z",
+      "primera_vez": "2026-12-28T18:59:34.616Z",
+      "ultima_vez_vista": "2026-12-28T18:59:34.616Z",
       "recuperada": false
     },
     "santa fe|4 de enero y jujuy~alberdi entre calchines y sargento cabral~grand bourg y castellanos~guemes y ruperto godoy|obra en la via publica": {
@@ -320,6 +320,68 @@
       "primera_vez": "2026-12-23T22:55:11.071Z",
       "ultima_vez_vista": "2026-12-23T22:55:11.071Z",
       "recuperada": false
+    },
+    "parana|pablo crausaz|mantenimiento de red de agua": {
+      "item": {
+        "id": "bing-elonce-cortes:Un socavón afectó parte de la calzada y la vereda…",
+        "titulo": "Un socavón afectó parte de la calzada y la vereda en Paraná: realizan trabajos de contención",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-26T00:00:00-03:00",
+        "fecha_raw": "2026-12-26T00:00:00-03:00",
+        "horario": "hasta 90",
+        "motivo": "Mantenimiento de red de agua",
+        "franja": "",
+        "calles": [
+          "Pablo Crausaz"
+        ],
+        "resumen": "Pablo Crausaz",
+        "descripcion": "Pablo Crausaz",
+        "enlace": "https://www.elonce.com/parana/un-socavon-afecto-parte-de-la-calzada-y-la-vereda-realizan-trabajos-de-contencion.htm",
+        "lat": -31.765051723424207,
+        "lon": -60.531679379654044,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Pablo",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-30T03:00:00.000Z",
+          "tipo": "explicita",
+          "detalle": "cuatro días desde el 26/12 03:00"
+        },
+        "vigente_hasta": "2026-12-30T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.765051723424207,
+                -60.531679379654044
+              ]
+            ],
+            "calle": "Pablo Crausaz",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Mantenimiento de red de agua",
+            "franja": "",
+            "ctx": "26 de Diciembre de 2026 Socavón en calle Pablo Crausaz.",
+            "entre": "",
+            "texto": "Pablo Crausaz"
+          }
+        ],
+        "puntos": [
+          [
+            -31.765051723424207,
+            -60.531679379654044
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-26T21:46:37.989Z",
+      "ultima_vez_vista": "2026-12-26T21:46:37.989Z",
+      "recuperada": true
     },
     "parana|cabildo abierto~corrientes|obra en la via publica": {
       "item": {
