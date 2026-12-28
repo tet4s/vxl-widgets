@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-22T23:10:07.461Z",
-  "cantidad": 15,
+  "generado": "2026-12-28T17:10:11.056Z",
+  "cantidad": 12,
   "ventana_dias": 30,
   "fuentes": [
     {
@@ -11,7 +11,7 @@
     {
       "nombre": "Eventbrite",
       "ok": true,
-      "nota": "37 registros leídos, 5 con fecha y ciudad válida"
+      "nota": "35 registros leídos, 4 con fecha y ciudad válida"
     },
     {
       "nombre": "parana",
@@ -51,22 +51,6 @@
       "link": "",
       "fuente": "Agenda Santa Fe Ciudad",
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/los-hijos-tucuman-veinte-anos-despues-1996-2001-muestra/"
-    },
-    {
-      "id": "sf-agenda-de-verano-en-ribera-shopping",
-      "titulo": "Agenda de verano en Ribera Shopping",
-      "descripcion": "",
-      "fecha": "2026-12-01",
-      "hora": "",
-      "fin": "2026-12-24T23:59",
-      "lugar": "Shopping La Ribera",
-      "ciudad": "Santa Fe",
-      "categoria": "muestras",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/agenda-de-verano-en-ribera-shopping/"
     },
     {
       "id": "sf-rio-abajo-muestra",
@@ -133,86 +117,6 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/habitar-patagonias-muestra/"
     },
     {
-      "id": "sf-feria-del-sol-y-la-luna-edicion-navidena",
-      "titulo": "Feria del Sol y la Luna | Edición Navideña",
-      "descripcion": "",
-      "fecha": "2026-12-18",
-      "hora": "17:00",
-      "fin": "2026-12-23T23:00",
-      "lugar": "Plaza Pueyrredón",
-      "ciudad": "Santa Fe",
-      "categoria": "ferias",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/feria-del-sol-y-la-luna-edicion-navidena/"
-    },
-    {
-      "id": "sf-paseo-navideno-el-molino-2",
-      "titulo": "Paseo Navideño El Molino",
-      "descripcion": "",
-      "fecha": "2026-12-22",
-      "hora": "17:00",
-      "fin": "2026-12-22T22:00",
-      "lugar": "Paseo del Vagón",
-      "ciudad": "Santa Fe",
-      "categoria": "ferias",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/paseo-navideno-el-molino-2/"
-    },
-    {
-      "id": "sf-feria-de-artesanos-paseo-del-vagon-5",
-      "titulo": "Feria de artesanos Paseo del Vagón",
-      "descripcion": "",
-      "fecha": "2026-12-23",
-      "hora": "16:00",
-      "fin": "2026-12-23T21:00",
-      "lugar": "Paseo del Vagón",
-      "ciudad": "Santa Fe",
-      "categoria": "ferias",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/feria-de-artesanos-paseo-del-vagon-5/"
-    },
-    {
-      "id": "sf-expo-navidena",
-      "titulo": "Expo Navideña",
-      "descripcion": "",
-      "fecha": "2026-12-23",
-      "hora": "17:00",
-      "fin": "2026-12-23T22:00",
-      "lugar": "Plaza 25 de Mayo",
-      "ciudad": "Santa Fe",
-      "categoria": "ferias",
-      "gratis": true,
-      "precio": "",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/expo-navidena/"
-    },
-    {
-      "id": "sf-uriel-lozano",
-      "titulo": "Uriel Lozano",
-      "descripcion": "",
-      "fecha": "2026-12-26",
-      "hora": "21:00",
-      "fin": "2026-12-26T23:59",
-      "lugar": "Lemon Arena",
-      "ciudad": "Santa Fe",
-      "categoria": "muestras",
-      "gratis": false,
-      "precio": "Arancelado",
-      "link": "",
-      "fuente": "Agenda Santa Fe Ciudad",
-      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/uriel-lozano/"
-    },
-    {
       "id": "sf-capacitaciones-de-verano-para-emprendedores-inscripciones-ab",
       "titulo": "Capacitaciones de verano para emprendedores | Inscripciones abiertas",
       "descripcion": "",
@@ -245,20 +149,68 @@
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/cine-bajo-las-estrellas-la-vida-de-chuck/"
     },
     {
-      "id": "eb-inteligencia-artificial-2027-la-era-de-los-agentes-tickets-2",
-      "titulo": "Inteligencia Artificial 2027 La era de los Agentes",
-      "descripcion": "Descubre cómo los agentes de IA están transformando el futuro en un encuentro presencial lleno de ideas y conexiones.",
+      "id": "sf-detectives-de-lo-invisible-2",
+      "titulo": "Detectives de lo invisible",
+      "descripcion": "",
       "fecha": "2027-01-07",
-      "hora": "",
-      "fin": "2027-01-07T23:59",
-      "lugar": "Monte Caseros 266",
-      "ciudad": "Paraná",
-      "categoria": "charlas",
-      "gratis": false,
+      "hora": "18:00",
+      "fin": "2027-01-07T19:00",
+      "lugar": "Centro Experimental del Color",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
       "precio": "",
       "link": "",
-      "fuente": "Eventbrite",
-      "fuente_url": "https://www.eventbrite.com.ar/e/inteligencia-artificial-2027-la-era-de-los-agentes-tickets-2006762926935"
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/detectives-de-lo-invisible-2/"
+    },
+    {
+      "id": "sf-cine-bajo-las-estrellas-gracias-por-operar-con-nuestro-banco",
+      "titulo": "Cine bajo las estrellas | Gracias por operar con nuestro banco",
+      "descripcion": "",
+      "fecha": "2027-01-13",
+      "hora": "20:30",
+      "fin": "2027-01-13T22:30",
+      "lugar": "Mercado Progreso",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/cine-bajo-las-estrellas-gracias-por-operar-con-nuestro-banco/"
+    },
+    {
+      "id": "sf-cine-bajo-las-estrellas-los-abrazos",
+      "titulo": "Cine bajo las estrellas | Los Abrazos",
+      "descripcion": "",
+      "fecha": "2027-01-20",
+      "hora": "20:30",
+      "fin": "2027-01-20T22:45",
+      "lugar": "Mercado Progreso",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/cine-bajo-las-estrellas-los-abrazos/"
+    },
+    {
+      "id": "sf-detectives-de-lo-invisible-3",
+      "titulo": "Detectives de lo invisible",
+      "descripcion": "",
+      "fecha": "2027-01-21",
+      "hora": "18:00",
+      "fin": "2027-01-21T19:00",
+      "lugar": "Centro Experimental del Color",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/detectives-de-lo-invisible-3/"
     }
   ]
 }
