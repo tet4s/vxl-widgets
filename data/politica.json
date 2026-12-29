@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-28T18:56:47.112Z",
-  "timestamp_epoch": 1798484207,
-  "total_noticias": 116,
+  "last_updated": "2026-12-29T02:22:18.348Z",
+  "timestamp_epoch": 1798510938,
+  "total_noticias": 110,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 31
+      "total": 30
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 27
+      "total": 29
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 42
+      "total": 37
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 24
+      "total": 25
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 46
+      "total": 44
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 19
+      "total": 14
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 19
+      "total": 20
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 7
+      "total": 4
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 20
+      "total": 23
     },
     {
       "id": "chaco",
@@ -64,14 +64,161 @@
   ],
   "noticias": [
     {
-      "titulo": "Fuerte polémica por un proyecto de ley que restringe el acceso a la información pública en Mendoza",
+      "titulo": "Presupuesto 2027: aprobado el proyecto se convirtió en Ley Provincial 6771",
       "resumen": "",
-      "titulo_info": "Presentaron un proyecto de ley para restringir el acceso a la información pública en Mendoza en medio de una fuerte polémica",
+      "titulo_info": "El proyecto del presupuesto 2027 fue aprobado y se convirtió en la ley provincial 6771",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:07.543Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/SE_2_aprob_Presupuesto_x.jpg-768x768.jpeg",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "CRECIDA DEL PARANÁ: EL GOBIERNO DE MISIONES REPUSO LOS EQUIPOS DAÑADOS Y AVANZA LA NORMALIZACIÓN DEL SERVICIO DE AGUA POTABLE EN IGUAZÚ",
+      "resumen": "El Gobierno de Misiones, a través del IMAS, repuso los equipos afectados por la crecida del río Paraná en la toma de agua. La planta del barrio Las Leñas alcanza...",
+      "titulo_info": "El gobierno de Misiones repuso los equipos dañados por la crecida del Paraná y avanza la normalización del servicio de agua potable en Iguazú con un estado en desarrollo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:01.897Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/crecida-del-parana-el-gobierno-de-misiones-repuso-los-equipos-danados-y-avanza-la-normalizacion-del-servicio-de-agua-potable-en-iguazu/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "“Retrocesos preocupantes”: La alerta de Amnistía Internacional a seis años de la sanción de la ley de aborto legal",
+      "resumen": "",
+      "titulo_info": "Amnistía Internacional emitió una alerta por retrocesos preocupantes a seis años de la sanción de la ley de aborto legal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:00.784Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/28/484437-retrocesos-preocupantes-la-alerta-de-amnistia-internacional-a-seis-anos-de-la-sancion-de-la-ley-de-aborto-legal",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "CULTURA: CON LA LEY DE ESPACIOS CULTURALES SE ACTIVAN SUS BENEFICIOS EN LA PROVINCIA",
+      "resumen": "La ley creada por Hugo Passalacqua en su gestión como diputado empieza a dar sus frutos. En este caso, con el descuento del 50% en la factura de luz para...",
+      "titulo_info": "La ley de espacios culturales creada por Hugo Passalacqua se encuentra activa y comenzó a aplicar sus beneficios con descuentos en la provincia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:01.897Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://misiones.gob.ar/cultura-con-la-ley-de-espacios-culturales-se-activan-sus-beneficios-en-la-provincia/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "Licitarán la construccción 466 nuevas viviendas en el predio del ex Procrear en Paraná",
+      "resumen": "",
+      "titulo_info": "El gobierno licitará la construcción de 466 nuevas viviendas en el predio del ex Procrear en Paraná",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:00.637Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/locales/2026/12/28/licitaran-la-construcccion-466-nuevas-viviendas-en-el-predio-del-ex-procrear-en-parana",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "SALUD: EL HOSPITAL RENÉ FAVALORO INCORPORÓ UNA UNIDAD ODONTOLÓGICA PARA FORTALECER LA ATENCIÓN DE PERSONAS CON DISCAPACIDAD",
+      "resumen": "Con el objetivo de mejorar el acceso a la salud bucal de las personas con discapacidad, el Hospital Dr. René Favaloro incorporó un equipamiento odontológico que permitirá realizar tratamientos y...",
+      "titulo_info": "El Hospital Dr. René Favaloro incorporó una unidad odontológica para personas con discapacidad",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:01.897Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/salud-el-hospital-rene-favaloro-incorporo-una-unidad-odontologica-para-fortalecer-la-atencion-de-personas-con-discapacidad/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "“Se cruzó un límite que se prometió nunca cruzar”: un diputado de LLA Chubut publicó una explosiva carta porque Casa Rosada le bajó su candidatura a gobernador",
+      "resumen": "",
+      "titulo_info": "Un diputado de LLA Chubut publicó una carta tras la baja de su candidatura a gobernador por parte de Casa Rosada",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:02.265Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "VIALIDAD: ANTE EL ABANDONO DE NACIÓN, MISIONES PONE EN MARCHA LA ETAPA FINAL DE CONSTRUCCIÓN DEL NUEVO PUENTE PINDAYTÍ",
+      "resumen": "La Dirección Provincial de Vialidad (DPV) trabaja en las primeras capas de pavimentación de una de las rampas de acceso al nuevo puente sobre el arroyo Pindaytí, una obra en...",
+      "titulo_info": "La Dirección Provincial de Vialidad pavimenta los accesos del nuevo puente sobre el arroyo Pindaytí en Misiones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:01.897Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/vialidad-ante-el-abandono-de-nacion-misiones-pone-en-marcha-la-etapa-final-de-construccion-del-nuevo-puente-pindayti/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "Denuncian hackeos al Ejército: vulneraron los mails del ministro de Defensa y de los generales Zarich e Ibañez",
+      "resumen": "",
+      "titulo_info": "Denuncian el hackeo de correos electrónicos del ministro de Defensa y de los generales Zarich e Ibañez en el Ejército",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:02.265Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "El Pays ratificó candidatura de Castro a gobernador y no se sumará a ningún frente político",
+      "resumen": "Convocaron a ser parte del Frente del Partido Agrario y Social a fuerzas políticas del progresismo, del campo popular y otros dirigentes",
+      "titulo_info": "El Partido Agrario y Social ratificó la candidatura de Castro a gobernador y decidió competir sin alianzas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:01.571Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/28/936249-el-pays-ratifico-candidatura-de-castro-a-gobernador-y-no-se-sumara-a-ningun-frente-politico",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Promulgaron la ley que autoriza un crédito de U$S 32,5 millones para el acueducto interprovincial",
+      "resumen": "A través de la Ley Nº 14.505, el Poder Ejecutivo quedó habilitado a tomar deuda externa destinada a ejecutar la Etapa I Bloque D del Acueducto junto a Córdoba.",
+      "titulo_info": "El Ejecutivo promulgó la Ley Nº 14.505 que autoriza un crédito de U$S 32,5 millones para el acueducto interprovincial",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T22:58:54.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes",
+        "obras"
+      ],
+      "url": "https://www.ellitoral.com/politica/acueducto-interprovincial-santa-fe-cordoba-fondo-opep-endeudamiento-ley-14505-legislatura-de_0_QV92mu3sIi.html",
+      "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "Salió una nueva encuesta electoral con datos muy llamativos para la presidencial 2027",
+      "resumen": "",
+      "titulo_info": "Difundieron una nueva encuesta electoral con datos llamativos de cara a los comicios presidenciales previstos para el 2027",
       "titulo_info_src": "llm",
       "fecha": "2026-12-28T18:54:48.139Z",
       "jurisdiccion": "nacional",
       "categorias": [
-        "leyes"
+        "elecciones"
       ],
       "url": "",
       "fuente": "Clarín Política"
@@ -90,16 +237,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "El Tribunal Electoral arrancó con el movimiento del equipo de urnas",
-      "resumen": "Se encuentra en marcha ya a pleno la organización de los próximos comicios provinciales que se celebrarán el 4 de abril.",
-      "titulo_info": "El Tribunal Electoral ya puso en marcha el operativo con las urnas para los comicios provinciales que se celebrarán el 4 de abril",
+      "titulo": "Más de 170 mil personas, 1400 camiones y cerca de 400 colectivos pasaron por el puente Posadas-Encarnación",
+      "resumen": "Son los datos de los últimos 7 días, donde el tránsito se cuadruplicó a lo habitual por las fiestas de fin de año y el cierre del paso entre Clorinda y Puerto Falcón. Afirman que las largas colas de camiones en el acceso sur seguirán por varios días, ya que es el único cruce habilitado para tránsito pesado a Paraguay. Las muestras de solidaridad se multiplican en Posadas.",
+      "titulo_info": "Más de 170 mil personas, 1400 camiones y 400 colectivos cruzaron el puente Posadas-Encarnación en los últimos siete días",
       "titulo_info_src": "llm",
       "fecha": "2026-12-28T18:54:47.913Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "elecciones"
+        "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/28/936174-el-tribunal-electoral-arranco-con-el-movimiento-del-equipo-de-urnas",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/28/936105-mas-de-170-mil-personas-1400-camiones-y-cerca-de-400-colectivos-pasaron-por-el-puente-posadas-encarnacion",
       "fuente": "Territorio Digital"
     },
     {
@@ -116,42 +263,42 @@
       "fuente": "Análisis Digital"
     },
     {
-      "titulo": "Salió una nueva encuesta electoral con datos muy llamativos para la presidencial 2027",
+      "titulo": "Fuerte polémica por un proyecto de ley que restringe el acceso a la información pública en Mendoza",
       "resumen": "",
-      "titulo_info": "Difundieron una nueva encuesta electoral con datos llamativos de cara a los comicios presidenciales previstos para el 2027",
+      "titulo_info": "Presentaron un proyecto de ley para restringir el acceso a la información pública en Mendoza en medio de una fuerte polémica",
       "titulo_info_src": "llm",
       "fecha": "2026-12-28T18:54:48.139Z",
       "jurisdiccion": "nacional",
       "categorias": [
-        "elecciones"
+        "leyes"
       ],
       "url": "",
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Más de 170 mil personas, 1400 camiones y cerca de 400 colectivos pasaron por el puente Posadas-Encarnación",
-      "resumen": "Son los datos de los últimos 7 días, donde el tránsito se cuadruplicó a lo habitual por las fiestas de fin de año y el cierre del paso entre Clorinda y Puerto Falcón. Afirman que las largas colas de camiones en el acceso sur seguirán por varios días, ya que es el único cruce habilitado para tránsito pesado a Paraguay. Las muestras de solidaridad se multiplican en Posadas.",
-      "titulo_info": "Más de 170 mil personas, 1400 camiones y 400 colectivos cruzaron el puente Posadas-Encarnación en los últimos siete días",
+      "titulo": "El Tribunal Electoral arrancó con el movimiento del equipo de urnas",
+      "resumen": "Se encuentra en marcha ya a pleno la organización de los próximos comicios provinciales que se celebrarán el 4 de abril.",
+      "titulo_info": "El Tribunal Electoral ya puso en marcha el operativo con las urnas para los comicios provinciales que se celebrarán el 4 de abril",
       "titulo_info_src": "llm",
       "fecha": "2026-12-28T18:54:47.913Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "obras"
+        "elecciones"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/28/936105-mas-de-170-mil-personas-1400-camiones-y-cerca-de-400-colectivos-pasaron-por-el-puente-posadas-encarnacion",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/28/936174-el-tribunal-electoral-arranco-con-el-movimiento-del-equipo-de-urnas",
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "Paraná tendrá 466 nuevas viviendas en el predio del ex Procrear sobre Avenida Ejército",
+      "titulo": "Un auto despistó en la Autovía Artigas y dos mujeres resultaron heridas",
       "resumen": "",
-      "titulo_info": "Anunciaron la construcción de 466 nuevas viviendas en el predio del ex Procrear sobre la Avenida Ejército en la ciudad de Paraná",
+      "titulo_info": "Dos mujeres resultaron heridas tras el despiste de un auto en la Autovía Artigas",
       "titulo_info_src": "llm",
       "fecha": "2026-12-28T18:54:46.914Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
         "obras"
       ],
-      "url": "/noticias/2026/12/28/484386-parana-tendra-466-nuevas-viviendas-en-el-predio-del-ex-procrear-sobre-avenida-ejercito",
+      "url": "/noticias/2026/12/28/484299-un-auto-despisto-en-la-autovia-artigas-y-dos-mujeres-resultaron-heridas",
       "fuente": "APF Digital"
     },
     {
@@ -181,30 +328,17 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "Un auto despistó en la Autovía Artigas y dos mujeres resultaron heridas",
+      "titulo": "Paraná tendrá 466 nuevas viviendas en el predio del ex Procrear sobre Avenida Ejército",
       "resumen": "",
-      "titulo_info": "Dos mujeres resultaron heridas tras el despiste de un auto en la Autovía Artigas",
+      "titulo_info": "Anunciaron la construcción de 466 nuevas viviendas en el predio del ex Procrear sobre la Avenida Ejército en la ciudad de Paraná",
       "titulo_info_src": "llm",
       "fecha": "2026-12-28T18:54:46.914Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
         "obras"
       ],
-      "url": "/noticias/2026/12/28/484299-un-auto-despisto-en-la-autovia-artigas-y-dos-mujeres-resultaron-heridas",
+      "url": "/noticias/2026/12/28/484386-parana-tendra-466-nuevas-viviendas-en-el-predio-del-ex-procrear-sobre-avenida-ejercito",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Pese a los trascendidos, el Reino Unido elude confirmar qué medidas prepara contra la Argentina por la ley Malvinas",
-      "resumen": "Según los medios locales, podría embargar bienes argentinos o bloquear la incorporación a una alianza comercial; el análisis de los expertos",
-      "titulo_info": "El gobierno del Reino Unido evita confirmar las medidas que prepara contra la Argentina en respuesta a la ley Malvinas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-27T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/pese-a-los-trascendidos-el-reino-unido-elude-confirmar-que-medidas-prepara-contra-la-argentina-por-nid27122026/",
-      "fuente": "La Nación Política"
     },
     {
       "titulo": "Congreso. El Gobierno buscaría otra vez en febrero aprobar el acuerdo comercial con EE.UU. y la ley Malvinas",
@@ -402,6 +536,19 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/27/935991-un-incendio-provocado-por-un-cortocircuito-afecto-a-tres-viviendas-en-posadas",
       "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Pese a los trascendidos, el Reino Unido elude confirmar qué medidas prepara contra la Argentina por la ley Malvinas",
+      "resumen": "Según los medios locales, podría embargar bienes argentinos o bloquear la incorporación a una alianza comercial; el análisis de los expertos",
+      "titulo_info": "El gobierno del Reino Unido evita confirmar las medidas que prepara contra la Argentina en respuesta a la ley Malvinas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/pese-a-los-trascendidos-el-reino-unido-elude-confirmar-que-medidas-prepara-contra-la-argentina-por-nid27122026/",
+      "fuente": "La Nación Política"
     },
     {
       "titulo": "La estrategia oficialista. Milei busca acordar con gobernadores aliados un calendario electoral favorable",
@@ -1356,228 +1503,6 @@
       ],
       "url": "https://www.ellitoral.com/politica/camaradediputados-superrigi-grandesinversiones-rigi-senado-lalibertadavanza-ahora-hoy_0_LB5Sqcy81C.html",
       "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "El Gobierno aprobó con holgura el Presupuesto Nacional 2027 en Diputados",
-      "resumen": "Fue con 144 votos a favor, 6 en contra y 85 abstenciones. El debate continúa con el Súper RIGI.",
-      "titulo_info": "El Gobierno nacional aprobó el Presupuesto Nacional 2027 en Diputados con 144 votos a favor",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T18:05:21.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/camaradediputados-presupuestonacional2027-oficialismo-superrigi-camaradediputadosdelanacion-universidades-inversiones_0_R5Tl32Uf6q.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Balance 2026: El presidente Tassano destacó los consensos logrados para importantes leyes",
-      "resumen": "",
-      "titulo_info": "El presidente Tassano destacó en su balance 2026 los consensos logrados para importantes leyes provinciales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T16:39:35.953Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/sesion-0-768x614.jpg",
-      "fuente": "Diputados Corrientes"
-    },
-    {
-      "titulo": "Milei confirmó que Santilli será candidato en provincia de Buenos Aires",
-      "resumen": "El jefe de gabinete fue bendecido por el Presidente para competir por la gobernación, por encima de las aspiraciones de otros dirigentes mileístas puros como Sebastián Pareja. Las buenas migas con Bullrich y la pelea por CABA.",
-      "titulo_info": "El presidente Milei confirmó que el jefe de gabinete Santilli será candidato a gobernador de la provincia de Buenos Aires",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T16:39:28.211Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/21/milei-confirmo-que-santilli-sera-candidato-en-provincia-de-buenos-aires/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Declararon inconstitucional el decreto que estableció pagos sin aportes en el Estado provincial",
-      "resumen": "",
-      "titulo_info": "Declararon inconstitucional el decreto que estableció pagos sin aportes en la administración pública provincial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T16:39:27.902Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/politica/declararon-inconstitucionales-pagos-sin-aportes-en-entre-rios.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Puente Posadas-Encarnación: se registran largas filas de camiones para cruzar la frontera",
-      "resumen": "Comienza a notarse en esta cabecera, el impacto del cierre del paso Clorinda - Puente Falcón, que se encuentra inhabilitado por la crecida del río Paraguay.",
-      "titulo_info": "Registran largas filas de camiones en el puente Posadas-Encarnación por el cierre del paso Clorinda - Puente Falcón debido a la crecida del río",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T16:39:27.886Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/22/934963-puente-posadas-encarnacion-se-registran-largas-filas-de-camiones-para-cruzar-la-frontera",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "En la Legislatura: Celebramos la Navidad, desde su real sentido de amor y solidaridad",
-      "resumen": "",
-      "titulo_info": "La Legislatura provincial celebró una sesión conmemorativa por la Navidad destacando su sentido de amor y solidaridad",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T16:39:35.953Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/Navidad-768x614.jfif",
-      "fuente": "Diputados Corrientes"
-    },
-    {
-      "titulo": "Se cayó la sesión en el Senado: el oficialismo no juntó el quórum para tratar el acuerdo con Estados Unidos",
-      "resumen": "",
-      "titulo_info": "Se cayó la sesión en el Senado porque el oficialismo no juntó el quórum necesario para tratar el acuerdo con Estados Unidos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T16:39:27.822Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "El Concejo de Oberá aprobó el presupuesto municipal para el 2027",
-      "resumen": "Se contempla un monto total de $41.630.000.000 para el Ejecutivo, el Concejo Deliberante y la Defensoría del Pueblo.",
-      "titulo_info": "El Concejo Deliberante de Oberá aprobó por un monto total de 41.630.000.000 pesos el presupuesto municipal para el 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T16:39:27.886Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/22/935005-el-concejo-de-obera-aprobo-el-presupuesto-municipal-para-el-2027",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Adrián Luna Vázquez asumió como nuevo fiscal de Estado de Corrientes",
-      "resumen": "El gobernador le tomó juramento al funcionario, cuya designación quedó formalizada mediante el Decreto N° 2794/26, en un acto realizado en Casa de Gobierno.",
-      "titulo_info": "Adrián Luna Vázquez asumió como nuevo fiscal de Estado de Corrientes tras jurar ante el gobernador en la Casa de Gobierno",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T16:39:29.385Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.corrientes.gob.ar/noticias/gobernador/adrian-luna-vazquez-asumio-como-nuevo-fiscal-de-estado-de-corrientes",
-      "fuente": "Gobierno de Corrientes"
-    },
-    {
-      "titulo": "El ICAP cerró el año con la inauguración de una sede y el foco en el trabajo en red",
-      "resumen": "Directores centrales y referentes de 17 centros del Instituto Correntino de Abordaje y Prevención de Consumos Problemáticos evaluaron los primeros meses del in…",
-      "titulo_info": "El Instituto Correntino de Abordaje y Prevención de Consumos Problemáticos inauguró una nueva sede con la que cerró las actividades del año",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T16:39:29.385Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.corrientes.gob.ar/noticias/desarrollo-social/el-icap-cerro-el-ano-con-la-inauguracion-de-una-sede-y-el-foco-en-el-trabajo-en-red",
-      "fuente": "Gobierno de Corrientes"
-    },
-    {
-      "titulo": "Sin quórum en el Senado, el oficialismo no logró tratar el acuerdo con EE.UU",
-      "resumen": "Se espera abrir una instancia de diálogo y participación antes de llevar el tema al recinto para su tratamiento. Varios sectores habían advertido sobre la falta de debate para un tema de tanta relevancia.",
-      "titulo_info": "El Senado no logró tratar el acuerdo con EE.UU por falta de quórum del oficialismo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T16:17:20.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/senadodelanacion-arti-estadosunidos-quorum-javiermilei-patriciabullrich-josemayans-acuerdocomercial_0_PQhakEHIgw.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
-      "resumen": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
-      "titulo_info": "El gobierno de Santa Fe anunció las fechas de los comicios provinciales para elegir gobernador y definir cargos en cada departamento en 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T15:00:00.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "A qué industrias apunta. El Congreso sancionó la ley del Súper RIGI, que amplía los beneficios para las grandes inversiones",
-      "resumen": "Diputados convalidó los cambios introducidos por el Senado, que extendió el alcance del régimen a sectores productivos ya existentes en el país; contempla ventajas fiscales, aduaneras y cambiarias por 30 años para “nuevas actividades económicas”",
-      "titulo_info": "El Congreso sancionó la ley del Súper RIGI tras convalidar en Diputados los cambios introducidos por el Senado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-congreso-sanciono-la-ley-del-super-rigi-que-amplia-los-beneficios-para-las-grandes-inversiones-nid22122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Preocupación. Human Rights Watch alerta sobre la ley Malvinas y le envía una carta a Patricia Bullrich",
-      "resumen": "La entidad de derechos humanos solicita la modificación de las disposiciones que “podrían restringir el trabajo de las organizaciones de la sociedad civil en el país”",
-      "titulo_info": "Human Rights Watch advirtió sobre la ley Malvinas y le envió una carta a la ministra Patricia Bullrich para solicitar modificaciones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/human-rights-watch-alerta-sobre-la-ley-malvinas-y-le-envia-una-carta-a-patricia-bullrich-nid22122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "El Poder Ejecutivo promulgó la ley tributaria de Santa Fe y el presupuesto provincial 2027",
-      "resumen": "La primera estipula la política impositiva que se aplicará en la provincia durante el ejercicio 2027. En cuanto al proyecto de gastos y recursos, su sanción originó una nueva confrontación interna en el seno de Unidos.",
-      "titulo_info": "El Poder Ejecutivo promulgó la ley tributaria de Santa Fe y el presupuesto provincial para el ejercicio 2027 tras su sanción legislativa",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T13:58:23.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/maximilianopullaro-leytributaria-santafe-presupuesto-impuestoinmobiliario-patenteautomotor-fabianbastia-legislatura-fias-obrapublica-ingresosbrutos-poderejecutivo-unidos-juegossuramericanos2026_0_EIh6QJG9Z7.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Pullaro inauguró el ensanche de tres puentes sobre la Ruta 4, un corredor productivo clave del centro-norte santafesino",
-      "resumen": "El gobernador habilitó las obras ejecutadas entre Elisa y San Cristóbal, que requirieron una inversión superior a los 16.900 millones de pesos.",
-      "titulo_info": "Pullaro inauguró el ensanche de tres puentes en la Ruta 4 santafesina, corredor productivo clave",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T08:46:22.096Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288300/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Pullaro encabezó la firma de un convenio para fortalecer las políticas de prevención de adicciones",
-      "resumen": "La Provincia se sumó a la iniciativa nacional “25 Firmas”, impulsada por la Fundación La Casa de la Cultura de la Calle, que preside Gastón Pauls y promueve el compromiso de los niveles del Estado con la prevención de los consumos problemáticos.",
-      "titulo_info": "Pullaro firmó convenio para fortalecer políticas de prevención de adicciones, destacando ambicioso plan de obra pública provincial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T08:46:22.096Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288297/",
-      "fuente": "Gobierno de Santa Fe"
     }
   ]
 }

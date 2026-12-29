@@ -1,9 +1,65 @@
 {
-  "timestamp": "2026-12-28T18:59:34.618Z",
-  "timestamp_epoch": 1798484374,
+  "timestamp": "2026-12-29T02:24:59.042Z",
+  "timestamp_epoch": 1798511099,
   "source": "vxl-transito-ar",
-  "cantidad": 9,
+  "cantidad": 10,
   "items": [
+    {
+      "id": "elonce:Las impresionantes imágenes del socavón que se for…",
+      "titulo": "Las impresionantes imágenes del socavón que se formó en calle Churruarín",
+      "categoria": "obras",
+      "tipo": "obra",
+      "fecha": "2026-12-28T00:00:00-03:00",
+      "fecha_raw": "2026-12-28T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "Churruarín"
+      ],
+      "resumen": "Churruarín",
+      "descripcion": "Churruarín",
+      "enlace": "https://www.elonce.com/parana/las-impresionantes-imagenes-del-socavon-que-se-formo-en-calle-churruarin.htm",
+      "lat": -31.74916718631638,
+      "lon": -60.47627747581215,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle Churruarín",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2027-01-27T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
+      },
+      "vigente_hasta": "2027-01-27T03:00:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.74916718631638,
+              -60.47627747581215
+            ]
+          ],
+          "calle": "Churruarín",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+          "entre": "",
+          "texto": "Churruarín"
+        }
+      ],
+      "puntos": [
+        [
+          -31.74916718631638,
+          -60.47627747581215
+        ]
+      ]
+    },
     {
       "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
@@ -30,11 +86,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-27T03:00:00.000Z",
-        "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
+        "hasta": "2032-07-16T03:00:00.000Z",
+        "tipo": "explicita",
+        "detalle": "2027 Dia desde el 28/12 03:00"
       },
-      "vigente_hasta": "2027-01-27T03:00:00.000Z",
+      "vigente_hasta": "2032-07-16T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -49,7 +105,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "lunes 28 de diciembre de 2026 28.5ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "lunes 28 de diciembre de 2026 24ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -65,7 +121,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "lunes 28 de diciembre de 2026 28.5ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "lunes 28 de diciembre de 2026 24ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -102,11 +158,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-27T03:00:00.000Z",
-        "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
+        "hasta": "2032-07-16T03:00:00.000Z",
+        "tipo": "explicita",
+        "detalle": "2027 Dia desde el 28/12 03:00"
       },
-      "vigente_hasta": "2027-01-27T03:00:00.000Z",
+      "vigente_hasta": "2032-07-16T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
