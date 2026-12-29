@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-29T02:22:18.348Z",
-  "timestamp_epoch": 1798510938,
-  "total_noticias": 110,
+  "last_updated": "2026-12-29T10:47:59.234Z",
+  "timestamp_epoch": 1798541279,
+  "total_noticias": 113,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 30
+      "total": 29
     },
     {
       "id": "obras",
@@ -17,24 +17,24 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 37
+      "total": 40
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 25
+      "total": 26
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 44
+      "total": 45
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 14
+      "total": 15
     },
     {
       "id": "entre_rios",
@@ -44,7 +44,7 @@
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 4
+      "total": 5
     },
     {
       "id": "misiones",
@@ -64,6 +64,58 @@
   ],
   "noticias": [
     {
+      "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
+      "resumen": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
+      "titulo_info": "El gobierno provincial anunció las fechas de los comicios para gobernador y legisladores en Santa Fe para 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T15:00:00.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Balance 2026: El presidente Tassano destacó los consensos logrados para importantes leyes",
+      "resumen": "",
+      "titulo_info": "El intendente Tassano destacó los consensos alcanzados para la aprobación de importantes leyes durante su balance de gestión de 2026",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T10:46:05.744Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/sesion-0-768x614.jpg",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "La Patagonia abre el 2027 electoral entre reelecciones y disputas por la sucesión",
+      "resumen": "Neuquén votará en febrero y Chubut en marzo. Río Negro y Tierra del Fuego miran a mayo y junio, mientras en Santa Cruz y La Pampa la pelea empieza por las reglas.",
+      "titulo_info": "Neuquén votará en febrero y Chubut en marzo al oficializarse el calendario electoral patagónico para 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T10:45:56.475Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/29/la-patagonia-abre-el-2027-electoral-entre-reelecciones-y-disputas-por-la-sucesion/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "El Niño, tema de la última reunión del año del gabinete santafesino",
+      "resumen": "El ministro Bastia brindó detalles de los efectos de crecida de ríos y lluvias de los últimos días. Aguardan para el 10 de enero el segundo pico de suba del Paraná en la zona capital. Pronostican muy buenos rendimientos agrícolas. Se evaluó el funcionamiento de la infraestructura.",
+      "titulo_info": "El gabinete santafesino evaluó el impacto del fenómeno de El Niño y la crecida de los ríos durante su última reunión anual",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T09:01:18.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/maximilianopullaro-elnino-fabianbastia-comitedeemergencia-rioparana-epe-proteccioncivil_0_6zqfpYNjgT.html",
+      "fuente": "El Litoral Política"
+    },
+    {
       "titulo": "Presupuesto 2027: aprobado el proyecto se convirtió en Ley Provincial 6771",
       "resumen": "",
       "titulo_info": "El proyecto del presupuesto 2027 fue aprobado y se convirtió en la ley provincial 6771",
@@ -76,6 +128,20 @@
       ],
       "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/SE_2_aprob_Presupuesto_x.jpg-768x768.jpeg",
       "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "“Se cruzó un límite que se prometió nunca cruzar”: un diputado de LLA Chubut publicó una explosiva carta porque Casa Rosada le bajó su candidatura a gobernador",
+      "resumen": "",
+      "titulo_info": "Un diputado de LLA Chubut publicó una carta tras la baja de su candidatura a gobernador por parte de Casa Rosada",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:02.265Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
     },
     {
       "titulo": "CRECIDA DEL PARANÁ: EL GOBIERNO DE MISIONES REPUSO LOS EQUIPOS DAÑADOS Y AVANZA LA NORMALIZACIÓN DEL SERVICIO DE AGUA POTABLE EN IGUAZÚ",
@@ -102,6 +168,19 @@
       ],
       "url": "/noticias/2026/12/28/484437-retrocesos-preocupantes-la-alerta-de-amnistia-internacional-a-seis-anos-de-la-sancion-de-la-ley-de-aborto-legal",
       "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Denuncian hackeos al Ejército: vulneraron los mails del ministro de Defensa y de los generales Zarich e Ibañez",
+      "resumen": "",
+      "titulo_info": "Denuncian el hackeo de correos electrónicos del ministro de Defensa y de los generales Zarich e Ibañez en el Ejército",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T02:20:02.265Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
     },
     {
       "titulo": "CULTURA: CON LA LEY DE ESPACIOS CULTURALES SE ACTIVAN SUS BENEFICIOS EN LA PROVINCIA",
@@ -143,20 +222,6 @@
       "fuente": "Gobierno de Misiones"
     },
     {
-      "titulo": "“Se cruzó un límite que se prometió nunca cruzar”: un diputado de LLA Chubut publicó una explosiva carta porque Casa Rosada le bajó su candidatura a gobernador",
-      "resumen": "",
-      "titulo_info": "Un diputado de LLA Chubut publicó una carta tras la baja de su candidatura a gobernador por parte de Casa Rosada",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-29T02:20:02.265Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
       "titulo": "VIALIDAD: ANTE EL ABANDONO DE NACIÓN, MISIONES PONE EN MARCHA LA ETAPA FINAL DE CONSTRUCCIÓN DEL NUEVO PUENTE PINDAYTÍ",
       "resumen": "La Dirección Provincial de Vialidad (DPV) trabaja en las primeras capas de pavimentación de una de las rampas de acceso al nuevo puente sobre el arroyo Pindaytí, una obra en...",
       "titulo_info": "La Dirección Provincial de Vialidad pavimenta los accesos del nuevo puente sobre el arroyo Pindaytí en Misiones",
@@ -168,19 +233,6 @@
       ],
       "url": "https://misiones.gob.ar/vialidad-ante-el-abandono-de-nacion-misiones-pone-en-marcha-la-etapa-final-de-construccion-del-nuevo-puente-pindayti/",
       "fuente": "Gobierno de Misiones"
-    },
-    {
-      "titulo": "Denuncian hackeos al Ejército: vulneraron los mails del ministro de Defensa y de los generales Zarich e Ibañez",
-      "resumen": "",
-      "titulo_info": "Denuncian el hackeo de correos electrónicos del ministro de Defensa y de los generales Zarich e Ibañez en el Ejército",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-29T02:20:02.265Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
     },
     {
       "titulo": "El Pays ratificó candidatura de Castro a gobernador y no se sumará a ningún frente político",
@@ -208,6 +260,19 @@
         "obras"
       ],
       "url": "https://www.ellitoral.com/politica/acueducto-interprovincial-santa-fe-cordoba-fondo-opep-endeudamiento-ley-14505-legislatura-de_0_QV92mu3sIi.html",
+      "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "Convenio entre la Corte Suprema de Santa Fe y el Ejecutivo provincial",
+      "resumen": "El entendimiento apunta a modernizar el servicio judicial con mayor tecnología y procesos ágiles, sin alterar la autonomía funcional del máximo tribunal.",
+      "titulo_info": "La Corte Suprema y el Ejecutivo de Santa Fe firmaron un convenio para modernizar el servicio judicial con mayor tecnología",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-28T22:32:49.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/cortesuprema-poderjudicial-fabianbastia-danielerbetta-innovaciontecnologica-rosario-santafe_0_j8oGtgwQ6u.html",
       "fuente": "El Litoral Política"
     },
     {
@@ -564,19 +629,6 @@
       "fuente": "La Nación Política"
     },
     {
-      "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
-      "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
-      "titulo_info": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches mediante convenios firmados con el Ministerio de Justicia y Seguridad",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-27T08:43:04.656Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
       "titulo": "Alivio fiscal: en 2026 Santa Fe ya devolvió casi $ 9.500 millones a los contribuyentes de la provincia por saldos a favor de Ingresos Brutos",
       "resumen": "El Gobierno Provincial amplió en noviembre el importe para que los contribuyentes puedan solicitar la devolución de saldos a favor de Ingresos Brutos a $ 15 millones mensuales.",
       "titulo_info": "El Gobierno Provincial devolvió casi 9.500 millones de pesos a contribuyentes santafesinos por saldos a favor de Ingresos Brutos",
@@ -587,6 +639,19 @@
         "gobierno"
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288199/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
+      "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
+      "titulo_info": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches mediante convenios firmados con el Ministerio de Justicia y Seguridad",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T08:43:04.656Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
       "fuente": "Gobierno de Santa Fe"
     },
     {
@@ -1477,32 +1542,6 @@
       ],
       "url": "/noticias/2026/12/22/484009-con-la-aprobacion-de-distintas-ordenanzas-el-concejo-deliberante-de-parana-realizo-su-ultima-sesion-ordinaria",
       "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Es ley la reforma de Cabotaje que habilita a barcos extranjeros a operar entre puertos argentinos",
-      "resumen": "Diputados convirtió en ley la reforma que flexibiliza el transporte de cargas entre puertos nacionales y otorga beneficios impositivos a la marina mercante argentina. El oficialismo apunta a reducir los costos logísticos, mientras que la oposición advierte sobre la pérdida de soberanía.",
-      "titulo_info": "Diputados convirtió en ley la reforma de Cabotaje que habilita a barcos extranjeros a operar entre puertos nacionales y otorga beneficios impositivos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T21:18:26.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.ellitoral.com/politica/congreso-ley-regimendecabotaje-marinamercante-transportefluvial-lalibertadavanza_0_ilmF7PHOVk.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "La Cámara de Diputados aprobó el Súper RIGI con 134 votos a favor",
-      "resumen": "La votación se realizó en el marco de la sesión especial que ya había aprobado el Presupuesto 2027.",
-      "titulo_info": "La Cámara de Diputados aprobó con 134 votos el Súper RIGI en una sesión especial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T19:04:04.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.ellitoral.com/politica/camaradediputados-superrigi-grandesinversiones-rigi-senado-lalibertadavanza-ahora-hoy_0_LB5Sqcy81C.html",
-      "fuente": "El Litoral Política"
     }
   ]
 }

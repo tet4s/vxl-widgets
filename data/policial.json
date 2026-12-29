@@ -1,74 +1,41 @@
 {
-  "last_updated": "2026-12-29T02:22:58.523Z",
-  "timestamp_epoch": 1798510978,
+  "last_updated": "2026-12-29T10:49:01.022Z",
+  "timestamp_epoch": 1798541341,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 13
+      "total": 14
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 10
+      "total": 11
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 16
+      "total": 14
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 8
+      "total": 7
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 13
+      "total": 14
     }
   ],
   "noticias": [
     {
-      "titulo": "Trasladaron a 15 presos tras quemar colchones en la alcaidía de Paraná",
+      "titulo": "Rescataron a un camionero tras un vuelco en la Ruta 12",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/incendio-en-la-alcaidia-de-parana-quemaron-dos-colchones-y-debieron-trasladar-a-15-detenidos.htm",
-      "fecha": "2026-12-29T02:22:18.822Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Rescataron un loro silvestre enfermo que tenían enjaulado en la zona",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/rescataron-un-loro-silvestre-que-estaba-enjaulado-y-presentaba-problemas-de-salud.htm",
-      "fecha": "2026-12-29T02:22:18.822Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Lo condenaron a prisión efectiva tras una denuncia por abuso sexual de hace siete años",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/denuncio-un-abuso-sexual-siete-anos-despues-y-logro-una-condena-de-prision-efectiva.htm",
-      "fecha": "2026-12-29T02:22:18.822Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Murió un muchacho de 21 años que estaba internado por un choque de motos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/murio-un-joven-de-21-anos-tras-permanecer-internado-por-un-choque-entre-motos.htm",
-      "fecha": "2026-12-29T02:22:18.822Z",
+      "url": "https://www.elonce.com/policiales/volco-un-camion-cargado-con-latas-de-atun-y-rescataron-al-conductor.htm",
+      "fecha": "2026-12-29T10:48:00.165Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,10 +43,87 @@
       ]
     },
     {
-      "titulo": "Imputaron a un jugador de Unión de Santa Fe por un choque grave",
+      "titulo": "Identificaron a dos sospechosos y secuestraron una moto por un choque fatal",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/choque-fatal-motos-gualeguay-secuestraron-motocicleta-leonardo-farias.htm",
+      "fecha": "2026-12-29T10:48:00.165Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Tres mujeres detenidas y secuestro de drogas y armas en allanamientos en Concordia",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/allanamientos-concordia-droga-armas-tres-mujeres-detenidas.htm",
+      "fecha": "2026-12-29T10:48:00.165Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Un joven fue atacado a machetazos en Concordia y quedó filmado",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/joven-agredido-machete-concordia-dos-aprehendidos.htm",
+      "fecha": "2026-12-29T10:48:00.165Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Queman colchones en la Alcaidía de Paraná y trasladan a 15 detenidos",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/incendio-en-la-alcaidia-de-parana-quemaron-dos-colchones-y-debieron-trasladar-a-15-detenidos.htm",
+      "fecha": "2026-12-29T10:48:00.165Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Rescatan a un loro silvestre enfermo que estaba enjaulado",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/rescataron-un-loro-silvestre-que-estaba-enjaulado-y-presentaba-problemas-de-salud.htm",
+      "fecha": "2026-12-29T10:48:00.165Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Condenan a prisión efectiva a un hombre por una denuncia de abuso de hace siete años",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/denuncio-un-abuso-sexual-siete-anos-despues-y-logro-una-condena-de-prision-efectiva.htm",
+      "fecha": "2026-12-29T10:48:00.165Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Murió un joven de 21 años tras estar internado por un choque de motos",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/murio-un-joven-de-21-anos-tras-permanecer-internado-por-un-choque-entre-motos.htm",
+      "fecha": "2026-12-29T10:48:00.165Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Imputan a un jugador de Unión de Santa Fe tras un choque y le retienen el celular",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-jugador-de-union-de-santa-fe-fue-imputado-tras-un-grave-choque-y-le-secuestraron-el-celular.htm",
-      "fecha": "2026-12-29T02:22:18.822Z",
+      "fecha": "2026-12-29T10:48:00.165Z",
       "fuente": "Elonce",
       "lugar": "Santa Fe",
       "categorias": [
@@ -87,10 +131,10 @@
       ]
     },
     {
-      "titulo": "A un mes del doble crimen en La Paz, la defensa cuestionó la causa",
+      "titulo": "A un mes del doble crimen de los mecánicos en La Paz, la defensa cuestionó la investigación",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/doble-crimen-de-los-mecanicos-en-la-paz-las-dudas-de-la-defensa.htm",
-      "fecha": "2026-12-29T02:22:18.822Z",
+      "fecha": "2026-12-29T10:48:00.165Z",
       "fuente": "Elonce",
       "lugar": "La Paz",
       "categorias": [
@@ -98,10 +142,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron a dos conocidos de la cárcel por el robo violento de una moto en Paraná",
+      "titulo": "Moto robada en Paraná: los ladrones se conocían de la cárcel y tenían bronca previa",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/robo-de-moto-a-mano-armada-en-parana-se-conocian-de-la-carcel.htm",
-      "fecha": "2026-12-29T02:22:18.822Z",
+      "fecha": "2026-12-29T10:48:00.165Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -109,10 +153,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un joven armado con cocaína y plata tras una balacera en Paraná",
+      "titulo": "Detuvieron a un joven con armas, cocaína y plata tras una balacera en Paraná",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/detuvieron-a-un-joven-con-tres-armas-de-fuego-y-cocaina-en-parana.htm",
-      "fecha": "2026-12-29T02:22:18.822Z",
+      "fecha": "2026-12-29T10:48:00.165Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -120,14 +164,36 @@
       ]
     },
     {
-      "titulo": "Fijaron la fecha para la audiencia de juicio por el crimen de Luciano Emeri",
+      "titulo": "Fijaron fecha para la audiencia de juicio por el crimen de Luciano Emeri",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/crimen-de-luciano-emeri-fijaron-la-audiencia-de-apertura-a-juicio.htm",
-      "fecha": "2026-12-29T02:22:18.822Z",
+      "fecha": "2026-12-29T10:48:00.165Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "causas"
+      ]
+    },
+    {
+      "titulo": "Nueve detenidos en Traslasierra tras allanar el predio del retiro espiritual de Facundo Conte",
+      "descripcion": "La investigación apunta a dos presuntas organizaciones dedicadas a la comercialización de estupefacientes. Durante los procedimientos secuestraron sustancias, armas, vehículos y dinero por más de $50 millones.",
+      "url": "https://www.ellitoral.com/sucesos/tierrasagrada-facundoconte-ayahuasca-cordoba-narcotrafico-fuerzapolicialantinarcotrafico-detenidos_0_rlPTexbhXj.html",
+      "fecha": "2026-12-29T10:26:59.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Autopsias de los mellizos en Posadas: los bebés sufrieron fracturas de cráneo",
+      "descripcion": "Los estudios forenses detectaron fracturas craneales y lesiones cerebrales. El padre de los pequeños continúa detenido y una declaración en Cámara Gesell podría aportar datos clave.",
+      "url": "https://www.ellitoral.com/sucesos/posadas-misiones-mellizos-autopsias-camaragesell-crimen-bebes-padre-detenido-lesiones_0_BRhBVEx9V8.html",
+      "fecha": "2026-12-29T10:14:31.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
       ]
     },
     {
@@ -164,6 +230,17 @@
       ]
     },
     {
+      "titulo": "Se entregó el adolescente de 14 años acusado de atacar a Bautista en el Parque del Sur",
+      "descripcion": "El joven, de 14 años, llegó a la Seccional 14 junto a su abogado. Su defensor sostuvo que antes del golpe hubo una pelea entre ambos menores. Bautista, de 12 años, continúa internado en terapia intensiva con pronóstico reservado.",
+      "url": "https://www.ellitoral.com/sucesos/bautista-parquedelsur-santafe-hospitaldeninosorlandoalassia-raulsartori_0_DHZYf1YpGA.html",
+      "fecha": "2026-12-29T01:04:36.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
       "titulo": "Imputaron a Matías Gazzani por el triple crimen y quedará preso por un año",
       "descripcion": "Luego de permanecer prófugo durante tres años, el líder de Los Menores fue acusado como jefe de la asociación ilícita, instigador de un ataque armado y coautor del triple homicidio en el que fue asesinado un bebé de un año.",
       "url": "https://www.ellitoral.com/sucesos/matiasgazzani-losmenores-triplehomicidio-lucianavallarela-asociacionilicita-rosario-marcoscaminos-narcomenudeo-rosariocentral_0_6DmeKC62Lv.html",
@@ -175,7 +252,7 @@
       ]
     },
     {
-      "titulo": "Derribaron cinco búnkeres de droga en Firmat y hay siete hermanos imputados",
+      "titulo": "Demolieron cinco búnkeres de droga en Firmat y detuvieron a siete hermanos",
       "descripcion": "El operativo se concretó en el barrio Fredriksson, en el marco de una investigación por microtráfico liderada por el Ministerio Público de la Acusación (MPA). Es la primera vez que se demuelen inmuebles de este tipo en la ciudad.",
       "url": "https://www.ellitoral.com/sucesos/derribaron-bunkeres-droga-firmat-imputados-hermanos_0_byrKOyROWL.html",
       "fecha": "2026-12-28T21:53:22.000Z",
@@ -186,7 +263,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un sospechoso de homicidio al cumplirse un año del crimen",
+      "titulo": "Cae presunto homicida a un año del crimen",
       "descripcion": "Efectivos de la División Capturas de la Policía de Investigaciones (PDI) concretaron dos allanamientos este lunes y arrestaron a un sospechoso sobre quien pesaba una orden vigente y una declaración de rebeldía en otra causa.",
       "url": "https://www.ellitoral.com/sucesos/detuvieron-presunto-homicida-justo-cumplia-ano-crimen_0_EsWRvDAwX9.html",
       "fecha": "2026-12-28T20:09:03.000Z",
@@ -194,28 +271,6 @@
       "lugar": "",
       "categorias": [
         "detenciones"
-      ]
-    },
-    {
-      "titulo": "Murió un joven de 21 años tras agonizar por un choque de motos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/murio-un-joven-de-21-anos-tras-permanecer-internado-por-un-choque-entre-motos.htm",
-      "fecha": "2026-12-28T18:56:47.608Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Robaron una moto en Paraná y se supo que los ladrones se conocían",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/robo-de-moto-a-mano-armada-en-parana-se-conocian-de-la-carcel.htm",
-      "fecha": "2026-12-28T18:56:47.608Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "hechos"
       ]
     },
     {
@@ -230,7 +285,7 @@
       ]
     },
     {
-      "titulo": "Condenaron a 10 años de prisión a la conductora que mató a Walter Armand",
+      "titulo": "Condenaron a la 'Toretto' de La Plata a 10 años",
       "descripcion": "El fallo estableció la responsabilidad penal de la joven por el hecho ocurrido en abril de 2024, tras un juicio oral en el que hubo pedidos de penas diferentes por parte de la acusación y la defensa.",
       "url": "https://www.ellitoral.com/sucesos/felicitasalvite-laplata-latoretto-doloeventual-walterarmand-prision-homicidiosimple_0_LHlIioBrpL.html",
       "fecha": "2026-12-28T17:30:07.000Z",
@@ -241,12 +296,23 @@
       ]
     },
     {
+      "titulo": "Murió ahogado al cruzar arroyo crecido a caballo",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/28/484416-un-joven-de-25-anos-murio-ahogado-al-cruzar-a-caballo-un-arroyo-crecido",
+      "fecha": "2026-12-28T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
       "titulo": "Hubo 113 muertes por choques en Entre Ríos este año",
       "descripcion": "Entre Ríos registró 113 víctimas fatales en siniestros viales durante lo que va de 2026, mientras que otras 671 personas sufrieron heridas graves y 308 resultaron con lesiones leves. Los datos surgieron del balance presentado por el subjefe de la Dirección de Prevención y Seguri…",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/28/entre-rios-registro-113-muertes-en-siniestros-viales-durante-2026",
       "fecha": "2026-12-28T15:00:00.000Z",
       "fuente": "Análisis Digital",
-      "lugar": "Viale",
+      "lugar": "",
       "categorias": [
         "accidentes"
       ]
@@ -259,7 +325,7 @@
       "fuente": "Análisis Digital",
       "lugar": "La Paz",
       "categorias": [
-        "causas"
+        "hechos"
       ]
     },
     {
@@ -461,6 +527,17 @@
       ]
     },
     {
+      "titulo": "Encerró y amenazó a su pareja en Paraná: lo detuvieron con armas",
+      "descripcion": "",
+      "url": "https://www.apfdigital.com.ar/noticias/2026/12/27/484284-encerro-y-amenazo-a-su-pareja-en-parana-lo-detuvieron-y-secuestraron-armas",
+      "fecha": "2026-12-27T15:00:00.000Z",
+      "fuente": "APF Digital",
+      "lugar": "Paraná",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
       "titulo": "Detuvieron a dos personas con cocaína en Concordia",
       "descripcion": "En un operativo conjunto entre la Policía de Entre Ríos y la Policía Federal, se realizaron allanamientos en viviendas del barrio Gerardo Yoya de Concordia. Secuestraron 40 envoltorios con cocaína, dinero y celulares, y detuvieron a dos personas.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/27/allanamientos-por-narcomenudeo-en-barrio-gerardo-yoya-secuestraron-cocaina-y-detuvieron-dos-personas",
@@ -560,7 +637,18 @@
       ]
     },
     {
-      "titulo": "Investigan la muerte de una mujer en San José como femicidio",
+      "titulo": "Gualeguaychú: peatón alcoholizado lo mató",
+      "descripcion": "El siniestro vial ocurrió durante la noche del viernes 25 de diciembre, en la zona Noroeste de Gualeguaychú. La víctima fue trasladada de urgencia al Hospital Centenario, donde falleció pese a la atención médica. El conductor de la camioneta dio positivo en el test de alcoholemi…",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/26/gualeguaychu-un-peaton-de-61-anos-murio-tras-ser-atropellado-por-un-conductor-alcoholizado",
+      "fecha": "2026-12-26T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Gualeguaychú",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Encontraron muerta a una mujer en San José y investigan un posible femicidio",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/26/484218-hallaron-muerta-a-una-mujer-en-san-jose-e-investigan-un-posible-femicidio",
       "fecha": "2026-12-26T15:00:00.000Z",
@@ -572,17 +660,6 @@
     },
     {
       "titulo": "Detuvieron a un hombre por el femicidio de su expareja en Colón",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/26/conmocion-en-colon-una-mujer-de-34-anos-fue-victima-de-un-femicidio-y-su-expareja-quedo-detenida",
-      "fecha": "2026-12-26T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Colón",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Detuvieron al ex de una mujer de 34 años asesinada en Colón",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/26/conmocion-en-colon-una-mujer-de-34-anos-fue-victima-de-un-femicidio-y-su-expareja-quedo-detenida",
       "fecha": "2026-12-26T15:00:00.000Z",
@@ -612,83 +689,6 @@
       "lugar": "",
       "categorias": [
         "causas"
-      ]
-    },
-    {
-      "titulo": "Un prefecto dejó un arma en el horno para calentar pizza y se disparó sola",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-prefecto-quiso-calentar-una-pizza-y-olvido-que-habia-dejado-su-arma-dentro-del-horno.htm",
-      "fecha": "2026-12-26T12:53:28.777Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron otra vez a un ladrón con antecedentes por robar cables en San Salvador",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-con-antecedentes-que-llevaba-cables.htm",
-      "fecha": "2026-12-26T12:53:28.777Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Un corondino de 60 años volcó con su auto en la Ruta 11 a la altura de Desvío Arijón y salió ileso",
-      "descripcion": "El siniestro ocurrió a la altura del kilómetro 430, en jurisdicción de Desvío Arijón. El conductor, un hombre de 60 años oriundo de Coronda, perdió el control del Fiat Cronos y terminó en una cuneta.",
-      "url": "https://www.ellitoral.com/sucesos/manana-navidad-ruta-11-despisto-volco-auto-salio-ileso_0_fHP6RNw58D.html",
-      "fecha": "2026-12-26T12:48:50.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Acribillaron a tiros, amenazaron y pelearon con armas en la región",
-      "descripcion": "Los hechos ocurrieron en La Guardia, el norte de Santa Fe y Santo Tomé. Hubo secuestros de pistolas y revólveres, aprehensiones y dos adolescentes de menos de 15 años involucrados en uno de los procedimientos.",
-      "url": "https://www.ellitoral.com/sucesos/navidad-disparos-amenazas-menores-armados-episodios-armas-fuego-region_0_EKEl4CY86O.html",
-      "fecha": "2026-12-26T12:03:17.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Tres hombres fueron detenidos tras escapar de un control policial y les secuestraron una carabina",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/tres-detenidos-en-gualeguaychu-secuestraron-un-arma-y-un-auto.htm",
-      "fecha": "2026-12-26T05:43:11.205Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Arrestaron a un policía acusado de vender armas y formar parte de una banda",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-policia-bonaerense-venta-ilegal-armas-banda-delictiva.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Gendarmes y supuestos narcos se tirotearon en un peaje de la Ruta 8",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/video-tiroteo-entre-gendarmes-y-presuntos-narcos-en-un-peaje.htm",
-      "fecha": "2026-12-25T23:55:10.772Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
       ]
     }
   ]

@@ -1,62 +1,62 @@
 {
-  "timestamp": "2026-12-29T02:24:59.042Z",
-  "timestamp_epoch": 1798511099,
+  "timestamp": "2026-12-29T10:51:21.674Z",
+  "timestamp_epoch": 1798541481,
   "source": "vxl-transito-ar",
-  "cantidad": 10,
+  "cantidad": 11,
   "items": [
     {
-      "id": "elonce:Las impresionantes imágenes del socavón que se for…",
-      "titulo": "Las impresionantes imágenes del socavón que se formó en calle Churruarín",
-      "categoria": "obras",
+      "id": "ellitoral:Santa Fe:2026-12-29",
+      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+      "categoria": "cortes",
       "tipo": "obra",
-      "fecha": "2026-12-28T00:00:00-03:00",
-      "fecha_raw": "2026-12-28T00:00:00-03:00",
+      "fecha": "2026-12-29T07:15:00-03:00",
+      "fecha_raw": "2026-12-29T07:15:00-03:00",
       "horario": null,
-      "motivo": "Obra en la vía pública",
+      "motivo": "",
       "franja": "",
       "calles": [
-        "Churruarín"
+        "Mendoza"
       ],
-      "resumen": "Churruarín",
-      "descripcion": "Churruarín",
-      "enlace": "https://www.elonce.com/parana/las-impresionantes-imagenes-del-socavon-que-se-formo-en-calle-churruarin.htm",
-      "lat": -31.74916718631638,
-      "lon": -60.47627747581215,
+      "resumen": "Mendoza",
+      "descripcion": "Mendoza",
+      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-region-provinciadesantafe-ciudaddesantafe-minutoadminuto-informacion_0_xc3qrw3m0f.html",
+      "lat": -31.64180011736377,
+      "lon": -60.73613126604699,
       "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "calle Churruarín",
+      "localidad": "Santa Fe",
+      "provincia": "Santa Fe",
+      "via": "calle Mendoza · calle Candioti · RP 1 · Autopista Santa Fe - Rosario",
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-27T03:00:00.000Z",
-        "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
+        "hasta": "2026-12-30T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "boletín del día"
       },
-      "vigente_hasta": "2027-01-27T03:00:00.000Z",
-      "fuente_tipo": "noticia",
+      "vigente_hasta": "2026-12-30T02:59:00.000Z",
+      "fuente_tipo": "estado",
       "segmentos": [
         {
           "puntos": [
             [
-              -31.74916718631638,
-              -60.47627747581215
+              -31.64180011736377,
+              -60.73613126604699
             ]
           ],
-          "calle": "Churruarín",
+          "calle": "Mendoza",
           "desde": null,
           "hasta": null,
-          "motivo": "Obra en la vía pública",
+          "motivo": "",
           "franja": "",
-          "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+          "ctx": "Ya se puede circular por calle Mendoza 07:15 / Mar.",
           "entre": "",
-          "texto": "Churruarín"
+          "texto": "Mendoza"
         }
       ],
       "puntos": [
         [
-          -31.74916718631638,
-          -60.47627747581215
+          -31.64180011736377,
+          -60.73613126604699
         ]
       ]
     },
@@ -65,8 +65,8 @@
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-28T00:00:00-03:00",
-      "fecha_raw": "2026-12-28T00:00:00-03:00",
+      "fecha": "2026-12-29T00:00:00-03:00",
+      "fecha_raw": "2026-12-29T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -86,11 +86,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2032-07-16T03:00:00.000Z",
+        "hasta": "2032-07-17T03:00:00.000Z",
         "tipo": "explicita",
-        "detalle": "2027 Dia desde el 28/12 03:00"
+        "detalle": "2027 Dia desde el 29/12 03:00"
       },
-      "vigente_hasta": "2032-07-16T03:00:00.000Z",
+      "vigente_hasta": "2032-07-17T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -105,7 +105,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "lunes 28 de diciembre de 2026 24ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "martes 29 de diciembre de 2026 21ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -121,7 +121,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "lunes 28 de diciembre de 2026 24ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "martes 29 de diciembre de 2026 21ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -138,8 +138,8 @@
       "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-28T00:00:00-03:00",
-      "fecha_raw": "2026-12-28T00:00:00-03:00",
+      "fecha": "2026-12-29T00:00:00-03:00",
+      "fecha_raw": "2026-12-29T00:00:00-03:00",
       "horario": null,
       "motivo": "Mantenimiento de red cloacal",
       "franja": "",
@@ -158,11 +158,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2032-07-16T03:00:00.000Z",
+        "hasta": "2032-07-17T03:00:00.000Z",
         "tipo": "explicita",
-        "detalle": "2027 Dia desde el 28/12 03:00"
+        "detalle": "2027 Dia desde el 29/12 03:00"
       },
-      "vigente_hasta": "2032-07-16T03:00:00.000Z",
+      "vigente_hasta": "2032-07-17T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -186,6 +186,118 @@
         [
           -31.737032534185293,
           -60.520768253695216
+        ]
+      ]
+    },
+    {
+      "id": "elonce:Vecinos cortaron calle División Los Andes por el i…",
+      "titulo": "Vecinos cortaron calle División Los Andes por el ingreso de agua a sus casas",
+      "categoria": "cortes",
+      "tipo": "reduccion",
+      "fecha": "2026-12-28T00:00:00-03:00",
+      "fecha_raw": "2026-12-28T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Mantenimiento de red cloacal",
+      "franja": "",
+      "calles": [
+        "División Los Andes"
+      ],
+      "resumen": "División Los Andes",
+      "descripcion": "División Los Andes",
+      "enlace": "https://www.elonce.com/haciendo-comunidad/vecinos-cortaron-calle-division-los-andes-por-el-ingreso-de-agua-a-sus-casas.htm",
+      "lat": -31.768879134582537,
+      "lon": -60.51773392391957,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle División",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2032-07-16T03:00:00.000Z",
+        "tipo": "explicita",
+        "detalle": "2027 Día desde el 28/12 03:00"
+      },
+      "vigente_hasta": "2032-07-16T03:00:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.768879134582537,
+              -60.51773392391957
+            ]
+          ],
+          "calle": "División Los Andes",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Mantenimiento de red cloacal",
+          "franja": "",
+          "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+          "entre": "",
+          "texto": "División Los Andes"
+        }
+      ],
+      "puntos": [
+        [
+          -31.768879134582537,
+          -60.51773392391957
+        ]
+      ]
+    },
+    {
+      "id": "elonce:Las impresionantes imágenes del socavón que se for…",
+      "titulo": "Las impresionantes imágenes del socavón que se formó en calle Churruarín",
+      "categoria": "cortes",
+      "tipo": "reduccion",
+      "fecha": "2026-12-28T00:00:00-03:00",
+      "fecha_raw": "2026-12-28T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "Churruarín"
+      ],
+      "resumen": "Churruarín",
+      "descripcion": "Churruarín",
+      "enlace": "https://www.elonce.com/parana/las-impresionantes-imagenes-del-socavon-que-se-formo-en-calle-churruarin.htm",
+      "lat": -31.74916718631638,
+      "lon": -60.47627747581215,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle Churruarín",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2032-07-16T03:00:00.000Z",
+        "tipo": "explicita",
+        "detalle": "2027 Día desde el 28/12 03:00"
+      },
+      "vigente_hasta": "2032-07-16T03:00:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.74916718631638,
+              -60.47627747581215
+            ]
+          ],
+          "calle": "Churruarín",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+          "entre": "",
+          "texto": "Churruarín"
+        }
+      ],
+      "puntos": [
+        [
+          -31.74916718631638,
+          -60.47627747581215
         ]
       ]
     },
@@ -653,117 +765,6 @@
         [
           -31.778904,
           -60.5080671
-        ]
-      ]
-    },
-    {
-      "id": "ellitoral:Santa Fe:",
-      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
-      "categoria": "cortes",
-      "tipo": "corte_total",
-      "fecha": "",
-      "fecha_raw": "",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "Todo el día",
-      "calles": [
-        "4 de Enero y Jujuy",
-        "Alberdi entre Calchines y Sargento Cabral",
-        "Güemes y Ruperto Godoy",
-        "Grand Bourg y Castellanos"
-      ],
-      "resumen": "4 de Enero y Jujuy · Alberdi entre Calchines y Sargento Cabral · Güemes y Ruperto Godoy · Grand Bourg y Castellanos",
-      "descripcion": "4 de Enero y Jujuy · Alberdi entre Calchines y Sargento Cabral · Güemes y Ruperto Godoy · Grand Bourg y Castellanos",
-      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-informacion-areametropolitana-region_0_EHARIaENkx.html",
-      "lat": -31.6615286,
-      "lon": -60.7166371,
-      "sin_ubicacion": false,
-      "localidad": "Santa Fe",
-      "provincia": "Santa Fe",
-      "via": "autopista desde RP91 hacia Santa · Autopista Rosario - Santa · Autopista Rosario-Santa · R",
-      "km_desde": "31",
-      "km_hasta": "34.",
-      "vigencia": {
-        "hasta": "2026-12-29T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "boletín del día"
-      },
-      "vigente_hasta": "2026-12-29T02:59:00.000Z",
-      "fuente_tipo": "estado",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.6615286,
-              -60.7166371
-            ]
-          ],
-          "calle": "4 de Enero",
-          "desde": "Jujuy",
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "4 de Enero y Jujuy: circulación reducida por trabajos de ASSA para reparar un socavón.",
-          "entre": "Jujuy",
-          "texto": "4 de Enero y Jujuy"
-        },
-        {
-          "puntos": [
-            [
-              -31.6425379,
-              -60.6936371
-            ],
-            [
-              -31.6416359,
-              -60.6933743
-            ]
-          ],
-          "calle": "Alberdi",
-          "desde": "Calchines",
-          "hasta": "Sargento Cabral",
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "Alberdi, entre Calchines y Sargento Cabral: interrupción del tránsito de 8.30 a 12.30 por trabajos de Aguas Santafesinas (ASSA).",
-          "entre": "Calchines y Sargento Cabral",
-          "texto": "Alberdi entre Calchines y Sargento Cabral"
-        },
-        {
-          "puntos": [
-            [
-              -31.6185317,
-              -60.6832434
-            ]
-          ],
-          "calle": "Güemes",
-          "desde": "Ruperto Godoy",
-          "hasta": null,
-          "motivo": "Bacheo",
-          "franja": "Todo el día",
-          "ctx": "Calles cortadas y zonas afectadas Güemes, entre Ruperto Godoy y Santiago Derqui: corte total permanente, durante las 24 horas, por trabajos de bacheo.",
-          "entre": "Ruperto Godoy",
-          "texto": "Güemes y Ruperto Godoy"
-        },
-        {
-          "puntos": [
-            [
-              -31.6387912,
-              -60.6833489
-            ]
-          ],
-          "calle": "Grand Bourg",
-          "desde": "Castellanos",
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "Todo el día",
-          "ctx": "Grand Bourg y Castellanos: interrupción permanente durante las 24 horas por trabajos de construcción de mandapeatones, también en el marco del Acuerdo Capital.",
-          "entre": "Castellanos",
-          "texto": "Grand Bourg y Castellanos"
-        }
-      ],
-      "puntos": [
-        [
-          -31.6615286,
-          -60.7166371
         ]
       ]
     }
