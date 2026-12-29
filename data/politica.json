@@ -1,35 +1,35 @@
 {
-  "last_updated": "2026-12-29T10:47:59.234Z",
-  "timestamp_epoch": 1798541279,
-  "total_noticias": 113,
+  "last_updated": "2026-12-29T18:47:44.862Z",
+  "timestamp_epoch": 1798570064,
+  "total_noticias": 114,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 29
+      "total": 33
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 29
+      "total": 30
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 40
+      "total": 36
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 26
+      "total": 27
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 45
+      "total": 47
     },
     {
       "id": "santa_fe",
@@ -39,12 +39,12 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 20
+      "total": 18
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 5
+      "total": 6
     },
     {
       "id": "misiones",
@@ -63,6 +63,164 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "DIPUTADOS DEBATE EL PRESUPUESTO 2027 Y SANCIONÓ LA REFORMA DEL BANCO CENTRAL",
+      "resumen": "",
+      "titulo_info": "Diputados debatieron el Presupuesto 2027 y sancionaron la reforma del Banco Central",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:29.089Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/aasesionespecial261126.jpeg",
+      "fuente": "Diputados Nación"
+    },
+    {
+      "titulo": "En la Legislatura: Celebramos la Navidad, desde su real sentido de amor y solidaridad",
+      "resumen": "",
+      "titulo_info": "Legislatura celebró la Navidad con un mensaje de amor y solidaridad",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:23.592Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/Navidad-768x614.jfif",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "La ministra Pettovello se reunió con la CGT por primera vez en tres años y acordaron una mesa de trabajo",
+      "resumen": "",
+      "titulo_info": "Ministra Pettovello se reunió con la CGT tras tres años y acordaron mesa de trabajo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:18.341Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/politica/la-ministra-pettovello-se-reunio-con-la-cgt-por-primera-vez-en-tres-anos-y-acordaron-una-mesa-de-trabajo.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "Escándalo en Misiones: Posadas llevó a la Corte Suprema su reforma para eliminar la Ley de Lemas",
+      "resumen": "",
+      "titulo_info": "Misiones llevó a la Corte Suprema su reforma para eliminar la Ley de Lemas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:18.309Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "La Junta Electoral bonaerense reclama una definición sobre los cambios electorales propuestos a la Provincia",
+      "resumen": "A través de una resolución interna, pidió que el Minsterio de Gobierno impulse ante la Legislatura del debate del anteproyecto de reformar presentado en abril de este año. Los cambios propuestos.",
+      "titulo_info": "Junta Electoral bonaerense reclama definición legislativa sobre cambios electorales propuestos en abril",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:18.902Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.pagina12.com.ar/2026/12/29/la-junta-electoral-bonaerense-reclama-una-definicion-sobre-los-cambios-electorales-propuestos-a-la-provincia/",
+      "fuente": "Página/12 El País"
+    },
+    {
+      "titulo": "Se promulgó la suspensión de las PASO en Entre Ríos para las elecciones de 2027",
+      "resumen": "",
+      "titulo_info": "Suspensión de PASO en Entre Ríos para 2027 fue promulgada",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:16.680Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes",
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/29/484506-se-promulgo-la-suspension-de-las-paso-en-entre-rios-para-las-elecciones-de-2027",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Ludopatía: con el ofrecimiento de una comisión asesora la Iglesia presiona al Gobierno para que no limite la ley",
+      "resumen": "",
+      "titulo_info": "La Iglesia presiona al Gobierno con una comisión asesora para que no limite la ley de ludopatía",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:18.309Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Ley de Modernización: la Provincia ya puede concesionar a terceros Educación, Salud y Seguridad",
+      "resumen": "",
+      "titulo_info": "La Provincia ya puede concesionar a terceros Educación, Salud y Seguridad por la Ley de Modernización",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:16.577Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/provinciales/2026/12/29/ley-de-modernizacion-la-provincia-ya-puede-concesionar-terceros-educacion-salud-y-seguridad",
+      "fuente": "Análisis Digital"
+    },
+    {
+      "titulo": "Citaron a indagatoria a ex funcionarios por irregularidades en un plan de construcción de viviendas durante el kirchnerismo",
+      "resumen": "",
+      "titulo_info": "Citaron a indagatoria a exfuncionarios por irregularidades en un plan de construcción de viviendas durante el kirchnerismo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:18.309Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "San Pedro: comenzaron los trabajos de mantenimiento sobre la ruta provincial 27",
+      "resumen": "Las tareas se extenderán durante enero y febrero e incluyen la recuperación de las banquinas en los 43 kilómetros que conectan la ruta nacional 14 con el paso internacional Rosales.",
+      "titulo_info": "Comenzaron los trabajos de mantenimiento en los 43 kilómetros de la ruta provincial 27 en San Pedro",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:17.806Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/29/936303-san-pedro-comenzaron-los-trabajos-de-mantenimiento-sobre-la-ruta-provincial-27",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "La Fiscalía apeló la decisión de un juez de frenar el juicio oral contra el ex ministro bonaerense Jorge D’Onofrio",
+      "resumen": "El fiscal Alvaro Garganta dijo que la decisión del juez Masi solo contiene “afirmaciones dogmáticas”; al exfuncionario de Kicillof le imputaron una presunta maniobra para beneficiar a determinadas empresas a cambio de coimas",
+      "titulo_info": "La Fiscalía apeló la decisión judicial de frenar el juicio oral contra el exministro bonaerense Jorge DOnofrio",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:15.719Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/la-fiscalia-apelo-la-decision-de-un-juez-de-frenar-el-juicio-oral-contra-el-ex-ministro-bonaerense-nid28122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Provincia y Santo Tomé avanzan en el proceso para el traspaso de los servicios de agua potable y cloacas a ASSA",
+      "resumen": "“Es un triunfo inmenso para nuestra provincia”, afirmó el gobernador a través de un video publicado en sus redes sociales.",
+      "titulo_info": "La Provincia y Santo Tomé avanzan en el proceso para el traspaso de los servicios de agua potable y cloacas a ASSA",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T15:46:34.769Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288357/",
+      "fuente": "Gobierno de Santa Fe"
+    },
     {
       "titulo": "Comicios provinciales. Cuándo se vota para gobernador en Santa Fe 2027",
       "resumen": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
@@ -276,14 +434,14 @@
       "fuente": "El Litoral Política"
     },
     {
-      "titulo": "Salió una nueva encuesta electoral con datos muy llamativos para la presidencial 2027",
+      "titulo": "Fuerte polémica por un proyecto de ley que restringe el acceso a la información pública en Mendoza",
       "resumen": "",
-      "titulo_info": "Difundieron una nueva encuesta electoral con datos llamativos de cara a los comicios presidenciales previstos para el 2027",
+      "titulo_info": "Presentaron un proyecto de ley para restringir el acceso a la información pública en Mendoza en medio de una fuerte polémica",
       "titulo_info_src": "llm",
       "fecha": "2026-12-28T18:54:48.139Z",
       "jurisdiccion": "nacional",
       "categorias": [
-        "elecciones"
+        "leyes"
       ],
       "url": "",
       "fuente": "Clarín Política"
@@ -328,14 +486,14 @@
       "fuente": "Análisis Digital"
     },
     {
-      "titulo": "Fuerte polémica por un proyecto de ley que restringe el acceso a la información pública en Mendoza",
+      "titulo": "Salió una nueva encuesta electoral con datos muy llamativos para la presidencial 2027",
       "resumen": "",
-      "titulo_info": "Presentaron un proyecto de ley para restringir el acceso a la información pública en Mendoza en medio de una fuerte polémica",
+      "titulo_info": "Difundieron una nueva encuesta electoral con datos llamativos de cara a los comicios presidenciales previstos para el 2027",
       "titulo_info_src": "llm",
       "fecha": "2026-12-28T18:54:48.139Z",
       "jurisdiccion": "nacional",
       "categorias": [
-        "leyes"
+        "elecciones"
       ],
       "url": "",
       "fuente": "Clarín Política"
@@ -629,19 +787,6 @@
       "fuente": "La Nación Política"
     },
     {
-      "titulo": "Alivio fiscal: en 2026 Santa Fe ya devolvió casi $ 9.500 millones a los contribuyentes de la provincia por saldos a favor de Ingresos Brutos",
-      "resumen": "El Gobierno Provincial amplió en noviembre el importe para que los contribuyentes puedan solicitar la devolución de saldos a favor de Ingresos Brutos a $ 15 millones mensuales.",
-      "titulo_info": "El Gobierno Provincial devolvió casi 9.500 millones de pesos a contribuyentes santafesinos por saldos a favor de Ingresos Brutos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-27T08:43:04.656Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288199/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
       "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
       "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
       "titulo_info": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches mediante convenios firmados con el Ministerio de Justicia y Seguridad",
@@ -652,6 +797,19 @@
         "leyes"
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Alivio fiscal: en 2026 Santa Fe ya devolvió casi $ 9.500 millones a los contribuyentes de la provincia por saldos a favor de Ingresos Brutos",
+      "resumen": "El Gobierno Provincial amplió en noviembre el importe para que los contribuyentes puedan solicitar la devolución de saldos a favor de Ingresos Brutos a $ 15 millones mensuales.",
+      "titulo_info": "El Gobierno Provincial devolvió casi 9.500 millones de pesos a contribuyentes santafesinos por saldos a favor de Ingresos Brutos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T08:43:04.656Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288199/",
       "fuente": "Gobierno de Santa Fe"
     },
     {
@@ -1398,150 +1556,6 @@
       ],
       "url": "https://www.legislaturaformosa.gob.ar/notas/284/el-vicegobernador-el-dr-eber-sols-recibi-a-estudiantes-de-laguna-blanca-en-la-ltima-visita-del-ao",
       "fuente": "Legislatura Formosa"
-    },
-    {
-      "titulo": "Presupuesto 2027 aprobado con show de burlas de Milei",
-      "resumen": "Diputados también sancionó el plan de gastos oficialista para el próximo año y la ampliación del Régimen de Incentivo a las Grandes Inversiones (Súper RIGI), iniciativa que la oposición calificó como una “terrible entrega de soberanía”.",
-      "titulo_info": "Diputados aprobó el Presupuesto 2027 y la ampliación del Régimen de Incentivo a las Grandes Inversiones",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T09:49:37.161Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/23/presupuesto-2027-aprobado-con-show-de-burlas-de-milei/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Armando Sánchez confirmó que volverá a ser candidato a intendente y cuestionó la reforma electoral",
-      "resumen": "",
-      "titulo_info": "Armando Sánchez confirmó que será candidato a intendente y cuestionó la reforma electoral vigente",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T09:49:36.691Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno",
-        "elecciones"
-      ],
-      "url": "/politica/armando-sanchez-confirmo-que-volvera-a-ser-candidato-a-intendente-y-cuestiono-la-reforma-electoral.htm",
-      "fuente": "Elonce Política"
-    },
-    {
-      "titulo": "Otro bloque del Acueducto Interprovincial tiene aval legislativo al financiamiento externo",
-      "resumen": "El Fondo Opep para el Desarrollo Internacional facilita USD 32,5 millones para llegar con el agua hasta 6 localidades del dpto San Martín. Es el último bloque a trazar de la primera etapa del proyecto.",
-      "titulo_info": "El bloque del Acueducto Interprovincial que llega a seis localidades del departamento San Martín obtuvo el aval legislativo para su financiamiento externo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T09:01:47.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.ellitoral.com/politica/acueductointerprovincial-fondoopep-santafe-aguapotable-camaradediputados-acueductobiprovincial-rioparana-sanfrancisco-kuwait-cordoba_0_kvVBTHsiQI.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Senadores misioneros se bajaron del acuerdo con Estados Unidos por falta de garantías a las economías regionales",
-      "resumen": "Sonia Rojas Decut y Carlos Arce acordaron con el gobernador Hugo Passalacqua no dar quòrum. Cuestionaron las asimetrías del tratado comercial, que no garantiza mejores condiciones de exportación para la regiòn. Martín Goerling se sumó a los planteos.",
-      "titulo_info": "Los senadores misioneros Sonia Rojas Decut y Carlos Arce decidieron no dar quórum y rechazaron el acuerdo con Estados Unidos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T02:10:06.496Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/22/935140-senadores-misioneros-se-bajaron-del-acuerdo-con-estados-unidos-por-falta-de-garantias-a-las-economias-regionales",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "El gobernador encabezó la presentación de la Supercopa Entre Ríos 2027",
-      "resumen": "",
-      "titulo_info": "El gobernador encabezó la presentación oficial del proyecto de la Supercopa Entre Ríos 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T02:10:05.536Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/22/484033-el-gobernador-encabezo-la-presentacion-de-la-supercopa-entre-rios-2027",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Camiones tendrán horario extendido y circularán el fin de semana por el puente Posadas-Encarnación ante el colapso",
-      "resumen": "El cronograma especial regirá hasta el domingo y solo se interrumpirá en Navidad. La atención especial será en la Aduana de Encarnación y en el sector de cargas del lado argentino.",
-      "titulo_info": "Establecieron un horario extendido y habilitaron la circulación de camiones el fin de semana por el puente Posadas-Encarnación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T02:10:06.496Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/22/935113-camiones-tendran-horario-extendido-y-circularan-el-fin-de-semana-por-el-puente-posadas-encarnacion-ante-el-colapso",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "La comisión directiva de UATRE asumió un nuevo período de gestión, tras la intervención judicial",
-      "resumen": "",
-      "titulo_info": "La nueva comisión directiva de UATRE asumió un nuevo período de gestión tras finalizar la intervención judicial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T21:52:54.977Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Sin votos negativos: que decisión tomaron los diputados entrerrianos en las modificaciones al Presupuesto",
-      "resumen": "",
-      "titulo_info": "Los diputados entrerrianos aprobaron por unanimidad las modificaciones introducidas al proyecto de Presupuesto",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T21:52:53.696Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/22/484000-sin-votos-negativos-que-decision-tomaron-los-diputados-entrerrianos-en-las-modificaciones-al-presupuesto",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Entre brindis y la cadena nacional, Javier Milei evita criticar al Senado, que esquivó la ratificación del acuerdo con Estados Unidos",
-      "resumen": "",
-      "titulo_info": "El Senado esquivó la ratificación del acuerdo con Estados Unidos y Javier Milei evita criticarlo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T21:52:54.977Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Es ley el Súper RIGI: prevé beneficios fiscales para grandes inversiones en “nuevas industrias”",
-      "resumen": "",
-      "titulo_info": "El Súper RIGI es ley y prevé beneficios fiscales para grandes inversiones en nuevas industrias",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T21:52:53.696Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/22/484015-es-ley-el-super-rigi-preve-beneficios-fiscales-para-grandes-inversiones-en-nuevas-industrias",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Con la aprobación de distintas ordenanzas, el Concejo Deliberante de Paraná realizó su última sesión ordinaria",
-      "resumen": "",
-      "titulo_info": "El Concejo Deliberante de Paraná realizó su última sesión ordinaria tras aprobar distintas ordenanzas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-22T21:52:53.696Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/noticias/2026/12/22/484009-con-la-aprobacion-de-distintas-ordenanzas-el-concejo-deliberante-de-parana-realizo-su-ultima-sesion-ordinaria",
-      "fuente": "APF Digital"
     }
   ]
 }
