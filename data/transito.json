@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-30T00:31:16.815Z",
-  "timestamp_epoch": 1798590676,
+  "timestamp": "2026-12-30T07:55:33.571Z",
+  "timestamp_epoch": 1798617333,
   "source": "vxl-transito-ar",
-  "cantidad": 11,
+  "cantidad": 10,
   "items": [
     {
       "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-29T00:00:00-03:00",
-      "fecha_raw": "2026-12-29T00:00:00-03:00",
+      "fecha": "2026-12-30T00:00:00-03:00",
+      "fecha_raw": "2026-12-30T00:00:00-03:00",
       "horario": null,
       "motivo": "Obra en la vía pública",
       "franja": "",
@@ -49,7 +49,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "martes 29 de diciembre de 2026 27.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "miércoles 30 de diciembre de 2026 23.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -65,7 +65,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "martes 29 de diciembre de 2026 27.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "miércoles 30 de diciembre de 2026 23.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -82,8 +82,8 @@
       "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
       "categoria": "obras",
       "tipo": "obra",
-      "fecha": "2026-12-29T00:00:00-03:00",
-      "fecha_raw": "2026-12-29T00:00:00-03:00",
+      "fecha": "2026-12-30T00:00:00-03:00",
+      "fecha_raw": "2026-12-30T00:00:00-03:00",
       "horario": null,
       "motivo": "Mantenimiento de red cloacal",
       "franja": "",
@@ -711,38 +711,6 @@
           -60.5080671
         ]
       ]
-    },
-    {
-      "id": "ellitoral:Rosario:2026-12-29",
-      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
-      "categoria": "cortes",
-      "tipo": "reduccion",
-      "fecha": "2026-12-29T15:47:00-03:00",
-      "fecha_raw": "2026-12-29T15:47:00-03:00",
-      "horario": null,
-      "motivo": "",
-      "franja": "",
-      "calles": [],
-      "resumen": "",
-      "descripcion": "",
-      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-region-provinciadesantafe-ciudaddesantafe-minutoadminuto-informacion_0_xc3qrw3m0f.html",
-      "lat": null,
-      "lon": null,
-      "sin_ubicacion": true,
-      "localidad": "Rosario",
-      "provincia": "Santa Fe",
-      "via": "",
-      "km_desde": "12",
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-30T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "boletín del día"
-      },
-      "vigente_hasta": "2026-12-30T02:59:00.000Z",
-      "fuente_tipo": "estado",
-      "segmentos": [],
-      "puntos": null
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-30T00:28:24.358Z",
-  "timestamp_epoch": 1798590504,
-  "total_noticias": 114,
+  "last_updated": "2026-12-30T07:52:26.316Z",
+  "timestamp_epoch": 1798617146,
+  "total_noticias": 115,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 32
+      "total": 33
     },
     {
       "id": "obras",
@@ -22,7 +22,7 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 25
+      "total": 26
     }
   ],
   "jurisdicciones": [
@@ -59,10 +59,50 @@
     {
       "id": "formosa",
       "nombre": "FORMOSA",
-      "total": 2
+      "total": 3
     }
   ],
   "noticias": [
+    {
+      "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
+      "resumen": "",
+      "titulo_info": "El vicegobernador Eber Solís recibió a estudiantes de Laguna Blanca en la última visita institucional del año",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T07:50:36.114Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/284/el-vicegobernador-el-dr-eber-sols-recibi-a-estudiantes-de-laguna-blanca-en-la-ltima-visita-del-ao",
+      "fuente": "Legislatura Formosa"
+    },
+    {
+      "titulo": "Fuertes vientos azotaron Iguazú y dejaron daños en el tendido eléctrico y en viviendas",
+      "resumen": "El fenómeno llegó a la localidad pasadas las 17, todavía hay sectores sin luz y los Bomberos Voluntarios trabajan para dar respuesta a las urgencias. Piden a los vecinos que extremen los cuidados y eviten circular por la zona de postes y cables caídos",
+      "titulo_info": "Fuertes vientos azotaron Iguazú y dejaron daños en el tendido eléctrico y en viviendas, con asistencia de Bomberos Voluntarios",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T07:50:34.967Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/29/936501-fuertes-vientos-azotaron-iguazu-y-dejaron-danos-en-el-tendido-electrico-y-en-viviendas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Oficializaron la suspensión de las PASO en Entre Ríos para las elecciones de 2027",
+      "resumen": "",
+      "titulo_info": "El gobierno de Entre Ríos oficializó la suspensión de las PASO para las elecciones provinciales de 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T07:50:33.759Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "elecciones",
+        "leyes"
+      ],
+      "url": "/politica/oficializaron-la-suspension-de-las-paso-en-entre-rios-para-las-elecciones-de-2027.htm",
+      "fuente": "Elonce Política"
+    },
     {
       "titulo": "Reinauguraron la Biblioteca Infantil del Hospital San Roque con una millonaria inversión",
       "resumen": "",
@@ -301,7 +341,7 @@
     },
     {
       "titulo": "Provincia y Santo Tomé avanzan en el proceso para el traspaso de los servicios de agua potable y cloacas a ASSA",
-      "resumen": "En sus primeros tres meses de operación, la ruta Rosario-Madrid alcanzó un 74 % de ocupación total en diciembre y un 93 % en los vuelos provenientes de España.",
+      "resumen": "En los primeros diez meses del año, el Gobierno de la Provincia destinó $ 1,5 billones a gastos de capital y proyecta superar los $ 1,62 billones al cierre de 2026. Esto representa un incremento del 50 % respecto de 2025.",
       "titulo_info": "La Provincia y Santo Tomé avanzan en el proceso para el traspaso de los servicios de agua potable y cloacas a ASSA",
       "titulo_info_src": "llm",
       "fecha": "2026-12-29T15:46:34.769Z",
@@ -878,19 +918,6 @@
       "fuente": "La Nación Política"
     },
     {
-      "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
-      "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
-      "titulo_info": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches mediante convenios firmados con el Ministerio de Justicia y Seguridad",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-27T08:43:04.656Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
       "titulo": "Alivio fiscal: en 2026 Santa Fe ya devolvió casi $ 9.500 millones a los contribuyentes de la provincia por saldos a favor de Ingresos Brutos",
       "resumen": "El Gobierno Provincial amplió en noviembre el importe para que los contribuyentes puedan solicitar la devolución de saldos a favor de Ingresos Brutos a $ 15 millones mensuales.",
       "titulo_info": "El Gobierno Provincial devolvió casi 9.500 millones de pesos a contribuyentes santafesinos por saldos a favor de Ingresos Brutos",
@@ -901,6 +928,19 @@
         "gobierno"
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288199/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
+      "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
+      "titulo_info": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches mediante convenios firmados con el Ministerio de Justicia y Seguridad",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T08:43:04.656Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
       "fuente": "Gobierno de Santa Fe"
     },
     {
@@ -1528,32 +1568,6 @@
         "obras"
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/23/935221-la-mama-noel-del-hospital-favaloro-lleva-21-anos-repartiendo-sonrisas",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "ANÁLISIS Acuerdo con EE.UU.: CEPA advierte que la importación de pollo afectaría a Entre Ríos",
-      "resumen": "",
-      "titulo_info": "El CEPA advierte que el acuerdo de importación de pollo con EE.UU. afectaría a Entre Ríos tras un análisis del sector",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:52.827Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "/provinciales/2026/12/23/acuerdo-con-eeuu-cepa-advierte-que-la-importacion-de-pollo-afectaria-entre-rios",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Más de 200 camiones colapsan el acceso al puente Posadas-Encarnación y hay largas filas en San José",
-      "resumen": "La congestión se extiende por varios kilómetros y supera el arroyo Zaimán hasta llegar al acceso sur de Posadas. Algunos transportistas llevan más de 24 horas de espera. El cierre del paso Puerto Falcón-Clorinda, por la crecida del río Paraguay, concentra el tránsito de cargas en el cruce misionero.",
-      "titulo_info": "Más de 200 camiones colapsan el acceso al puente Posadas-Encarnación debido al cierre del paso Puerto Falcón-Clorinda por la crecida del río Paraguay",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:53.866Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935185-mas-de-200-camiones-colapsan-el-acceso-al-puente-posadas-encarnacion-y-hay-largas-filas-en-san-jose",
       "fuente": "Territorio Digital"
     }
   ]
