@@ -1,68 +1,6 @@
 {
-  "actualizado": "2026-12-29T18:51:04.812Z",
+  "actualizado": "2026-12-30T00:31:16.810Z",
   "items": {
-    "santa fe|mendoza|": {
-      "item": {
-        "id": "ellitoral:Santa Fe:2026-12-29",
-        "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
-        "categoria": "cortes",
-        "tipo": "reduccion",
-        "fecha": "2026-12-29T15:48:00-03:00",
-        "fecha_raw": "2026-12-29T15:48:00-03:00",
-        "horario": "de 07:00 a 10:00",
-        "motivo": "",
-        "franja": "",
-        "calles": [
-          "Mendoza"
-        ],
-        "resumen": "Mendoza",
-        "descripcion": "Mendoza",
-        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-region-provinciadesantafe-ciudaddesantafe-minutoadminuto-informacion_0_xc3qrw3m0f.html",
-        "lat": -31.64180011736377,
-        "lon": -60.73613126604699,
-        "sin_ubicacion": false,
-        "localidad": "Santa Fe",
-        "provincia": "Santa Fe",
-        "via": "Autopista Santa Fe - Rosario · Ruta 34 · calle Mendoza · calle Candioti · RP 1",
-        "km_desde": "11",
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-30T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "boletín del día"
-        },
-        "vigente_hasta": "2026-12-30T02:59:00.000Z",
-        "fuente_tipo": "estado",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.64180011736377,
-                -60.73613126604699
-              ]
-            ],
-            "calle": "Mendoza",
-            "desde": null,
-            "hasta": null,
-            "motivo": "",
-            "franja": "",
-            "ctx": "Ya se puede circular por calle Mendoza 07:15 / Mar.",
-            "entre": "",
-            "texto": "Mendoza"
-          }
-        ],
-        "puntos": [
-          [
-            -31.64180011736377,
-            -60.73613126604699
-          ]
-        ]
-      },
-      "fuente_tipo": "estado",
-      "primera_vez": "2026-12-29T10:51:21.671Z",
-      "ultima_vez_vista": "2026-12-29T10:51:21.671Z",
-      "recuperada": false
-    },
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
         "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
@@ -90,11 +28,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2026-12-30T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: ruta (24 h)"
+          "hasta": "2027-01-11T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 11/01 02:59"
         },
-        "vigente_hasta": "2026-12-30T03:00:00.000Z",
+        "vigente_hasta": "2027-01-11T02:59:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -109,7 +47,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "martes 29 de diciembre de 2026 29.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "martes 29 de diciembre de 2026 27.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -125,7 +63,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "martes 29 de diciembre de 2026 29.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "martes 29 de diciembre de 2026 27.7ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -168,11 +106,11 @@
         "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2026-12-30T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: ruta (24 h)"
+          "hasta": "2027-01-11T02:59:00.000Z",
+          "tipo": "explicita",
+          "detalle": "hasta el 11/01 02:59"
         },
-        "vigente_hasta": "2026-12-30T03:00:00.000Z",
+        "vigente_hasta": "2027-01-11T02:59:00.000Z",
         "fuente_tipo": "noticia",
         "segmentos": [
           {
@@ -202,6 +140,44 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-03T04:57:23.913Z",
       "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
+      "recuperada": false
+    },
+    "rosario||": {
+      "item": {
+        "id": "ellitoral:Rosario:2026-12-29",
+        "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+        "categoria": "cortes",
+        "tipo": "reduccion",
+        "fecha": "2026-12-29T15:47:00-03:00",
+        "fecha_raw": "2026-12-29T15:47:00-03:00",
+        "horario": null,
+        "motivo": "",
+        "franja": "",
+        "calles": [],
+        "resumen": "",
+        "descripcion": "",
+        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-region-provinciadesantafe-ciudaddesantafe-minutoadminuto-informacion_0_xc3qrw3m0f.html",
+        "lat": null,
+        "lon": null,
+        "sin_ubicacion": true,
+        "localidad": "Rosario",
+        "provincia": "Santa Fe",
+        "via": "",
+        "km_desde": "12",
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-30T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "boletín del día"
+        },
+        "vigente_hasta": "2026-12-30T02:59:00.000Z",
+        "fuente_tipo": "estado",
+        "segmentos": [],
+        "puntos": null
+      },
+      "fuente_tipo": "estado",
+      "primera_vez": "2026-12-30T00:31:16.810Z",
+      "ultima_vez_vista": "2026-12-30T00:31:16.810Z",
       "recuperada": false
     },
     "parana|division los andes|mantenimiento de red cloacal": {
@@ -264,7 +240,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-29T10:51:21.671Z",
       "ultima_vez_vista": "2026-12-29T10:51:21.671Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|churruarin|obra en la via publica": {
       "item": {
@@ -326,7 +302,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-29T02:24:59.040Z",
       "ultima_vez_vista": "2026-12-29T02:24:59.040Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|pablo crausaz|obra en la via publica": {
       "item": {

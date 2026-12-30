@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-29T18:48:53.627Z",
-  "timestamp_epoch": 1798570133,
+  "last_updated": "2026-12-30T00:29:14.473Z",
+  "timestamp_epoch": 1798590554,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 13
+      "total": 15
     },
     {
       "id": "allanamientos",
@@ -17,29 +17,117 @@
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 12
+      "total": 11
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 7
+      "total": 8
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 15
+      "total": 13
     }
   ],
   "noticias": [
     {
-      "titulo": "Detuvieron a tres personas y secuestraron armas y drogas en Paraná",
+      "titulo": "Imputan a una pareja por tener relaciones sexuales frente a sus hijos en una plaza",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/imputaron-a-una-pareja-por-mantener-relaciones-sexuales-frente-a-sus-hijos-en-una-plaza.htm",
+      "fecha": "2026-12-30T00:28:24.814Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Secuestran armas y droga en Paraná y detienen a tres personas",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/secuestraron-siete-armas-y-mas-de-700-envoltorios-de-droga-en-parana-hay-tres-detenidos.htm",
-      "fecha": "2026-12-29T18:47:45.728Z",
+      "fecha": "2026-12-30T00:28:24.814Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
         "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Rescatan a un camionero tras un vuelco en la Ruta 12",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/volco-un-camion-cargado-con-latas-de-atun-y-rescataron-al-conductor.htm",
+      "fecha": "2026-12-30T00:28:24.814Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Identifican a dos sospechosos y secuestran una moto tras un choque fatal",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/choque-fatal-motos-gualeguay-secuestraron-motocicleta-leonardo-farias.htm",
+      "fecha": "2026-12-30T00:28:24.814Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Tres detenidas y secuestro de drogas y armas en allanamientos en Concordia",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/allanamientos-concordia-droga-armas-tres-mujeres-detenidas.htm",
+      "fecha": "2026-12-30T00:28:24.814Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Rescatan a un loro silvestre enjaulado y con problemas de salud",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/rescataron-un-loro-silvestre-que-estaba-enjaulado-y-presentaba-problemas-de-salud.htm",
+      "fecha": "2026-12-30T00:28:24.814Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Murió un joven de 21 años tras chocar en moto y estar internado",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/murio-un-joven-de-21-anos-tras-permanecer-internado-por-un-choque-entre-motos.htm",
+      "fecha": "2026-12-30T00:28:24.814Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "A un mes del doble crimen de mecánicos en La Paz, la defensa cuestionó la causa",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/doble-crimen-de-los-mecanicos-en-la-paz-las-dudas-de-la-defensa.htm",
+      "fecha": "2026-12-30T00:28:24.814Z",
+      "fuente": "Elonce",
+      "lugar": "La Paz",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "A nueve años del quíntuple crimen en Santa Fe, la familia reclama justicia",
+      "descripcion": "El 29 de diciembre de 2017, un hombre mató a tiros a su expareja y a cuatro miembros de la familia de ella. El asesino fue condenado a prisión perpetua, pero desde la cárcel habría lanzado amenazas de muerte. Al cumplirse el noveno aniversario de la tragedia, los seres queridos …",
+      "url": "https://www.ellitoral.com/sucesos/santafe-quintuple-crimen-pedido-justicia-condena-acallo-facundo-solis-mariela-noguera_0_e8DBAU0SgW.html",
+      "fecha": "2026-12-29T23:02:28.000Z",
+      "fuente": "El Litoral",
+      "lugar": "Santa Fe",
+      "categorias": [
+        "causas"
       ]
     },
     {
@@ -50,29 +138,7 @@
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Identifican a dos involucrados y secuestran una moto tras un choque fatal",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/choque-fatal-motos-gualeguay-secuestraron-motocicleta-leonardo-farias.htm",
-      "fecha": "2026-12-29T18:47:45.728Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Tres mujeres detenidas y secuestro de drogas y armas en Concordia",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/allanamientos-concordia-droga-armas-tres-mujeres-detenidas.htm",
-      "fecha": "2026-12-29T18:47:45.728Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
-      "categorias": [
-        "allanamientos"
       ]
     },
     {
@@ -98,17 +164,6 @@
       ]
     },
     {
-      "titulo": "Rescatan a un loro silvestre enfermo que tenían enjaulado",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/rescataron-un-loro-silvestre-que-estaba-enjaulado-y-presentaba-problemas-de-salud.htm",
-      "fecha": "2026-12-29T18:47:45.728Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
       "titulo": "Condenan a prisión efectiva a un abusador tras una denuncia demorada",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/denuncio-un-abuso-sexual-siete-anos-despues-y-logro-una-condena-de-prision-efectiva.htm",
@@ -120,36 +175,14 @@
       ]
     },
     {
-      "titulo": "Murió un joven de 21 años tras chocar en moto",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/murio-un-joven-de-21-anos-tras-permanecer-internado-por-un-choque-entre-motos.htm",
-      "fecha": "2026-12-29T18:47:45.728Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "Imputaron a un jugador de Unión por un choque y le retuvieron el celular",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/un-jugador-de-union-de-santa-fe-fue-imputado-tras-un-grave-choque-y-le-secuestraron-el-celular.htm",
       "fecha": "2026-12-29T18:47:45.728Z",
       "fuente": "Elonce",
-      "lugar": "Santa Fe",
+      "lugar": "",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "A un mes del doble crimen de los mecánicos en La Paz, la defensa cuestionó la causa",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/doble-crimen-de-los-mecanicos-en-la-paz-las-dudas-de-la-defensa.htm",
-      "fecha": "2026-12-29T18:47:45.728Z",
-      "fuente": "Elonce",
-      "lugar": "La Paz",
-      "categorias": [
-        "detenciones"
       ]
     },
     {
@@ -164,7 +197,7 @@
       ]
     },
     {
-      "titulo": "Se prendió fuego un transformador de la EPE al lado de Amsafe y hubo alarma",
+      "titulo": "Se incendió un transformador de la EPE al lado de las cocheras de Amsafe",
       "descripcion": "El foco ígneo se desató al mediodía y generó alarma en la cuadra. El personal del edificio se autoevacuó y el tránsito permaneció cortado unos minutos.",
       "url": "https://www.ellitoral.com/sucesos/epe-amsafe-incendio-transformador-santafe-bomberos-video_0_1QYK2bAuQz.html",
       "fecha": "2026-12-29T18:33:33.000Z",
@@ -175,18 +208,18 @@
       ]
     },
     {
-      "titulo": "Tres detenidos, un policía entre ellos, tras operativos por venta de armas y drogas",
-      "descripcion": "La causa por provisión de armas de fuego vinculadas a hechos de violencia se inició con el secuestro de un gran armamento en el barrio Macarone en octubre y culminó este martes con allanamientos. Buscan a más sospechosos.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/investigacion-por-provision-de-armas-tres-detenidos-entre-ellos-un-policia-y-secuestro-de-armamento-y-droga",
+      "titulo": "Dictaron 90 días de preventiva al acusado de matar a su ex en San José",
+      "descripcion": "El juez de Garantías de Colón Jesús Penayo Amaya dispuso la prisión preventiva por 90 días para Iván Nicolás Íbalo, único acusado.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/dictaron-90-dias-de-prision-preventiva-para-el-acusado-de-matar-su-ex-en-san-jose",
       "fecha": "2026-12-29T15:00:00.000Z",
       "fuente": "Análisis Digital",
-      "lugar": "",
+      "lugar": "San José",
       "categorias": [
-        "allanamientos"
+        "detenciones"
       ]
     },
     {
-      "titulo": "Entre Ríos subió el pago de la Policía Adicional para las fiestas de fin de año",
+      "titulo": "Entre Ríos flexibilizó el régimen de policía adicional y subió el pago festivo",
       "descripcion": "El gobierno creó una nueva categoría de servicios extraordinarios para Navidad y Año Nuevo, con una remuneración equivalente a 12 litros de nafta súper por hora. La medida resuelve dificultades operativas, pero plantea interrogantes sobre la disponibilidad de efectivos y el uso …",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/entre-rios-flexibilizo-el-regimen-de-la-policia-adicional-y-elevo-el-pago-para-las-fiestas-de-fin-de-ano",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -197,7 +230,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a la testigo de un allanamiento en Concordia por robar un celular",
+      "titulo": "Una testigo quedó detenida en Concordia por robar un celular en pleno allanamiento",
       "descripcion": "Personal policial de la Jefatura Departamental Concordia realizó tres allanamientos simultáneos en viviendas de los barrios Los Pájaros y Las Colinas, que culminaron con el secuestro de 73 envoltorios de cocaína, armas, dinero en efectivo y teléfonos celulares. Como resultado de…",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/la-testigo-de-un-allanamiento-termino-detenida-por-intentar-robar-un-celular-que-debia-ser-secuestrado",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -208,7 +241,29 @@
       ]
     },
     {
-      "titulo": "Cerraron 172 búnkers de drogas en Santa Fe en tres años",
+      "titulo": "Ordenan decomisar camiones y vehículos en el marco de la causa Waigel",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/29/causa-waigel-ordenan-ejecutar-el-decomiso-la-planta-hormigonera-movil-12-camiones-y-4-vehiculos-de-alta-gama",
+      "fecha": "2026-12-29T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "El STJ rechazó el recurso de Ruiz Orrico por la muerte de cuatro jóvenes",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/29/el-stj-rechazo-el-recurso-extraordinario-de-ruiz-orrico-condenado-por-la-muerte-de-cuatro-jovenes",
+      "fecha": "2026-12-29T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Derribaron 172 búnkers de droga en Santa Fe desde que rige la ley de microtráfico",
       "descripcion": "La Provincia alcanzó esa cifra desde la entrada en vigencia de la Ley de Microtráfico, en diciembre de 2023. Este martes fueron inactivados otros cuatro puntos de venta en Villa Banana, Rosario, donde ya se contabilizan 100 intervenciones. El ministro Pablo Cococcioni destacó qu…",
       "url": "https://www.ellitoral.com/sucesos/microtrafico-santa-fe-derribados-172-bunkers-drogas-anos_0_glfnQd73y9.html",
       "fecha": "2026-12-29T14:48:27.000Z",
@@ -216,17 +271,6 @@
       "lugar": "Santa Fe",
       "categorias": [
         "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Diez años de cárcel para quien organizó amenazas a Di María",
-      "descripcion": "La resolución judicial alcanza al hombre señalado por coordinar las intimidaciones ocurridas en Rosario en marzo de 2024, cuando el futbolista evaluaba regresar a Rosario Central.",
-      "url": "https://www.ellitoral.com/sucesos/angeldimaria-alejandroficcadenti-rosario-amenazas-condena-newells-prision_0_EMdUqsu7BQ.html",
-      "fecha": "2026-12-29T12:33:19.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "causas"
       ]
     },
     {
@@ -252,7 +296,7 @@
       ]
     },
     {
-      "titulo": "Allanaron predio de Facundo Conte en Traslasierra por drogas",
+      "titulo": "Nueve detenidos en allanamientos por venta de droga en Traslasierra",
       "descripcion": "La investigación apunta a dos presuntas organizaciones dedicadas a la comercialización de estupefacientes. Durante los procedimientos secuestraron sustancias, armas, vehículos y dinero por más de $50 millones.",
       "url": "https://www.ellitoral.com/sucesos/tierrasagrada-facundoconte-ayahuasca-cordoba-narcotrafico-fuerzapolicialantinarcotrafico-detenidos_0_rlPTexbhXj.html",
       "fecha": "2026-12-29T10:26:59.000Z",
@@ -260,17 +304,6 @@
       "lugar": "",
       "categorias": [
         "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Autopsias revelan que bebés mellizos murieron por golpes",
-      "descripcion": "Los estudios forenses detectaron fracturas craneales y lesiones cerebrales. El padre de los pequeños continúa detenido y una declaración en Cámara Gesell podría aportar datos clave.",
-      "url": "https://www.ellitoral.com/sucesos/posadas-misiones-mellizos-autopsias-camaragesell-crimen-bebes-padre-detenido-lesiones_0_BRhBVEx9V8.html",
-      "fecha": "2026-12-29T10:14:31.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
       ]
     },
     {
@@ -362,7 +395,7 @@
       ]
     },
     {
-      "titulo": "Rossi se negó a declarar en Tribunales de La Paz",
+      "titulo": "Rossi se abstuvo de declarar en los tribunales de La Paz",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/28/rossi-se-abstuvo-de-declarar-este-martes-en-los-tribunales-de-la-paz",
       "fecha": "2026-12-28T15:00:00.000Z",
@@ -373,7 +406,7 @@
       ]
     },
     {
-      "titulo": "Joven de 25 años murió ahogado cruzando un arroyo crecido",
+      "titulo": "Murió ahogado un joven al cruzar a caballo un arroyo crecido",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/28/484416-un-joven-de-25-anos-murio-ahogado-al-cruzar-a-caballo-un-arroyo-crecido",
       "fecha": "2026-12-28T15:00:00.000Z",
@@ -593,23 +626,23 @@
       ]
     },
     {
+      "titulo": "Dos detenidos y cocaína secuestrada en allanamientos en Concordia",
+      "descripcion": "En un operativo conjunto entre la Policía de Entre Ríos y la Policía Federal, se realizaron allanamientos en viviendas del barrio Gerardo Yoya de Concordia. Secuestraron 40 envoltorios con cocaína, dinero y celulares, y detuvieron a dos personas.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/27/allanamientos-por-narcomenudeo-en-barrio-gerardo-yoya-secuestraron-cocaina-y-detuvieron-dos-personas",
+      "fecha": "2026-12-27T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Concordia",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
       "titulo": "Secuestraron cocaína y detuvieron a dos por narcomenudeo",
       "descripcion": "En un operativo conjunto entre la Policía de Entre Ríos y la Policía Federal, se realizaron allanamientos en viviendas del barrio Gerardo Yoya de Concordia. Secuestraron 40 envoltorios con cocaína, dinero y celulares, y detuvieron a dos personas.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/27/allanamientos-por-narcomenudeo-en-barrio-gerardo-yoya-secuestraron-cocaina-y-detuvieron-dos-personas",
       "fecha": "2026-12-27T15:00:00.000Z",
       "fuente": "Análisis Digital",
       "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a dos personas con cocaína en Concordia",
-      "descripcion": "En un operativo conjunto entre la Policía de Entre Ríos y la Policía Federal, se realizaron allanamientos en viviendas del barrio Gerardo Yoya de Concordia. Secuestraron 40 envoltorios con cocaína, dinero y celulares, y detuvieron a dos personas.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/27/allanamientos-por-narcomenudeo-en-barrio-gerardo-yoya-secuestraron-cocaina-y-detuvieron-dos-personas",
-      "fecha": "2026-12-27T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Concordia",
       "categorias": [
         "allanamientos"
       ]
@@ -656,39 +689,6 @@
       "lugar": "Concordia",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Lo detuvieron tras simular comprarle por WhatsApp el arma que ofrecía",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/ofrecia-un-arma-de-fuego-por-whatsapp-y-fue-detenido-tras-simular-una-compra.htm",
-      "fecha": "2026-12-26T21:43:45.483Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Dos empleados asistidos por un incendio en el parque Tierra Santa de Costanera Norte",
-      "descripcion": "Dos empleados requirieron asistencia médica en el predio de Costanera Norte mientras los bomberos combatían el fuego. Esperan peritajes para saber el origen.",
-      "url": "https://www.ellitoral.com/sucesos/tierrasanta-incendio-costaneranorte-same-bomberos-ciudaddebuenosaires-parquetematico_0_ZvoRYUfst1.html",
-      "fecha": "2026-12-26T21:11:25.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre de 37 años tras hallar muerta a su expareja en San José",
-      "descripcion": "La víctima tenía 34 años y fue hallada sin vida en una vivienda de San José, departamento Colón. El hombre detenido tiene 37 años. La Justicia investiga el hecho como un posible femicidio.",
-      "url": "https://www.ellitoral.com/sucesos/femicidio-rios-mujer-asesinada-san-jose-violencia-genero-departamento-colon-policia-rios-medidas-cautelares-justicia-entrerriana_0_67ZHVIB7Uh.html",
-      "fecha": "2026-12-26T16:28:29.000Z",
-      "fuente": "El Litoral",
-      "lugar": "San José",
-      "categorias": [
-        "detenciones"
       ]
     }
   ]

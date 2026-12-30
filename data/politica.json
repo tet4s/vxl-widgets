@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-29T18:47:44.862Z",
-  "timestamp_epoch": 1798570064,
+  "last_updated": "2026-12-30T00:28:24.358Z",
+  "timestamp_epoch": 1798590504,
   "total_noticias": 114,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 33
+      "total": 32
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 30
+      "total": 35
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 36
+      "total": 33
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 27
+      "total": 25
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 47
+      "total": 45
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 15
+      "total": 14
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 18
+      "total": 20
     },
     {
       "id": "corrientes",
       "nombre": "CORRIENTES",
-      "total": 6
+      "total": 5
     },
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 23
+      "total": 27
     },
     {
       "id": "chaco",
@@ -59,10 +59,101 @@
     {
       "id": "formosa",
       "nombre": "FORMOSA",
-      "total": 4
+      "total": 2
     }
   ],
   "noticias": [
+    {
+      "titulo": "Reinauguraron la Biblioteca Infantil del Hospital San Roque con una millonaria inversión",
+      "resumen": "",
+      "titulo_info": "Reinauguraron la Biblioteca Infantil del Hospital San Roque tras una millonaria inversión",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T00:26:19.711Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/politica/reinauguraron-la-biblioteca-infantil-del-hospital-san-roque-con-una-millonaria-inversion.htm",
+      "fuente": "Elonce Política"
+    },
+    {
+      "titulo": "La Justicia declaró abstracto el reclamo de las universidades luego del acuerdo por el Presupuesto 2027",
+      "resumen": "",
+      "titulo_info": "La Justicia declaró abstracto el reclamo universitario tras el acuerdo por el Presupuesto 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T00:26:19.694Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "CON UN CONJUNTO DE OBRAS DESTINADAS A FORTALECER LA INFRAESTRUCTURA, EL GOBIERNO DE MISIONES IMPULSA UNA DE LAS MAYORES TRANSFORMACIONES EN LA RED ELÉCTRICA DE CANDELARIA",
+      "resumen": "Durante 2026, a través de Energía de Misiones, la Provincia concretó el recambio de cerca de un centenar de postes, la renovación de 490 luminarias y la ejecución de 5.000...",
+      "titulo_info": "El Gobierno de Misiones ejecuta obras de infraestructura eléctrica en Candelaria",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T00:26:19.565Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/con-un-conjunto-de-obras-destinadas-a-fortalecer-la-infraestructura-el-gobierno-de-misiones-impulsa-una-de-las-mayores-transformaciones-en-la-red-electrica-de-candelaria/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "Codesal: comenzaron los trabajos de bacheo y reparación de los caminos vecinales del Lago de Salto Grande",
+      "resumen": "",
+      "titulo_info": "Comenzaron los trabajos de bacheo y reparación de caminos vecinales del Lago de Salto Grande a cargo de Codesal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T00:26:18.409Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/29/484587-codesal-comenzaron-los-trabajos-de-bacheo-y-reparacion-de-los-caminos-vecinales-del-lago-de-salto-grande",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "EL GOBIERNO DE MISIONES FORTALECE LA SALUD PÚBLICA CON UN NUEVO EDIFICIO PARA EL HOSPITAL DE PUERTO LIBERTAD",
+      "resumen": "La construcción demandó aproximadamente un año y permitirá mejorar las condiciones de atención para una población de alrededor de 9.000 habitantes. El establecimiento cuenta con siete camas de internación, consultorios...",
+      "titulo_info": "El Gobierno de Misiones inauguró el nuevo edificio del hospital de Puerto Libertad para fortalecer la salud pública",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T00:26:19.565Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://misiones.gob.ar/el-gobierno-de-misiones-fortalece-la-salud-publica-con-un-nuevo-edificio-para-el-hospital-de-puerto-libertad/",
+      "fuente": "Gobierno de Misiones"
+    },
+    {
+      "titulo": "Vecinos de Parcela 32-33 reclamaron obras de asfaltado y arreglo de calles",
+      "resumen": "Los residentes del barrio se reunieron con el Defensor del Pueblo de Posadas, Juan Matías Paonessa, para reiterar un pedido de mejoras viales que en algunos sectores llevan más de 20 años. También plantearon la necesidad de ampliar la apertura de una calle y recuperar la transitabilidad de las arterias de tierra.",
+      "titulo_info": "Vecinos del barrio Parcela 32-33 de Posadas reclamaron al Defensor del Pueblo obras de asfaltado y mejoras viales pendientes desde hace veinte años",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T00:26:19.267Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/29/936498-vecinos-de-parcela-32-33-reclamaron-obras-de-asfaltado-y-arreglo-de-calles",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Puerto Rico: explotó un transformador y se interrumpió la producción de agua potable",
+      "resumen": "Un inconveniente en el suministro eléctrico de la planta potabilizadora provocó un corte total. La cooperativa pide hacer un uso racional de las reservas domiciliarias",
+      "titulo_info": "La explosión de un transformador en la planta potabilizadora de Puerto Rico interrumpió totalmente la producción de agua potable",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T00:26:19.267Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/29/936525-puerto-rico-exploto-un-transformador-y-se-interrumpio-la-produccion-de-agua-potable",
+      "fuente": "Territorio Digital"
+    },
     {
       "titulo": "DIPUTADOS DEBATE EL PRESUPUESTO 2027 Y SANCIONÓ LA REFORMA DEL BANCO CENTRAL",
       "resumen": "",
@@ -144,6 +235,19 @@
       "fuente": "APF Digital"
     },
     {
+      "titulo": "San Pedro: comenzaron los trabajos de mantenimiento sobre la ruta provincial 27",
+      "resumen": "Las tareas se extenderán durante enero y febrero e incluyen la recuperación de las banquinas en los 43 kilómetros que conectan la ruta nacional 14 con el paso internacional Rosales.",
+      "titulo_info": "Comenzaron los trabajos de mantenimiento en los 43 kilómetros de la ruta provincial 27 en San Pedro",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-29T18:45:17.806Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/29/936303-san-pedro-comenzaron-los-trabajos-de-mantenimiento-sobre-la-ruta-provincial-27",
+      "fuente": "Territorio Digital"
+    },
+    {
       "titulo": "Ludopatía: con el ofrecimiento de una comisión asesora la Iglesia presiona al Gobierno para que no limite la ley",
       "resumen": "",
       "titulo_info": "La Iglesia presiona al Gobierno con una comisión asesora para que no limite la ley de ludopatía",
@@ -183,19 +287,6 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "San Pedro: comenzaron los trabajos de mantenimiento sobre la ruta provincial 27",
-      "resumen": "Las tareas se extenderán durante enero y febrero e incluyen la recuperación de las banquinas en los 43 kilómetros que conectan la ruta nacional 14 con el paso internacional Rosales.",
-      "titulo_info": "Comenzaron los trabajos de mantenimiento en los 43 kilómetros de la ruta provincial 27 en San Pedro",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-29T18:45:17.806Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/29/936303-san-pedro-comenzaron-los-trabajos-de-mantenimiento-sobre-la-ruta-provincial-27",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "La Fiscalía apeló la decisión de un juez de frenar el juicio oral contra el ex ministro bonaerense Jorge D’Onofrio",
       "resumen": "El fiscal Alvaro Garganta dijo que la decisión del juez Masi solo contiene “afirmaciones dogmáticas”; al exfuncionario de Kicillof le imputaron una presunta maniobra para beneficiar a determinadas empresas a cambio de coimas",
       "titulo_info": "La Fiscalía apeló la decisión judicial de frenar el juicio oral contra el exministro bonaerense Jorge DOnofrio",
@@ -210,7 +301,7 @@
     },
     {
       "titulo": "Provincia y Santo Tomé avanzan en el proceso para el traspaso de los servicios de agua potable y cloacas a ASSA",
-      "resumen": "“Es un triunfo inmenso para nuestra provincia”, afirmó el gobernador a través de un video publicado en sus redes sociales.",
+      "resumen": "En sus primeros tres meses de operación, la ruta Rosario-Madrid alcanzó un 74 % de ocupación total en diciembre y un 93 % en los vuelos provenientes de España.",
       "titulo_info": "La Provincia y Santo Tomé avanzan en el proceso para el traspaso de los servicios de agua potable y cloacas a ASSA",
       "titulo_info_src": "llm",
       "fecha": "2026-12-29T15:46:34.769Z",
@@ -1464,98 +1555,6 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/23/935185-mas-de-200-camiones-colapsan-el-acceso-al-puente-posadas-encarnacion-y-hay-largas-filas-en-san-jose",
       "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Aguas Santafesinas: una gestión “eficiente y ordenada”, con más de 140 obras en las 15 ciudades donde presta servicios",
-      "resumen": "Durante una audiencia pública en Rosario, se expusieron la evolución de los servicios de agua potable y desagües cloacales desde 2023, las inversiones realizadas y en ejecución, y los fundamentos del nuevo régimen tarifario.",
-      "titulo_info": "Aguas Santafesinas ejecuta más de 140 obras presupuestadas en más de 22.600 millones de pesos para mejorar el suministro eléctrico en el área central",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T16:51:27.394Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288311/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Elecciones 2027. Vidal vetó las PASO en Santa Cruz y apuntó contra el kirchnerismo: “Que resuelvan su interna de otra forma”",
-      "resumen": "Lo hizo al promulgar el nuevo Código Electoral que había impulsado la oposición en la Legislatura y que incluye la eliminación de la ley de lemas",
-      "titulo_info": "La gobernadora Vidal promulgó el nuevo Código Electoral en Santa Cruz que elimina las PASO y la ley de lemas tras ser impulsado por la oposición en la Legislatura",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/claudio-vidal-veto-las-paso-en-santa-cruz-y-apunto-contra-el-kirchnerismo-que-resuelvan-su-interna-nid23122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Elecciones en Formosa. Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”",
-      "resumen": "El gobernador de Formosa cuestionó la decisión judicial que le impide competir por un noveno mandato consecutivo en las elecciones de 2027",
-      "titulo_info": "Gildo Insfrán cuestionó el fallo de la Corte que le impide competir por un noveno mandato en Formosa",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T15:00:00.000Z",
-      "jurisdiccion": "formosa",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Interna. Cortocircuitos en el Gobierno tras la postergación del acuerdo con EE.UU. y la ley de Malvinas",
-      "resumen": "La caída de la sesión reavivó los cuestionamientos entre el Poder Ejecutivo y la jefa del bloque libertario; el Gobierno responsabiliza a la exministra por la falta de gestiones para reunir los votos",
-      "titulo_info": "Registran cortocircuitos en el Gobierno tras la postergación del acuerdo con EE.UU. y la ley de Malvinas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/escalan-los-cortocircuitos-entre-la-casa-rosada-y-el-senado-tras-la-postergacion-del-acuerdo-con-nid23122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Presupuesto 2027. Qué ganaron y qué resignaron los gobernadores en la negociación con Milei",
-      "resumen": "Restituir el límite de la recaudación destinado a financiar a ARCA fue el logro más importante y la reactivación de la obra pública se dará lentamente",
-      "titulo_info": "Gobernadores negociaron con Milei la restitución de fondos para ARCA y la reactivación de la obra pública en el Presupuesto 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/presupuesto-2027-que-ganaron-y-que-resignaron-los-gobernadores-en-la-negociacion-con-milei-nid23122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Presupuesto 2027: Reunión ampliada de Diputados con el Ministro de Hacienda",
-      "resumen": "",
-      "titulo_info": "Diputados realizó una reunión ampliada con el Ministro de Hacienda para debatir el Presupuesto 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T09:49:41.459Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/01-1-768x512.jfif",
-      "fuente": "Diputados Corrientes"
-    },
-    {
-      "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
-      "resumen": "",
-      "titulo_info": "El vicegobernador Eber Solís recibió a estudiantes de Laguna Blanca en la última visita institucional del año",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T09:49:37.325Z",
-      "jurisdiccion": "formosa",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/284/el-vicegobernador-el-dr-eber-sols-recibi-a-estudiantes-de-laguna-blanca-en-la-ltima-visita-del-ao",
-      "fuente": "Legislatura Formosa"
     }
   ]
 }
