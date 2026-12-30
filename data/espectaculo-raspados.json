@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-28T17:10:11.056Z",
-  "cantidad": 12,
+  "generado": "2026-12-30T05:10:08.258Z",
+  "cantidad": 14,
   "ventana_dias": 30,
   "fuentes": [
     {
@@ -11,7 +11,7 @@
     {
       "nombre": "Eventbrite",
       "ok": true,
-      "nota": "35 registros leídos, 4 con fecha y ciudad válida"
+      "nota": "38 registros leídos, 4 con fecha y ciudad válida"
     },
     {
       "nombre": "parana",
@@ -211,6 +211,38 @@
       "link": "",
       "fuente": "Agenda Santa Fe Ciudad",
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/detectives-de-lo-invisible-3/"
+    },
+    {
+      "id": "sf-cine-bajo-las-estrellas-las-angustias-del-dr-mel-brooks",
+      "titulo": "Cine bajo las estrellas | Las angustias del Dr. Mel Brooks",
+      "descripcion": "",
+      "fecha": "2027-01-27",
+      "hora": "20:30",
+      "fin": "2027-01-27T22:45",
+      "lugar": "Mercado Progreso",
+      "ciudad": "Santa Fe",
+      "categoria": "muestras",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/cine-bajo-las-estrellas-las-angustias-del-dr-mel-brooks/"
+    },
+    {
+      "id": "eb-convencion-de-jovenes-y-adolescentes-2027-tickets-1989027292",
+      "titulo": "CONVENCIÓN DE JÓVENES Y ADOLESCENTES 2027",
+      "descripcion": "¡Únete a la CONVENCIÓN DE JÓVENES Y ADOLESCENTES 2027 para vivir experiencias únicas y hacer nuevos amigos!",
+      "fecha": "2027-01-28",
+      "hora": "",
+      "fin": "2027-01-28T23:59",
+      "lugar": "Paraná",
+      "ciudad": "Paraná",
+      "categoria": "muestras",
+      "gratis": false,
+      "precio": "",
+      "link": "",
+      "fuente": "Eventbrite",
+      "fuente_url": "https://www.eventbrite.com.ar/e/convencion-de-jovenes-y-adolescentes-2027-tickets-1989027292174"
     }
   ]
 }
