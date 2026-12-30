@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-30T05:10:08.258Z",
-  "cantidad": 14,
+  "generado": "2026-12-30T23:10:08.433Z",
+  "cantidad": 16,
   "ventana_dias": 30,
   "fuentes": [
     {
@@ -115,6 +115,38 @@
       "link": "",
       "fuente": "Agenda Santa Fe Ciudad",
       "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/habitar-patagonias-muestra/"
+    },
+    {
+      "id": "sf-festival-metalero",
+      "titulo": "Festival Metalero",
+      "descripcion": "",
+      "fecha": "2027-01-02",
+      "hora": "21:00",
+      "fin": "2027-01-02T23:59",
+      "lugar": "Tribus Club de Arte",
+      "ciudad": "Santa Fe",
+      "categoria": "musica",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/festival-metalero/"
+    },
+    {
+      "id": "sf-festival-nacional",
+      "titulo": "Festival nacional",
+      "descripcion": "",
+      "fecha": "2027-01-03",
+      "hora": "21:00",
+      "fin": "2027-01-03T23:59",
+      "lugar": "Tribus Club de Arte",
+      "ciudad": "Santa Fe",
+      "categoria": "musica",
+      "gratis": true,
+      "precio": "",
+      "link": "",
+      "fuente": "Agenda Santa Fe Ciudad",
+      "fuente_url": "https://agenda.santafeciudad.gov.ar/evento/festival-nacional/"
     },
     {
       "id": "sf-capacitaciones-de-verano-para-emprendedores-inscripciones-ab",
