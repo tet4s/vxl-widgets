@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-30T16:03:11.479Z",
-  "timestamp_epoch": 1798646591,
+  "last_updated": "2026-12-30T22:02:17.810Z",
+  "timestamp_epoch": 1798668137,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 10
+      "total": 11
     },
     {
       "id": "allanamientos",
@@ -17,12 +17,12 @@
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 15
+      "total": 13
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 6
+      "total": 7
     },
     {
       "id": "hechos",
@@ -32,32 +32,10 @@
   ],
   "noticias": [
     {
-      "titulo": "Rescataron a alguien que cayó a un pozo cerca de un socavón",
+      "titulo": "Murió un bebé de seis meses y sus padres quedaron heridos al volcar un auto en la Ruta 7",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/rescataron-a-una-persona-que-cayo-en-un-pozo-en-parana.htm",
-      "fecha": "2026-12-30T16:01:45.859Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Mataron a un empleado municipal en un asalto a un cajero",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/asesinaron-a-un-empleado-municipal-en-un-cajero-automatico.htm",
-      "fecha": "2026-12-30T16:01:45.859Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Volcó un camión brasileño en el acceso al Túnel Subfluvial",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/volco-un-camion-en-el-acceso-al-tunel-subfluvial-por-el-barro.htm",
-      "fecha": "2026-12-30T16:01:45.859Z",
+      "url": "https://www.elonce.com/policiales/un-bebe-de-seis-meses-murio-tras-el-vuelco-de-un-auto-en-la-ruta-7-sus-padres-resultaron-heridos.htm",
+      "fecha": "2026-12-30T22:01:27.722Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -65,10 +43,65 @@
       ]
     },
     {
-      "titulo": "Seguirá preso el acusado de intentar matar a su ex en Villa del Rosario",
+      "titulo": "Pidieron la elevación a juicio por el femicidio de Daiana Mendieta y Brondino seguirá detenido",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/femicidio-de-daiana-mendieta-pidieron-la-elevacion-a-juicio-y-brondino-seguira-detenido.htm",
+      "fecha": "2026-12-30T22:01:27.722Z",
+      "fuente": "Elonce",
+      "lugar": "Seguí",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Condenaron a 25 años de prisión a una joven por matar a puñaladas a su expareja en Colón",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/colon-condenaron-a-25-anos-de-prision-a-una-joven-por-matar-de-una-punalada-a-su-expareja.htm",
+      "fecha": "2026-12-30T22:01:27.722Z",
+      "fuente": "Elonce",
+      "lugar": "Colón",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Rescataron a una persona que cayó a un pozo cerca de la zona donde se formó un socavón",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/rescataron-a-una-persona-que-cayo-en-un-pozo-en-parana.htm",
+      "fecha": "2026-12-30T22:01:27.722Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Mataron a un empleado municipal durante un asalto en un cajero automático",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/asesinaron-a-un-empleado-municipal-en-un-cajero-automatico.htm",
+      "fecha": "2026-12-30T22:01:27.722Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Volcó un camión brasileño por acumulación de barro en el acceso al Túnel Subfluvial",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/volco-un-camion-en-el-acceso-al-tunel-subfluvial-por-el-barro.htm",
+      "fecha": "2026-12-30T22:01:27.722Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Dictaron la continuidad de la prisión preventiva para el acusado de intentar matar a su expareja",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/intento-de-femicidio-dictaron-60-dias-de-preventiva-para-villagra.htm",
-      "fecha": "2026-12-30T16:01:45.859Z",
+      "fecha": "2026-12-30T22:01:27.722Z",
       "fuente": "Elonce",
       "lugar": "Rosario",
       "categorias": [
@@ -76,10 +109,10 @@
       ]
     },
     {
-      "titulo": "Detuvieron y trasladaron a prisión a Ruiz Orrico por el choque fatal",
+      "titulo": "Detuvieron y enviaron a prisión a Ruiz Orrico por las cuatro muertes en la Ruta 39",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/ruiz-orrico-fue-detenido-y-comenzo-a-cumplir-su-condena.htm",
-      "fecha": "2026-12-30T16:01:45.859Z",
+      "fecha": "2026-12-30T22:01:27.722Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -87,10 +120,10 @@
       ]
     },
     {
-      "titulo": "Imputaron a una pareja por tener sexo frente a sus hijos en una plaza",
+      "titulo": "Imputaron a una pareja por tener relaciones sexuales frente a sus hijos en una plaza",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/imputaron-a-una-pareja-por-mantener-relaciones-sexuales-frente-a-sus-hijos-en-una-plaza.htm",
-      "fecha": "2026-12-30T16:01:45.859Z",
+      "fecha": "2026-12-30T22:01:27.722Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,14 +131,47 @@
       ]
     },
     {
-      "titulo": "Secuestran armas y droga en Paraná y detienen a tres personas",
+      "titulo": "Detuvieron a tres personas y secuestraron armas y droga en Paraná",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/secuestraron-siete-armas-y-mas-de-700-envoltorios-de-droga-en-parana-hay-tres-detenidos.htm",
-      "fecha": "2026-12-30T16:01:45.859Z",
+      "fecha": "2026-12-30T22:01:27.722Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
         "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Una llamada anónima reactivó la búsqueda de Lian Flores hacia Bolivia",
+      "descripcion": "El aviso ingresó a través del 134 y señaló un posible avistamiento en Villazón. La información permanece bajo análisis junto a las autoridades judiciales del país vecino.",
+      "url": "https://www.ellitoral.com/sucesos/lianflores-bolivia-cordoba-ballesterossud-134-desaparicion-menor-pedidop-paradero_0_0fl0frlb7r.html",
+      "fecha": "2026-12-30T16:56:18.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Condenan a 17 años de prisión a los hermanos Spaggiari por estafas",
+      "descripcion": "El veredicto se conoció este miércoles en los Tribunales de Rafaela. Fernando Luis Spaggiari y Matías Germán Spaggiari recibieron penas de 17 años de prisión, mientras que Mirta Ofelia Condotto fue condenada a seis años. Carolina Rocío Schaberger resultó absuelta.",
+      "url": "https://www.ellitoral.com/sucesos/grupospaggiari-tribunalesderafaela-fernandoluisspaggiari-megaestafa-esquemaponzi-matiasgermanspaggiari-asociacionilicita-grupospaggiarisrl-estafa-ministeriopublicodelaacusacion-nicolasstegmayer-guillermonicolasloyola-mirtaofeliacondotto_0_jDU2nh29zf.html",
+      "fecha": "2026-12-30T16:05:56.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Investigan la muerte de un motociclista atacado en Rosario",
+      "descripcion": "La víctima, de 57 años, fue hallada en la tarde del lunes 28, golpeada en una calle de barrio Acindar. Falleció en la madrugada del miércoles 30 en el hospital de emergencias. Se presume que fue atacado por otro hombre, que está siendo intensamente buscado.",
+      "url": "https://www.ellitoral.com/sucesos/rosario-barrioacindar-motociclista-amadeor-clementealvarez-autopsia-traumatismodecraneo_0_CF5n9XbeTR.html",
+      "fecha": "2026-12-30T16:05:28.000Z",
+      "fuente": "El Litoral",
+      "lugar": "Rosario",
+      "categorias": [
+        "accidentes"
       ]
     },
     {
@@ -116,7 +182,7 @@
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
-        "detenciones"
+        "accidentes"
       ]
     },
     {
@@ -164,18 +230,7 @@
       ]
     },
     {
-      "titulo": "Murió un bebé de seis meses tras volcar el auto en el que viajaba con sus padres en la Ruta 7",
-      "descripcion": "El pequeño viajaba junto a sus padres cuando el vehículo dio varios tumbos a la altura del kilómetro 920. Los adultos sufrieron heridas y las autoridades investigan las causas del siniestro.",
-      "url": "https://www.ellitoral.com/sucesos/ruta7-mendoza-accidentedetransito-vuelco-muerte-bebe-meses-tragedia_0_sJCp5Rknf8.html",
-      "fecha": "2026-12-30T15:21:07.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Juan Enrique Ruiz Orrico fue detenido y cumple su condena en la cárcel de Gualeguaychú",
+      "titulo": "Juan Enrique Ruiz Orrico quedó detenido en una cárcel de Gualeguaychú",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/30/juan-enrique-ruiz-orrico-fue-detenido-y-comenzo-cumplir-su-condena-en-la-9-de-gualeguaychu",
       "fecha": "2026-12-30T15:00:00.000Z",
@@ -186,7 +241,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un policía y exsoldado por proveer armas a una banda narco en Paraná",
+      "titulo": "Detuvieron a un policía y exsoldado en Paraná por proveer armas a una banda narco",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/30/quien-es-el-policia-y-exsoldado-del-ejercito-detenido-por-provision-de-armas-una-banda-narco-de-parana",
       "fecha": "2026-12-30T15:00:00.000Z",
@@ -197,18 +252,18 @@
       ]
     },
     {
-      "titulo": "Cae Chirola Ruiz, clave en la financiera de Los Menores",
+      "titulo": "Detuvieron en Rosario a Chirola Ruiz, señalado como cerebro financiero de Los Menores",
       "descripcion": "Joaquín Ruiz, de 26 años, fue arrestado en el aeropuerto de Rosario cuando descendió de un vuelo procedente de Madrid. Tenía pedido de captura desde el 13 de diciembre y, según el gobierno provincial, era una pieza clave en la organización de los recursos y el lavado de activos …",
       "url": "https://www.ellitoral.com/sucesos/cayo-chirola-ruiz-cerebros-financieros-banda-narco-menores_0_Md8WfA6c17.html",
       "fecha": "2026-12-30T14:45:53.000Z",
       "fuente": "El Litoral",
-      "lugar": "",
+      "lugar": "Rosario",
       "categorias": [
         "allanamientos"
       ]
     },
     {
-      "titulo": "Nene de 9 años herido de balín en Colastiné Norte",
+      "titulo": "Un nene de 9 años fue herido en la cabeza por un balín en Colastiné Norte",
       "descripcion": "Un niño de 9 años debió ser trasladado de urgencia al Hospital de Niños Dr. Orlando Alassia luego de resultar herido en la cabeza por un balín. El episodio ocurrió en Colastiné Norte y fue advertido por su abuela, quien encontró al pequeño con sangre en la cabeza cuando estaba e…",
       "url": "https://www.ellitoral.com/sucesos/susto-colastine-norte-nino-9-anos-herido-cabeza-disparo-balin_0_KVB5PSweqz.html",
       "fecha": "2026-12-30T13:27:54.000Z",
@@ -216,17 +271,6 @@
       "lugar": "",
       "categorias": [
         "hechos"
-      ]
-    },
-    {
-      "titulo": "Condenaron a prisión efectiva a un abusador tras una denuncia demorada siete años",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/denuncio-un-abuso-sexual-siete-anos-despues-y-logro-una-condena-de-prision-efectiva.htm",
-      "fecha": "2026-12-30T07:52:26.857Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "causas"
       ]
     },
     {
@@ -259,7 +303,7 @@
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "detenciones"
+        "hechos"
       ]
     },
     {
@@ -296,7 +340,7 @@
       ]
     },
     {
-      "titulo": "90 días preso el acusado de matar a su ex en San José",
+      "titulo": "Dictaron 90 días de prisión preventiva al acusado de matar a su ex en San José",
       "descripcion": "El juez de Garantías de Colón Jesús Penayo Amaya dispuso la prisión preventiva por 90 días para Iván Nicolás Íbalo, único acusado.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/dictaron-90-dias-de-prision-preventiva-para-el-acusado-de-matar-su-ex-en-san-jose",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -307,7 +351,7 @@
       ]
     },
     {
-      "titulo": "Tres detenidos, un policía, por venta de armas y droga",
+      "titulo": "Tres detenidos, entre ellos un policía, por una causa de armas y drogas",
       "descripcion": "La causa por provisión de armas de fuego vinculadas a hechos de violencia se inició con el secuestro de un gran armamento en el barrio Macarone en octubre y culminó este martes con allanamientos. Buscan a más sospechosos.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/investigacion-por-provision-de-armas-tres-detenidos-entre-ellos-un-policia-y-secuestro-de-armamento-y-droga",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -318,18 +362,18 @@
       ]
     },
     {
-      "titulo": "Testigo de allanamiento presa por robar un celular",
+      "titulo": "Una testigo de un allanamiento en Concordia quedó detenida por robar un celular",
       "descripcion": "Personal policial de la Jefatura Departamental Concordia realizó tres allanamientos simultáneos en viviendas de los barrios Los Pájaros y Las Colinas, que culminaron con el secuestro de 73 envoltorios de cocaína, armas, dinero en efectivo y teléfonos celulares. Como resultado de…",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/la-testigo-de-un-allanamiento-termino-detenida-por-intentar-robar-un-celular-que-debia-ser-secuestrado",
       "fecha": "2026-12-29T15:00:00.000Z",
       "fuente": "Análisis Digital",
-      "lugar": "",
+      "lugar": "Concordia",
       "categorias": [
         "allanamientos"
       ]
     },
     {
-      "titulo": "Ejecutan decomiso de planta hormigonera y vehículos de alta gama",
+      "titulo": "Ordenan decomisar vehículos y una planta hormigonera en la causa Waigel",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/29/causa-waigel-ordenan-ejecutar-el-decomiso-la-planta-hormigonera-movil-12-camiones-y-4-vehiculos-de-alta-gama",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -340,7 +384,7 @@
       ]
     },
     {
-      "titulo": "Corte ratifica condena a Ruiz Orrico por muerte de jóvenes",
+      "titulo": "El STJ le rechazó otro recurso a Ruiz Orrico por la muerte de cuatro jóvenes",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/29/el-stj-rechazo-el-recurso-extraordinario-de-ruiz-orrico-condenado-por-la-muerte-de-cuatro-jovenes",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -483,7 +527,7 @@
       ]
     },
     {
-      "titulo": "Joven de 25 años murió ahogado cruzando un arroyo crecido",
+      "titulo": "Un joven de 25 años se ahogó al cruzar un arroyo a caballo",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/28/484416-un-joven-de-25-anos-murio-ahogado-al-cruzar-a-caballo-un-arroyo-crecido",
       "fecha": "2026-12-28T15:00:00.000Z",
@@ -555,17 +599,6 @@
       "fecha": "2026-12-28T12:05:46.000Z",
       "fuente": "El Litoral",
       "lugar": "Santo Tomé",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre en Paraná por encerrar y amenazar a su pareja",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detenido-por-presuntas-amenazas-contra-su-pareja-con-armas.htm",
-      "fecha": "2026-12-28T08:00:23.490Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
       "categorias": [
         "detenciones"
       ]
@@ -656,39 +689,6 @@
       "lugar": "",
       "categorias": [
         "accidentes"
-      ]
-    },
-    {
-      "titulo": "Tres personas murieron en Entre Ríos por dos choques fatales y la caída de un rayo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/dos-siniestros-viales-fatales-y-la-caida-de-un-rayo-provocaron-la-muerte-de-tres-personas-en-entre-rios.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Tres dotaciones de bomberos apagaron un incendio en un tablero de una metalúrgica",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-incendio-en-un-tablero-electrico-de-una-metalurgica-movilizo-a-tres-dotaciones-de-bomberos.htm",
-      "fecha": "2026-12-27T16:03:56.784Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Se incendió una casilla en Alto Verde pero controlaron las llamas",
-      "descripcion": "El episodio ocurrió durante la madrugada de este domingo en la zona de la Curva del Surubí, sobre calle Demetrio Gómez. Las llamas alcanzaron parcialmente una construcción de madera y nylon, utilizada como dormitorio. Personal de emergencia logró controlar el foco ígneo y evitar…",
-      "url": "https://www.ellitoral.com/sucesos/susto-alto-verde-incendio-vivienda-precaria-fuego-paredes-techo_0_P0maSHlRug.html",
-      "fecha": "2026-12-27T15:30:44.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
       ]
     }
   ]

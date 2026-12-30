@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-30T15:59:24.909Z",
-  "timestamp_epoch": 1798646364,
-  "total_noticias": 16,
+  "last_updated": "2026-12-30T21:59:33.859Z",
+  "timestamp_epoch": 1798667973,
+  "total_noticias": 13,
   "window_days": 7,
   "categorias": [
     {
@@ -9,18 +9,10 @@
       "nombre": "PODER ADQUISITIVO",
       "noticias": [
         {
-          "titulo": "Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.259Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
           "titulo": "El dólar volvió a perder contra la inflación: cuál fue la mejor inversión de 2026 y cuánto ganó el que apostó a los pesos",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.257Z",
+          "fecha": "2026-12-30T21:59:28.680Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -28,8 +20,24 @@
           "titulo": "ANSES confirmó cuánto cobrarán los jubilados y pensionados en el inicio de 2027",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.255Z",
+          "fecha": "2026-12-30T21:59:28.675Z",
           "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "El dólar volvió a pisar el freno en diciembre y cierra el año con un suba de 11,9%, muy atrás de la inflación",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-30T21:59:28.672Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-30T15:59:08.259Z",
+          "fechaFormateada": "Hace 6 hs",
           "fuente": "Clarín"
         },
         {
@@ -37,15 +45,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-30T07:50:12.058Z",
-          "fechaFormateada": "Hace 8 hs",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "La Corte, las jubilaciones y el impuesto a las Ganancias",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-29T18:45:10.074Z",
-          "fechaFormateada": "Hace 21 hs",
+          "fechaFormateada": "Hace 14 hs",
           "fuente": "Clarín"
         }
       ]
@@ -58,7 +58,7 @@
           "titulo": "En plena cosecha, el productor necesitó un 42% más de trigo para comprar gasoil que hace un año",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.256Z",
+          "fecha": "2026-12-30T21:59:28.679Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -67,7 +67,15 @@
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-30T15:59:08.017Z",
-          "fechaFormateada": "Ahora",
+          "fechaFormateada": "Hace 6 hs",
+          "fuente": "El Entre Ríos"
+        },
+        {
+          "titulo": "El norte de Concordia está sin luz; mientras que en el sur están desenergizando las zonas inundadas",
+          "descripcion": "",
+          "url": "https://www.elentrerios.com/",
+          "fecha": "2026-12-30T11:23:40.000Z",
+          "fechaFormateada": "Hace 10 hs",
           "fuente": "El Entre Ríos"
         }
       ]
@@ -80,7 +88,15 @@
           "titulo": "Las ventas en supermercados repuntaron en octubre, pero acumulan diez meses de caída interanual",
           "descripcion": "",
           "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.258Z",
+          "fecha": "2026-12-30T21:59:28.681Z",
+          "fechaFormateada": "Ahora",
+          "fuente": "Clarín"
+        },
+        {
+          "titulo": "Tarjetas de crédito: el BCRA avanza con un mercado para que los comercios puedan financiarse a tasas más bajas",
+          "descripcion": "",
+          "url": "https://www.clarin.com/",
+          "fecha": "2026-12-30T21:59:28.671Z",
           "fechaFormateada": "Ahora",
           "fuente": "Clarín"
         },
@@ -97,7 +113,7 @@
           "descripcion": "",
           "url": "https://www.elentrerios.com/",
           "fecha": "2026-12-28T18:54:43.708Z",
-          "fechaFormateada": "Hace 1 día",
+          "fechaFormateada": "Hace 2 días",
           "fuente": "El Entre Ríos"
         },
         {
@@ -105,61 +121,7 @@
           "descripcion": "",
           "url": "https://www.clarin.com/",
           "fecha": "2026-12-28T18:54:43.082Z",
-          "fechaFormateada": "Hace 1 día",
-          "fuente": "Clarín"
-        }
-      ]
-    },
-    {
-      "id": "gobierno",
-      "nombre": "GOBIERNO",
-      "noticias": [
-        {
-          "titulo": "Contrarreloj, el Gobierno consiguió US$ 500 millones de organismos internacionales y suma dólares para pagar la deuda en enero",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.259Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "El Gobierno cambió las condiciones para obtener la ciudadanía argentina mediante inversiones: los nuevos montos y requisitos",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.258Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "El índice de confianza en el Gobierno cayó 4,7% en diciembre y cerró 2026 en su nivel más bajo del año",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.258Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "El dólar volvió a perder contra la inflación: cuál fue la mejor inversión de 2026 y cuánto ganó el que apostó a los pesos",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.257Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "Dónde poner la plata en 2027: cómo protegerse de la volatilidad del dólar y hasta cuándo apostar por el peso",
-          "descripcion": "Las sociedades de Bolsa todavía ven margen para aprovechar las tasas en pesos durante el primer semestre.Crece el interés por los bonos en dólares y las acciones de las empresas energéticas.",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.254Z",
-          "fechaFormateada": "Ahora",
-          "fuente": "Clarín"
-        },
-        {
-          "titulo": "Con el sistema eléctrico bajo presión, el Gobierno sale a buscar inversiones privadas",
-          "descripcion": "",
-          "url": "https://www.clarin.com/",
-          "fecha": "2026-12-30T15:59:08.254Z",
-          "fechaFormateada": "Ahora",
+          "fechaFormateada": "Hace 2 días",
           "fuente": "Clarín"
         }
       ]
@@ -167,13 +129,68 @@
   ],
   "noticias": [
     {
-      "titulo": "Contrarreloj, el Gobierno consiguió US$ 500 millones de organismos internacionales y suma dólares para pagar la deuda en enero",
+      "titulo": "Las ventas en supermercados repuntaron en octubre, pero acumulan diez meses de caída interanual",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-30T15:59:08.259Z",
+      "fecha": "2026-12-30T21:59:28.681Z",
       "fuente": "Clarín",
       "categorias": [
-        "gobierno"
+        "consumo_masivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El dólar volvió a perder contra la inflación: cuál fue la mejor inversión de 2026 y cuánto ganó el que apostó a los pesos",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-30T21:59:28.680Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "En plena cosecha, el productor necesitó un 42% más de trigo para comprar gasoil que hace un año",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-30T21:59:28.679Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "servicios_hogar"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "ANSES confirmó cuánto cobrarán los jubilados y pensionados en el inicio de 2027",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-30T21:59:28.675Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "El dólar volvió a pisar el freno en diciembre y cierra el año con un suba de 11,9%, muy atrás de la inflación",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-30T21:59:28.672Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "poder_adquisitivo"
+      ],
+      "titulo_src": "llm"
+    },
+    {
+      "titulo": "Tarjetas de crédito: el BCRA avanza con un mercado para que los comercios puedan financiarse a tasas más bajas",
+      "descripcion": "",
+      "url": "https://www.clarin.com/",
+      "fecha": "2026-12-30T21:59:28.671Z",
+      "fuente": "Clarín",
+      "categorias": [
+        "consumo_masivo"
       ],
       "titulo_src": "llm"
     },
@@ -189,95 +206,6 @@
       "titulo_src": "llm"
     },
     {
-      "titulo": "El Gobierno cambió las condiciones para obtener la ciudadanía argentina mediante inversiones: los nuevos montos y requisitos",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-30T15:59:08.258Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "Las ventas en supermercados repuntaron en octubre, pero acumulan diez meses de caída interanual",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-30T15:59:08.258Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "consumo_masivo"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "El índice de confianza en el Gobierno cayó 4,7% en diciembre y cerró 2026 en su nivel más bajo del año",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-30T15:59:08.258Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "El dólar volvió a perder contra la inflación: cuál fue la mejor inversión de 2026 y cuánto ganó el que apostó a los pesos",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-30T15:59:08.257Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "poder_adquisitivo",
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "En plena cosecha, el productor necesitó un 42% más de trigo para comprar gasoil que hace un año",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-30T15:59:08.256Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "servicios_hogar"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "ANSES confirmó cuánto cobrarán los jubilados y pensionados en el inicio de 2027",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-30T15:59:08.255Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "poder_adquisitivo"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "Dónde poner la plata en 2027: cómo protegerse de la volatilidad del dólar y hasta cuándo apostar por el peso",
-      "descripcion": "Las sociedades de Bolsa todavía ven margen para aprovechar las tasas en pesos durante el primer semestre.Crece el interés por los bonos en dólares y las acciones de las empresas energéticas.",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-30T15:59:08.254Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
-      "titulo": "Con el sistema eléctrico bajo presión, el Gobierno sale a buscar inversiones privadas",
-      "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-30T15:59:08.254Z",
-      "fuente": "Clarín",
-      "categorias": [
-        "gobierno"
-      ],
-      "titulo_src": "llm"
-    },
-    {
       "titulo": "Hay alerta vial en la autovía de la RN14 por presencia de agua sobre la calzada",
       "descripcion": "",
       "url": "https://www.elentrerios.com/",
@@ -289,21 +217,21 @@
       "titulo_src": "llm"
     },
     {
-      "titulo": "Esteban Domecq, economista: “La gente le pedirá a Milei bajar la inflación y a la vez subir la actividad, dos objetivos que ent…",
+      "titulo": "El norte de Concordia está sin luz; mientras que en el sur están desenergizando las zonas inundadas",
       "descripcion": "",
-      "url": "https://www.clarin.com/",
-      "fecha": "2026-12-30T07:50:12.058Z",
-      "fuente": "Clarín",
+      "url": "https://www.elentrerios.com/",
+      "fecha": "2026-12-30T11:23:40.000Z",
+      "fuente": "El Entre Ríos",
       "categorias": [
-        "poder_adquisitivo"
+        "servicios_hogar"
       ],
       "titulo_src": "llm"
     },
     {
-      "titulo": "La Corte, las jubilaciones y el impuesto a las Ganancias",
+      "titulo": "Esteban Domecq, economista: “La gente le pedirá a Milei bajar la inflación y a la vez subir la actividad, dos objetivos que ent…",
       "descripcion": "",
       "url": "https://www.clarin.com/",
-      "fecha": "2026-12-29T18:45:10.074Z",
+      "fecha": "2026-12-30T07:50:12.058Z",
       "fuente": "Clarín",
       "categorias": [
         "poder_adquisitivo"
@@ -346,7 +274,7 @@
   ],
   "alertas": [
     {
-      "titulo": "Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%",
+      "titulo": "El dólar volvió a perder contra la inflación: cuál fue la mejor inversión de 2026 y cuánto ganó el que apostó a los pesos",
       "impacto": "PODER ADQUISITIVO",
       "tiempo": "Ahora",
       "fuente": "Clarín"
@@ -360,12 +288,6 @@
     {
       "titulo": "Las ventas en supermercados repuntaron en octubre, pero acumulan diez meses de caída interanual",
       "impacto": "CONSUMO MASIVO",
-      "tiempo": "Ahora",
-      "fuente": "Clarín"
-    },
-    {
-      "titulo": "Contrarreloj, el Gobierno consiguió US$ 500 millones de organismos internacionales y suma dólares para pagar la deuda en enero",
-      "impacto": "GOBIERNO",
       "tiempo": "Ahora",
       "fuente": "Clarín"
     }

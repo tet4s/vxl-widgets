@@ -1,9 +1,211 @@
 {
-  "timestamp": "2026-12-30T16:05:19.186Z",
-  "timestamp_epoch": 1798646719,
+  "timestamp": "2026-12-30T22:04:28.378Z",
+  "timestamp_epoch": 1798668268,
   "source": "vxl-transito-ar",
   "cantidad": 13,
   "items": [
+    {
+      "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
+      "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
+      "categoria": "cortes",
+      "tipo": "corte_total",
+      "fecha": "2026-12-30T00:00:00-03:00",
+      "fecha_raw": "2026-12-30T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "Paraguay",
+        "Montevideo"
+      ],
+      "resumen": "Paraguay · Montevideo",
+      "descripcion": "Paraguay · Montevideo",
+      "enlace": "https://www.apfdigital.com.ar/noticias/2024/11/22/426912-realizan-obras-en-las-redes-de-agua-y-cloaca-sobre-calle-pellegrini-de-parana",
+      "lat": -31.733901575748387,
+      "lon": -60.53809628939044,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle Pellegrini",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2027-01-29T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
+      },
+      "vigente_hasta": "2027-01-29T03:00:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.733901575748387,
+              -60.53809628939044
+            ]
+          ],
+          "calle": "Paraguay",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "miércoles 30 de diciembre de 2026 23.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "entre": "",
+          "texto": "Paraguay"
+        },
+        {
+          "puntos": [
+            [
+              -31.735974343618533,
+              -60.53661560393757
+            ]
+          ],
+          "calle": "Montevideo",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "miércoles 30 de diciembre de 2026 23.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "entre": "",
+          "texto": "Montevideo"
+        }
+      ],
+      "puntos": [
+        [
+          -31.733901575748387,
+          -60.53809628939044
+        ]
+      ]
+    },
+    {
+      "id": "bing-apf-obras:Paraná: Corte de tránsito por reparación de cloaca…",
+      "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
+      "categoria": "obras",
+      "tipo": "obra",
+      "fecha": "2026-12-30T00:00:00-03:00",
+      "fecha_raw": "2026-12-30T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Mantenimiento de red cloacal",
+      "franja": "",
+      "calles": [
+        "25 de Mayo"
+      ],
+      "resumen": "25 de Mayo",
+      "descripcion": "25 de Mayo",
+      "enlace": "https://www.apfdigital.com.ar/noticias/2015/08/06/276350-parana-corte-de-transito-por-reparacion-de-cloacas",
+      "lat": -31.737032534185293,
+      "lon": -60.520768253695216,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2027-01-29T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
+      },
+      "vigente_hasta": "2027-01-29T03:00:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.737032534185293,
+              -60.520768253695216
+            ]
+          ],
+          "calle": "25 de Mayo",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Mantenimiento de red cloacal",
+          "franja": "",
+          "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
+          "entre": "",
+          "texto": "25 de Mayo"
+        }
+      ],
+      "puntos": [
+        [
+          -31.737032534185293,
+          -60.520768253695216
+        ]
+      ]
+    },
+    {
+      "id": "bing-elonce-cortes2:El drama de los vecinos de Bajada Grande: “Entró a…",
+      "titulo": "El drama de los vecinos de Bajada Grande: “Entró agua por todos los desagües”",
+      "categoria": "cortes",
+      "tipo": "corte_total",
+      "fecha": "2026-12-30T00:00:00-03:00",
+      "fecha_raw": "2026-12-30T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Mantenimiento de red cloacal",
+      "franja": "",
+      "calles": [
+        "Larramendi",
+        "Procesión Náutica"
+      ],
+      "resumen": "Larramendi · Procesión Náutica",
+      "descripcion": "Larramendi · Procesión Náutica",
+      "enlace": "https://www.elonce.com/parana/inundaciones-en-bajada-grande-el-drama-de-los-vecinos-afectados.htm",
+      "lat": -31.71204004163131,
+      "lon": -60.55855622038711,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle Larramendi",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-31T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "solo ese día"
+      },
+      "vigente_hasta": "2026-12-31T02:59:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.71204004163131,
+              -60.55855622038711
+            ]
+          ],
+          "calle": "Larramendi",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Mantenimiento de red cloacal",
+          "franja": "",
+          "ctx": "En la intersección de calles Larramendi y Procesión Náutica, personal de Tránsito municipal impedía la circulación de vehículos debido a la cantidad de agua acumulada sobre la calzada.",
+          "entre": "",
+          "texto": "Larramendi"
+        },
+        {
+          "puntos": [
+            [
+              -31.711344087357812,
+              -60.5694606817619
+            ]
+          ],
+          "calle": "Procesión Náutica",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Mantenimiento de red cloacal",
+          "franja": "",
+          "ctx": "En la intersección de calles Larramendi y Procesión Náutica, personal de Tránsito municipal impedía la circulación de vehículos debido a la cantidad de agua acumulada sobre la calzada.",
+          "entre": "",
+          "texto": "Procesión Náutica"
+        }
+      ],
+      "puntos": [
+        [
+          -31.71204004163131,
+          -60.55855622038711
+        ]
+      ]
+    },
     {
       "id": "elonce:Llovieron más de 100mm en pocas horas: viviendas a…",
       "titulo": "Llovieron más de 100mm en pocas horas: viviendas anegadas, calles socavadas y evacuaciones",
@@ -74,208 +276,6 @@
         [
           -31.71204004163131,
           -60.55855622038711
-        ]
-      ]
-    },
-    {
-      "id": "elonce:El drama de los vecinos de Bajada Grande: “Entró a…",
-      "titulo": "El drama de los vecinos de Bajada Grande: “Entró agua por todos los desagües”",
-      "categoria": "accidentes",
-      "tipo": "choque",
-      "fecha": "2026-12-30T00:00:00-03:00",
-      "fecha_raw": "2026-12-30T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Mantenimiento de red cloacal",
-      "franja": "",
-      "calles": [
-        "Larramendi",
-        "Procesión Náutica"
-      ],
-      "resumen": "Larramendi · Procesión Náutica",
-      "descripcion": "Larramendi · Procesión Náutica",
-      "enlace": "https://www.elonce.com/parana/inundaciones-en-bajada-grande-el-drama-de-los-vecinos-afectados.htm",
-      "lat": -31.71204004163131,
-      "lon": -60.55855622038711,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "calle Larramendi",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2026-12-31T02:59:00.000Z",
-        "tipo": "diaria",
-        "detalle": "solo ese día"
-      },
-      "vigente_hasta": "2026-12-31T02:59:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.71204004163131,
-              -60.55855622038711
-            ]
-          ],
-          "calle": "Larramendi",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Mantenimiento de red cloacal",
-          "franja": "",
-          "ctx": "En la intersección de calles Larramendi y Procesión Náutica, personal de Tránsito municipal impedía la circulación de vehículos debido a la cantidad de agua acumulada sobre la calzada.",
-          "entre": "",
-          "texto": "Larramendi"
-        },
-        {
-          "puntos": [
-            [
-              -31.711344087357812,
-              -60.5694606817619
-            ]
-          ],
-          "calle": "Procesión Náutica",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Mantenimiento de red cloacal",
-          "franja": "",
-          "ctx": "En la intersección de calles Larramendi y Procesión Náutica, personal de Tránsito municipal impedía la circulación de vehículos debido a la cantidad de agua acumulada sobre la calzada.",
-          "entre": "",
-          "texto": "Procesión Náutica"
-        }
-      ],
-      "puntos": [
-        [
-          -31.71204004163131,
-          -60.55855622038711
-        ]
-      ]
-    },
-    {
-      "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
-      "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
-      "categoria": "cortes",
-      "tipo": "corte_total",
-      "fecha": "2026-12-30T00:00:00-03:00",
-      "fecha_raw": "2026-12-30T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Obra en la vía pública",
-      "franja": "",
-      "calles": [
-        "Paraguay",
-        "Montevideo"
-      ],
-      "resumen": "Paraguay · Montevideo",
-      "descripcion": "Paraguay · Montevideo",
-      "enlace": "https://www.apfdigital.com.ar/noticias/2024/11/22/426912-realizan-obras-en-las-redes-de-agua-y-cloaca-sobre-calle-pellegrini-de-parana",
-      "lat": -31.733901575748387,
-      "lon": -60.53809628939044,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "calle Pellegrini",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2027-01-29T03:00:00.000Z",
-        "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
-      },
-      "vigente_hasta": "2027-01-29T03:00:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.733901575748387,
-              -60.53809628939044
-            ]
-          ],
-          "calle": "Paraguay",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "miércoles 30 de diciembre de 2026 26.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
-          "entre": "",
-          "texto": "Paraguay"
-        },
-        {
-          "puntos": [
-            [
-              -31.735974343618533,
-              -60.53661560393757
-            ]
-          ],
-          "calle": "Montevideo",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Obra en la vía pública",
-          "franja": "",
-          "ctx": "miércoles 30 de diciembre de 2026 26.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
-          "entre": "",
-          "texto": "Montevideo"
-        }
-      ],
-      "puntos": [
-        [
-          -31.733901575748387,
-          -60.53809628939044
-        ]
-      ]
-    },
-    {
-      "id": "bing-apf-obras:Paraná: Corte de tránsito por reparación de cloaca…",
-      "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
-      "categoria": "obras",
-      "tipo": "obra",
-      "fecha": "2026-12-30T00:00:00-03:00",
-      "fecha_raw": "2026-12-30T00:00:00-03:00",
-      "horario": null,
-      "motivo": "Mantenimiento de red cloacal",
-      "franja": "",
-      "calles": [
-        "25 de Mayo"
-      ],
-      "resumen": "25 de Mayo",
-      "descripcion": "25 de Mayo",
-      "enlace": "https://www.apfdigital.com.ar/noticias/2015/08/06/276350-parana-corte-de-transito-por-reparacion-de-cloacas",
-      "lat": -31.737032534185293,
-      "lon": -60.520768253695216,
-      "sin_ubicacion": false,
-      "localidad": "Paraná",
-      "provincia": "Entre Ríos",
-      "via": "",
-      "km_desde": null,
-      "km_hasta": null,
-      "vigencia": {
-        "hasta": "2027-01-29T03:00:00.000Z",
-        "tipo": "estimada",
-        "detalle": "estimado: obra (30 días)"
-      },
-      "vigente_hasta": "2027-01-29T03:00:00.000Z",
-      "fuente_tipo": "noticia",
-      "segmentos": [
-        {
-          "puntos": [
-            [
-              -31.737032534185293,
-              -60.520768253695216
-            ]
-          ],
-          "calle": "25 de Mayo",
-          "desde": null,
-          "hasta": null,
-          "motivo": "Mantenimiento de red cloacal",
-          "franja": "",
-          "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
-          "entre": "",
-          "texto": "25 de Mayo"
-        }
-      ],
-      "puntos": [
-        [
-          -31.737032534185293,
-          -60.520768253695216
         ]
       ]
     },
@@ -866,7 +866,7 @@
       "fecha": "",
       "fecha_raw": "",
       "horario": null,
-      "motivo": "Obra en la vía pública",
+      "motivo": "Desvío de tránsito",
       "franja": "",
       "calles": [],
       "resumen": "",
@@ -877,7 +877,7 @@
       "sin_ubicacion": true,
       "localidad": "Santa Fe",
       "provincia": "Santa Fe",
-      "via": "Autopista Santa Fe - Rosario · calle Candioti",
+      "via": "Ruta Provincial 13 · avenida Richieri · Autopista Santa Fe - Rosario · calle Candioti",
       "km_desde": "15",
       "km_hasta": null,
       "vigencia": {

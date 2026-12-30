@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-30T16:01:45.253Z",
-  "timestamp_epoch": 1798646505,
-  "total_noticias": 119,
+  "last_updated": "2026-12-30T22:01:27.036Z",
+  "timestamp_epoch": 1798668087,
+  "total_noticias": 118,
   "window_days": 7,
   "categorias": [
     {
@@ -12,17 +12,17 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 35
+      "total": 34
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 36
+      "total": 37
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 29
+      "total": 28
     }
   ],
   "jurisdicciones": [
@@ -39,7 +39,7 @@
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 20
+      "total": 21
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 28
+      "total": 26
     },
     {
       "id": "chaco",
@@ -63,6 +63,45 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "San Pedro: dramático rescate de bomberos para liberar a dos hombres atrapados tras un choque en la ruta nacional 14",
+      "resumen": "Con herramientas hidráulicas y bajo condiciones marcadas por las intensas lluvias, nueve efectivos lograron sacar a los ocupantes de un automóvil que quedó con las puertas trabadas. Ambos sufrieron lesiones de gravedad.",
+      "titulo_info": "Nueve bomberos rescataron con herramientas hidráulicas a dos hombres gravemente heridos y atrapados tras un choque en la ruta nacional 14 en San Pedro",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T21:59:36.491Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/30/936831-san-pedro-dramatico-rescate-de-bomberos-para-liberar-a-dos-hombres-atrapados-tras-un-choque-en-la-ruta-nacional-14",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Entre Ríos cerró 2026 con más de 700 agentes capacitados en Ley Yolanda",
+      "resumen": "",
+      "titulo_info": "Entre Ríos finalizó 2026 con más de setecientos agentes capacitados en la Ley Yolanda",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T21:59:35.599Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "/noticias/2026/12/30/484698-entre-rios-cerro-2026-con-mas-de-700-agentes-capacitados-en-ley-yolanda",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Sin oferta oficial, la paritaria estatal nacional pasó a cuarto intermedio y ATE anticipó un 2027 conflictivo",
+      "resumen": "",
+      "titulo_info": "La paritaria estatal nacional pasó a cuarto intermedio sin oferta oficial y ATE anticipó un año conflictivo",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T21:59:35.599Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "/noticias/2026/12/30/484740-sin-oferta-oficial-la-paritaria-estatal-nacional-paso-a-cuarto-intermedio-y-ate-anticipo-un-2027-conflictivo",
+      "fuente": "APF Digital"
+    },
     {
       "titulo": "Presupuesto 2027: Reunión ampliada de Diputados con el Ministro de Hacienda",
       "resumen": "",
@@ -179,6 +218,19 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/un-diputado-libertario-rompe-con-la-casa-rosada-por-el-acuerdo-electoral-entre-karina-milei-e-nid29122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "San Vicente. Un concejal de La Libertad Avanza fue detenido en un operativo por autopartes robadas y renunció",
+      "resumen": "El edil de San Vicente Cristian Fradin Oucin fue aprehendido en un taller de la localidad de Alejandro Korn; presentó su dimisión “por motivos personales”",
+      "titulo_info": "El concejal libertario de San Vicente Cristian Fradin Oucin renunció tras ser detenido por autopartes robadas en un taller de Alejandro Korn",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/un-concejal-de-la-libertad-avanza-fue-detenido-en-un-operativo-por-autopartes-robadas-y-renuncio-nid30122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -1556,71 +1608,6 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Motociclista despistó en Posadas y debió ser trasladado al hospital",
-      "resumen": "El hecho ocurrió esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth.",
-      "titulo_info": "Un motociclista despistó esta tarde en la intersección de la colectora Leonardo Fabio y la avenida Alberto Roth en Posadas y debió ser hospitalizado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T22:50:04.407Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935470-motociclista-despisto-en-posadas-y-debio-ser-trasladado-al-hospital",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "“Quiero, vale cuatro”: el desafiante spot de Bullrich que alimenta la carrera electoral de 2027",
-      "resumen": "",
-      "titulo_info": "Patricia Bullrich lanzó un desafiante spot publicitario titulado Quiero, vale cuatro que alimenta su carrera electoral de cara a 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T22:50:03.383Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "/noticias/2026/12/23/484120-quiero-vale-cuatro-el-desafiante-spot-de-bullrich-que-alimenta-la-carrera-electoral-de-2027",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "“Ya no tengo esperanza de llegar a casa para Navidad”, las historias detrás de la fila de camiones para cruzar el puente",
-      "resumen": "El cierre del paso Clorinda-Puerto Falcón por la crecida que inundó las instalaciones fronterizas del lado paraguayo desvió el transporte internacional hacia Posadas-Encarnación. En medio de una fila que superó los 200 camiones, transportistas contaron cómo atraviesan la espera: la preocupación por una vivienda afectada por el agua, una carga de productos congelados y la ilusión de llegar a tie…",
-      "titulo_info": "El cierre del paso fronterizo Clorinda-Puerto Falcón por la crecida desvió a más de doscientos camiones hacia Posadas-Encarnación",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T22:50:04.407Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935479-ya-no-tengo-esperanza-de-llegar-a-casa-para-navidad-las-historias-detras-de-la-fila-de-camiones-para-cruzar-el-puente",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Nueva ley contra la ludopatía: cómo afecta a los clubes misioneros",
-      "resumen": "Los equipos no pueden tener publicidad de casas de apuestas. Crucero perdió uno de los sponsors más importantes y deberá rearmarse de cara al 2027",
-      "titulo_info": "La nueva ley contra la ludopatía aprobada prohíbe la publicidad de casas de apuestas en los clubes misioneros, afectando el financiamiento de equipos como Crucero",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T22:50:04.407Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935485-nueva-ley-contra-la-ludopatia-como-afecta-a-los-clubes-misioneros",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Presupuesto 2027 y Súper RIGI: cómo votaron los diputados cordobeses",
-      "resumen": "Sólo Natalia de la Sota y Gabriela Estévez se abstuvieron en el Presupuesto y votaron en contra del RIGI. Los representantes de LLA y Provincias Unidas respaldaron la iniciativa oficialista.",
-      "titulo_info": "Los diputados cordobeses votaron el Presupuesto 2027 y el Súper RIGI con abstenciones de Natalia de la Sota y Gabriela Estévez y respaldo de LLA y Provincias Unidas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:54.361Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/23/presupuesto-2027-y-super-rigi-como-votaron-los-diputados-cordobeses/",
-      "fuente": "Página/12 El País"
     }
   ]
 }
