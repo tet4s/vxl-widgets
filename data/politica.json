@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-30T07:52:26.316Z",
-  "timestamp_epoch": 1798617146,
-  "total_noticias": 115,
+  "last_updated": "2026-12-30T16:01:45.253Z",
+  "timestamp_epoch": 1798646505,
+  "total_noticias": 119,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 33
+      "total": 31
     },
     {
       "id": "obras",
@@ -17,19 +17,19 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 33
+      "total": 36
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 26
+      "total": 29
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 45
+      "total": 48
     },
     {
       "id": "santa_fe",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 27
+      "total": 28
     },
     {
       "id": "chaco",
@@ -63,6 +63,124 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Presupuesto 2027: Reunión ampliada de Diputados con el Ministro de Hacienda",
+      "resumen": "",
+      "titulo_info": "Diputados se reúnen con el Ministro de Hacienda por el Presupuesto 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:59:36.150Z",
+      "jurisdiccion": "corrientes",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://hcdcorrientes.gov.ar/wp-content/uploads/2026/12/01-1-768x512.jfif",
+      "fuente": "Diputados Corrientes"
+    },
+    {
+      "titulo": "El acuerdo con Estados Unidos tambalea en el Senado: cuáles son los motivos y sus puntos sensibles",
+      "resumen": "",
+      "titulo_info": "Acuerdo con EE.UU. en el Senado en vilo por puntos sensibles",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:59:27.322Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Extienden los plazos para votar el Presupuesto Participativo 2026 en Posadas",
+      "resumen": "La votación presencial estará disponible hasta el 30 de diciembre en las 11 delegaciones municipales. En tanto, la modalidad online se extenderá hasta el 4 de enero a través de Muni Digital.",
+      "titulo_info": "Posadas extiende hasta enero la votación del Presupuesto Participativo 2026",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:59:27.072Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/30/936573-extienden-los-plazos-para-votar-el-presupuesto-participativo-2026-en-posadas",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Vecinos de Puerto Sánchez de Paraná piden bombas para desagotar sus casas: “No vamos a dejar nuestras viviendas”",
+      "resumen": "",
+      "titulo_info": "Vecinos de Puerto Sánchez piden bombas para desagotar sus casas anegadas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:59:26.333Z",
+      "jurisdiccion": "entre_rios",
+      "categorias": [
+        "obras"
+      ],
+      "url": "/noticias/2026/12/30/484638-vecinos-de-puerto-sanchez-de-parana-piden-bombas-para-desagotar-sus-casas-no-vamos-a-dejar-nuestras-viviendas",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Preocupación en La Libertad Avanza por un posible “efecto Chubut” a menos de un año de las elecciones",
+      "resumen": "",
+      "titulo_info": "La Libertad Avanza teme un efecto Chubut a un año de las elecciones",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:59:26.333Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "/noticias/2026/12/30/484626-preocupacion-en-la-libertad-avanza-por-un-posible-efecto-chubut-a-menos-de-un-ano-de-las-elecciones",
+      "fuente": "APF Digital"
+    },
+    {
+      "titulo": "Habilitaron la inscripción para ser autoridad de mesa en las elecciones 2027 en Misiones",
+      "resumen": "El Tribunal Electoral abrió el registro de postulantes para presidente y vicepresidentes de mesa de cara a los comicios del 4 de abril. Se pagarán $70.000 por la tarea y habrá un adicional de $20.000 para quienes completen y aprueben la capacitación.",
+      "titulo_info": "Misiones abre inscripción para autoridades de mesa de elecciones 2027 con pago y capacitación",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:59:27.072Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/30/936564-habilitaron-la-inscripcion-para-ser-autoridad-de-mesa-en-las-elecciones-2027-en-misiones",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "San Isidro: el intendente Lanús impulsa una investigación contra Posse por viviendas inconclusas",
+      "resumen": "Fueron citados a declarar exfuncionarios municipales y empresarios por el incumplimiento de un plan de 250 casas en el gobierno de Cristina Kirchner; la municipalidad pidió que se convoque al exjefe comunal",
+      "titulo_info": "Intendente Lanús investiga a Posse por viviendas inconclusas en San Isidro",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:59:25.364Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras",
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/san-isidro-el-intendente-lanus-impulsa-una-investigacion-contra-posse-por-viviendas-inconclusas-nid28122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Un camión cargado con tablones de madera volcó sobre la ruta provincial 211",
+      "resumen": "El vehículo de gran porte circulaba en sentido El Alcázar–Dos de Mayo cuando su conductor perdió el control.",
+      "titulo_info": "Camión con tablones de madera volcó en la ruta provincial 211",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:59:27.072Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/29/936447-un-camion-cargado-con-tablones-de-madera-volco-sobre-la-ruta-provincial-211",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Un diputado libertario rompe con la Casa Rosada por el acuerdo electoral entre Karina Milei e Ignacio Torres en Chubut",
+      "resumen": "César Treffinger denunció que le ofrecieron cargos para bajar su candidatura a gobernador y despejarle el camino al actual mandatario",
+      "titulo_info": "El diputado nacional César Treffinger rompió con la Casa Rosada tras denunciar un acuerdo electoral en Chubut que perjudica su espacio político",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:59:25.364Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/un-diputado-libertario-rompe-con-la-casa-rosada-por-el-acuerdo-electoral-entre-karina-milei-e-nid29122026/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "El Vicegobernador el Dr. Eber Solís, recibió a estudiantes de Laguna Blanca en la última visita del año",
       "resumen": "",
@@ -97,8 +215,7 @@
       "fecha": "2026-12-30T07:50:33.759Z",
       "jurisdiccion": "entre_rios",
       "categorias": [
-        "elecciones",
-        "leyes"
+        "elecciones"
       ],
       "url": "/politica/oficializaron-la-suspension-de-las-paso-en-entre-rios-para-las-elecciones-de-2027.htm",
       "fuente": "Elonce Política"
@@ -918,19 +1035,6 @@
       "fuente": "La Nación Política"
     },
     {
-      "titulo": "Alivio fiscal: en 2026 Santa Fe ya devolvió casi $ 9.500 millones a los contribuyentes de la provincia por saldos a favor de Ingresos Brutos",
-      "resumen": "El Gobierno Provincial amplió en noviembre el importe para que los contribuyentes puedan solicitar la devolución de saldos a favor de Ingresos Brutos a $ 15 millones mensuales.",
-      "titulo_info": "El Gobierno Provincial devolvió casi 9.500 millones de pesos a contribuyentes santafesinos por saldos a favor de Ingresos Brutos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-27T08:43:04.656Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288199/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
       "titulo": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches",
       "resumen": "Los municipios firmaron convenios con el Ministerio de Justicia y Seguridad de la Provincia para definir en qué lugares y horarios pedirán asistencia policial.",
       "titulo_info": "Rosario, Santa Fe, Rafaela, San Lorenzo y Santo Tomé adhirieron a la ley provincial sobre cuidacoches mediante convenios firmados con el Ministerio de Justicia y Seguridad",
@@ -941,6 +1045,19 @@
         "leyes"
       ],
       "url": "https://www.santafe.gob.ar/noticias/noticia/288215/",
+      "fuente": "Gobierno de Santa Fe"
+    },
+    {
+      "titulo": "Alivio fiscal: en 2026 Santa Fe ya devolvió casi $ 9.500 millones a los contribuyentes de la provincia por saldos a favor de Ingresos Brutos",
+      "resumen": "El Gobierno Provincial amplió en noviembre el importe para que los contribuyentes puedan solicitar la devolución de saldos a favor de Ingresos Brutos a $ 15 millones mensuales.",
+      "titulo_info": "El Gobierno Provincial devolvió casi 9.500 millones de pesos a contribuyentes santafesinos por saldos a favor de Ingresos Brutos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-27T08:43:04.656Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.santafe.gob.ar/noticias/noticia/288199/",
       "fuente": "Gobierno de Santa Fe"
     },
     {
@@ -1504,71 +1621,6 @@
       ],
       "url": "https://www.pagina12.com.ar/2026/12/23/presupuesto-2027-y-super-rigi-como-votaron-los-diputados-cordobeses/",
       "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Un motociclista resultó lesionado tras despistar sobre la ruta provincial 2 en El Soberbio",
-      "resumen": "El siniestro ocurrió cerca de la medianoche del martes, a la altura del kilómetro 6. El conductor, de 29 años, circulaba en una Honda XR de 150 cc cuando perdió el control del rodado.",
-      "titulo_info": "Un motociclista de 29 años resultó lesionado tras despistar con su vehículo sobre la ruta provincial 2 en la localidad de El Soberbio",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:53.866Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935188-un-motociclista-resulto-lesionado-tras-despistar-sobre-la-ruta-provincial-2-en-el-soberbio",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Las inundaciones obligaron a cortar la Ruta Provincial 40 en Corrientes",
-      "resumen": "El tránsito permanece totalmente interrumpido en el acceso al puente sobre el río Aguapey debido a socavamientos en la calzada. Las autoridades evalúan los daños y solicitan utilizar caminos alternativos.",
-      "titulo_info": "Las inundaciones obligaron a cortar el tránsito en la Ruta Provincial 40 en Corrientes debido a socavamientos en el acceso al puente sobre el río Aguapey",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:53.866Z",
-      "jurisdiccion": "corrientes",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935224-las-inundaciones-obligaron-a-cortar-la-ruta-provincial-40-en-corrientes",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Buscan replicar en Paraná la Ley de Transparencia y Ética que Frigerio impulsó en Entre Ríos",
-      "resumen": "",
-      "titulo_info": "Presentan un proyecto en Paraná para replicar la Ley de Transparencia y Ética impulsada por Frigerio en Entre Ríos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:52.827Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/locales/2026/12/22/buscan-replicar-en-parana-la-ley-de-transparencia-y-etica-que-frigerio-impulso-en-entre-rios",
-      "fuente": "Análisis Digital"
-    },
-    {
-      "titulo": "Brian Beers invirtió 150.000 dólares en un taller Midas sin revisar sus finanzas y todo su personal renunció el primer día, pero logró expandirse a 37 locales",
-      "resumen": "Brian Beers invirtió 150.000 dólares en un taller Midas sin revisar sus finanzas y todo su personal renunció el primer día, pero logró expandirse a 37 locales.",
-      "titulo_info": "El inversor Brian Beers expandió su red a 37 locales tras invertir 150.000 dólares en un taller Midas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:54.118Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.clarin.com/videos/brian-beers-invirtio-150000-dolares-taller-midas-revisar-finanzas-personal-renuncio-primer-dia-logro-expandirse-37-locales_3_6bQxbgvNuS.html",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "La Mamá Noel del Hospital Favaloro lleva 21 años repartiendo sonrisas",
-      "resumen": "Martina Solís (62) es técnica de laboratorio y cada diciembre recorre los pasillos del hospital repartiendo caramelos a niños y adultos. La iniciativa nació como un agradecimiento a la vida tras atravesar problemas de salud en su familia.",
-      "titulo_info": "Martina Solís cumple 21 años como la Mamá Noel del Hospital Favaloro repartiendo caramelos a niños y adultos en diciembre",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T17:11:53.866Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/23/935221-la-mama-noel-del-hospital-favaloro-lleva-21-anos-repartiendo-sonrisas",
-      "fuente": "Territorio Digital"
     }
   ]
 }

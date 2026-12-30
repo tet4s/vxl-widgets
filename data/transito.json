@@ -1,9 +1,155 @@
 {
-  "timestamp": "2026-12-30T07:55:33.571Z",
-  "timestamp_epoch": 1798617333,
+  "timestamp": "2026-12-30T16:05:19.186Z",
+  "timestamp_epoch": 1798646719,
   "source": "vxl-transito-ar",
-  "cantidad": 10,
+  "cantidad": 13,
   "items": [
+    {
+      "id": "elonce:Llovieron más de 100mm en pocas horas: viviendas a…",
+      "titulo": "Llovieron más de 100mm en pocas horas: viviendas anegadas, calles socavadas y evacuaciones",
+      "categoria": "cortes",
+      "tipo": "reduccion",
+      "fecha": "2026-12-30T00:00:00-03:00",
+      "fecha_raw": "2026-12-30T00:00:00-03:00",
+      "horario": "de 50 a 112",
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "Larramendi",
+        "Valentín Deniz"
+      ],
+      "resumen": "Larramendi · Valentín Deniz",
+      "descripcion": "Larramendi · Valentín Deniz",
+      "enlace": "https://www.elonce.com/parana/llovieron-112-mm-en-parana-anegamientos-y-familias-evacuadas.htm",
+      "lat": -31.71204004163131,
+      "lon": -60.55855622038711,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle Larramendi",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-31T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "solo ese día"
+      },
+      "vigente_hasta": "2026-12-31T02:59:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.71204004163131,
+              -60.55855622038711
+            ]
+          ],
+          "calle": "Larramendi",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Pidieron no circular por calle Larramendi: el oleaje llevaba agua a las viviendas García solicitó especialmente a la población evitar la circulación por calle Larramendi, donde el desplazamiento de vehículos provocaba oleaje y ocasionaba el ingreso de agua a las propiedades. “Estamos pidiendo que la zona de Larramendi no sea transitada.",
+          "entre": "",
+          "texto": "Larramendi"
+        },
+        {
+          "puntos": [
+            [
+              -31.71553621843935,
+              -60.563053737829115
+            ]
+          ],
+          "calle": "Valentín Deniz",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Mantenimiento de red cloacal",
+          "franja": "",
+          "ctx": "El drama de los vecinos de Bajada Grande: “Entró agua por todos los desagües” Calle Valentín Deniz: casi cinco cuadras quedaron socavadas e intransitables Por su parte, Jonathan De Kimpe explicó que los equipos de emergencia priorizaban la atención de las situaciones más urgentes, particularmente en aquellos sectores donde las calles sufrieron daños que imposibilitaron la circulación. “Hay muchas ",
+          "entre": "",
+          "texto": "Valentín Deniz"
+        }
+      ],
+      "puntos": [
+        [
+          -31.71204004163131,
+          -60.55855622038711
+        ]
+      ]
+    },
+    {
+      "id": "elonce:El drama de los vecinos de Bajada Grande: “Entró a…",
+      "titulo": "El drama de los vecinos de Bajada Grande: “Entró agua por todos los desagües”",
+      "categoria": "accidentes",
+      "tipo": "choque",
+      "fecha": "2026-12-30T00:00:00-03:00",
+      "fecha_raw": "2026-12-30T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Mantenimiento de red cloacal",
+      "franja": "",
+      "calles": [
+        "Larramendi",
+        "Procesión Náutica"
+      ],
+      "resumen": "Larramendi · Procesión Náutica",
+      "descripcion": "Larramendi · Procesión Náutica",
+      "enlace": "https://www.elonce.com/parana/inundaciones-en-bajada-grande-el-drama-de-los-vecinos-afectados.htm",
+      "lat": -31.71204004163131,
+      "lon": -60.55855622038711,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "calle Larramendi",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-31T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "solo ese día"
+      },
+      "vigente_hasta": "2026-12-31T02:59:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.71204004163131,
+              -60.55855622038711
+            ]
+          ],
+          "calle": "Larramendi",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Mantenimiento de red cloacal",
+          "franja": "",
+          "ctx": "En la intersección de calles Larramendi y Procesión Náutica, personal de Tránsito municipal impedía la circulación de vehículos debido a la cantidad de agua acumulada sobre la calzada.",
+          "entre": "",
+          "texto": "Larramendi"
+        },
+        {
+          "puntos": [
+            [
+              -31.711344087357812,
+              -60.5694606817619
+            ]
+          ],
+          "calle": "Procesión Náutica",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Mantenimiento de red cloacal",
+          "franja": "",
+          "ctx": "En la intersección de calles Larramendi y Procesión Náutica, personal de Tránsito municipal impedía la circulación de vehículos debido a la cantidad de agua acumulada sobre la calzada.",
+          "entre": "",
+          "texto": "Procesión Náutica"
+        }
+      ],
+      "puntos": [
+        [
+          -31.71204004163131,
+          -60.55855622038711
+        ]
+      ]
+    },
     {
       "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
@@ -30,11 +176,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-11T02:59:00.000Z",
-        "tipo": "explicita",
-        "detalle": "hasta el 11/01 02:59"
+        "hasta": "2027-01-29T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-11T02:59:00.000Z",
+      "vigente_hasta": "2027-01-29T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -49,7 +195,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "miércoles 30 de diciembre de 2026 23.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "miércoles 30 de diciembre de 2026 26.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -65,7 +211,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "miércoles 30 de diciembre de 2026 23.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "miércoles 30 de diciembre de 2026 26.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }
@@ -102,11 +248,11 @@
       "km_desde": null,
       "km_hasta": null,
       "vigencia": {
-        "hasta": "2027-01-11T02:59:00.000Z",
-        "tipo": "explicita",
-        "detalle": "hasta el 11/01 02:59"
+        "hasta": "2027-01-29T03:00:00.000Z",
+        "tipo": "estimada",
+        "detalle": "estimado: obra (30 días)"
       },
-      "vigente_hasta": "2027-01-11T02:59:00.000Z",
+      "vigente_hasta": "2027-01-29T03:00:00.000Z",
       "fuente_tipo": "noticia",
       "segmentos": [
         {
@@ -711,6 +857,38 @@
           -60.5080671
         ]
       ]
+    },
+    {
+      "id": "ellitoral:Santa Fe:",
+      "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+      "categoria": "cortes",
+      "tipo": "reduccion",
+      "fecha": "",
+      "fecha_raw": "",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [],
+      "resumen": "",
+      "descripcion": "",
+      "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-informacion-provinciadesantafe-ciudaddesantafe-region-minutoadminuto_0_CcsBhJ6G7K.html",
+      "lat": null,
+      "lon": null,
+      "sin_ubicacion": true,
+      "localidad": "Santa Fe",
+      "provincia": "Santa Fe",
+      "via": "Autopista Santa Fe - Rosario · calle Candioti",
+      "km_desde": "15",
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2026-12-31T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "boletín del día"
+      },
+      "vigente_hasta": "2026-12-31T02:59:00.000Z",
+      "fuente_tipo": "estado",
+      "segmentos": [],
+      "puntos": null
     }
   ]
 }
