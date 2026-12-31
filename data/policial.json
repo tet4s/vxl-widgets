@@ -1,52 +1,52 @@
 {
-  "last_updated": "2026-12-31T10:39:04.315Z",
-  "timestamp_epoch": 1798713544,
+  "last_updated": "2026-12-31T18:40:31.966Z",
+  "timestamp_epoch": 1798742431,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 11
+      "total": 12
     },
     {
       "id": "allanamientos",
       "nombre": "ALLANAMIENTOS",
-      "total": 13
+      "total": 10
     },
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 13
+      "total": 10
     },
     {
       "id": "causas",
       "nombre": "CAUSAS",
-      "total": 6
+      "total": 10
     },
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 17
+      "total": 18
     }
   ],
   "noticias": [
     {
-      "titulo": "Cinco familiares de Concordia van a juicio por jurados por el crimen de Jessica Bravo",
+      "titulo": "Salvaron a un hombre de 74 años arrastrado por la corriente de un arroyo",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/crimen-de-jessica-bravo-cinco-acusados-iran-a-juicio-por-jurados.htm",
-      "fecha": "2026-12-31T10:38:15.386Z",
+      "url": "https://www.elonce.com/policiales/rescataron-a-un-hombre-de-74-anos-que-fue-arrastrado-por-la-corriente-de-un-arroyo-crecido.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
       "fuente": "Elonce",
-      "lugar": "Concordia",
+      "lugar": "",
       "categorias": [
-        "causas"
+        "hechos"
       ]
     },
     {
-      "titulo": "Tres muertos y una mujer herida por un choque entre un auto y una moto en una ruta",
+      "titulo": "Un motociclista murió al golpearle un poste en la cabeza mientras viajaba con su hija",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/tres-muertos-y-una-mujer-herida-tras-un-choque-entre-un-auto-y-una-moto-en-una-ruta.htm",
-      "fecha": "2026-12-31T10:38:15.386Z",
+      "url": "https://www.elonce.com/policiales/un-motociclista-murio-tras-caerle-un-poste-en-la-cabeza-mientras-viajaba-con-su-hija.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -54,10 +54,109 @@
       ]
     },
     {
-      "titulo": "Pidieron llevar a juicio el femicidio de Daiana Mendieta y el acusado seguirá detenido",
+      "titulo": "Caso Airaldi: el expolicía Roberto Coronel sigue su condena en prisión domiciliaria",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/caso-airaldi-el-expolicia-roberto-coronel-continuara-su-condena-bajo-prision-domiciliaria.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a tres adolescentes de 15 y 16 años por una balacera en Paraná",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/balacera-en-parana-detuvieron-a-tres-adolescentes.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Un hombre peleó con dos ladrones en Villaguay y uno terminó internado",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/violento-asalto-en-villaguay-dos-detenidos-y-un-arma-secuestrada.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
+      "fuente": "Elonce",
+      "lugar": "Villaguay",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Siete vehículos chocaron en cadena en un múltiple accidente en la Autovía 12",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/choque-multiple-en-la-autovia-12-siete-vehiculos-involucrados.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Cuatro detenidos y un arma secuestrada tras varios robos en Paraná",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/cuatro-detenidos-tras-distintos-procedimientos-policiales-en-parana.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
+      "fuente": "Elonce",
+      "lugar": "Paraná",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Tres heridos por un choque entre un auto y una camioneta en la Autovía 12",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/choque-en-la-autovia-12-tres-personas-resultaron-heridas.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Caso Ruiz Orrico: la querellante habló sobre la detención y la demanda civil",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/caso-ruiz-orrico-arcusin-hablo-de-la-condena-y-la-demanda-civil.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "detenciones"
+      ]
+    },
+    {
+      "titulo": "Cinco familiares de Concordia irán a juicio por el crimen de Jessica Bravo",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/crimen-de-jessica-bravo-cinco-acusados-iran-a-juicio-por-jurados.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
+      "fuente": "Elonce",
+      "lugar": "Concordia",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Un bebé de seis meses murió al volcar el auto en el que iba con sus padres por la Ruta 7",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/un-bebe-de-seis-meses-murio-tras-el-vuelco-de-un-auto-en-la-ruta-7-sus-padres-resultaron-heridos.htm",
+      "fecha": "2026-12-31T18:39:31.175Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Pidieron llevar a juicio a Brondino y seguirá detenido por el femicidio de Daiana Mendieta",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/femicidio-de-daiana-mendieta-pidieron-la-elevacion-a-juicio-y-brondino-seguira-detenido.htm",
-      "fecha": "2026-12-31T10:38:15.386Z",
+      "fecha": "2026-12-31T18:39:31.175Z",
       "fuente": "Elonce",
       "lugar": "Seguí",
       "categorias": [
@@ -65,10 +164,10 @@
       ]
     },
     {
-      "titulo": "Condenaron a 25 años de prisión a una joven por matar a su expareja de una puñalada en Colón",
+      "titulo": "Condenaron a 25 años de prisión a una joven por matar de una puñalada a su expareja en Colón",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/colon-condenaron-a-25-anos-de-prision-a-una-joven-por-matar-de-una-punalada-a-su-expareja.htm",
-      "fecha": "2026-12-31T10:38:15.386Z",
+      "fecha": "2026-12-31T18:39:31.175Z",
       "fuente": "Elonce",
       "lugar": "Colón",
       "categorias": [
@@ -76,10 +175,10 @@
       ]
     },
     {
-      "titulo": "Rescataron a una persona que cayó a un pozo cerca de la zona donde hubo un socavón",
+      "titulo": "Rescataron a una persona que cayó a un pozo en la zona del socavón",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/rescataron-a-una-persona-que-cayo-en-un-pozo-en-parana.htm",
-      "fecha": "2026-12-31T10:38:15.386Z",
+      "fecha": "2026-12-31T18:39:31.175Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -87,10 +186,10 @@
       ]
     },
     {
-      "titulo": "Secuestraron más de 1500 kilos de marihuana y 309 de cocaína en Entre Ríos",
+      "titulo": "Secuestraron más de mil kilos de marihuana y trescientos de cocaína en Entre Ríos",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/narcotrafico-en-entre-rios-secuestraron-mas-de-1-800-kilos-de-droga.htm",
-      "fecha": "2026-12-31T10:38:15.386Z",
+      "fecha": "2026-12-31T18:39:31.175Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -98,14 +197,58 @@
       ]
     },
     {
-      "titulo": "Mataron a un empleado municipal durante un asalto en un cajero para robarle",
+      "titulo": "Mataron a un empleado municipal durante un asalto en un cajero automático",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/asesinaron-a-un-empleado-municipal-en-un-cajero-automatico.htm",
-      "fecha": "2026-12-31T10:38:15.386Z",
+      "fecha": "2026-12-31T18:39:31.175Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "hechos"
+      ]
+    },
+    {
+      "titulo": "Condenaron a una mujer y a un hombre por intentar matar a un vecino en Navidad",
+      "descripcion": "Camila Joana Zárate y Alejandro Daniel Tolosa, ambos de 27 años, recibieron penas de prisión efectiva, tras un juicio oral por el ataque con armas blancas ocurrido el 25 de diciembre de 2020.",
+      "url": "https://www.ellitoral.com/sucesos/mujer-hombre-condenados-tratar-intento-homicidio-matar-vecino-navidad-tostado_0_BNg0igxeUC.html",
+      "fecha": "2026-12-31T18:07:00.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Confirman las preventivas para los acusados por el cargamento de cocaína que ingresaba en avionetas",
+      "descripcion": "La organización utilizaba avionetas procedentes de Bolivia para ingresar estupefacientes al país y trasladarlos por tierra. Este martes se entregó en Santa Fe otro de los investigados, mientras que un ciudadano paraguayo continúa prófugo.",
+      "url": "https://www.ellitoral.com/sucesos/camara-ratifico-prisiones-preventivas-cargamento-842-kilos-cocaina-santafe-nuevo-detenido-arcotrafico-avionetas_0_LdQixCxGag.html",
+      "fecha": "2026-12-31T17:11:02.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un sospechoso de 28 años tras un robo y forcejeo en una casa de Guadalupe Oeste",
+      "descripcion": "El episodio ocurrió durante la madrugada en Necochea al 7800, en el norte de Santa Fe. El dueño de la vivienda sorprendió a los intrusos cuando intentaban llevarse bicicletas, un televisor y otros objetos. Hubo forcejeos y la Policía localizó a un sospechoso de 28 años.",
+      "url": "https://www.ellitoral.com/sucesos/robo-pelea-captura-delincuente-guadalupe-oeste_0_RahOCSlyFo.html",
+      "fecha": "2026-12-31T15:15:00.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Caso Bautista: para el fiscal no hubo pelea y el agresor irá a un instituto semiabierto",
+      "descripcion": "La Justicia ordenó que el adolescente de 14 años imputado por lesiones graves dolosas permanezca privado de la libertad bajo un régimen semiabierto. La fiscalía sostuvo que la agresión fue unilateral y rechazó que el episodio haya sido producto de una pelea entre los dos menores.",
+      "url": "https://www.ellitoral.com/sucesos/caso-bautista-fiscal-descarto-enfrentamiento-agresor-ira-instituto-semiabierto_0_xsvMpOphJ9.html",
+      "fecha": "2026-12-31T13:14:43.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "causas"
       ]
     },
     {
@@ -131,18 +274,7 @@
       ]
     },
     {
-      "titulo": "Tres detenidos y secuestran armas y droga en operativos en Paraná",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-siete-armas-y-mas-de-700-envoltorios-de-droga-en-parana-hay-tres-detenidos.htm",
-      "fecha": "2026-12-31T10:38:15.386Z",
-      "fuente": "Elonce",
-      "lugar": "Paraná",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Un motociclista murió al caerle un poste en La Plata y su hija resultó herida",
+      "titulo": "Un motociclista murió aplastado por un poste en La Plata y su hija resultó herida",
       "descripcion": "El hombre tenía 43 años y circulaba junto a su hija de 22 cuando la estructura se desplomó sobre ambos. La Justicia investiga las condiciones en las que estaba instalada.",
       "url": "https://www.ellitoral.com/sucesos/laplata-motociclista-accidente-caida-poste-cabeza-mato-hombre-hija-herida_0_PEISYw6zPs.html",
       "fecha": "2026-12-31T09:46:10.000Z",
@@ -153,18 +285,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a Ruiz Orrico por cuatro muertes en Ruta 39",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/ruiz-orrico-fue-detenido-y-comenzo-a-cumplir-su-condena.htm",
-      "fecha": "2026-12-31T02:32:03.524Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "La Justicia ratificó la prisión preventiva para Lázaro Báez",
+      "titulo": "La Justicia ratificó la prisión preventiva de Lázaro Báez por lavado de dinero",
       "descripcion": "El empresario y su mano derecha, Cristian “Budín” Ibáñez, son investigados por presunto lavado de dinero.",
       "url": "https://www.ellitoral.com/sucesos/lazarobaez-prisionpreventiva-camarafederaldecasacionpenal-lavadodedinero-cristianibanez-penaldeezeiza-asociacionilicita-gustavohornos-marianoborinsky_0_dtI6ARSG9x.html",
       "fecha": "2026-12-31T02:27:53.000Z",
@@ -175,7 +296,7 @@
       ]
     },
     {
-      "titulo": "Seguirán presos un policía y una civil acusados de pasar datos a ladrones",
+      "titulo": "Seguirán presos un policía y una civil acusados de filtrar datos a bandas",
       "descripcion": "Por el caso también está tras las rejas una suboficial de la misma fuerza. El mes pasado, a partir de nuevas evidencias, la fiscalía amplió las imputaciones a los tres involucrados.",
       "url": "https://www.ellitoral.com/sucesos/seguiran-prision-oficial-pdi-civil-acusados-filtrar-informacion-delincuentes_0_QvL7Naj7Ig.html",
       "fecha": "2026-12-30T21:00:51.000Z",
@@ -186,7 +307,7 @@
       ]
     },
     {
-      "titulo": "Una llamada al 134 reactivó la búsqueda de Lian Flores hacia Bolivia",
+      "titulo": "Una llamada anónima sobre Bolivia reactivó la búsqueda de Lian Flores",
       "descripcion": "El aviso ingresó a través del 134 y señaló un posible avistamiento en Villazón. La información permanece bajo análisis junto a las autoridades judiciales del país vecino.",
       "url": "https://www.ellitoral.com/sucesos/lianflores-bolivia-cordoba-ballesterossud-134-desaparicion-menor-pedidop-paradero_0_0fl0frlb7r.html",
       "fecha": "2026-12-30T16:56:18.000Z",
@@ -197,7 +318,7 @@
       ]
     },
     {
-      "titulo": "Condenaron a 17 años de prisión a los hermanos Spaggiari por estafas",
+      "titulo": "Condenan a 17 años de prisión a los hermanos Fernando y Matías Spaggiari",
       "descripcion": "El veredicto se conoció este miércoles en los Tribunales de Rafaela. Fernando Luis Spaggiari y Matías Germán Spaggiari recibieron penas de 17 años de prisión, mientras que Mirta Ofelia Condotto fue condenada a seis años. Carolina Rocío Schaberger resultó absuelta.",
       "url": "https://www.ellitoral.com/sucesos/grupospaggiari-tribunalesderafaela-fernandoluisspaggiari-megaestafa-esquemaponzi-matiasgermanspaggiari-asociacionilicita-grupospaggiarisrl-estafa-ministeriopublicodelaacusacion-nicolasstegmayer-guillermonicolasloyola-mirtaofeliacondotto_0_jDU2nh29zf.html",
       "fecha": "2026-12-30T16:05:56.000Z",
@@ -274,6 +395,17 @@
       ]
     },
     {
+      "titulo": "Rechazan liberar al acusado por narcotráfico Daniel Rosatelli",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/30/rechazan-la-excarcelacion-y-la-prision-domiciliaria-de-daniel-rosatelli-en-la-causa-por-narcotrafico",
+      "fecha": "2026-12-30T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
       "titulo": "Detuvieron a un policía y exsoldado por proveer armas a una banda narco en Paraná",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/30/quien-es-el-policia-y-exsoldado-del-ejercito-detenido-por-provision-de-armas-una-banda-narco-de-parana",
@@ -292,29 +424,7 @@
       "fuente": "Análisis Digital",
       "lugar": "Gualeguaychú",
       "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Niegan la excarcelación a Daniel Rosatelli en una causa por narcotráfico",
-      "descripcion": "El juez Federal Nº 1 de Paraná, Leandro Ríos, rechazó este martes el pedido de excarcelación, prisión domiciliaria y morigeración de la prisión preventiva solicitados en favor de Daniel Alejandro Rosatelli, que permanece detenido en el marco de una causa en la que se lo investig…",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/30/rechazan-la-excarcelacion-y-la-prision-domiciliaria-de-daniel-rosatelli-en-la-causa-por-narcotrafico",
-      "fecha": "2026-12-30T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Cayó en Rosario Chirola Ruiz, acusado de lavado en la banda Los Menores",
-      "descripcion": "Joaquín Ruiz, de 26 años, fue arrestado en el aeropuerto de Rosario cuando descendió de un vuelo procedente de Madrid. Tenía pedido de captura desde el 13 de diciembre y, según el gobierno provincial, era una pieza clave en la organización de los recursos y el lavado de activos …",
-      "url": "https://www.ellitoral.com/sucesos/cayo-chirola-ruiz-cerebros-financieros-banda-narco-menores_0_Md8WfA6c17.html",
-      "fecha": "2026-12-30T14:45:53.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Rosario",
-      "categorias": [
-        "allanamientos"
+        "causas"
       ]
     },
     {
@@ -395,7 +505,7 @@
       ]
     },
     {
-      "titulo": "Dictaron prisión preventiva por 90 días al acusado de matar a su ex en San José",
+      "titulo": "Dan 90 días de preventiva al acusado de matar a su ex en San José",
       "descripcion": "El juez de Garantías de Colón Jesús Penayo Amaya dispuso la prisión preventiva por 90 días para Iván Nicolás Íbalo, único acusado.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/dictaron-90-dias-de-prision-preventiva-para-el-acusado-de-matar-su-ex-en-san-jose",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -406,7 +516,18 @@
       ]
     },
     {
-      "titulo": "Entre Ríos subió el pago y cambió las reglas para los policías adicionales en las fiestas",
+      "titulo": "Tres detenidos, un policía y secuestro de armas por venta ilegal",
+      "descripcion": "La causa por provisión de armas de fuego vinculadas a hechos de violencia se inició con el secuestro de un gran armamento en el barrio Macarone en octubre y culminó este martes con allanamientos. Buscan a más sospechosos.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/investigacion-por-provision-de-armas-tres-detenidos-entre-ellos-un-policia-y-secuestro-de-armamento-y-droga",
+      "fecha": "2026-12-29T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Entre Ríos sube el pago de la policía adicional para las fiestas",
       "descripcion": "El gobierno creó una nueva categoría de servicios extraordinarios para Navidad y Año Nuevo, con una remuneración equivalente a 12 litros de nafta súper por hora. La medida resuelve dificultades operativas, pero plantea interrogantes sobre la disponibilidad de efectivos y el uso …",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/entre-rios-flexibilizo-el-regimen-de-la-policia-adicional-y-elevo-el-pago-para-las-fiestas-de-fin-de-ano",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -417,18 +538,18 @@
       ]
     },
     {
-      "titulo": "Una testigo quedó detenida en Concordia por robar un celular durante un allanamiento",
+      "titulo": "Una testigo de un allanamiento quedó detenida por robar un celular",
       "descripcion": "Personal policial de la Jefatura Departamental Concordia realizó tres allanamientos simultáneos en viviendas de los barrios Los Pájaros y Las Colinas, que culminaron con el secuestro de 73 envoltorios de cocaína, armas, dinero en efectivo y teléfonos celulares. Como resultado de…",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/la-testigo-de-un-allanamiento-termino-detenida-por-intentar-robar-un-celular-que-debia-ser-secuestrado",
       "fecha": "2026-12-29T15:00:00.000Z",
       "fuente": "Análisis Digital",
-      "lugar": "Concordia",
+      "lugar": "",
       "categorias": [
         "allanamientos"
       ]
     },
     {
-      "titulo": "Detuvieron a tres personas y secuestraron armas y drogas en un operativo en Paraná",
+      "titulo": "Tres detenidos, armas y drogas secuestradas en operativos en Paraná",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/29/484518-operativo-policial-en-parana-deja-tres-detenidos-y-el-secuestro-de-armas-y-drogas",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -549,7 +670,7 @@
       ]
     },
     {
-      "titulo": "Hubo 113 muertos en choques y accidentes viales en las rutas de Entre Ríos",
+      "titulo": "Entre Ríos acumuló 113 muertes en siniestros viales durante 2026",
       "descripcion": "Entre Ríos registró 113 víctimas fatales en siniestros viales durante lo que va de 2026, mientras que otras 671 personas sufrieron heridas graves y 308 resultaron con lesiones leves. Los datos surgieron del balance presentado por el subjefe de la Dirección de Prevención y Seguri…",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/28/entre-rios-registro-113-muertes-en-siniestros-viales-durante-2026",
       "fecha": "2026-12-28T15:00:00.000Z",
@@ -560,132 +681,11 @@
       ]
     },
     {
-      "titulo": "Un joven de 25 años murió ahogado al intentar cruzar a caballo un arroyo crecido",
+      "titulo": "Un joven de 25 años murió ahogado al cruzar un arroyo a caballo",
       "descripcion": "",
       "url": "https://www.apfdigital.com.ar/noticias/2026/12/28/484416-un-joven-de-25-anos-murio-ahogado-al-cruzar-a-caballo-un-arroyo-crecido",
       "fecha": "2026-12-28T15:00:00.000Z",
       "fuente": "APF Digital",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Condenan a cuatro años a un vendedor de drogas en Paraná",
-      "descripcion": "",
-      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/28/acuerdan-cuatro-anos-de-prision-para-un-hombre-acusado-de-vender-drogas-al-menudeo-en-parana",
-      "fecha": "2026-12-28T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Paraná",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Balearon a un hombre en barrio Centenario y hay un detenido",
-      "descripcion": "La intervención policial se produjo luego de que efectivos que patrullaban el barrio escucharan varias detonaciones. Un hombre de 47 años fue encontrado con una lesión en el muslo derecho, mientras que otro, de 45, terminó aprehendido. La Justicia ordenó pericias balísticas y es…",
-      "url": "https://www.ellitoral.com/sucesos/tiros-barrio-centenario-hombre-herido-aprehendido-policia_0_D04VfzUTB7.html",
-      "fecha": "2026-12-28T14:45:56.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Imputaron al futbolista Julián Palacios por un choque",
-      "descripcion": "El futbolista de Unión quedó involucrado en una causa judicial luego de un siniestro vial ocurrido en La Pampa, donde también se investiga la actuación de su acompañante.",
-      "url": "https://www.ellitoral.com/sucesos/julianpalacios-uniondesantafe-generalpico-lapampa-lesiones-choque-imputado_0_kogvInNLsD.html",
-      "fecha": "2026-12-28T13:17:08.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Dos policías detenidos tras balear un auto con menores en Ezeiza",
-      "descripcion": "Los efectivos quedaron a disposición de la Justicia tras un episodio ocurrido en la vía pública. La investigación busca determinar las circunstancias en las que uno de ellos abrió fuego contra un vehículo en el que se trasladaban cuatro personas.",
-      "url": "https://www.ellitoral.com/sucesos/policiadelaciudad-ezeiza-tentativadehomicidio-amenazasagravadas_0_U9pBpsOFmH.html",
-      "fecha": "2026-12-28T12:52:18.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a una mujer acusada de robar varias veces en una parroquia de Santo Tomé",
-      "descripcion": "La involucrada, de 46 años, fue aprehendida luego de ser sorprendida cuando salía de las dependencias de la parroquia Nuestra Señora de Luján, ubicada en Richieri al 3200. Una denunciante sostuvo que ya habría ingresado en otras oportunidades y que algunos de esos episodios podr…",
-      "url": "https://www.ellitoral.com/sucesos/detuvieron-mujer-robos-reiterados-parroquia-santo-tome_0_s3YElUFHU1.html",
-      "fecha": "2026-12-28T12:05:46.000Z",
-      "fuente": "El Litoral",
-      "lugar": "Santo Tomé",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Cayó una banda narco con 842 kilos de cocaína tras un tiroteo en el peaje",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/como-operaba-la-banda-narco-que-cayo-con-842-kilos-de-cocaina.htm",
-      "fecha": "2026-12-28T08:00:23.490Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a dos personas y secuestraron drogas y dinero en Concordia",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/tres-allanamientos-por-drogas-en-concordia-secuestraron-cocaina-mas-de-1-millon-y-detuvieron-a-dos-personas.htm",
-      "fecha": "2026-12-28T08:00:23.490Z",
-      "fuente": "Elonce",
-      "lugar": "Concordia",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Identificaron a la víctima y hallaron el cuchillo por el femicidio",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/femicidio-identificaron-a-la-victima-secuestraron-un-cuchillo-y-revelaron-detalles-del-crimen.htm",
-      "fecha": "2026-12-28T08:00:23.490Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Identificaron al peatón atropellado en Gualeguaychú e imputaron al conductor por homicidio culposo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/identificaron-al-peaton-que-murio-atropellado-en-gualeguaychu-e-imputaron-al-conductor-por-homicidio-culposo.htm",
-      "fecha": "2026-12-28T00:58:16.768Z",
-      "fuente": "Elonce",
-      "lugar": "Gualeguaychú",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Secuestraron más de una tonelada de droga valuada en 4.820 millones de pesos en Corrientes",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/secuestraron-mas-de-una-tonelada-de-droga-en-corrientes-valuada-en-4-820-millones.htm",
-      "fecha": "2026-12-28T00:58:16.768Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Hubo operativos policiales sin graves incidentes por Navidad",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/operativos-policiales-navidad-sin-incidentes-de-gravedad-y-preparativos-para-ano-nuevo.htm",
-      "fecha": "2026-12-27T20:36:50.943Z",
-      "fuente": "Elonce",
       "lugar": "",
       "categorias": [
         "hechos"

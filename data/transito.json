@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-31T10:41:13.981Z",
-  "timestamp_epoch": 1798713673,
+  "timestamp": "2026-12-31T18:42:41.540Z",
+  "timestamp_epoch": 1798742561,
   "source": "vxl-transito-ar",
   "cantidad": 14,
   "items": [
@@ -900,12 +900,12 @@
       ]
     },
     {
-      "id": "ellitoral:Rosario:2026-12-31",
+      "id": "ellitoral:Santa Fe:2026-12-31",
       "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
       "categoria": "cortes",
       "tipo": "corte_total",
-      "fecha": "2026-12-31T07:00:00-03:00",
-      "fecha_raw": "2026-12-31T07:00:00-03:00",
+      "fecha": "2026-12-31T11:45:00-03:00",
+      "fecha_raw": "2026-12-31T11:45:00-03:00",
       "horario": null,
       "motivo": "",
       "franja": "",
@@ -916,11 +916,11 @@
       "lat": null,
       "lon": null,
       "sin_ubicacion": true,
-      "localidad": "Rosario",
+      "localidad": "Santa Fe",
       "provincia": "Santa Fe",
-      "via": "",
-      "km_desde": null,
-      "km_hasta": null,
+      "via": "Autopista Rosario - Santa · autopista desde RP91 hacia Santa",
+      "km_desde": "31",
+      "km_hasta": "34.",
       "vigencia": {
         "hasta": "2027-01-01T02:59:00.000Z",
         "tipo": "diaria",

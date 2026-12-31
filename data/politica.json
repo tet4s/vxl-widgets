@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-31T10:38:14.787Z",
-  "timestamp_epoch": 1798713494,
-  "total_noticias": 117,
+  "last_updated": "2026-12-31T18:39:30.576Z",
+  "timestamp_epoch": 1798742370,
+  "total_noticias": 115,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 30
+      "total": 28
     },
     {
       "id": "obras",
@@ -17,29 +17,29 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 35
+      "total": 38
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 30
+      "total": 28
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 48
+      "total": 45
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 12
+      "total": 13
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 21
+      "total": 20
     },
     {
       "id": "corrientes",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 27
+      "total": 29
     },
     {
       "id": "chaco",
@@ -59,10 +59,76 @@
     {
       "id": "formosa",
       "nombre": "FORMOSA",
-      "total": 3
+      "total": 2
     }
   ],
   "noticias": [
+    {
+      "titulo": "Inauguraron el nuevo hospital de Puerto Libertad con modernas instalaciones y equipamiento",
+      "resumen": "El flamante centro asistencial de Nivel I cuenta con consultorios externos, salas de internación y equipamiento de última generación. Durante la jornada, que contó con la presencia del gobernador Hugo Passalacqua, también se entregaron 141 títulos de propiedad y permisos de ocupación a vecinos de distintos barrios.",
+      "titulo_info": "El gobernador Hugo Passalacqua inauguró el nuevo hospital de Nivel I en Puerto Libertad y entregó títulos de propiedad",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T18:37:28.495Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/31/936933-inauguraron-el-nuevo-hospital-de-puerto-libertad-con-modernas-instalaciones-y-equipamiento",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Milei habló con el nuevo primer ministro de Israel: destacó el compromiso común en la lucha contra el terrorismo y ratificó la “alianza estratégica”",
+      "resumen": "",
+      "titulo_info": "Javier Milei habló con el nuevo primer ministro de Israel y ratificó la alianza estratégica bilateral",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T18:37:29.009Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Alianza estratégica\". Milei se comunicó con el nuevo primer ministro de Israel a tres semanas de la salida de Netanhayu",
+      "resumen": "Ambos mantuvieron una conversación y tocaron temas como la lucha contra el terrorismo, antisemitismo y la soberanía de las Islas Malvinas",
+      "titulo_info": "Javier Milei mantuvo una conversación con el nuevo primer ministro de Israel sobre terrorismo, antisemitismo y Malvinas",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/milei-hablo-con-el-nuevo-primer-ministro-de-israel-tras-la-salida-de-netanyahu-nid31122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Alivio fiscal en Santa Fe: las empresas ahorraron casi $ 95.000 millones en Ingresos Brutos",
+      "resumen": "El esquema de incentivos tributarios en la provincia fortaleció la actividad privada y apuntaló la generación de empleo registrado en los sectores productivos.",
+      "titulo_info": "Empresas de Santa Fe ahorraron casi 95.000 millones de pesos en Ingresos Brutos mediante un esquema de incentivos tributarios aplicado en la provincia",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T13:24:40.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/santafe-ingresosbrutos-leytributaria-aliviofiscal-maximilianopullaro-empleoregistrado-pabloolivares-gustavopuccini_0_7J3NDbS4It.html",
+      "fuente": "El Litoral Política"
+    },
+    {
+      "titulo": "Promulgaron la ley que avala el convenio de compensación de deudas entre Nación y Santa Fe",
+      "resumen": "A través del Decreto N° 3112, el Poder Ejecutivo provincial formalizó la entrada en vigencia de la Ley N° 14.511, que ratifica el Decreto N° 2528 de este año. El acuerdo ordena el cruce de cuentas por 400 mil millones de pesos de anticipo de coparticipación, aportes de Anses por el déficit previsional y compromisos externos.",
+      "titulo_info": "El Ejecutivo provincial promulgó la Ley 14.511 que convalida el convenio de compensación de deudas de 400 mil millones de pesos acordado entre Nación y Santa Fe",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T13:01:51.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "leyes",
+        "gobierno"
+      ],
+      "url": "https://www.ellitoral.com/politica/santafe-maximilianopullaro-compensaciondedeudas-pabloolivarescoparticipacion-pabloolivares-anses-cajadejubilaciones-consensofiscal-fabianbastia-legislatura-clubdeparis-tesoronacional_0_0OPSXoiopl.html",
+      "fuente": "El Litoral Política"
+    },
     {
       "titulo": "Los argentinos compraron más de US$4000 millones en noviembre, la cifra más alta desde las elecciones de 2025",
       "resumen": "La demanda de billetes subió un 36% con respecto al mes previo. La cifra surge del informe cambiario que publica el Banco Central",
@@ -257,6 +323,19 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/un-diputado-libertario-rompe-con-la-casa-rosada-por-el-acuerdo-electoral-entre-karina-milei-e-nid29122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "También estamos en la Argentina\". El gobernador de Misiones pidió ayuda a Nación ante las demoras de 72 horas en el paso fronterizo con Paraguay",
+      "resumen": "Hugo Passalacqua exigió que el Gobierno nacional intervenga y tome “medidas concretas”; hay filas de hasta ocho kilómetros y más de 300 camiones varados",
+      "titulo_info": "El gobernador de Misiones Hugo Passalacqua exigió al Gobierno nacional que intervenga ante las demoras de hasta tres días y los camiones varados en el paso fronterizo con Paraguay",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:00:00.000Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-gobernador-de-misiones-pidio-ayuda-a-nacion-ante-las-demoras-de-72-horas-en-el-paso-fronterizo-nid30122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -1490,110 +1569,6 @@
       ],
       "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/webjuegoilegal151226a.jpeg",
       "fuente": "Diputados Nación"
-    },
-    {
-      "titulo": "OBTUVO DICTAMEN DE MAYORÍA EL PROYECTO QUE REGULA LOS BIOCOMBUSTIBLES",
-      "resumen": "",
-      "titulo_info": "El proyecto que regula los biocombustibles obtuvo dictamen de mayoría en el ámbito legislativo",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-24T23:26:26.583Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/abiocombustibles021226.jpeg",
-      "fuente": "Diputados Nación"
-    },
-    {
-      "titulo": "Día Histórico: se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial",
-      "resumen": "",
-      "titulo_info": "Se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial en una sesión histórica",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-24T23:26:17.065Z",
-      "jurisdiccion": "formosa",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/279/da-histrico-se-sancion-la-ley-que-declara-la-necesidad-de-reforma-de-la-constitucin-provincial",
-      "fuente": "Legislatura Formosa"
-    },
-    {
-      "titulo": "Paraná: Se abrió la licitación para la finalización de la Nueva Avenida Urbana",
-      "resumen": "",
-      "titulo_info": "Se abrió la licitación para la finalización de la obra de la Nueva Avenida Urbana en la ciudad de Paraná",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-24T23:26:15.518Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "obras"
-      ],
-      "url": "/noticias/2026/12/23/484186-parana-se-abrio-la-licitacion-para-la-finalizacion-de-la-nueva-avenida-urbana",
-      "fuente": "APF Digital"
-    },
-    {
-      "titulo": "Santa Fe destacó la aprobación de la Ley de Cabotaje por su impacto en los costos logísticos y la actividad portuaria",
-      "resumen": "La nueva normativa amplía las alternativas de transporte fluvial, reduce los costos y potencia el movimiento puertos santafesinos. Provincia impulsó esta modificación para aprovechar el potencial logístico de la Hidrovía Paraná-Paraguay.",
-      "titulo_info": "Santa Fe celebró la promulgación de la Ley de Cabotaje impulsada por la Provincia para reducir costos logísticos y potenciar los puertos santafesinos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-24T18:40:37.674Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288315/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Sigue la puja por el presupuesto universitario: “Nos sentamos a dialogar por la extorsión del veto”",
-      "resumen": "Tras la aprobación del Presupuesto 2027, el rector de la Universidad Nacional de Río Negro, Anselmo Torres, habló con Radio 750.",
-      "titulo_info": "El rector de la Universidad Nacional de Río Negro, Anselmo Torres, criticó la extorsión del veto tras la aprobación del Presupuesto 2027",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-24T18:39:23.685Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/24/sigue-la-puja-por-el-presupuesto-universitario-nos-sentamos-a-dialogar-por-la-extorsion-del-veto/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "El mensaje de fin de año de Mauricio Macri: sin pistas de su estrategia electoral, dijo que el PRO será “garante del cambio” en 2027",
-      "resumen": "",
-      "titulo_info": "El expresidente Mauricio Macri afirmó en su mensaje de fin de año que el PRO será garante del cambio en 2027 sin definir estrategia electoral",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-24T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Senado. El curioso juego del jefe de bloque de la UCR en la frustrada sesión por el acuerdo con EE.UU",
-      "resumen": "El episodio volvió a exponer la interna de la bancada radical; varios senadores cuestionaron a Eduardo Vischi por haber anunciado la convocatoria sin asegurarse los votos",
-      "titulo_info": "El bloque de la UCR en el Senado fracasó en la sesión para tratar el acuerdo con EE.UU. tras una convocatoria impulsada por su jefe Eduardo Vischi que quedó sin efecto",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-24T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/el-curioso-juego-del-jefe-de-bloque-de-la-ucr-en-la-frustrada-sesion-por-el-acuerdo-con-eeuu-nid24122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Córdoba. Llaryora logró una reforma electoral y tendrá más margen para definir cuándo se vota",
-      "resumen": "El plazo de la convocatoria a las urnas se redujo de 90 a 60 días; la oposición se retiró del recinto",
-      "titulo_info": "Córdoba: Llaryora aprobó la reforma electoral que reduce de 90 a 60 días el plazo para convocar a las urnas tras la retirada de la oposición",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-24T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/cordoba-el-gobernador-llaryora-logro-una-reforma-electoral-y-tendra-mas-margen-para-definir-cuando-nid24122026/",
-      "fuente": "La Nación Política"
     }
   ]
 }
