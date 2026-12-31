@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T02:32:02.968Z",
-  "timestamp_epoch": 1798684322,
+  "last_updated": "2026-12-31T10:38:14.787Z",
+  "timestamp_epoch": 1798713494,
   "total_noticias": 117,
   "window_days": 7,
   "categorias": [
@@ -17,19 +17,19 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 36
+      "total": 35
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 29
+      "total": 30
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 49
+      "total": 48
     },
     {
       "id": "santa_fe",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 26
+      "total": 27
     },
     {
       "id": "chaco",
@@ -64,6 +64,19 @@
   ],
   "noticias": [
     {
+      "titulo": "Los argentinos compraron más de US$4000 millones en noviembre, la cifra más alta desde las elecciones de 2025",
+      "resumen": "La demanda de billetes subió un 36% con respecto al mes previo. La cifra surge del informe cambiario que publica el Banco Central",
+      "titulo_info": "Los argentinos compraron más de 4000 millones de dólares en noviembre según el informe cambiario del Banco Central",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T10:36:23.168Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/31/936894-los-argentinos-compraron-mas-de-us4000-millones-en-noviembre-la-cifra-mas-alta-desde-las-elecciones-de-2025",
+      "fuente": "Territorio Digital"
+    },
+    {
       "titulo": "En un emotivo acto encabezado por el Gobernador Insfrán y el Vicegobernador Solís, 21 empleados y empleadas legislativas celebraron la finalización del secundario",
       "resumen": "",
       "titulo_info": "El gobernador Insfrán y el vicegobernador Solís encabezaron el acto de finalización del secundario de veintiún empleados legislativos",
@@ -77,7 +90,7 @@
       "fuente": "Legislatura Formosa"
     },
     {
-      "titulo": "Tras el escandalo en el PAMI, el Gobierno quiere bajar al candidato libertario en Santa Cruz para apoyar la reelección de Claudio Vidal",
+      "titulo": "Tras el escándalo en el PAMI, el Gobierno quiere bajar al candidato libertario en Santa Cruz para apoyar la reelección de Claudio Vidal",
       "resumen": "",
       "titulo_info": "El Gobierno nacional busca bajar al candidato libertario en Santa Cruz para respaldar la reelección del gobernador Claudio Vidal",
       "titulo_info_src": "llm",
@@ -248,7 +261,7 @@
     },
     {
       "titulo": "Balance. El Gobierno cerró su mejor año en el Congreso, con un 70% de leyes propias y un récord en comparación con gestiones anteriores",
-      "resumen": "De las 55 leyes sancionadas en 2026, 39 fueron proyectos del Poder Ejecutivo; fue una cifra superior a la que logró en 2024 y 2025",
+      "resumen": "De las 55 sancionadas en 2026, 39 fueron proyectos del Poder Ejecutivo; fue una cifra superior a la que logró en 2024 y 2025",
       "titulo_info": "El Poder Ejecutivo aprobó 39 proyectos propios de leyes en el Congreso durante 2026, alcanzando un récord legislativo para la gestión",
       "titulo_info_src": "llm",
       "fecha": "2026-12-30T15:00:00.000Z",
@@ -1581,19 +1594,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/cordoba-el-gobernador-llaryora-logro-una-reforma-electoral-y-tendra-mas-margen-para-definir-cuando-nid24122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Guillermo Barros Schelotto asumió en Racing: el desafío de recuperar la identidad del equipo",
-      "resumen": "Diego Milito cumplió su objetivo de contratar al entrenador que quería y le dio un contrato por dos años. El DT tendrá la misión de recuperar el buen juego, recomponer la relación entre los hinchas, los jugadores y la dirigencia, y construir un equipo competitivo con pocos refuerzos y el posible protagonismo de los juveniles. Así lo explica Maximiliano Uria.",
-      "titulo_info": "Guillermo Barros Schelotto asumió como director técnico de Racing con un contrato por dos años",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-24T11:22:22.773Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.clarin.com/videos/guillermo-barros-schelotto-asumio-racing-desafio-recuperar-identidad-equipo_3_sSJLqfMcij.html",
-      "fuente": "Clarín Política"
     }
   ]
 }

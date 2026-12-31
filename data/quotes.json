@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T02:29:46.942Z",
-  "timestamp_epoch": 1798684186,
+  "last_updated": "2026-12-31T10:36:07.801Z",
+  "timestamp_epoch": 1798713367,
   "timeframe": "1d",
   "status": "ok",
   "source": "IOL API + DolarAPI + ArgentinaDatos",
@@ -21,7 +21,7 @@
       "compra": 1695,
       "venta": 1715,
       "fechaActualizacion": "2026-12-31T00:57:00.000Z",
-      "variacion": -0.29
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -30,7 +30,7 @@
       "compra": 1641.4,
       "venta": 1667.5,
       "fechaActualizacion": "2026-12-31T00:57:00.000Z",
-      "variacion": 0.9
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -39,7 +39,7 @@
       "compra": 1742.2,
       "venta": 1750.6,
       "fechaActualizacion": "2026-12-31T00:57:00.000Z",
-      "variacion": 0.55
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -57,7 +57,7 @@
       "compra": 1752.8,
       "venta": 1756.6,
       "fechaActualizacion": "2026-12-31T00:57:00.000Z",
-      "variacion": 0.84
+      "variacion": 0
     },
     {
       "moneda": "USD",
@@ -70,7 +70,7 @@
     }
   ],
   "dolares_cierre": {
-    "fecha_ultimo": "2026-12-30",
+    "fecha_ultimo": "2026-12-31",
     "ultimo_del_dia": {
       "oficial": 1655,
       "blue": 1715,
@@ -80,14 +80,14 @@
       "cripto": 1756.6,
       "tarjeta": 2151.5
     },
-    "fecha_cierre": "2026-12-29",
+    "fecha_cierre": "2026-12-30",
     "cierre_anterior": {
       "oficial": 1655,
-      "blue": 1720,
-      "bolsa": 1652.7,
-      "contadoconliqui": 1741.1,
+      "blue": 1715,
+      "bolsa": 1667.5,
+      "contadoconliqui": 1750.6,
       "mayorista": 1630,
-      "cripto": 1742,
+      "cripto": 1756.6,
       "tarjeta": 2151.5
     }
   },
@@ -101,37 +101,36 @@
     {
       "label": "YPF",
       "val": "$6.635,00",
-      "var": "▲ +0,08%",
-      "class": "up"
+      "var": "= 0,00%",
+      "class": "neutral"
     },
     {
       "label": "GRP FIN GALICIA",
       "val": "$5.485,00",
-      "var": "▲ +0,09%",
-      "class": "up"
+      "var": "= 0,00%",
+      "class": "neutral"
     },
     {
       "label": "AL30 (BONO)",
       "val": "$89.200,00",
-      "var": "▲ +1,31%",
-      "class": "up"
+      "var": "= 0,00%",
+      "class": "neutral"
     },
     {
       "label": "CRESUD (AGRO)",
       "val": "$1.440,00",
-      "var": "▼ -1,23%",
-      "class": "down"
+      "var": "= 0,00%",
+      "class": "neutral"
     },
     {
       "label": "MOLINOS AGRO",
       "val": "$2.505,00",
-      "var": "▲ +1,62%",
-      "class": "up"
+      "var": "= 0,00%",
+      "class": "neutral"
     }
   ],
   "historial": {
     "PAMPA ENERGÍA": [
-      4440,
       4585,
       4500,
       4545,
@@ -153,10 +152,10 @@
       5100,
       5115,
       4932.5,
+      4975,
       4975
     ],
     "YPF": [
-      5620,
       5945,
       5850,
       5850,
@@ -178,10 +177,10 @@
       6605,
       6650,
       6575,
-      6630
+      6630,
+      6635
     ],
     "GRP FIN GALICIA": [
-      4755,
       4910,
       4982.5,
       5135,
@@ -203,7 +202,8 @@
       5635,
       5605,
       5550,
-      5480
+      5480,
+      5485
     ],
     "AL30 (BONO)": [
       85250,
@@ -232,7 +232,6 @@
       85350
     ],
     "CRESUD (AGRO)": [
-      1466,
       1553,
       1517,
       1497,
@@ -254,10 +253,10 @@
       1532,
       1527,
       1459,
-      1458
+      1458,
+      1440
     ],
     "MOLINOS AGRO": [
-      1925,
       1950,
       1955,
       2020,
@@ -279,7 +278,8 @@
       2570,
       2575,
       2550,
-      2465
+      2465,
+      2505
     ]
   }
 }

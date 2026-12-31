@@ -1,6 +1,211 @@
 {
-  "actualizado": "2026-12-31T02:35:34.599Z",
+  "actualizado": "2026-12-31T10:41:13.978Z",
   "items": {
+    "parana|montevideo~paraguay|obra en la via publica": {
+      "item": {
+        "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
+        "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-31T00:00:00-03:00",
+        "fecha_raw": "2026-12-31T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Paraguay",
+          "Montevideo"
+        ],
+        "resumen": "Paraguay · Montevideo",
+        "descripcion": "Paraguay · Montevideo",
+        "enlace": "https://www.apfdigital.com.ar/noticias/2024/11/22/426912-realizan-obras-en-las-redes-de-agua-y-cloaca-sobre-calle-pellegrini-de-parana",
+        "lat": -31.733901575748387,
+        "lon": -60.53809628939044,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Pellegrini",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-30T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
+        },
+        "vigente_hasta": "2027-01-30T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.733901575748387,
+                -60.53809628939044
+              ]
+            ],
+            "calle": "Paraguay",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "jueves 31 de diciembre de 2026 15ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "entre": "",
+            "texto": "Paraguay"
+          },
+          {
+            "puntos": [
+              [
+                -31.735974343618533,
+                -60.53661560393757
+              ]
+            ],
+            "calle": "Montevideo",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "jueves 31 de diciembre de 2026 15ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "entre": "",
+            "texto": "Montevideo"
+          }
+        ],
+        "puntos": [
+          [
+            -31.733901575748387,
+            -60.53809628939044
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-11-19T21:29:16.198Z",
+      "ultima_vez_vista": "2026-11-19T21:29:16.198Z",
+      "recuperada": false
+    },
+    "parana|25 de mayo|mantenimiento de red cloacal": {
+      "item": {
+        "id": "bing-apf-obras:Paraná: Corte de tránsito por reparación de cloaca…",
+        "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-31T00:00:00-03:00",
+        "fecha_raw": "2026-12-31T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Mantenimiento de red cloacal",
+        "franja": "",
+        "calles": [
+          "25 de Mayo"
+        ],
+        "resumen": "25 de Mayo",
+        "descripcion": "25 de Mayo",
+        "enlace": "https://www.apfdigital.com.ar/noticias/2015/08/06/276350-parana-corte-de-transito-por-reparacion-de-cloacas",
+        "lat": -31.737032534185293,
+        "lon": -60.520768253695216,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-01T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
+        },
+        "vigente_hasta": "2027-01-01T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.737032534185293,
+                -60.520768253695216
+              ]
+            ],
+            "calle": "25 de Mayo",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Mantenimiento de red cloacal",
+            "franja": "",
+            "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
+            "vence": "2027-01-01T02:59:00.000Z",
+            "vigencia": "diaria",
+            "entre": "",
+            "texto": "25 de Mayo"
+          }
+        ],
+        "puntos": [
+          [
+            -31.737032534185293,
+            -60.520768253695216
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-03T04:57:23.913Z",
+      "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
+      "recuperada": false
+    },
+    "parana|reconquista|obra en la via publica": {
+      "item": {
+        "id": "elonce:Desbarrancamientos dejaron unas 20 viviendas en pe…",
+        "titulo": "Desbarrancamientos dejaron unas 20 viviendas en peligro en calle 25 de junio al final y hay temor entre los vecinos",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-30T00:00:00-03:00",
+        "fecha_raw": "2026-12-30T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Reconquista"
+        ],
+        "resumen": "Reconquista",
+        "descripcion": "Reconquista",
+        "enlace": "https://www.elonce.com/parana/desbarrancamientos-dejaron-unas-20-viviendas-en-peligro-en-calle-25-de-junio-al-final-y-hay-temor-entre-los-vecinos.htm",
+        "lat": -31.724672722059793,
+        "lon": -60.544831615815774,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Reconquista",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-29T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
+        },
+        "vigente_hasta": "2027-01-29T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.724672722059793,
+                -60.544831615815774
+              ]
+            ],
+            "calle": "Reconquista",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Según detalló, la intervención comenzaría desde el sector del arroyo y se extendería hasta calle Reconquista.",
+            "entre": "",
+            "texto": "Reconquista"
+          }
+        ],
+        "puntos": [
+          [
+            -31.724672722059793,
+            -60.544831615815774
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-31T10:41:13.978Z",
+      "ultima_vez_vista": "2026-12-31T10:41:13.978Z",
+      "recuperada": false
+    },
     "parana|echeverria~nandu|obra en la via publica": {
       "item": {
         "id": "elonce:Barrio Lomas del Golf: vecinos denunciaron calles…",
@@ -142,421 +347,43 @@
       "ultima_vez_vista": "2026-12-31T02:35:34.599Z",
       "recuperada": false
     },
-    "parana|juan manuel~padre roberto croce|mantenimiento de red cloacal": {
+    "rosario||": {
       "item": {
-        "id": "elonce:Inundaciones en Puerto Viejo: entre la crecida del…",
-        "titulo": "Inundaciones en Puerto Viejo: entre la crecida del río y las torrenciales lluvias que dejaron casas con 40 centímetros de agua",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-30T00:00:00-03:00",
-        "fecha_raw": "2026-12-30T00:00:00-03:00",
-        "horario": "hasta 40",
-        "motivo": "Mantenimiento de red cloacal",
-        "franja": "",
-        "calles": [
-          "Padre Roberto Croce",
-          "Juan Manuel"
-        ],
-        "resumen": "Padre Roberto Croce · Juan Manuel",
-        "descripcion": "Padre Roberto Croce · Juan Manuel",
-        "enlace": "https://www.elonce.com/parana/inundaciones-en-puerto-viejo-entre-la-crecida-del-rio-y-las-torrenciales-lluvias-que-dejaron-casas-con-40-centimetros-de-agua.htm",
-        "lat": -31.714859428052225,
-        "lon": -60.54007246189847,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-31T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
-        },
-        "vigente_hasta": "2026-12-31T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.714859428052225,
-                -60.54007246189847
-              ]
-            ],
-            "calle": "Padre Roberto Croce",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Mantenimiento de red cloacal",
-            "franja": "",
-            "ctx": "Tras el temporal en Paraná, el Municipio concentra la asistencia en los barrios más afectados Durante una recorrida de Elonce por la intersección de las calles Padre Roberto Croce y Juan Manuel de Estrada, en inmediaciones del antiguo acceso al Club de Pescadores, se pudo constatar la magnitud de las inundaciones.",
-            "entre": "",
-            "texto": "Padre Roberto Croce"
-          },
-          {
-            "puntos": [
-              [
-                -31.781134836378577,
-                -60.50549417920175
-              ]
-            ],
-            "calle": "Juan Manuel",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Mantenimiento de red cloacal",
-            "franja": "",
-            "ctx": "Tras el temporal en Paraná, el Municipio concentra la asistencia en los barrios más afectados Durante una recorrida de Elonce por la intersección de las calles Padre Roberto Croce y Juan Manuel de Estrada, en inmediaciones del antiguo acceso al Club de Pescadores, se pudo constatar la magnitud de las inundaciones.",
-            "entre": "",
-            "texto": "Juan Manuel"
-          }
-        ],
-        "puntos": [
-          [
-            -31.714859428052225,
-            -60.54007246189847
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-31T02:35:34.600Z",
-      "ultima_vez_vista": "2026-12-31T02:35:34.600Z",
-      "recuperada": false
-    },
-    "parana|montevideo~paraguay|obra en la via publica": {
-      "item": {
-        "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
-        "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-30T00:00:00-03:00",
-        "fecha_raw": "2026-12-30T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Paraguay",
-          "Montevideo"
-        ],
-        "resumen": "Paraguay · Montevideo",
-        "descripcion": "Paraguay · Montevideo",
-        "enlace": "https://www.apfdigital.com.ar/noticias/2024/11/22/426912-realizan-obras-en-las-redes-de-agua-y-cloaca-sobre-calle-pellegrini-de-parana",
-        "lat": -31.733901575748387,
-        "lon": -60.53809628939044,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Pellegrini",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-01-29T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2027-01-29T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.733901575748387,
-                -60.53809628939044
-              ]
-            ],
-            "calle": "Paraguay",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "miércoles 30 de diciembre de 2026 17ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
-            "entre": "",
-            "texto": "Paraguay"
-          },
-          {
-            "puntos": [
-              [
-                -31.735974343618533,
-                -60.53661560393757
-              ]
-            ],
-            "calle": "Montevideo",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "miércoles 30 de diciembre de 2026 17ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
-            "entre": "",
-            "texto": "Montevideo"
-          }
-        ],
-        "puntos": [
-          [
-            -31.733901575748387,
-            -60.53809628939044
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-11-19T21:29:16.198Z",
-      "ultima_vez_vista": "2026-11-19T21:29:16.198Z",
-      "recuperada": false
-    },
-    "parana|25 de mayo|mantenimiento de red cloacal": {
-      "item": {
-        "id": "bing-apf-obras:Paraná: Corte de tránsito por reparación de cloaca…",
-        "titulo": "Paraná: Corte de tránsito por reparación de cloacas",
-        "categoria": "obras",
-        "tipo": "obra",
-        "fecha": "2026-12-30T00:00:00-03:00",
-        "fecha_raw": "2026-12-30T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Mantenimiento de red cloacal",
-        "franja": "",
-        "calles": [
-          "25 de Mayo"
-        ],
-        "resumen": "25 de Mayo",
-        "descripcion": "25 de Mayo",
-        "enlace": "https://www.apfdigital.com.ar/noticias/2015/08/06/276350-parana-corte-de-transito-por-reparacion-de-cloacas",
-        "lat": -31.737032534185293,
-        "lon": -60.520768253695216,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2027-01-29T03:00:00.000Z",
-          "tipo": "estimada",
-          "detalle": "estimado: obra (30 días)"
-        },
-        "vigente_hasta": "2027-01-29T03:00:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.737032534185293,
-                -60.520768253695216
-              ]
-            ],
-            "calle": "25 de Mayo",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Mantenimiento de red cloacal",
-            "franja": "",
-            "ctx": "Corte de tránsito por reparación de cloacas – Este jueves por la mañana, se producirá un corte de tránsito vehicular sobre calle 25 de Mayo y 9 de Julio, debido a trabajos de reparación de la conexión domiciliaria de cloacas que llevará adelante personal de Obras Sanitarias de la Municipalidad y que afectan el edificio de la Subsecretaría de Salud de la Provincia. jueves 06 de agosto de 2015 | 8:5",
-            "entre": "",
-            "texto": "25 de Mayo"
-          }
-        ],
-        "puntos": [
-          [
-            -31.737032534185293,
-            -60.520768253695216
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-03T04:57:23.913Z",
-      "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
-      "recuperada": false
-    },
-    "santa fe||desvio de transito": {
-      "item": {
-        "id": "ellitoral:Santa Fe:",
+        "id": "ellitoral:Rosario:2026-12-31",
         "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
         "categoria": "cortes",
-        "tipo": "reduccion",
-        "fecha": "",
-        "fecha_raw": "",
+        "tipo": "corte_total",
+        "fecha": "2026-12-31T07:00:00-03:00",
+        "fecha_raw": "2026-12-31T07:00:00-03:00",
         "horario": null,
-        "motivo": "Desvío de tránsito",
+        "motivo": "",
         "franja": "",
         "calles": [],
         "resumen": "",
         "descripcion": "",
-        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-informacion-provinciadesantafe-ciudaddesantafe-region-minutoadminuto_0_CcsBhJ6G7K.html",
+        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-region-informacion-areametropolitana-ciudaddesantafe_0_lWQ8L2iTuE.html",
         "lat": null,
         "lon": null,
         "sin_ubicacion": true,
-        "localidad": "Santa Fe",
+        "localidad": "Rosario",
         "provincia": "Santa Fe",
-        "via": "Ruta Provincial 13 · avenida Richieri · Autopista Santa Fe - Rosario · calle Candioti",
-        "km_desde": "15",
+        "via": "",
+        "km_desde": null,
         "km_hasta": null,
         "vigencia": {
-          "hasta": "2026-12-31T02:59:00.000Z",
+          "hasta": "2027-01-01T02:59:00.000Z",
           "tipo": "diaria",
           "detalle": "boletín del día"
         },
-        "vigente_hasta": "2026-12-31T02:59:00.000Z",
+        "vigente_hasta": "2027-01-01T02:59:00.000Z",
         "fuente_tipo": "estado",
         "segmentos": [],
         "puntos": null
       },
       "fuente_tipo": "estado",
-      "primera_vez": "2026-12-30T22:04:28.375Z",
-      "ultima_vez_vista": "2026-12-30T22:04:28.375Z",
+      "primera_vez": "2026-12-31T10:41:13.978Z",
+      "ultima_vez_vista": "2026-12-31T10:41:13.978Z",
       "recuperada": false
-    },
-    "parana|larramendi~procesion nautica|mantenimiento de red cloacal": {
-      "item": {
-        "id": "bing-elonce-cortes2:El drama de los vecinos de Bajada Grande: “Entró a…",
-        "titulo": "El drama de los vecinos de Bajada Grande: “Entró agua por todos los desagües”",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-30T00:00:00-03:00",
-        "fecha_raw": "2026-12-30T00:00:00-03:00",
-        "horario": null,
-        "motivo": "Mantenimiento de red cloacal",
-        "franja": "",
-        "calles": [
-          "Larramendi",
-          "Procesión Náutica"
-        ],
-        "resumen": "Larramendi · Procesión Náutica",
-        "descripcion": "Larramendi · Procesión Náutica",
-        "enlace": "https://www.elonce.com/parana/inundaciones-en-bajada-grande-el-drama-de-los-vecinos-afectados.htm",
-        "lat": -31.71204004163131,
-        "lon": -60.55855622038711,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Larramendi",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-31T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
-        },
-        "vigente_hasta": "2026-12-31T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.71204004163131,
-                -60.55855622038711
-              ]
-            ],
-            "calle": "Larramendi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Mantenimiento de red cloacal",
-            "franja": "",
-            "ctx": "En la intersección de calles Larramendi y Procesión Náutica, personal de Tránsito municipal impedía la circulación de vehículos debido a la cantidad de agua acumulada sobre la calzada.",
-            "entre": "",
-            "texto": "Larramendi"
-          },
-          {
-            "puntos": [
-              [
-                -31.711344087357812,
-                -60.5694606817619
-              ]
-            ],
-            "calle": "Procesión Náutica",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Mantenimiento de red cloacal",
-            "franja": "",
-            "ctx": "En la intersección de calles Larramendi y Procesión Náutica, personal de Tránsito municipal impedía la circulación de vehículos debido a la cantidad de agua acumulada sobre la calzada.",
-            "entre": "",
-            "texto": "Procesión Náutica"
-          }
-        ],
-        "puntos": [
-          [
-            -31.71204004163131,
-            -60.55855622038711
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-30T16:05:19.183Z",
-      "ultima_vez_vista": "2026-12-30T16:05:19.183Z",
-      "recuperada": true
-    },
-    "parana|larramendi~valentin deniz|obra en la via publica": {
-      "item": {
-        "id": "elonce:Llovieron más de 100mm en pocas horas: viviendas a…",
-        "titulo": "Llovieron más de 100mm en pocas horas: viviendas anegadas, calles socavadas y evacuaciones",
-        "categoria": "cortes",
-        "tipo": "reduccion",
-        "fecha": "2026-12-30T00:00:00-03:00",
-        "fecha_raw": "2026-12-30T00:00:00-03:00",
-        "horario": "de 50 a 112",
-        "motivo": "Obra en la vía pública",
-        "franja": "",
-        "calles": [
-          "Larramendi",
-          "Valentín Deniz"
-        ],
-        "resumen": "Larramendi · Valentín Deniz",
-        "descripcion": "Larramendi · Valentín Deniz",
-        "enlace": "https://www.elonce.com/parana/llovieron-112-mm-en-parana-anegamientos-y-familias-evacuadas.htm",
-        "lat": -31.71204004163131,
-        "lon": -60.55855622038711,
-        "sin_ubicacion": false,
-        "localidad": "Paraná",
-        "provincia": "Entre Ríos",
-        "via": "calle Larramendi",
-        "km_desde": null,
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-31T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "solo ese día"
-        },
-        "vigente_hasta": "2026-12-31T02:59:00.000Z",
-        "fuente_tipo": "noticia",
-        "segmentos": [
-          {
-            "puntos": [
-              [
-                -31.71204004163131,
-                -60.55855622038711
-              ]
-            ],
-            "calle": "Larramendi",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Obra en la vía pública",
-            "franja": "",
-            "ctx": "Pidieron no circular por calle Larramendi: el oleaje llevaba agua a las viviendas García solicitó especialmente a la población evitar la circulación por calle Larramendi, donde el desplazamiento de vehículos provocaba oleaje y ocasionaba el ingreso de agua a las propiedades. “Estamos pidiendo que la zona de Larramendi no sea transitada.",
-            "entre": "",
-            "texto": "Larramendi"
-          },
-          {
-            "puntos": [
-              [
-                -31.71553621843935,
-                -60.563053737829115
-              ]
-            ],
-            "calle": "Valentín Deniz",
-            "desde": null,
-            "hasta": null,
-            "motivo": "Mantenimiento de red cloacal",
-            "franja": "",
-            "ctx": "El drama de los vecinos de Bajada Grande: “Entró agua por todos los desagües” Calle Valentín Deniz: casi cinco cuadras quedaron socavadas e intransitables Por su parte, Jonathan De Kimpe explicó que los equipos de emergencia priorizaban la atención de las situaciones más urgentes, particularmente en aquellos sectores donde las calles sufrieron daños que imposibilitaron la circulación. “Hay muchas ",
-            "entre": "",
-            "texto": "Valentín Deniz"
-          }
-        ],
-        "puntos": [
-          [
-            -31.71204004163131,
-            -60.55855622038711
-          ]
-        ]
-      },
-      "fuente_tipo": "noticia",
-      "primera_vez": "2026-12-30T16:05:19.183Z",
-      "ultima_vez_vista": "2026-12-30T16:05:19.183Z",
-      "recuperada": true
     },
     "parana|division los andes|mantenimiento de red cloacal": {
       "item": {
