@@ -1,40 +1,40 @@
 {
-  "last_updated": "2026-12-30T22:01:27.036Z",
-  "timestamp_epoch": 1798668087,
-  "total_noticias": 118,
+  "last_updated": "2026-12-31T02:32:02.968Z",
+  "timestamp_epoch": 1798684322,
+  "total_noticias": 117,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 31
+      "total": 30
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 34
+      "total": 33
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 37
+      "total": 36
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 28
+      "total": 29
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 48
+      "total": 49
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 14
+      "total": 12
     },
     {
       "id": "entre_rios",
@@ -63,6 +63,32 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "En un emotivo acto encabezado por el Gobernador Insfrán y el Vicegobernador Solís, 21 empleados y empleadas legislativas celebraron la finalización del secundario",
+      "resumen": "",
+      "titulo_info": "El gobernador Insfrán y el vicegobernador Solís encabezaron el acto de finalización del secundario de veintiún empleados legislativos",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T02:30:04.262Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/285/en-un-emotivo-acto-encabezado-por-el-gobernador-insfrn-y-el-vicegobernador-sols-21-empleados-y-empleadas-legislativas-celebraron-la-finalizacin-del-secundario",
+      "fuente": "Legislatura Formosa"
+    },
+    {
+      "titulo": "Tras el escandalo en el PAMI, el Gobierno quiere bajar al candidato libertario en Santa Cruz para apoyar la reelección de Claudio Vidal",
+      "resumen": "",
+      "titulo_info": "El Gobierno nacional busca bajar al candidato libertario en Santa Cruz para respaldar la reelección del gobernador Claudio Vidal",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T02:30:03.771Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
     {
       "titulo": "San Pedro: dramático rescate de bomberos para liberar a dos hombres atrapados tras un choque en la ruta nacional 14",
       "resumen": "Con herramientas hidráulicas y bajo condiciones marcadas por las intensas lluvias, nueve efectivos lograron sacar a los ocupantes de un automóvil que quedó con las puertas trabadas. Ambos sufrieron lesiones de gravedad.",
@@ -218,6 +244,19 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/un-diputado-libertario-rompe-con-la-casa-rosada-por-el-acuerdo-electoral-entre-karina-milei-e-nid29122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Balance. El Gobierno cerró su mejor año en el Congreso, con un 70% de leyes propias y un récord en comparación con gestiones anteriores",
+      "resumen": "De las 55 leyes sancionadas en 2026, 39 fueron proyectos del Poder Ejecutivo; fue una cifra superior a la que logró en 2024 y 2025",
+      "titulo_info": "El Poder Ejecutivo aprobó 39 proyectos propios de leyes en el Congreso durante 2026, alcanzando un récord legislativo para la gestión",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-30T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-cerro-su-mejor-ano-en-el-congreso-con-un-70-de-leyes-propias-y-un-record-en-comparacion-nid30122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -1554,59 +1593,6 @@
         "gobierno"
       ],
       "url": "https://www.clarin.com/videos/guillermo-barros-schelotto-asumio-racing-desafio-recuperar-identidad-equipo_3_sSJLqfMcij.html",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Pullaro al personal penitenciario: “Ustedes, cumpliendo la ley, garantizaron el cambio en la seguridad pública de Santa Fe”",
-      "resumen": "El gobernador encabezó en el Paraninfo de la UNL el acto de egreso de los primeros 50 técnicos superiores en Gestión Penitenciaria.",
-      "titulo_info": "El gobernador Pullaro encabezó el acto de egreso de los primeros 50 técnicos superiores en Gestión Penitenciaria en la UNL",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T22:51:27.394Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288314/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "Con una caravana motoquera, Pullaro inauguró 22 kilómetros de pavimento de la ruta 31",
-      "resumen": "El gobernador también habilitó la ampliación del acceso al agua potable en el norte santafesino. Las obras demandaron una inversión provincial superior a los 35.000 millones de pesos y benefician a comunidades de los departamentos Vera y General Obligado.",
-      "titulo_info": "El gobernador Pullaro inauguró veintidós kilómetros de pavimento de la ruta 31 y obras de agua potable en el norte santafesino",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T22:51:27.394Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288307/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
-      "titulo": "En un emotivo acto encabezado por el Gobernador Insfrán y el Vicegobernador Solís, 21 empleados y empleadas legislativas celebraron la finalización del secundario",
-      "resumen": "",
-      "titulo_info": "El gobernador Insfrán y el vicegobernador Solís encabezaron el acto de finalización del secundario de veintiún empleados legislativos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T22:50:05.326Z",
-      "jurisdiccion": "formosa",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.legislaturaformosa.gob.ar/notas/285/en-un-emotivo-acto-encabezado-por-el-gobernador-insfrn-y-el-vicegobernador-sols-21-empleados-y-empleadas-legislativas-celebraron-la-finalizacin-del-secundario",
-      "fuente": "Legislatura Formosa"
-    },
-    {
-      "titulo": "Presupuesto 2027: el Consejo Universitario celebró el aumento de fondos, pero le exigió a Milei que cumpla la ley de financiamiento",
-      "resumen": "",
-      "titulo_info": "El Consejo Universitario celebró el aumento de fondos del Presupuesto 2027 y le exigió a Milei que cumpla la ley de financiamiento",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-23T22:50:04.720Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "",
       "fuente": "Clarín Política"
     }
   ]

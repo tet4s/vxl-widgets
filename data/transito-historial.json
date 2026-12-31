@@ -1,6 +1,226 @@
 {
-  "actualizado": "2026-12-30T22:04:28.375Z",
+  "actualizado": "2026-12-31T02:35:34.599Z",
   "items": {
+    "parana|echeverria~nandu|obra en la via publica": {
+      "item": {
+        "id": "elonce:Barrio Lomas del Golf: vecinos denunciaron calles…",
+        "titulo": "Barrio Lomas del Golf: vecinos denunciaron calles intransitables y reclamaron obras",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-30T00:00:00-03:00",
+        "fecha_raw": "2026-12-30T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Ñandú",
+          "Echeverría"
+        ],
+        "resumen": "Ñandú · Echeverría",
+        "descripcion": "Ñandú · Echeverría",
+        "enlace": "https://www.elonce.com/haciendo-comunidad/barrio-lomas-del-golf-vecinos-denunciaron-calles-intransitables-y-reclamaron-obras.htm",
+        "lat": -31.713061262448658,
+        "lon": -60.49529192519142,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-02-28T03:00:00.000Z",
+          "tipo": "explicita",
+          "detalle": "dos meses desde el 30/12 03:00"
+        },
+        "vigente_hasta": "2027-02-28T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.713061262448658,
+                -60.49529192519142
+              ]
+            ],
+            "calle": "Ñandú",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+            "entre": "",
+            "texto": "Ñandú"
+          },
+          {
+            "puntos": [
+              [
+                -31.717365854285795,
+                -60.48743678599072
+              ]
+            ],
+            "calle": "Echeverría",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "Calles intransitables y preocupación por posibles accidentes Entre los sectores más comprometidos, Rodríguez identificó las intersecciones de El Biguá y Ñandú, y El Biguá en cercanías de calle Echeverría.",
+            "entre": "",
+            "texto": "Echeverría"
+          }
+        ],
+        "puntos": [
+          [
+            -31.713061262448658,
+            -60.49529192519142
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-31T02:35:34.599Z",
+      "ultima_vez_vista": "2026-12-31T02:35:34.599Z",
+      "recuperada": false
+    },
+    "parana|lorenzo anselmi|obra en la via publica": {
+      "item": {
+        "id": "elonce:Vecinos de barrio Brisas del Oeste reclaman por el…",
+        "titulo": "Vecinos de barrio Brisas del Oeste reclaman por el estado de las calles tras las intensas lluvias",
+        "categoria": "obras",
+        "tipo": "obra",
+        "fecha": "2026-12-30T00:00:00-03:00",
+        "fecha_raw": "2026-12-30T00:00:00-03:00",
+        "horario": null,
+        "motivo": "Obra en la vía pública",
+        "franja": "",
+        "calles": [
+          "Lorenzo Anselmi"
+        ],
+        "resumen": "Lorenzo Anselmi",
+        "descripcion": "Lorenzo Anselmi",
+        "enlace": "https://www.elonce.com/haciendo-comunidad/barrio-brisas-del-oeste-parana-reclamo-calles-lluvias.htm",
+        "lat": -31.720628463789026,
+        "lon": -60.557159739086096,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "calle Lorenzo",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2027-01-29T03:00:00.000Z",
+          "tipo": "estimada",
+          "detalle": "estimado: obra (30 días)"
+        },
+        "vigente_hasta": "2027-01-29T03:00:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.720628463789026,
+                -60.557159739086096
+              ]
+            ],
+            "calle": "Lorenzo Anselmi",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Obra en la vía pública",
+            "franja": "",
+            "ctx": "30 de Diciembre de 2026 Las precipitaciones agravaron el deterioro de calle Lorenzo Anselmi.",
+            "entre": "",
+            "texto": "Lorenzo Anselmi"
+          }
+        ],
+        "puntos": [
+          [
+            -31.720628463789026,
+            -60.557159739086096
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-31T02:35:34.599Z",
+      "ultima_vez_vista": "2026-12-31T02:35:34.599Z",
+      "recuperada": false
+    },
+    "parana|juan manuel~padre roberto croce|mantenimiento de red cloacal": {
+      "item": {
+        "id": "elonce:Inundaciones en Puerto Viejo: entre la crecida del…",
+        "titulo": "Inundaciones en Puerto Viejo: entre la crecida del río y las torrenciales lluvias que dejaron casas con 40 centímetros de agua",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-30T00:00:00-03:00",
+        "fecha_raw": "2026-12-30T00:00:00-03:00",
+        "horario": "hasta 40",
+        "motivo": "Mantenimiento de red cloacal",
+        "franja": "",
+        "calles": [
+          "Padre Roberto Croce",
+          "Juan Manuel"
+        ],
+        "resumen": "Padre Roberto Croce · Juan Manuel",
+        "descripcion": "Padre Roberto Croce · Juan Manuel",
+        "enlace": "https://www.elonce.com/parana/inundaciones-en-puerto-viejo-entre-la-crecida-del-rio-y-las-torrenciales-lluvias-que-dejaron-casas-con-40-centimetros-de-agua.htm",
+        "lat": -31.714859428052225,
+        "lon": -60.54007246189847,
+        "sin_ubicacion": false,
+        "localidad": "Paraná",
+        "provincia": "Entre Ríos",
+        "via": "",
+        "km_desde": null,
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-31T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "solo ese día"
+        },
+        "vigente_hasta": "2026-12-31T02:59:00.000Z",
+        "fuente_tipo": "noticia",
+        "segmentos": [
+          {
+            "puntos": [
+              [
+                -31.714859428052225,
+                -60.54007246189847
+              ]
+            ],
+            "calle": "Padre Roberto Croce",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Mantenimiento de red cloacal",
+            "franja": "",
+            "ctx": "Tras el temporal en Paraná, el Municipio concentra la asistencia en los barrios más afectados Durante una recorrida de Elonce por la intersección de las calles Padre Roberto Croce y Juan Manuel de Estrada, en inmediaciones del antiguo acceso al Club de Pescadores, se pudo constatar la magnitud de las inundaciones.",
+            "entre": "",
+            "texto": "Padre Roberto Croce"
+          },
+          {
+            "puntos": [
+              [
+                -31.781134836378577,
+                -60.50549417920175
+              ]
+            ],
+            "calle": "Juan Manuel",
+            "desde": null,
+            "hasta": null,
+            "motivo": "Mantenimiento de red cloacal",
+            "franja": "",
+            "ctx": "Tras el temporal en Paraná, el Municipio concentra la asistencia en los barrios más afectados Durante una recorrida de Elonce por la intersección de las calles Padre Roberto Croce y Juan Manuel de Estrada, en inmediaciones del antiguo acceso al Club de Pescadores, se pudo constatar la magnitud de las inundaciones.",
+            "entre": "",
+            "texto": "Juan Manuel"
+          }
+        ],
+        "puntos": [
+          [
+            -31.714859428052225,
+            -60.54007246189847
+          ]
+        ]
+      },
+      "fuente_tipo": "noticia",
+      "primera_vez": "2026-12-31T02:35:34.600Z",
+      "ultima_vez_vista": "2026-12-31T02:35:34.600Z",
+      "recuperada": false
+    },
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
         "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
@@ -47,7 +267,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "miércoles 30 de diciembre de 2026 23.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "miércoles 30 de diciembre de 2026 17ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -63,7 +283,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "miércoles 30 de diciembre de 2026 23.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "miércoles 30 de diciembre de 2026 17ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -140,6 +360,44 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-03T04:57:23.913Z",
       "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
+      "recuperada": false
+    },
+    "santa fe||desvio de transito": {
+      "item": {
+        "id": "ellitoral:Santa Fe:",
+        "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+        "categoria": "cortes",
+        "tipo": "reduccion",
+        "fecha": "",
+        "fecha_raw": "",
+        "horario": null,
+        "motivo": "Desvío de tránsito",
+        "franja": "",
+        "calles": [],
+        "resumen": "",
+        "descripcion": "",
+        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-informacion-provinciadesantafe-ciudaddesantafe-region-minutoadminuto_0_CcsBhJ6G7K.html",
+        "lat": null,
+        "lon": null,
+        "sin_ubicacion": true,
+        "localidad": "Santa Fe",
+        "provincia": "Santa Fe",
+        "via": "Ruta Provincial 13 · avenida Richieri · Autopista Santa Fe - Rosario · calle Candioti",
+        "km_desde": "15",
+        "km_hasta": null,
+        "vigencia": {
+          "hasta": "2026-12-31T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "boletín del día"
+        },
+        "vigente_hasta": "2026-12-31T02:59:00.000Z",
+        "fuente_tipo": "estado",
+        "segmentos": [],
+        "puntos": null
+      },
+      "fuente_tipo": "estado",
+      "primera_vez": "2026-12-30T22:04:28.375Z",
+      "ultima_vez_vista": "2026-12-30T22:04:28.375Z",
       "recuperada": false
     },
     "parana|larramendi~procesion nautica|mantenimiento de red cloacal": {
@@ -219,45 +477,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-30T16:05:19.183Z",
       "ultima_vez_vista": "2026-12-30T16:05:19.183Z",
-      "recuperada": false
-    },
-    "santa fe||desvio de transito": {
-      "item": {
-        "id": "ellitoral:Santa Fe:",
-        "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
-        "categoria": "cortes",
-        "tipo": "reduccion",
-        "fecha": "",
-        "fecha_raw": "",
-        "horario": null,
-        "motivo": "Desvío de tránsito",
-        "franja": "",
-        "calles": [],
-        "resumen": "",
-        "descripcion": "",
-        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-areametropolitana-informacion-provinciadesantafe-ciudaddesantafe-region-minutoadminuto_0_CcsBhJ6G7K.html",
-        "lat": null,
-        "lon": null,
-        "sin_ubicacion": true,
-        "localidad": "Santa Fe",
-        "provincia": "Santa Fe",
-        "via": "Ruta Provincial 13 · avenida Richieri · Autopista Santa Fe - Rosario · calle Candioti",
-        "km_desde": "15",
-        "km_hasta": null,
-        "vigencia": {
-          "hasta": "2026-12-31T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "boletín del día"
-        },
-        "vigente_hasta": "2026-12-31T02:59:00.000Z",
-        "fuente_tipo": "estado",
-        "segmentos": [],
-        "puntos": null
-      },
-      "fuente_tipo": "estado",
-      "primera_vez": "2026-12-30T22:04:28.375Z",
-      "ultima_vez_vista": "2026-12-30T22:04:28.375Z",
-      "recuperada": false
+      "recuperada": true
     },
     "parana|larramendi~valentin deniz|obra en la via publica": {
       "item": {
