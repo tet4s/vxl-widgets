@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-01T16:38:21.350Z",
-  "timestamp_epoch": 1798821501,
-  "total_noticias": 113,
+  "last_updated": "2027-01-01T22:41:59.918Z",
+  "timestamp_epoch": 1798843319,
+  "total_noticias": 115,
   "window_days": 7,
   "categorias": [
     {
@@ -17,19 +17,19 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 36
+      "total": 37
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 29
+      "total": 30
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 47
+      "total": 49
     },
     {
       "id": "santa_fe",
@@ -63,6 +63,32 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Federico Pinedo renunció como sherpa en el G-20",
+      "resumen": "El canciller Quirno le agradeció su tarea y su “valiosa experiencia”; había sido senador de Pro",
+      "titulo_info": "El excanciller Federico Pinedo renunció a su cargo como sherpa argentino en el G-20 y el ministro Quirno le agradeció su valiosa experiencia",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T22:40:04.229Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "En apuros. Las provincias afrontan 2027 con menos recursos, cuentas ajustadas y presión para gastar más en un año electoral",
+      "resumen": "La caída de las transferencias nacionales y de la recaudación propia redujo el margen fiscal; el desafío de los gobernadores será sostener el equilibrio sin resignar inversión pública",
+      "titulo_info": "Las provincias afrontan el 2027 con ajuste fiscal y menor recaudación, obligadas a sostener el equilibrio sin descuidar la inversión pública",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/las-provincias-afrontan-2027-con-menos-recursos-cuentas-ajustadas-y-presion-para-gastar-en-un-ano-nid01012027/",
+      "fuente": "La Nación Política"
+    },
     {
       "titulo": "DICTAMEN DE MAYORÍA AL PROYECTO DE LEY DE COMBATE CONTRA EL JUEGO ILEGAL",
       "resumen": "",
