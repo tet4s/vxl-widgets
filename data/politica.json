@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-31T18:39:30.576Z",
-  "timestamp_epoch": 1798742370,
+  "last_updated": "2027-01-01T00:21:19.794Z",
+  "timestamp_epoch": 1798762879,
   "total_noticias": 115,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 28
+      "total": 27
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 33
+      "total": 35
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 38
+      "total": 37
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 28
+      "total": 29
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 45
+      "total": 46
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 13
+      "total": 12
     },
     {
       "id": "entre_rios",
       "nombre": "ENTRE RÍOS",
-      "total": 20
+      "total": 19
     },
     {
       "id": "corrientes",
@@ -59,21 +59,60 @@
     {
       "id": "formosa",
       "nombre": "FORMOSA",
-      "total": 2
+      "total": 3
     }
   ],
   "noticias": [
     {
-      "titulo": "Inauguraron el nuevo hospital de Puerto Libertad con modernas instalaciones y equipamiento",
-      "resumen": "El flamante centro asistencial de Nivel I cuenta con consultorios externos, salas de internación y equipamiento de última generación. Durante la jornada, que contó con la presencia del gobernador Hugo Passalacqua, también se entregaron 141 títulos de propiedad y permisos de ocupación a vecinos de distintos barrios.",
-      "titulo_info": "El gobernador Hugo Passalacqua inauguró el nuevo hospital de Nivel I en Puerto Libertad y entregó títulos de propiedad",
+      "titulo": "Día Histórico: se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial",
+      "resumen": "",
+      "titulo_info": "Fue sancionada la ley que declara la necesidad de reforma de la Constitución Provincial en una sesión histórica",
       "titulo_info_src": "llm",
-      "fecha": "2026-12-31T18:37:28.495Z",
+      "fecha": "2027-01-01T00:19:15.101Z",
+      "jurisdiccion": "formosa",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.legislaturaformosa.gob.ar/notas/279/da-histrico-se-sancion-la-ley-que-declara-la-necesidad-de-reforma-de-la-constitucin-provincial",
+      "fuente": "Legislatura Formosa"
+    },
+    {
+      "titulo": "Avanzan las obras de viviendas para familias de la comunidad Mbya Tekoa Peruti",
+      "resumen": "Mediante un trabajo articulado entre el Ministerio de Derechos Humanos, el IPRODHA y la Municipalidad de El Alcázar, se concretó la entrega de una primera vivienda y la segunda se encuentra próxima a finalizar.",
+      "titulo_info": "Avanzan las obras de viviendas para familias de la comunidad Mbya Tekoa Peruti en El Alcázar con una entrega concretada y otra próxima a finalizar",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T00:19:13.614Z",
       "jurisdiccion": "misiones",
       "categorias": [
         "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/31/936933-inauguraron-el-nuevo-hospital-de-puerto-libertad-con-modernas-instalaciones-y-equipamiento",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/31/936975-avanzan-las-obras-de-viviendas-para-familias-de-la-comunidad-mbya-tekoa-peruti",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Problemas para Santilli y Pareja en el armado bonaerense: procesan al candidato de Javier Milei en La Plata por vender lotes para construir countries",
+      "resumen": "",
+      "titulo_info": "Procesan en La Plata a un candidato de Javier Milei por la venta de lotes para countries en el marco del armado bonaerense",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T00:19:14.082Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Mendoza: clausuraron el Hospital Privado tras un brote de meningitis que dejó dos muertos",
+      "resumen": "El Gobierno local confirmó la medida preventiva tras detectar nuevas infecciones y fallas en los controles sanitarios. La institución cuestionó la decisión.",
+      "titulo_info": "El Gobierno de Mendoza clausuró el Hospital Privado tras un brote de meningitis que provocó dos muertes y detectó fallas sanitarias",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T00:19:13.614Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/31/936999-mendoza-clausuraron-el-hospital-privado-tras-un-brote-de-meningitis-que-dejo-dos-muertos",
       "fuente": "Territorio Digital"
     },
     {
@@ -90,6 +129,32 @@
       "fuente": "Clarín Política"
     },
     {
+      "titulo": "Inauguraron el nuevo hospital de Puerto Libertad con modernas instalaciones y equipamiento",
+      "resumen": "El flamante centro asistencial de Nivel I cuenta con consultorios externos, salas de internación y equipamiento de última generación. Durante la jornada, que contó con la presencia del gobernador Hugo Passalacqua, también se entregaron 141 títulos de propiedad y permisos de ocupación a vecinos de distintos barrios.",
+      "titulo_info": "El gobernador Hugo Passalacqua inauguró el nuevo hospital de Nivel I en Puerto Libertad y entregó títulos de propiedad",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T18:37:28.495Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/31/936933-inauguraron-el-nuevo-hospital-de-puerto-libertad-con-modernas-instalaciones-y-equipamiento",
+      "fuente": "Territorio Digital"
+    },
+    {
+      "titulo": "Un ciclo histórico terminado\". El diplomático Federico Pinedo renunció como sherpa en el G-20",
+      "resumen": "El canciller Quirno le agradeció su tarea y su “valiosa experiencia”; había sido senador de Pro",
+      "titulo_info": "El diplomático Federico Pinedo renunció a su cargo como sherpa en el G-20 y fue despedido por el canciller Quirno",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+      "fuente": "La Nación Política"
+    },
+    {
       "titulo": "Alianza estratégica\". Milei se comunicó con el nuevo primer ministro de Israel a tres semanas de la salida de Netanhayu",
       "resumen": "Ambos mantuvieron una conversación y tocaron temas como la lucha contra el terrorismo, antisemitismo y la soberanía de las Islas Malvinas",
       "titulo_info": "Javier Milei mantuvo una conversación con el nuevo primer ministro de Israel sobre terrorismo, antisemitismo y Malvinas",
@@ -100,6 +165,20 @@
         "gobierno"
       ],
       "url": "https://www.lanacion.com.ar/politica/milei-hablo-con-el-nuevo-primer-ministro-de-israel-tras-la-salida-de-netanyahu-nid31122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Elecciones 2027. El intendente de Posadas desafía al gobernador Passalacqua: “Misiones necesita cambiar su rumbo”",
+      "resumen": "Leonardo Stelatto encamina su candidatura para disputar el máximo sillón provincial; habla de un “gran acuerdo” para enfrentar los “problemas que esperan soluciones”",
+      "titulo_info": "El intendente de Posadas Leonardo Stelatto encamina su candidatura para disputar la gobernación de Misiones en 2027",
+      "titulo_info_src": "llm",
+      "fecha": "2026-12-31T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno",
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-intendente-de-posadas-desafia-al-gobernador-passalacqua-misiones-necesita-cambiar-su-rumbo-nid31122026/",
       "fuente": "La Nación Política"
     },
     {
@@ -182,19 +261,6 @@
       "fuente": "Territorio Digital"
     },
     {
-      "titulo": "Entre Ríos cerró 2026 con más de 700 agentes capacitados en Ley Yolanda",
-      "resumen": "",
-      "titulo_info": "Entre Ríos finalizó 2026 con más de setecientos agentes capacitados en la Ley Yolanda",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-30T21:59:35.599Z",
-      "jurisdiccion": "entre_rios",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "/noticias/2026/12/30/484698-entre-rios-cerro-2026-con-mas-de-700-agentes-capacitados-en-ley-yolanda",
-      "fuente": "APF Digital"
-    },
-    {
       "titulo": "Sin oferta oficial, la paritaria estatal nacional pasó a cuarto intermedio y ATE anticipó un 2027 conflictivo",
       "resumen": "",
       "titulo_info": "La paritaria estatal nacional pasó a cuarto intermedio sin oferta oficial y ATE anticipó un año conflictivo",
@@ -234,16 +300,16 @@
       "fuente": "Clarín Política"
     },
     {
-      "titulo": "Extienden los plazos para votar el Presupuesto Participativo 2026 en Posadas",
-      "resumen": "La votación presencial estará disponible hasta el 30 de diciembre en las 11 delegaciones municipales. En tanto, la modalidad online se extenderá hasta el 4 de enero a través de Muni Digital.",
-      "titulo_info": "Posadas extiende hasta enero la votación del Presupuesto Participativo 2026",
+      "titulo": "Habilitaron la inscripción para ser autoridad de mesa en las elecciones 2027 en Misiones",
+      "resumen": "El Tribunal Electoral abrió el registro de postulantes para presidente y vicepresidentes de mesa de cara a los comicios del 4 de abril. Se pagarán $70.000 por la tarea y habrá un adicional de $20.000 para quienes completen y aprueben la capacitación.",
+      "titulo_info": "Misiones abre inscripción para autoridades de mesa de elecciones 2027 con pago y capacitación",
       "titulo_info_src": "llm",
       "fecha": "2026-12-30T15:59:27.072Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "gobierno"
+        "elecciones"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/30/936573-extienden-los-plazos-para-votar-el-presupuesto-participativo-2026-en-posadas",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/30/936564-habilitaron-la-inscripcion-para-ser-autoridad-de-mesa-en-las-elecciones-2027-en-misiones",
       "fuente": "Territorio Digital"
     },
     {
@@ -273,16 +339,16 @@
       "fuente": "APF Digital"
     },
     {
-      "titulo": "Habilitaron la inscripción para ser autoridad de mesa en las elecciones 2027 en Misiones",
-      "resumen": "El Tribunal Electoral abrió el registro de postulantes para presidente y vicepresidentes de mesa de cara a los comicios del 4 de abril. Se pagarán $70.000 por la tarea y habrá un adicional de $20.000 para quienes completen y aprueben la capacitación.",
-      "titulo_info": "Misiones abre inscripción para autoridades de mesa de elecciones 2027 con pago y capacitación",
+      "titulo": "Un camión cargado con tablones de madera volcó sobre la ruta provincial 211",
+      "resumen": "El vehículo de gran porte circulaba en sentido El Alcázar–Dos de Mayo cuando su conductor perdió el control.",
+      "titulo_info": "Camión con tablones de madera volcó en la ruta provincial 211",
       "titulo_info_src": "llm",
       "fecha": "2026-12-30T15:59:27.072Z",
       "jurisdiccion": "misiones",
       "categorias": [
-        "elecciones"
+        "obras"
       ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/30/936564-habilitaron-la-inscripcion-para-ser-autoridad-de-mesa-en-las-elecciones-2027-en-misiones",
+      "url": "https://www.territoriodigital.com/noticias/2026/12/29/936447-un-camion-cargado-con-tablones-de-madera-volco-sobre-la-ruta-provincial-211",
       "fuente": "Territorio Digital"
     },
     {
@@ -298,19 +364,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/san-isidro-el-intendente-lanus-impulsa-una-investigacion-contra-posse-por-viviendas-inconclusas-nid28122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Un camión cargado con tablones de madera volcó sobre la ruta provincial 211",
-      "resumen": "El vehículo de gran porte circulaba en sentido El Alcázar–Dos de Mayo cuando su conductor perdió el control.",
-      "titulo_info": "Camión con tablones de madera volcó en la ruta provincial 211",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-30T15:59:27.072Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/29/936447-un-camion-cargado-con-tablones-de-madera-volco-sobre-la-ruta-provincial-211",
-      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Un diputado libertario rompe con la Casa Rosada por el acuerdo electoral entre Karina Milei e Ignacio Torres en Chubut",
@@ -1231,19 +1284,6 @@
       "fuente": "Gobierno de Santa Fe"
     },
     {
-      "titulo": "Alivio fiscal: en 2026 Santa Fe ya devolvió casi $ 9.500 millones a los contribuyentes de la provincia por saldos a favor de Ingresos Brutos",
-      "resumen": "El Gobierno Provincial amplió en noviembre el importe para que los contribuyentes puedan solicitar la devolución de saldos a favor de Ingresos Brutos a $ 15 millones mensuales.",
-      "titulo_info": "El Gobierno Provincial devolvió casi 9.500 millones de pesos a contribuyentes santafesinos por saldos a favor de Ingresos Brutos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-27T08:43:04.656Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.santafe.gob.ar/noticias/noticia/288199/",
-      "fuente": "Gobierno de Santa Fe"
-    },
-    {
       "titulo": "Puerto Esperanza: el municipio y la Cooperativa coordinan acciones por la calidad del agua potable",
       "resumen": "Tras los reclamos vecinales por la presencia de turbidez en la red y la baja presión provocada por las altas temperaturas, el intendente Horacio Zarza convocó a una mesa de trabajo con el Consejo de Administración de la Cooperativa de Servicios Públicos Esperanza Ltda. En paralelo, la entidad activó cortes programados de cuatro horas para recuperar cisternas y tanques",
       "titulo_info": "El municipio de Puerto Esperanza y la Cooperativa de Servicios Públicos coordinan acciones mediante una mesa de trabajo para solucionar los problemas de agua potable",
@@ -1281,19 +1321,6 @@
       ],
       "url": "https://misiones.gob.ar/el-gobierno-de-misiones-moviliza-recursos-necesarios-para-recuperar-el-servicio-de-agua-potable-en-obera/",
       "fuente": "Gobierno de Misiones"
-    },
-    {
-      "titulo": "El Gobierno cubrió 200 vacantes judiciales en 2026 y va por 100 cargos más en el año electoral",
-      "resumen": "",
-      "titulo_info": "El gobierno cubrió 200 vacantes judiciales en 2026 y proyecta 100 cargos más en el año electoral",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-27T01:24:05.077Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
     },
     {
       "titulo": "Tras las críticas de Milei y en la previa al año electoral, Villarruel dio un mensaje navideño y habló de “momentos de incertidumbre”",
@@ -1543,32 +1570,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/polemica-en-mendoza-por-cambios-a-la-ley-de-acceso-a-la-informacion-publica-nid25122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Misiones. El intendente de Posadas se anota en la pelea por la gobernación y complica a Passalacqua",
-      "resumen": "Leonardo “Lalo” Stelatto arma un frente para competir en 2027 que podría incluir al exsuboficial Ramón Amarilla y a peronistas; la sombra de Rovira en el reordenamiento del tablero de la provincia",
-      "titulo_info": "El intendente de Posadas Leonardo Stelatto armó un frente para competir por la gobernación en 2027, un proyecto que fue presentado para disputar el armado provincial",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-25T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/misiones-el-intendente-de-posadas-se-anota-en-la-pelea-por-la-gobernacion-y-complica-a-passalacqua-nid25122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "DICTAMEN DE MAYORÍA AL PROYECTO DE LEY DE COMBATE CONTRA EL JUEGO ILEGAL",
-      "resumen": "",
-      "titulo_info": "Emitieron dictamen de mayoría al proyecto de ley de combate contra el juego ilegal en la legislatura",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-25T05:47:31.919Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/webjuegoilegal151226a.jpeg",
-      "fuente": "Diputados Nación"
     }
   ]
 }

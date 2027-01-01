@@ -1,44 +1,6 @@
 {
-  "actualizado": "2026-12-31T18:42:41.535Z",
+  "actualizado": "2027-01-01T00:24:23.534Z",
   "items": {
-    "santa fe||": {
-      "item": {
-        "id": "ellitoral:Santa Fe:2026-12-31",
-        "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
-        "categoria": "cortes",
-        "tipo": "corte_total",
-        "fecha": "2026-12-31T11:45:00-03:00",
-        "fecha_raw": "2026-12-31T11:45:00-03:00",
-        "horario": null,
-        "motivo": "",
-        "franja": "",
-        "calles": [],
-        "resumen": "",
-        "descripcion": "",
-        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-region-informacion-areametropolitana-ciudaddesantafe_0_lWQ8L2iTuE.html",
-        "lat": null,
-        "lon": null,
-        "sin_ubicacion": true,
-        "localidad": "Santa Fe",
-        "provincia": "Santa Fe",
-        "via": "Autopista Rosario - Santa · autopista desde RP91 hacia Santa",
-        "km_desde": "31",
-        "km_hasta": "34.",
-        "vigencia": {
-          "hasta": "2027-01-01T02:59:00.000Z",
-          "tipo": "diaria",
-          "detalle": "boletín del día"
-        },
-        "vigente_hasta": "2027-01-01T02:59:00.000Z",
-        "fuente_tipo": "estado",
-        "segmentos": [],
-        "puntos": null
-      },
-      "fuente_tipo": "estado",
-      "primera_vez": "2026-12-31T18:42:41.535Z",
-      "ultima_vez_vista": "2026-12-31T18:42:41.535Z",
-      "recuperada": false
-    },
     "parana|montevideo~paraguay|obra en la via publica": {
       "item": {
         "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
@@ -85,7 +47,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "jueves 31 de diciembre de 2026 15ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "jueves 31 de diciembre de 2026 21.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Paraguay"
           },
@@ -101,7 +63,7 @@
             "hasta": null,
             "motivo": "Obra en la vía pública",
             "franja": "",
-            "ctx": "jueves 31 de diciembre de 2026 15ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+            "ctx": "jueves 31 de diciembre de 2026 21.9ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
             "entre": "",
             "texto": "Montevideo"
           }
@@ -116,7 +78,7 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-11-19T21:29:16.198Z",
       "ultima_vez_vista": "2026-11-19T21:29:16.198Z",
-      "recuperada": true
+      "recuperada": false
     },
     "parana|25 de mayo|mantenimiento de red cloacal": {
       "item": {
@@ -180,7 +142,45 @@
       "fuente_tipo": "noticia",
       "primera_vez": "2026-12-03T04:57:23.913Z",
       "ultima_vez_vista": "2026-12-03T04:57:23.913Z",
-      "recuperada": true
+      "recuperada": false
+    },
+    "santa fe||": {
+      "item": {
+        "id": "ellitoral:Santa Fe:2026-12-31",
+        "titulo": "El tránsito en la provincia de Santa Fe; la información minuto a minuto",
+        "categoria": "cortes",
+        "tipo": "corte_total",
+        "fecha": "2026-12-31T11:45:00-03:00",
+        "fecha_raw": "2026-12-31T11:45:00-03:00",
+        "horario": null,
+        "motivo": "",
+        "franja": "",
+        "calles": [],
+        "resumen": "",
+        "descripcion": "",
+        "enlace": "https://www.ellitoral.com/area-metropolitana/transito-santafe-region-informacion-areametropolitana-ciudaddesantafe_0_lWQ8L2iTuE.html",
+        "lat": null,
+        "lon": null,
+        "sin_ubicacion": true,
+        "localidad": "Santa Fe",
+        "provincia": "Santa Fe",
+        "via": "Autopista Rosario - Santa · autopista desde RP91 hacia Santa",
+        "km_desde": "31",
+        "km_hasta": "34.",
+        "vigencia": {
+          "hasta": "2027-01-01T02:59:00.000Z",
+          "tipo": "diaria",
+          "detalle": "boletín del día"
+        },
+        "vigente_hasta": "2027-01-01T02:59:00.000Z",
+        "fuente_tipo": "estado",
+        "segmentos": [],
+        "puntos": null
+      },
+      "fuente_tipo": "estado",
+      "primera_vez": "2026-12-31T18:42:41.535Z",
+      "ultima_vez_vista": "2026-12-31T18:42:41.535Z",
+      "recuperada": false
     },
     "parana|reconquista|obra en la via publica": {
       "item": {
