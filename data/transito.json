@@ -1,9 +1,84 @@
 {
-  "timestamp": "2027-01-01T08:09:56.112Z",
-  "timestamp_epoch": 1798790996,
+  "timestamp": "2027-01-01T16:41:20.066Z",
+  "timestamp_epoch": 1798821680,
   "source": "vxl-transito-ar",
-  "cantidad": 13,
+  "cantidad": 14,
   "items": [
+    {
+      "id": "elonce:Circulaba a contramano por una calle de Concordia:…",
+      "titulo": "Circulaba a contramano por una calle de Concordia: tenía 1,37 gramos de alcohol en sangre",
+      "categoria": "cortes",
+      "tipo": "corte_total",
+      "fecha": "2027-01-01T00:00:00-03:00",
+      "fecha_raw": "2027-01-01T00:00:00-03:00",
+      "horario": null,
+      "motivo": "Obra en la vía pública",
+      "franja": "",
+      "calles": [
+        "de Concordia",
+        "Urdinarrain"
+      ],
+      "resumen": "de Concordia · Urdinarrain",
+      "descripcion": "de Concordia · Urdinarrain",
+      "enlace": "https://www.elonce.com/policiales/circulaba-a-contramano-por-una-calle-de-concordia-tenia-1-37-gramos-de-alcohol-en-sangre.htm",
+      "lat": -31.73261313618712,
+      "lon": -60.53847829926254,
+      "sin_ubicacion": false,
+      "localidad": "Paraná",
+      "provincia": "Entre Ríos",
+      "via": "",
+      "km_desde": null,
+      "km_hasta": null,
+      "vigencia": {
+        "hasta": "2027-01-02T02:59:00.000Z",
+        "tipo": "diaria",
+        "detalle": "solo ese día"
+      },
+      "vigente_hasta": "2027-01-02T02:59:00.000Z",
+      "fuente_tipo": "noticia",
+      "segmentos": [
+        {
+          "puntos": [
+            [
+              -31.73261313618712,
+              -60.53847829926254
+            ]
+          ],
+          "calle": "de Concordia",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Más tarde Aceptar {{dayName}} {{day}} de {{monthName}} de {{year}} En Vivo Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Registrarme Iniciar sesión Vivo Ingrese palabra o frase a buscar Hablar Últimas noticias Paraná Policiales Política Sociedad Internacionales Deportes Economía Espectáculos Haciendo Comunidad Impulso Empresarial La Cocina del ",
+          "entre": "",
+          "texto": "de Concordia"
+        },
+        {
+          "puntos": [
+            [
+              -31.74180467759163,
+              -60.5142944090301
+            ]
+          ],
+          "calle": "Urdinarrain",
+          "desde": null,
+          "hasta": null,
+          "motivo": "Obra en la vía pública",
+          "franja": "",
+          "ctx": "Personal de Tránsito Municipal realizó el test de alcoholemia y dispuso la retención del vehículo. n automovilista fue interceptado durante la mañana de este viernes 1 de enero en Concordia luego de ser detectado mientras circulaba a contramano por calle Urdinarrain.",
+          "vence": "2027-01-02T02:59:00.000Z",
+          "vigencia": "diaria",
+          "entre": "",
+          "texto": "Urdinarrain"
+        }
+      ],
+      "puntos": [
+        [
+          -31.73261313618712,
+          -60.53847829926254
+        ]
+      ]
+    },
     {
       "id": "bing-apf-obras:Realizan obras en las redes de agua y cloaca sobre…",
       "titulo": "Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná",
@@ -49,7 +124,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "viernes 1 de enero de 2027 15.5ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "viernes 1 de enero de 2027 25.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Paraguay"
         },
@@ -65,7 +140,7 @@
           "hasta": null,
           "motivo": "Obra en la vía pública",
           "franja": "",
-          "ctx": "viernes 1 de enero de 2027 15.5ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
+          "ctx": "viernes 1 de enero de 2027 25.2ºc | Paraná Menu Primera Plana Provinciales Políticas Municipales Policiales Judiciales Nacionales Interés General Internacionales Buscar Buscar X Municipales Realizan obras en las redes de agua y cloaca sobre calle Pellegrini de Paraná Personal municipal trabaja en el tramo comprendido entre calles Paraguay y Montevideo.",
           "entre": "",
           "texto": "Montevideo"
         }

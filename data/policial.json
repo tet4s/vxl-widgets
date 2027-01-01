@@ -1,13 +1,13 @@
 {
-  "last_updated": "2027-01-01T08:07:55.791Z",
-  "timestamp_epoch": 1798790875,
+  "last_updated": "2027-01-01T16:39:11.182Z",
+  "timestamp_epoch": 1798821551,
   "total_noticias": 60,
   "window_days": 5,
   "categorias": [
     {
       "id": "accidentes",
       "nombre": "ACCIDENTES",
-      "total": 13
+      "total": 11
     },
     {
       "id": "allanamientos",
@@ -17,7 +17,7 @@
     {
       "id": "detenciones",
       "nombre": "DETENCIONES",
-      "total": 11
+      "total": 10
     },
     {
       "id": "causas",
@@ -27,48 +27,26 @@
     {
       "id": "hechos",
       "nombre": "HECHOS",
-      "total": 17
+      "total": 20
     }
   ],
   "noticias": [
     {
-      "titulo": "Roban plata de un negocio en Federación e imputan a un menor",
+      "titulo": "Niegan la domiciliaria a Néstor Pavón, condenado por el crimen de Micaela García",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/robaron-150-000-de-un-comercio-en-federacion-un-menor-supeditado-a-la-causa-y-secuestro-de-ropa.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
-      "fuente": "Elonce",
-      "lugar": "Federación",
-      "categorias": [
-        "allanamientos"
-      ]
-    },
-    {
-      "titulo": "Una mujer mayor está grave tras ser atropellada en Concepción del Uruguay",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/una-adulta-mayor-sufrio-heridas-graves-tras-ser-atropellada-en-concepcion-del-uruguay-volo-por-el-aire.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
+      "url": "https://www.elonce.com/policiales/rechazaron-la-prision-domiciliaria-de-nestor-pavon-condenado-por-el-femicidio-de-micaela-garcia.htm",
+      "fecha": "2027-01-01T16:38:21.933Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
-        "accidentes"
+        "causas"
       ]
     },
     {
-      "titulo": "Hallan a un hombre gravemente herido en la autovía en Federación",
+      "titulo": "Mataron a un hombre a puñaladas en el barrio El Perejil",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/hallaron-a-un-hombre-gravemente-herido-sobre-la-autovia-en-federacion-habria-sido-atropellado.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
-      "fuente": "Elonce",
-      "lugar": "Federación",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
-      "titulo": "Rescatan a un hombre de 74 años arrastrado por la corriente de un arroyo",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/rescataron-a-un-hombre-de-74-anos-que-fue-arrastrado-por-la-corriente-de-un-arroyo-crecido.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
+      "url": "https://www.elonce.com/policiales/un-hombre-fue-asesinado-tras-sufrir-una-herida-de-arma-blanca-en-barrio-el-perejil.htm",
+      "fecha": "2027-01-01T16:38:21.933Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -76,10 +54,21 @@
       ]
     },
     {
-      "titulo": "Un motociclista muere al golpearle un poste en la cabeza en pleno viaje",
+      "titulo": "Se incendió una casa en Crespo y seis dotaciones de bomberos apagaron el fuego",
       "descripcion": "",
-      "url": "https://www.elonce.com/policiales/un-motociclista-murio-tras-caerle-un-poste-en-la-cabeza-mientras-viajaba-con-su-hija.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
+      "url": "https://www.elonce.com/policiales/voraz-incendio-en-una-vivienda-de-crespo-seis-dotaciones-de-bomberos-trabajaron-para-controlar-las-llamas.htm",
+      "fecha": "2027-01-01T16:38:21.933Z",
+      "fuente": "Elonce",
+      "lugar": "Crespo",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Una mujer mayor está grave tras ser atropellada en Concepción del Uruguay",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/una-adulta-mayor-sufrio-heridas-graves-tras-ser-atropellada-en-concepcion-del-uruguay-volo-por-el-aire.htm",
+      "fecha": "2027-01-01T16:38:21.933Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -87,21 +76,54 @@
       ]
     },
     {
-      "titulo": "Caso Airaldi: el expolicía Coronel seguirá preso en su casa",
+      "titulo": "Encuentran a un hombre gravemente herido en la autovía de Federación tras un choque",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/hallaron-a-un-hombre-gravemente-herido-sobre-la-autovia-en-federacion-habria-sido-atropellado.htm",
+      "fecha": "2027-01-01T16:38:21.933Z",
+      "fuente": "Elonce",
+      "lugar": "Federación",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "Rescatan a un jubilado de 74 años que fue arrastrado por la corriente de un arroyo",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/rescataron-a-un-hombre-de-74-anos-que-fue-arrastrado-por-la-corriente-de-un-arroyo-crecido.htm",
+      "fecha": "2027-01-01T16:38:21.933Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Un motociclista murió al caerle un poste en la cabeza cuando viajaba con su hija",
+      "descripcion": "",
+      "url": "https://www.elonce.com/policiales/un-motociclista-murio-tras-caerle-un-poste-en-la-cabeza-mientras-viajaba-con-su-hija.htm",
+      "fecha": "2027-01-01T16:38:21.933Z",
+      "fuente": "Elonce",
+      "lugar": "",
+      "categorias": [
+        "accidentes"
+      ]
+    },
+    {
+      "titulo": "El expolicía Roberto Coronel sigue con prisión domiciliaria en la causa Airaldi",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/caso-airaldi-el-expolicia-roberto-coronel-continuara-su-condena-bajo-prision-domiciliaria.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
+      "fecha": "2027-01-01T16:38:21.933Z",
       "fuente": "Elonce",
-      "lugar": "Seguí",
+      "lugar": "",
       "categorias": [
         "causas"
       ]
     },
     {
-      "titulo": "Detienen a tres menores de 15 y 16 años por una balacera en Paraná",
+      "titulo": "Detienen a tres adolescentes de 15 y 16 años tras una balacera en Paraná",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/balacera-en-parana-detuvieron-a-tres-adolescentes.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
+      "fecha": "2027-01-01T16:38:21.933Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -109,10 +131,10 @@
       ]
     },
     {
-      "titulo": "Un hombre se pelea con ladrones en un asalto en Villaguay y uno termina internado",
+      "titulo": "Un vecino se peleó con dos ladrones en Villaguay y uno terminó internado",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/violento-asalto-en-villaguay-dos-detenidos-y-un-arma-secuestrada.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
+      "fecha": "2027-01-01T16:38:21.933Z",
       "fuente": "Elonce",
       "lugar": "Villaguay",
       "categorias": [
@@ -120,10 +142,10 @@
       ]
     },
     {
-      "titulo": "Siete vehículos chocan en cadena en un múltiple siniestro en la Autovía 12",
+      "titulo": "Siete vehículos chocaron en cadena en un múltiple accidente en la Autovía 12",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/choque-multiple-en-la-autovia-12-siete-vehiculos-involucrados.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
+      "fecha": "2027-01-01T16:38:21.933Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -131,10 +153,10 @@
       ]
     },
     {
-      "titulo": "Cuatro detenidos y un arma secuestrada por robos en Paraná",
+      "titulo": "Cuatro detenidos y un arma secuestrada tras varios robos en Paraná",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/cuatro-detenidos-tras-distintos-procedimientos-policiales-en-parana.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
+      "fecha": "2027-01-01T16:38:21.933Z",
       "fuente": "Elonce",
       "lugar": "Paraná",
       "categorias": [
@@ -142,21 +164,10 @@
       ]
     },
     {
-      "titulo": "Choque entre un auto y una camioneta en la Autovía 12 dejó tres heridos",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/choque-en-la-autovia-12-tres-personas-resultaron-heridas.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
-      "fuente": "Elonce",
-      "lugar": "",
-      "categorias": [
-        "accidentes"
-      ]
-    },
-    {
       "titulo": "La querella celebró la detención de Ruiz Orrico y habló de la demanda civil",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/caso-ruiz-orrico-arcusin-hablo-de-la-condena-y-la-demanda-civil.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
+      "fecha": "2027-01-01T16:38:21.933Z",
       "fuente": "Elonce",
       "lugar": "",
       "categorias": [
@@ -167,7 +178,7 @@
       "titulo": "Cinco familiares de Concordia irán a juicio por el crimen de Jessica Bravo",
       "descripcion": "",
       "url": "https://www.elonce.com/policiales/crimen-de-jessica-bravo-cinco-acusados-iran-a-juicio-por-jurados.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
+      "fecha": "2027-01-01T16:38:21.933Z",
       "fuente": "Elonce",
       "lugar": "Concordia",
       "categorias": [
@@ -175,14 +186,47 @@
       ]
     },
     {
-      "titulo": "Pidieron elevar a juicio la causa por el femicidio de Daiana Mendieta y Brondino sigue preso",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/femicidio-de-daiana-mendieta-pidieron-la-elevacion-a-juicio-y-brondino-seguira-detenido.htm",
-      "fecha": "2027-01-01T08:07:06.913Z",
-      "fuente": "Elonce",
-      "lugar": "Seguí",
+      "titulo": "Mataron a un hombre de 45 años en Paraná e investigan a un adolescente",
+      "descripcion": "La víctima tenía 45 años y había intentado separar a los dos hombres que se peleaban en el barrio El Perejil, de Paraná. El detenido está en la División Minoridad. El caso está a cargo de la fiscal Sonia Vives.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2027/01/01/un-hombre-fue-asesinado-y-detuvieron-un-adolescente-en-medio-de-un-conflicto-con-un-prestamista-colombiano",
+      "fecha": "2027-01-01T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "Paraná",
       "categorias": [
         "detenciones"
+      ]
+    },
+    {
+      "titulo": "Hallaron 68 medias reses en un frigorífico allanado en San Fernando",
+      "descripcion": "En el marco de una investigación judicial por presunta estafa, se realizaron dos procedimientos en el Frigorífico Ecocarnes S.A., en San Fernando. Uno de los allanamientos permitió localizar 68 medias reses pertenecientes a una tropa identificada a nombre de Ramiro Núñez.",
+      "url": "https://www.analisisdigital.com.ar/policiales/2027/01/01/la-policia-allano-un-frigorifico-en-san-fernando-por-una-causa-de-presunta-estafa-y-hallaron-68-medias-reses",
+      "fecha": "2027-01-01T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "allanamientos"
+      ]
+    },
+    {
+      "titulo": "Detuvieron a un joven y a un adolescente armados en la vía pública",
+      "descripcion": "Los procedimientos fueron realizados por el Comando Radioeléctrico en distintos puntos de la ciudad. Uno de los detenidos tiene 22 años y el otro 14. Este último tenía un arma de grueso calibre.",
+      "url": "https://www.ellitoral.com/sucesos/policia-aprehendio-joven-adolescente-armados-revolveres-revolver-grueso-calibre-adolescente-joven-menordeedad_0_Z4LnOxKkg1.html",
+      "fecha": "2027-01-01T11:07:57.000Z",
+      "fuente": "El Litoral",
+      "lugar": "",
+      "categorias": [
+        "hechos"
+      ]
+    },
+    {
+      "titulo": "Rescataron a un hombre de 74 años arrastrado por un arroyo en Concordia",
+      "descripcion": "El vecino intentó cruzar con su camioneta un puente sobre el arroyo Yeruá, en la zona de Nueva Escocia, cuando fue sorprendido por la crecida. La Policía lo encontró a unos 80 metros del lugar, aferrado a las ramas de los árboles. Fue rescatado consciente y sin lesiones.",
+      "url": "https://www.ellitoral.com/sucesos/concordia-arroyoyerua-entrerios-rescate-nuevaescocia-precipitaciones-autovia14-litoral_0_9XIYrwqx61.html",
+      "fecha": "2027-01-01T10:51:51.000Z",
+      "fuente": "El Litoral",
+      "lugar": "Concordia",
+      "categorias": [
+        "hechos"
       ]
     },
     {
@@ -197,7 +241,7 @@
       ]
     },
     {
-      "titulo": "Prisión preventiva para un hombre de San Gregorio por enviar videos de abuso infantil",
+      "titulo": "Dictaron prisión preventiva a un hombre de 34 años de San Gregorio por enviar videos de abuso infantil",
       "descripcion": "Tiene 34 años y tiene domicilio en San Gregorio. La investigación se originó a partir de un reporte informático nacional y derivó en el secuestro de seis celulares.",
       "url": "https://www.ellitoral.com/sucesos/prision-preventiva-hombre-acusado-enviar-videos-abuso-sexual-infantil_0_cJEqbQA0xt.html",
       "fecha": "2026-12-31T22:03:05.000Z",
@@ -208,7 +252,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a un hombre armado con un machete y una cuchilla que maltrataba a su pareja",
+      "titulo": "Detuvieron a un hombre armado con un machete y una cuchilla que maltrataba a su pareja en una casa",
       "descripcion": "El procedimiento ocurrió este miércoles en una vivienda de Edmundo Rosas al 8100, luego de un aviso a la Central de Emergencias 911. Intervino el Comando Radioeléctrico y se secuestraron las armas blancas.",
       "url": "https://www.ellitoral.com/sucesos/detuvieron-hombre-maltrataba-pareja-armado-machete-cuchilla_0_j9HWqsLYZy.html",
       "fecha": "2026-12-31T18:54:15.000Z",
@@ -252,18 +296,7 @@
       ]
     },
     {
-      "titulo": "Condenaron a una mujer y a un hombre por intentar matar a un vecino en Navidad",
-      "descripcion": "Camila Joana Zárate y Alejandro Daniel Tolosa, ambos de 27 años, recibieron penas de prisión efectiva, tras un juicio oral por el ataque con armas blancas ocurrido el 25 de diciembre de 2020.",
-      "url": "https://www.ellitoral.com/sucesos/mujer-hombre-condenados-tratar-intento-homicidio-matar-vecino-navidad-tostado_0_BNg0igxeUC.html",
-      "fecha": "2026-12-31T18:07:00.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "causas"
-      ]
-    },
-    {
-      "titulo": "Confirman las preventivas por los 842 kilos de cocaína ingresados en avionetas",
+      "titulo": "La Cámara ratificó las preventivas por el contrabando de 842 kilos de cocaína traída en avionetas",
       "descripcion": "La organización utilizaba avionetas procedentes de Bolivia para ingresar estupefacientes al país y trasladarlos por tierra. Este martes se entregó en Santa Fe otro de los investigados, mientras que un ciudadano paraguayo continúa prófugo.",
       "url": "https://www.ellitoral.com/sucesos/camara-ratifico-prisiones-preventivas-cargamento-842-kilos-cocaina-santafe-nuevo-detenido-arcotrafico-avionetas_0_LdQixCxGag.html",
       "fecha": "2026-12-31T17:11:02.000Z",
@@ -292,7 +325,7 @@
       "fuente": "El Litoral",
       "lugar": "",
       "categorias": [
-        "causas"
+        "detenciones"
       ]
     },
     {
@@ -334,7 +367,7 @@
       "url": "https://www.ellitoral.com/sucesos/seguiran-prision-oficial-pdi-civil-acusados-filtrar-informacion-delincuentes_0_QvL7Naj7Ig.html",
       "fecha": "2026-12-30T21:00:51.000Z",
       "fuente": "El Litoral",
-      "lugar": "Seguí",
+      "lugar": "",
       "categorias": [
         "hechos"
       ]
@@ -428,7 +461,18 @@
       ]
     },
     {
-      "titulo": "Rechazan la excarcelación de Daniel Rosatelli en una causa por narcotráfico",
+      "titulo": "Pidieron elevar a juicio a Brondino por el femicidio de Mendieta en Mansilla",
+      "descripcion": "",
+      "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/30/pidieron-llevar-juicio-brondino-por-el-femicidio-de-mendieta-en-mansilla",
+      "fecha": "2026-12-30T15:00:00.000Z",
+      "fuente": "Análisis Digital",
+      "lugar": "",
+      "categorias": [
+        "causas"
+      ]
+    },
+    {
+      "titulo": "Rechazaron la excarcelación y la domiciliaria a Daniel Rosatelli en una causa por narcotráfico",
       "descripcion": "",
       "url": "https://www.analisisdigital.com.ar/judiciales/2026/12/30/rechazan-la-excarcelacion-y-la-prision-domiciliaria-de-daniel-rosatelli-en-la-causa-por-narcotrafico",
       "fecha": "2026-12-30T15:00:00.000Z",
@@ -538,18 +582,7 @@
       ]
     },
     {
-      "titulo": "Dictaron 90 días de preventiva al acusado de matar a su ex en San José",
-      "descripcion": "El juez de Garantías de Colón Jesús Penayo Amaya dispuso la prisión preventiva por 90 días para Iván Nicolás Íbalo, único acusado.",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/dictaron-90-dias-de-prision-preventiva-para-el-acusado-de-matar-su-ex-en-san-jose",
-      "fecha": "2026-12-29T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "San José",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Tres detenidos, un policía entre ellos, tras operativos por venta de armas",
+      "titulo": "Detuvieron a tres personas, un policía incluido, tras varios operativos por armas y drogas",
       "descripcion": "La causa por provisión de armas de fuego vinculadas a hechos de violencia se inició con el secuestro de un gran armamento en el barrio Macarone en octubre y culminó este martes con allanamientos. Buscan a más sospechosos.",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/investigacion-por-provision-de-armas-tres-detenidos-entre-ellos-un-policia-y-secuestro-de-armamento-y-droga",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -560,7 +593,7 @@
       ]
     },
     {
-      "titulo": "Entre Ríos modificó el régimen y subió el pago de la Policía Adicional",
+      "titulo": "Entre Ríos subió el pago y cambió las reglas para los policías adicionales en las fiestas",
       "descripcion": "El gobierno creó una nueva categoría de servicios extraordinarios para Navidad y Año Nuevo, con una remuneración equivalente a 12 litros de nafta súper por hora. La medida resuelve dificultades operativas, pero plantea interrogantes sobre la disponibilidad de efectivos y el uso …",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/entre-rios-flexibilizo-el-regimen-de-la-policia-adicional-y-elevo-el-pago-para-las-fiestas-de-fin-de-ano",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -571,7 +604,7 @@
       ]
     },
     {
-      "titulo": "Detuvieron a una testigo por intentar robar un celular en un allanamiento en Concordia",
+      "titulo": "Una testigo quedó detenida en Concordia al intentar robar un celular en pleno allanamiento",
       "descripcion": "Personal policial de la Jefatura Departamental Concordia realizó tres allanamientos simultáneos en viviendas de los barrios Los Pájaros y Las Colinas, que culminaron con el secuestro de 73 envoltorios de cocaína, armas, dinero en efectivo y teléfonos celulares. Como resultado de…",
       "url": "https://www.analisisdigital.com.ar/policiales/2026/12/29/la-testigo-de-un-allanamiento-termino-detenida-por-intentar-robar-un-celular-que-debia-ser-secuestrado",
       "fecha": "2026-12-29T15:00:00.000Z",
@@ -656,39 +689,6 @@
       "lugar": "",
       "categorias": [
         "detenciones"
-      ]
-    },
-    {
-      "titulo": "Cae presunto homicida a un año del crimen",
-      "descripcion": "Efectivos de la División Capturas de la Policía de Investigaciones (PDI) concretaron dos allanamientos este lunes y arrestaron a un sospechoso sobre quien pesaba una orden vigente y una declaración de rebeldía en otra causa.",
-      "url": "https://www.ellitoral.com/sucesos/detuvieron-presunto-homicida-justo-cumplia-ano-crimen_0_EsWRvDAwX9.html",
-      "fecha": "2026-12-28T20:09:03.000Z",
-      "fuente": "El Litoral",
-      "lugar": "",
-      "categorias": [
-        "hechos"
-      ]
-    },
-    {
-      "titulo": "Detuvieron a un hombre en Bovril por violar el arresto domiciliario",
-      "descripcion": "",
-      "url": "https://www.elonce.com/policiales/detuvieron-a-un-hombre-por-quebrantar-el-arresto-domiciliario.htm",
-      "fecha": "2026-12-28T18:56:47.608Z",
-      "fuente": "Elonce",
-      "lugar": "Bovril",
-      "categorias": [
-        "detenciones"
-      ]
-    },
-    {
-      "titulo": "Hubo 113 muertes por siniestros viales en Entre Ríos durante 2026",
-      "descripcion": "Entre Ríos registró 113 víctimas fatales en siniestros viales durante lo que va de 2026, mientras que otras 671 personas sufrieron heridas graves y 308 resultaron con lesiones leves. Los datos surgieron del balance presentado por el subjefe de la Dirección de Prevención y Seguri…",
-      "url": "https://www.analisisdigital.com.ar/policiales/2026/12/28/entre-rios-registro-113-muertes-en-siniestros-viales-durante-2026",
-      "fecha": "2026-12-28T15:00:00.000Z",
-      "fuente": "Análisis Digital",
-      "lugar": "Viale",
-      "categorias": [
-        "accidentes"
       ]
     }
   ]

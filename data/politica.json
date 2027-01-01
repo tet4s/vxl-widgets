@@ -1,40 +1,40 @@
 {
-  "last_updated": "2027-01-01T08:07:06.420Z",
-  "timestamp_epoch": 1798790826,
-  "total_noticias": 119,
+  "last_updated": "2027-01-01T16:38:21.350Z",
+  "timestamp_epoch": 1798821501,
+  "total_noticias": 113,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 29
+      "total": 27
     },
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 35
+      "total": 33
     },
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 38
+      "total": 36
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 30
+      "total": 29
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 50
+      "total": 47
     },
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 12
+      "total": 10
     },
     {
       "id": "entre_rios",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 29
+      "total": 28
     },
     {
       "id": "chaco",
@@ -1543,85 +1543,6 @@
       ],
       "url": "https://www.territoriodigital.com/noticias/2026/12/26/935841-el-puente-sobre-el-arroyo-pindayti-se-habilitara-en-las-primeras-semanas-de-2027",
       "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Farías: \"Voté la Ley del Presupuesto cuando el Senado incluyó en el texto el acuerdo con los rectores",
-      "resumen": "El socialista santafesino explicó las diferencias entre lo aprobado en primera y en segunda instancia en la Cámara de Diputados. También avaló las reformas de la Cámara Alta al llamado Super RIGI y la ley de Cabotaje. Dudas sobre el acuerdo con Estados Unidos.",
-      "titulo_info": "El diputado santafesino Farías defendió su voto a la Ley del Presupuesto luego de que el Senado incluyera el acuerdo con los rectores",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-26T09:30:37.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "leyes",
-        "gobierno"
-      ],
-      "url": "https://www.ellitoral.com/politica/presupuesto2027-camaradediputados-superrigi-santafe-pablofarias-leydecabotaje_0_K7ejOk94Om.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Sáenz exigió a Transener obras de infraestructura para garantizar el servicio eléctrico en el norte argentino",
-      "resumen": "Tras un nuevo apagón generalizado que afectó a Salta y a Jujuy, Tucumán y Catamarca, el gobernador Gustavo Sáenz. Cuestionó que se responsabilice a los usuarios por el uso de aires acondicionados convencionales y anunció denuncias ante CAMMESA y los organismos de control.",
-      "titulo_info": "El gobernador Gustavo Sáenz exigió a Transener obras de infraestructura eléctrica para el norte argentino tras un nuevo apagón generalizado",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-26T05:41:04.969Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.pagina12.com.ar/2026/12/26/saenz-exigio-a-transener-obras-de-infraestructura-para-garantizar-el-servicio-electrico-en-el-norte-argentino/",
-      "fuente": "Página/12 El País"
-    },
-    {
-      "titulo": "Ya son cuatro las provincias que no tendrán PASO, en sintonía con las elecciones nacionales",
-      "resumen": "Mendoza y Santa Cruz se sumaron a Entre Ríos y Chaco, que suspendieron las primarias para el próximo año. Santa Fe, en cambio, ya confirmó su calendario electoral y mantendrá las PASO.",
-      "titulo_info": "Mendoza y Santa Cruz suspendieron las PASO para el próximo año y ya son cuatro las provincias que no tendrán primarias en sintonía con las elecciones nacionales",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-25T22:53:20.000Z",
-      "jurisdiccion": "santa_fe",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.ellitoral.com/politica/paso-mendoza-santacruz-elecciones-entrerios-chaco-alfredocornejo-claudiovidal-maximilianopullaro-santafe-primarias-rogeliofrigerio-codigoelectoral-leandrozdero-2027_0_hnvrZzOwUg.html",
-      "fuente": "El Litoral Política"
-    },
-    {
-      "titulo": "Una nueva encuesta en Provincia midió 5 escenarios para gobernador y 5 para presidente: resultados sorpresivos",
-      "resumen": "",
-      "titulo_info": "Una nueva encuesta en la provincia midió cinco escenarios para gobernador y cinco para presidente con resultados sorpresivos",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-25T19:44:43.962Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "",
-      "fuente": "Clarín Política"
-    },
-    {
-      "titulo": "Joven terminó con su moto en el agua tras despistar en el puente Zaimán de Posadas",
-      "resumen": "El motociclista de 19 años circulaba por la avenida Cabo de Hornos cuando despistó y fue ayudado por personas que transitaban por el lugar.",
-      "titulo_info": "Un joven de 19 años terminó con su moto en el agua tras despistar en el puente Zaimán de Posadas y fue auxiliado por transeúntes",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-25T19:44:43.545Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/25/935751-joven-termino-con-su-moto-en-el-agua-tras-despistar-en-el-puente-zaiman-de-posadas",
-      "fuente": "Territorio Digital"
-    },
-    {
-      "titulo": "Límites y controles. Polémica en Mendoza por cambios a la Ley de Acceso a la Información Pública",
-      "resumen": "El proyecto, que ya tiene media sanción, busca que se justifique el pedido de datos e incorpora causales de rechazo; advierten sobre un retroceso en transparencia y garantías",
-      "titulo_info": "El proyecto de modificación a la Ley de Acceso a la Información Pública ya tiene media sanción en Mendoza entre polémicas",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-25T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "leyes"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/polemica-en-mendoza-por-cambios-a-la-ley-de-acceso-a-la-informacion-publica-nid25122026/",
-      "fuente": "La Nación Política"
     }
   ]
 }
