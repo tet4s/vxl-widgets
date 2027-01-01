@@ -1,13 +1,13 @@
 {
-  "last_updated": "2027-01-01T00:21:19.794Z",
-  "timestamp_epoch": 1798762879,
-  "total_noticias": 115,
+  "last_updated": "2027-01-01T08:07:06.420Z",
+  "timestamp_epoch": 1798790826,
+  "total_noticias": 119,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 27
+      "total": 29
     },
     {
       "id": "obras",
@@ -17,19 +17,19 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 37
+      "total": 38
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 29
+      "total": 30
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 46
+      "total": 50
     },
     {
       "id": "santa_fe",
@@ -64,6 +64,58 @@
   ],
   "noticias": [
     {
+      "titulo": "DICTAMEN DE MAYORÍA AL PROYECTO DE LEY DE COMBATE CONTRA EL JUEGO ILEGAL",
+      "resumen": "",
+      "titulo_info": "El proyecto de ley de combate contra el juego ilegal obtuvo dictamen de mayoría en la cámara",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T08:05:13.878Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/webjuegoilegal151226a.jpeg",
+      "fuente": "Diputados Nación"
+    },
+    {
+      "titulo": "OBTUVO DICTAMEN DE MAYORÍA EL PROYECTO QUE REGULA LOS BIOCOMBUSTIBLES",
+      "resumen": "",
+      "titulo_info": "El proyecto que regula los biocombustibles obtuvo dictamen de mayoría en el plenario de comisiones",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T08:05:13.878Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/prensa/imagenes/abiocombustibles021226.jpeg",
+      "fuente": "Diputados Nación"
+    },
+    {
+      "titulo": "Renunció Pinedo como sherpa de Milei ante el G20 y se profundizan los cambios en la Cancillería",
+      "resumen": "",
+      "titulo_info": "Federico Pinedo renunció como sherpa de Milei ante el G20 y se profundizan los cambios en la Cancillería",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T08:05:05.748Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "gobierno"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Victoria Villarruel habló por primera vez sobre una posible candidatura: “Hago las críticas que el Ejecutivo no quiere escuchar”",
+      "resumen": "",
+      "titulo_info": "Victoria Villarruel habló por primera vez sobre una posible candidatura y afirmó que hace las críticas que el Ejecutivo no quiere escuchar",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T08:05:05.748Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
       "titulo": "Día Histórico: se sancionó la ley que declara la necesidad de reforma de la Constitución Provincial",
       "resumen": "",
       "titulo_info": "Fue sancionada la ley que declara la necesidad de reforma de la Constitución Provincial en una sesión histórica",
@@ -77,19 +129,6 @@
       "fuente": "Legislatura Formosa"
     },
     {
-      "titulo": "Avanzan las obras de viviendas para familias de la comunidad Mbya Tekoa Peruti",
-      "resumen": "Mediante un trabajo articulado entre el Ministerio de Derechos Humanos, el IPRODHA y la Municipalidad de El Alcázar, se concretó la entrega de una primera vivienda y la segunda se encuentra próxima a finalizar.",
-      "titulo_info": "Avanzan las obras de viviendas para familias de la comunidad Mbya Tekoa Peruti en El Alcázar con una entrega concretada y otra próxima a finalizar",
-      "titulo_info_src": "llm",
-      "fecha": "2027-01-01T00:19:13.614Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/31/936975-avanzan-las-obras-de-viviendas-para-familias-de-la-comunidad-mbya-tekoa-peruti",
-      "fuente": "Territorio Digital"
-    },
-    {
       "titulo": "Problemas para Santilli y Pareja en el armado bonaerense: procesan al candidato de Javier Milei en La Plata por vender lotes para construir countries",
       "resumen": "",
       "titulo_info": "Procesan en La Plata a un candidato de Javier Milei por la venta de lotes para countries en el marco del armado bonaerense",
@@ -101,6 +140,19 @@
       ],
       "url": "",
       "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Avanzan las obras de viviendas para familias de la comunidad Mbya Tekoa Peruti",
+      "resumen": "Mediante un trabajo articulado entre el Ministerio de Derechos Humanos, el IPRODHA y la Municipalidad de El Alcázar, se concretó la entrega de una primera vivienda y la segunda se encuentra próxima a finalizar.",
+      "titulo_info": "Avanzan las obras de viviendas para familias de la comunidad Mbya Tekoa Peruti en El Alcázar con una entrega concretada y otra próxima a finalizar",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T00:19:13.614Z",
+      "jurisdiccion": "misiones",
+      "categorias": [
+        "obras"
+      ],
+      "url": "https://www.territoriodigital.com/noticias/2026/12/31/936975-avanzan-las-obras-de-viviendas-para-familias-de-la-comunidad-mbya-tekoa-peruti",
+      "fuente": "Territorio Digital"
     },
     {
       "titulo": "Mendoza: clausuraron el Hospital Privado tras un brote de meningitis que dejó dos muertos",
