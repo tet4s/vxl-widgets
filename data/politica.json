@@ -1,13 +1,13 @@
 {
-  "last_updated": "2027-01-02T03:22:20.819Z",
-  "timestamp_epoch": 1798860140,
-  "total_noticias": 116,
+  "last_updated": "2027-01-02T11:21:35.783Z",
+  "timestamp_epoch": 1798888895,
+  "total_noticias": 117,
   "window_days": 7,
   "categorias": [
     {
       "id": "leyes",
       "nombre": "LEYES",
-      "total": 27
+      "total": 28
     },
     {
       "id": "obras",
@@ -17,12 +17,12 @@
     {
       "id": "gobierno",
       "nombre": "GOBIERNO",
-      "total": 37
+      "total": 36
     },
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 32
+      "total": 33
     }
   ],
   "jurisdicciones": [
@@ -34,7 +34,7 @@
     {
       "id": "santa_fe",
       "nombre": "SANTA FE",
-      "total": 10
+      "total": 11
     },
     {
       "id": "entre_rios",
@@ -63,6 +63,45 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "La batalla del 2027. El mapa electoral, fecha por fecha y cómo juega el gobierno de Milei en cada provincia",
+      "resumen": "De febrero a octubre, 22 provincias renuevan su gobernador; cuándo vota cada uno, quiénes compiten y qué está en juego antes de las presidenciales de octubre",
+      "titulo_info": "El gobierno de Milei define su estrategia para el mapa electoral 2027 en veintidós provincias con comicios desdoblados entre febrero y octubre",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-02T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/elecciones-2027-el-calendario-completo-el-mapa-de-los-gobernadores-y-como-juega-milei-en-cada-nid02012027/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "La Cámpora busca voltear el DNU de Milei que permite a extranjeros obtener la ciudadanía a cambio de inversiones",
+      "resumen": "",
+      "titulo_info": "La Cámpora impulsa un proyecto para rechazar el DNU de Milei que habilita la ciudadanía a extranjeros por inversiones",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-02T11:19:41.687Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "leyes"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
+      "titulo": "Cuenta regresiva y nuevas reglas en el mapa electoral santafesino",
+      "resumen": "La nueva Constitución derivó en el dictado del Código que rige el proceso electoral ya en marcha. Nueva Boleta Única, siguen las PASO, inédita conformación de la futura Cámara de Diputados, posibilidad de reelección para el gobernador y empezará la cuenta regresiva de mandatos para el resto de la dirigencia.",
+      "titulo_info": "Santa Fe promulgó el Código Electoral que regula el nuevo mapa político con Boleta Única y PASO tras la reforma constitucional",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-02T09:48:21.000Z",
+      "jurisdiccion": "santa_fe",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.ellitoral.com/politica/santafe-maximilianopullaro-codigoelectoral-boletaunica-unidosparacambiarsantafe-fichalimpia-lalibertadavanza-legislatura-camaradediputados_0_lLkL8RcITl.html",
+      "fuente": "El Litoral Política"
+    },
     {
       "titulo": "Milei habló en un streaming tras el brindis de Año Nuevo y aseguró: “Vamos a ganar las elecciones sin tener que hacer un Plan Platita”",
       "resumen": "",
@@ -1555,32 +1594,6 @@
         "elecciones"
       ],
       "url": "https://www.lanacion.com.ar/politica/elecciones-2027-cuales-son-las-cuatro-provincias-que-entranan-un-dilema-para-la-libertad-avanza-nid26122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "La “silla eléctrica”. Cómo hizo Caputo para durar más que cualquier otro ministro de Economía en 20 años",
-      "resumen": "Con 1113 días de gestión, integra el reducido grupo de cinco funcionarios del área que superaron los 1000 días desde el regreso de la democracia; el respaldo de Milei, las diferencias con su paso por el macrismo y las dos caras del programa económico",
-      "titulo_info": "El ministro de economía luis caputo superó los 1000 días de gestión con el respaldo del presidente javier milei",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-26T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "gobierno"
-      ],
-      "url": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/",
-      "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "Reforma electoral. Sin las PASO, anticipan más candidatos, pero una disputa polarizada y con un voto útil más temprano",
-      "resumen": "Especialistas consultados por LA NACION advierten que los cambios pueden multiplicar los postulantes sin que eso implique una mayor dispersión del voto; los ciudadanos tendrán menos información para decidir en primera vuelta",
-      "titulo_info": "Especialistas advierten que la eliminación de las PASO multiplicará los candidatos y polarizará la disputa electoral generando un voto útil más temprano",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-26T15:00:00.000Z",
-      "jurisdiccion": "nacional",
-      "categorias": [
-        "elecciones"
-      ],
-      "url": "https://www.lanacion.com.ar/politica/elecciones-2027-sin-paso-preven-mas-candidatos-pero-no-menos-polarizacion-nid26122026/",
       "fuente": "La Nación Política"
     }
   ]
