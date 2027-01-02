@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-01T22:41:59.918Z",
-  "timestamp_epoch": 1798843319,
-  "total_noticias": 115,
+  "last_updated": "2027-01-02T03:22:20.819Z",
+  "timestamp_epoch": 1798860140,
+  "total_noticias": 116,
   "window_days": 7,
   "categorias": [
     {
@@ -12,7 +12,7 @@
     {
       "id": "obras",
       "nombre": "OBRAS",
-      "total": 33
+      "total": 32
     },
     {
       "id": "gobierno",
@@ -22,14 +22,14 @@
     {
       "id": "elecciones",
       "nombre": "ELECCIONES",
-      "total": 30
+      "total": 32
     }
   ],
   "jurisdicciones": [
     {
       "id": "nacional",
       "nombre": "NACIONAL",
-      "total": 49
+      "total": 51
     },
     {
       "id": "santa_fe",
@@ -49,7 +49,7 @@
     {
       "id": "misiones",
       "nombre": "MISIONES",
-      "total": 28
+      "total": 27
     },
     {
       "id": "chaco",
@@ -64,6 +64,19 @@
   ],
   "noticias": [
     {
+      "titulo": "Milei habló en un streaming tras el brindis de Año Nuevo y aseguró: “Vamos a ganar las elecciones sin tener que hacer un Plan Platita”",
+      "resumen": "",
+      "titulo_info": "Javier Milei descartó el uso de un plan platita en declaraciones brindadas durante un streaming posterior al brindis de Año Nuevo",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-02T03:20:26.403Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "",
+      "fuente": "Clarín Política"
+    },
+    {
       "titulo": "Federico Pinedo renunció como sherpa en el G-20",
       "resumen": "El canciller Quirno le agradeció su tarea y su “valiosa experiencia”; había sido senador de Pro",
       "titulo_info": "El excanciller Federico Pinedo renunció a su cargo como sherpa argentino en el G-20 y el ministro Quirno le agradeció su valiosa experiencia",
@@ -74,6 +87,19 @@
         "gobierno"
       ],
       "url": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+      "fuente": "La Nación Política"
+    },
+    {
+      "titulo": "Estrategia electoral libertaria. El Gobierno enfrenta chispazos internos por los cierres con los gobernadores y activa el operativo contención",
+      "resumen": "Chubut generó la primera fricción; Karina Milei pidió “no mirar el árbol, sino el bosque”; se compensará con cargos en las listas legislativas",
+      "titulo_info": "El Gobierno nacional activa un operativo de contención política frente a las tensiones internas por el cierre de listas con gobernadores",
+      "titulo_info_src": "llm",
+      "fecha": "2027-01-01T15:00:00.000Z",
+      "jurisdiccion": "nacional",
+      "categorias": [
+        "elecciones"
+      ],
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-enfrenta-chispazos-internos-por-los-acuerdos-con-los-gobernadores-y-activa-el-operativo-nid01012027/",
       "fuente": "La Nación Política"
     },
     {
@@ -1556,19 +1582,6 @@
       ],
       "url": "https://www.lanacion.com.ar/politica/elecciones-2027-sin-paso-preven-mas-candidatos-pero-no-menos-polarizacion-nid26122026/",
       "fuente": "La Nación Política"
-    },
-    {
-      "titulo": "El puente sobre el arroyo Pindaytí se habilitará en las primeras semanas de 2027",
-      "resumen": "El cruce de la ruta provincial 2 ya permite el paso bajo medidas especiales de seguridad. Vialidad comenzó a asfaltar el acceso del lado de Colonia Aurora y aún debe completar la pavimentación del puente y la señalización.",
-      "titulo_info": "Vialidad habilitará en las primeras semanas de 2027 el puente sobre el arroyo Pindaytí en la ruta provincial 2",
-      "titulo_info_src": "llm",
-      "fecha": "2026-12-26T12:51:41.431Z",
-      "jurisdiccion": "misiones",
-      "categorias": [
-        "obras"
-      ],
-      "url": "https://www.territoriodigital.com/noticias/2026/12/26/935841-el-puente-sobre-el-arroyo-pindayti-se-habilitara-en-las-primeras-semanas-de-2027",
-      "fuente": "Territorio Digital"
     }
   ]
 }
